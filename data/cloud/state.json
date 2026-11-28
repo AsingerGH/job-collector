@@ -7757,16 +7757,18 @@
    "title": "Quantitative Trader",
    "first_seen": "2026-11-23",
    "urls": {
-    "indeed": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Quantitative-Trader_R0457997"
+    "indeed": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Quantitative-Trader_R0457997",
+    "linkedin": "https://www.linkedin.com/jobs/view/4488024495"
    },
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "flags": [],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-11-24",
+   "last_seen": "2026-11-28",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
@@ -7774,7 +7776,7 @@
    "date_posted": "2026-11-06",
    "salary": "150,000-170,000 yearly",
    "description": "**Job Description:**\n--------------------\n\n**Job Title: Quantitative Trader**\n\n**Location: New York, NY**\n\n**Overview**\n\nDeutsche Bank New York Branch seeks a Quantitative Trader in New York, NY to develop innovations in quantitative trading, including opportunities for automation. Requires a Master’s degree in Finance, Financial Engineering, or related field or equivalent, and two (2) years of experience managing and running electronic trading strategies across asset classes, including pricing, execution, liquidity management, inventory management, position management, and real-time risk management in fast-moving market environments; developing, designing, validating, back-testing, and implementing electronic trading strategies using database languages including KDB/SQL, Python for systematic trading, and trading analytics workflows; performing advanced statistical analysis and modelling including performance attribution, market impact analysis, transaction cost analysis (TCA), financial modelling, and quantitative risk management; applying advanced mathematical and quantitative methods, including probability theory, and optimization techniques, to analyze, develop, and validate pricing models across asset classes; collaborating cross-functionally with traders, quantitative researchers, sales, and technology teams to design and enhance electronic trading infrastructure, including automation, execution optimization, liquidity distribution, and data-driven trading decision frameworks across electronic trading platforms. Salary range: $150,000.00 – $170,000.00/year. This position is eligible for Deutsche Bank's Employee Referral Incentive Program.\n\n**Deutsche Bank Benefits**\n\nAt Deutsche Bank, we recognize that our benefit programs have a profound impact on our colleagues. That’s why we are focused on providing benefits and perks that enable our colleagues to live authentically and be their whole selves, at every stage of life. We provide access to physical, emotional, and financial wellness benefits that allow our colleagues to stay financially secure and strike balance between work and home. Click here to learn more!\n\nWe strive for a culture in which we are empowered to excel together every day. This includes acting responsibly, thinking commercially, taking initiative and working collaboratively.\n  \nTogether we share and celebrate the successes of our people. Together we are Deutsche Bank Group.\n  \nWe welcome applications from all people and promote a positive, fair and inclusive work environment.\n  \n  \nQualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status or other characteristics protected by law. Click these links to view \"Deutsche Bank’s Equal Opportunity Policy Statement\" and the following notices: \"EEOC Know Your Rights\" ; \"Employee Rights and Responsibilities under the Family and Medical Leave Act\" ; and \"Employee Polygraph Protection Act\" .\n\nWe strive for a culture in which we are empowered to excel together every day. This includes acting responsibly, thinking commercially, taking initiative and working collaboratively.\n\nTogether we share and celebrate the successes of our people. Together we are Deutsche Bank Group.\n\nWe welcome applications from all people and promote a positive, fair and inclusive work environment.\n\nQualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status or other characteristics protected by law. Click these links to view Deutsche Bank’s Equal Opportunity Policy Statement and the following notices: EEOC Know Your Rights ; Employee Rights and Responsibilities under the Family and Medical Leave Act ; and Employee Polygraph Protection Act .",
-   "age_days": 18
+   "age_days": 22
   },
   "cf8cf37bde3f5175": {
    "id": "cf8cf37bde3f5175",
@@ -12800,7 +12802,7 @@
    "flags": [
     "associate-title"
    ],
-   "location": "New York, NY, USA",
+   "location": "New York, NY, United States",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-11-28",
@@ -13082,7 +13084,7 @@
     "asks-2yrs",
     "associate-title"
    ],
-   "location": "New York, NY, USA",
+   "location": "New York, New York",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-11-28",
@@ -13501,7 +13503,7 @@
    "title": "Commercial Portfolio Analyst",
    "first_seen": "2026-11-24",
    "urls": {
-    "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260026952EXTERNALENUS/Commercial-Portfolio-Analyst"
+    "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260025499EXTERNALENUS/Commercial-Portfolio-Analyst"
    },
    "sources": [
     "sitemap"
@@ -13509,20 +13511,20 @@
    "flags": [
     "asks-2yrs"
    ],
-   "location": "Chicago, Illinois; Brookfield, Wisconsin",
+   "location": "Brookfield, Wisconsin; Chicago, Illinois",
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-11-28",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
-   "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260026952EXTERNALENUS/Commercial-Portfolio-Analyst",
-   "ats_req_id": "R260026952",
+   "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260025499EXTERNALENUS/Commercial-Portfolio-Analyst",
+   "ats_req_id": "R260025499",
    "ats_first_seen": "2026-11-24",
-   "date_posted": "2026-11-27",
+   "date_posted": "2026-11-28",
    "description": "Application Deadline: \n\n11/29/2026 \n\n Address:\n401 N Executive Drive \n\n Job Family Group:\nCommercial Sales & Service \n\n The role supports commercial lending teams through ongoing credit administration, with a primary focus on financial covenant compliance and related portfolio monitoring activities. Responsibilities include independently tracking, calculating, and assessing covenant compliance and collateral margining to identify potential credit deterioration and ensure adherence to loan agreement requirements.\n\n Adhere to BMO credit policies, regulatory standards, and operational guidelines to effectively manage and mitigate risk exposure.\n\n Apply working knowledge of accounting principles and financial statements (income statement, balance sheet, cash flow) to support credit analysis and underwriting.\n\n Demonstrate operational understanding of commercial loan agreements, including key provisions such as repayment terms, financial covenants, collateral, and amendment processes.\n\n Analyze financial information, tax returns, credit bureau reports, and related documentation to support credit decisions.\n\n Independently perform financial covenant compliance and collateral margining calculations for an assigned portfolio to identify potential credit deterioration and ensure loan agreement compliance.\n\n Make sound, policy‑compliant credit decisions and recommendations using established credit‑granting principles.\n\n Perform financial calculations accurately while working with limited supervision.\n\n Identify opportunities for improvement and propose practical, creative solutions to enhance processes and effectiveness.\n\n Assume additional or broader responsibilities as required to support team and business objectives.\n\n Qualifications\n Preferred 2 – 3 years of relevant experience in credit, lending or financial operations in a corporate or banking environment.\n\n BMO Credit Qualification within one-year of assignment\n\n Bachelor’s degree required; Business Administration, Finance and Accounting preferred. Any other related discipline or commensurate work experience considered.\n\n Specialized knowledge from education and/or business experience.\n\n Foundational level of proficiency:\n Problem Solving\n\n Collaboration\n\n Detail-Oriented\n\n Customer Service\n\n Data-driven decision making\n\n Intermediate level of proficiency:\n Financial Analysis\n\n Data analysis tools\n\n Portfolio Management\n\n Credit Risk Assessment\n\n Microsoft Office\n\n Salary : \n\n$55,000.00 - $110,000.00 \n Pay Type: \nSalaried \n The above represents BMO Financial Group’s pay range and type.\n\n Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.\n\n BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view more details of our benefits, please visit:  https://jobs.bmo.com/global/en/Total-Rewards \n\n About Us \n\n At BMO we are driven by a shared Purpose: Boldly Grow the Good in business and life. It calls on us to create lasting, positive change for our customers, our communities and our people. By working together, innovating and pushing boundaries, we transform lives and businesses, and power economic growth around the world.\n\n As a member of the BMO team you are valued, respected and heard, and you have more ways to grow and make an impact.  We strive to help you make an impact from day one – for yourself and our customers.  We’ll support you with the tools and resources you need to reach new milestones, as you help our customers reach theirs. From in-depth training and coaching, to manager support and network-building opportunities, we’ll help you gain valuable experience, and broaden your skillset.\n\n To find out more visit us at http://jobs.bmo.com/us/en \n\n BMO is proud to be an equal employment opportunity employer. We evaluate applicants without regard to race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other legally protected characteristics. We also consider applicants with criminal histories, consistent with applicable federal, state and local law.\n\n BMO is committed to working with and providing reasonable accommodations to individuals with disabilities. If you need a reasonable accommodation because of a disability for any part of the employment process, please send an e-mail to BMOCareers.Support@bmo.com and let us know the nature of your request and your contact information.\n\n Note to Recruiters: BMO does not accept unsolicited resumes from any source other than directly from a candidate. Any unsolicited resumes sent to BMO, directly or indirectly, will be considered BMO property. BMO will not pay a fee for any placement resulting from the receipt of an unsolicited resume. A recruiting agency must first have a valid, written and fully executed agency agreement contract for service to submit resumes.",
    "min_years": 2,
-   "age_days": 1
+   "age_days": 0
   },
   "22130d88f222b8ca": {
    "id": "22130d88f222b8ca",
@@ -18695,7 +18697,7 @@
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-11-28",
-   "status": "live",
+   "status": "closed",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR794304EXTERNALENGLOBAL/Implementation-Specialist-IBOR-Post-Trade-Swift-Officer-Charles-River-Development",
@@ -18704,7 +18706,9 @@
    "date_posted": "2026-11-27",
    "description": "Work location for this role can be:  Burlington / Boston MA, Stamford CT \n\n Candidates should possess strong knowledge with two of the three below or all - Post Trade, Swift, and IBOR. \n\n What we are looking for \n Consultants serve as subject matter experts in the implementation and upgrade of the Charles River Investment Management Solution (CRIMS). Their contributions include defining client requirements, configuring and tuning the solution to the client’s business and technical needs, training clients, testing workflows and resolving issues before taking the client live. Consultants are expected to demonstrate basic understanding of the entire CRIMS offering and as well as basic proficiency in Investment Solutions or Technology. The ideal candidate will have at least 2 – 3+ years of hands-on experience gained in the financial industry working for a consultancy or software vendor.\n\n Why this job is important to us \n The team you will be joining is a part of Charles River Development (or CRD), that became a part of State Street in 2018. CRD helps create enterprise investment management software solutions for large institutions in the areas of institutional investment, wealth management and hedge funds. Together we have created the first open front-to-back platform - State Street Alpha, that was launched in 2019. Join us if delivering next generation infrastructure, using emerging technologies like AI and Blockchain sounds like a challenge you are up for.\n\n What you will be responsible for \n • Serve as subject-matter expert within CRIMS implementation and upgrade projects. Analyze and evaluate requirements while providing product expertise and guidance throughout the project. Ensure the solution meets the client’s business needs and that the client is prepared to assume ownership and operate the solution after go-live.\n • Assist other members of the Professional Services team and pro-actively develop and share best practices.\n • Educate clients on the functionality provided by CRIMS. Advise on best practices regarding the implementation and operation of Charles River solutions and services.\n • Monitor and evaluate client requirements to identify potential enhancements to Charles River solutions and services. Document and communicate product improvements as part of client-specific implementation projects or in response to trends in the marketplace.\n • Contribute to software quality by clearly communicating defects to Technical Support and Product Management. Support the defect resolution process by providing clear descriptions of defects and validating the resulting fixes. Identify errors and mistakes in documentation and suggest corrections and improvements.\n\n What we value \n • Experience supporting or implementing investment management solutions within a bank, hedge fund, asset manager or wealth management firm. Experience with order management and compliance solutions is especially valuable.\n •   Post trade experience with middle-office workflows, security life cycle events, corporate action processing, daily position reconciliation. \n • Experience with post-trade workflows, trade confirmation via matching platforms, such as, CTM, TradeNeXus, etc. would be a plus. \n • Looking for candidates with Business Systems Analyst experience/skillset. \n • Proficiency with SQL is a must. \n • Knowledge of multi-tier technical architectures, messaging systems, and relational database structures is a plus.\n • A strong record of customer service. Consultants must understand customer needs and build effective relationships.\n • Team player who shares knowledge and experience openly. Takes initiative to keep other team members informed by contributing to “Best Practices” library. Mentor less-experienced colleagues while leveraging the expertise of more-experienced colleagues.\n • Must be customer driven, be able to work within a team environment, and be focused on providing a high quality of service to the customer.\n • Strong time management skills including the ability to manage multiple projects in parallel.\n • Strong problem-solving skills. Analytical thinker who can decompose complex issues into components and perform root cause analysis.\n\n Education & Preferred Qualifications \n • Four (4) year degree in a business or technical field such as Finance, Mathematical Finance, Economics, Engineering, or Computer Science. An advanced degree or industry certification such as the CFA is a strong plus.\n • 2-3+ years experience\n\n Additional Requirements \n The ability to travel to client sites throughout the United States and Canada as well as the ability to work effectively when remote from clients. Travel of 15 – 25%.\n\n Salary Range: \n$75,000 - $123,750 Annual \n The range quoted above applies to the role in the primary location specified. If the candidate would ultimately work outside of the primary location above, the applicable range could differ. \n\n Employees are eligible to participate in State Street’s comprehensive benefits program, which includes: our retirement savings plan (401K) with company match; insurance coverage including basic life, medical, dental, vision, long-term disability, and other optional additional coverages; paid-time off including vacation, sick leave, short term disability, and family care responsibilities; access to our Employee Assistance Program; incentive compensation including eligibility for annual performance-based awards (excluding certain sales roles subject to sales incentive plans); and, eligibility for certain tax advantaged savings plans. \n For a full overview, visit https://hrportal.ehr.com/statestreet/Home . \n\n About State Street \n\n Across the globe, institutional investors rely on us to help them manage risk, respond to challenges, and drive performance and profitability. We keep our clients at the heart of everything we do, and smart, engaged employees are essential to our continued success.\n\n We are committed to fostering an environment where every employee feels ",
    "min_years": 2,
-   "age_days": 1
+   "age_days": 1,
+   "closed_on": "2026-11-28",
+   "closed_why": "removed from company careers site"
   },
   "cb6bb40699c92c0c": {
    "id": "cb6bb40699c92c0c",
@@ -19086,9 +19090,78 @@
    "primary_url": "https://www.linkedin.com/jobs/view/4478816357",
    "date_posted": "2026-11-27",
    "age_days": 1
+  },
+  "7f34b758c331e4e5": {
+   "id": "7f34b758c331e4e5",
+   "company": "Deutsche Bank",
+   "title": "Junior Desk Strategist – Agency CMO & MBS Desk",
+   "first_seen": "2026-11-28",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4462774128"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-11-28",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4462774128",
+   "date_posted": "2026-11-28",
+   "age_days": 0
+  },
+  "6fcee4aa6a34626e": {
+   "id": "6fcee4aa6a34626e",
+   "company": "Mizuho",
+   "title": "Investment & Corporate Banking - Equity Capital Markets, Analyst",
+   "first_seen": "2026-11-28",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4480553601"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-11-28",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4480553601",
+   "date_posted": "2026-11-28",
+   "age_days": 0
+  },
+  "50804f5e949822ed": {
+   "id": "50804f5e949822ed",
+   "company": "Fiera Capital",
+   "title": "Portfolio Analyst",
+   "first_seen": "2026-11-28",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4461352308"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-11-28",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4461352308",
+   "date_posted": "2026-11-28",
+   "age_days": 0
   }
  },
- "last_run": "2026-11-28T10:57:12.414849+00:00",
+ "last_run": "2026-11-28T22:59:41.267219+00:00",
  "programs": {
   "Goldman Sachs - New Analyst Program (Americas)": {
    "company": "Goldman Sachs",
@@ -19139,7 +19212,7 @@
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
    "hash": "3de226283d34",
-   "changed": true,
+   "changed": false,
    "status_changed": false,
    "chars": 7081,
    "ok": true,
