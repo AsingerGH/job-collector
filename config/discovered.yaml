@@ -1,3 +1,7 @@
+- name: Affirm
+  ats: greenhouse
+  token: affirm
+  auto: true
 - name: Akuna Capital
   ats: greenhouse
   token: akunacapital
@@ -6,13 +10,26 @@
   tenant: bbva
   dc: wd3
   site: bbva
+- name: Baird
+  ats: workday
+  tenant: baird
+  dc: wd1
+  site: Careers
 - name: Capstone Investment Advisors
   ats: greenhouse
   token: capstoneinvestmentadvisors
   auto: true
+- name: Coinbase
+  ats: greenhouse
+  token: coinbase
+  auto: true
 - name: D.A. Davidson
   ats: lever
   token: dadavidson
+- name: DV Trading LLC
+  ats: greenhouse
+  token: dvtrading
+  auto: true
 - name: ExodusPoint
   ats: greenhouse
   token: exoduspoint
@@ -22,6 +39,10 @@
 - name: Galaxy
   ats: greenhouse
   token: galaxy
+- name: Global X ETFs
+  ats: ashby
+  token: global-x-etfs
+  auto: true
 - name: IEX Group
   ats: greenhouse
   token: iex
@@ -64,12 +85,20 @@
 - name: Squarepoint Capital
   ats: greenhouse
   token: squarepointcapital
+- name: Stripe
+  ats: greenhouse
+  token: stripe
+  auto: true
 - name: Tower Research Capital
   ats: greenhouse
   token: towerresearchcapital
 - name: Vatic Labs
   ats: greenhouse
   token: vaticlabs
+- name: Wealthsimple
+  ats: ashby
+  token: wealthsimple
+  auto: true
 - name: William Blair
   ats: greenhouse
   token: williamblair
