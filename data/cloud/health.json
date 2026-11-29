@@ -1,37 +1,37 @@
 {
  "runner": "cloud",
- "run_at": "2026-11-28T22:59:41.267219+00:00",
- "minutes": 10.4,
- "raw": 3585,
- "kept": 235,
- "live": 725,
- "new_today": 12,
+ "run_at": "2026-11-29T10:58:23.873580+00:00",
+ "minutes": 13.1,
+ "raw": 5040,
+ "kept": 339,
+ "live": 777,
+ "new_today": 52,
  "filter_reasons": {
-  "function": 808,
-  "seniority": 145,
-  "internship-wrong-year": 46,
-  "ok": 235,
-  "experience": 50,
-  "location": 2301
+  "function": 1000,
+  "seniority": 205,
+  "internship-wrong-year": 40,
+  "ok": 339,
+  "experience": 65,
+  "location": 3391
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 96,
+   "rows": 48,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 2,
-   "errors": 6,
-   "rows": 60,
+   "ok": 7,
+   "errors": 10,
+   "rows": 210,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 43
+   "skipped": 34
   }
  },
- "ats_ok": 54,
+ "ats_ok": 60,
  "ats_failed": {},
  "coverage": {
   "Goldman Sachs": {
@@ -48,7 +48,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 14
+   "live_in_pool": 16
   },
   "J.P. Morgan": {
    "tier": 1,
@@ -56,7 +56,7 @@
    "ok": true,
    "open_roles_read": 407,
    "error": "",
-   "live_in_pool": 39
+   "live_in_pool": 40
   },
   "Bank of America": {
    "tier": 1,
@@ -70,7 +70,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 3145,
+   "open_roles_read": 3127,
    "error": "",
    "live_in_pool": 31
   },
@@ -94,15 +94,15 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1058,
+   "open_roles_read": 1027,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Barclays": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 636,
+   "open_roles_read": 629,
    "error": "",
    "live_in_pool": 5
   },
@@ -128,7 +128,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Société Générale": {
    "tier": 1,
@@ -136,7 +136,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 8
+   "live_in_pool": 9
   },
   "Natixis": {
    "tier": 2,
@@ -182,7 +182,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 610,
+   "open_roles_read": 609,
    "error": "",
    "live_in_pool": 0
   },
@@ -238,9 +238,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 781,
+   "open_roles_read": 800,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 5
   },
   "TD Securities": {
    "tier": 1,
@@ -254,7 +254,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 454,
+   "open_roles_read": 451,
    "error": "",
    "live_in_pool": 7
   },
@@ -304,7 +304,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 6
+   "live_in_pool": 7
   },
   "Citizens JMP": {
    "tier": 2,
@@ -334,15 +334,15 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1486,
+   "open_roles_read": 1503,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 2
   },
   "U.S. Bank": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1195,
+   "open_roles_read": 1193,
    "error": "",
    "live_in_pool": 4
   },
@@ -1062,7 +1062,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 169,
+   "open_roles_read": 168,
    "error": "",
    "live_in_pool": 3
   },
@@ -1346,6 +1346,14 @@
    "error": "",
    "live_in_pool": 0
   },
+  "Affirm": {
+   "tier": 2,
+   "method": "greenhouse",
+   "ok": true,
+   "open_roles_read": 218,
+   "error": "",
+   "live_in_pool": 3
+  },
   "Capstone Investment Advisors": {
    "tier": 2,
    "method": "greenhouse",
@@ -1354,6 +1362,30 @@
    "error": "",
    "live_in_pool": 3
   },
+  "Coinbase": {
+   "tier": 2,
+   "method": "greenhouse",
+   "ok": true,
+   "open_roles_read": 257,
+   "error": "",
+   "live_in_pool": 10
+  },
+  "DV Trading LLC": {
+   "tier": 2,
+   "method": "greenhouse",
+   "ok": true,
+   "open_roles_read": 70,
+   "error": "",
+   "live_in_pool": 11
+  },
+  "Global X ETFs": {
+   "tier": 2,
+   "method": "ashby",
+   "ok": true,
+   "open_roles_read": 3,
+   "error": "",
+   "live_in_pool": 2
+  },
   "Lincoln International": {
    "tier": 2,
    "method": "greenhouse",
@@ -1361,6 +1393,22 @@
    "open_roles_read": 42,
    "error": "",
    "live_in_pool": 6
+  },
+  "Stripe": {
+   "tier": 2,
+   "method": "greenhouse",
+   "ok": true,
+   "open_roles_read": 771,
+   "error": "",
+   "live_in_pool": 23
+  },
+  "Wealthsimple": {
+   "tier": 2,
+   "method": "ashby",
+   "ok": true,
+   "open_roles_read": 36,
+   "error": "",
+   "live_in_pool": 1
   }
  },
  "program_pages": {
