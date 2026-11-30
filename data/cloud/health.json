@@ -1,24 +1,24 @@
 {
  "runner": "cloud",
- "run_at": "2026-11-29T23:04:03.145298+00:00",
- "minutes": 9.6,
- "raw": 4859,
- "kept": 274,
- "live": 780,
- "new_today": 56,
+ "run_at": "2026-11-30T11:19:28.123411+00:00",
+ "minutes": 9.3,
+ "raw": 4762,
+ "kept": 250,
+ "live": 779,
+ "new_today": 0,
  "filter_reasons": {
-  "function": 914,
-  "seniority": 177,
+  "function": 880,
+  "seniority": 165,
   "internship-wrong-year": 46,
-  "ok": 274,
-  "experience": 65,
-  "location": 3383
+  "ok": 250,
+  "experience": 66,
+  "location": 3355
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 43,
+   "rows": 44,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
@@ -31,8 +31,10 @@
    "skipped": 46
   }
  },
- "ats_ok": 60,
- "ats_failed": {},
+ "ats_ok": 59,
+ "ats_failed": {
+  "Bank of America": "403 Client Error: Forbidden for url: https://careers.bankofamerica.com/sitemap.xml"
+ },
  "coverage": {
   "Goldman Sachs": {
    "tier": 1,
@@ -61,16 +63,16 @@
   "Bank of America": {
    "tier": 1,
    "method": "sitemap",
-   "ok": true,
-   "open_roles_read": 2115,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "403 Client Error: Forbidden for url: https://careers.bankofamerica.com/sitemap.xml",
    "live_in_pool": 22
   },
   "Citi": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 3122,
+   "open_roles_read": 2976,
    "error": "",
    "live_in_pool": 31
   },
@@ -94,7 +96,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 975,
+   "open_roles_read": 853,
    "error": "",
    "live_in_pool": 1
   },
@@ -102,7 +104,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 628,
+   "open_roles_read": 596,
    "error": "",
    "live_in_pool": 5
   },
@@ -238,7 +240,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 800,
+   "open_roles_read": 721,
    "error": "",
    "live_in_pool": 5
   },
@@ -254,9 +256,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 451,
+   "open_roles_read": 377,
    "error": "",
-   "live_in_pool": 7
+   "live_in_pool": 6
   },
   "Scotiabank": {
    "tier": 2,
@@ -286,7 +288,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1091,
+   "open_roles_read": 1106,
    "error": "",
    "live_in_pool": 4
   },
@@ -310,7 +312,7 @@
    "tier": 2,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 80,
+   "open_roles_read": 69,
    "error": "",
    "live_in_pool": 2
   },
@@ -326,7 +328,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1219,
+   "open_roles_read": 1240,
    "error": "",
    "live_in_pool": 2
   },
@@ -334,7 +336,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1438,
+   "open_roles_read": 1539,
    "error": "",
    "live_in_pool": 2
   },
@@ -342,7 +344,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1190,
+   "open_roles_read": 1022,
    "error": "",
    "live_in_pool": 4
   },
@@ -430,7 +432,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 132,
+   "open_roles_read": 131,
    "error": "",
    "live_in_pool": 1
   },
@@ -510,7 +512,7 @@
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 182,
+   "open_roles_read": 170,
    "error": "",
    "live_in_pool": 2
   },
@@ -710,7 +712,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 31,
+   "open_roles_read": 28,
    "error": "",
    "live_in_pool": 1
   },
@@ -718,7 +720,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 40,
+   "open_roles_read": 41,
    "error": "",
    "live_in_pool": 0
   },
@@ -806,7 +808,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 108,
+   "open_roles_read": 107,
    "error": "",
    "live_in_pool": 3
   },
@@ -854,7 +856,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 219,
+   "open_roles_read": 220,
    "error": "",
    "live_in_pool": 5
   },
@@ -870,7 +872,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 146,
+   "open_roles_read": 147,
    "error": "",
    "live_in_pool": 6
   },
@@ -1054,7 +1056,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 200,
+   "open_roles_read": 201,
    "error": "",
    "live_in_pool": 8
   },
@@ -1326,7 +1328,7 @@
    "tier": 2,
    "method": "smartrecruiters",
    "ok": true,
-   "open_roles_read": 31,
+   "open_roles_read": 29,
    "error": "",
    "live_in_pool": 0
   },
@@ -1453,15 +1455,16 @@
    "changed": false,
    "status_changed": false,
    "chars": 8006,
-   "ok": true,
-   "snippet": ""
+   "ok": false,
+   "snippet": "",
+   "error": "403 Client Error: Forbidden for url: https://careers.bankofamerica.com/en-us/students/programs/global-markets"
   },
   "Barclays - Graduate Programs (Americas)": {
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
    "hash": "b73ce32f0b68",
-   "changed": true,
+   "changed": false,
    "status_changed": false,
    "chars": 7069,
    "ok": true,
