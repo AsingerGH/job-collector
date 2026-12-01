@@ -30,6 +30,645 @@
   "closed_why": "removed from company job system"
  },
  {
+  "id": "ce097cdb834f79aa",
+  "company": "Santander US Capital Markets",
+  "title": "2027 Market Risk Summer Intern",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4493223957"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4493223957",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "22fd4d6a9a4829be",
+  "company": "VRC (Valuation Research Corporation)",
+  "title": "Analyst, Portfolio Valuation",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4492859224"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4492859224",
+  "date_posted": "2026-11-20",
+  "age_days": 3,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "9b722d9b4507ec3c",
+  "company": "Referment",
+  "title": "Technical Specialist | Orchestrade (9F6E159)",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4493279442"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4493279442",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "b8995f8147b95c5f",
+  "company": "Raymond James",
+  "title": "2027 Investment Banking Analyst I Diversified Industrials New York, NY",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4491971027"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4491971027",
+  "date_posted": "2026-11-20",
+  "age_days": 3,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "864ba870a59ea2e5",
+  "company": "PNC",
+  "title": "Field Exam Analyst - Business Credit",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4493218468"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4493218468",
+  "date_posted": "2026-11-20",
+  "age_days": 3,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "6e1e36a4483b04d4",
+  "company": "American Terawatt",
+  "title": "Commerial Associate, Energy Markets",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4493257432"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4493257432",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "aca1a02d6be1ca38",
+  "company": "Zip Co",
+  "title": "Treasury Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4484864926"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4484864926",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "a1165757c5ac8eb0",
+  "company": "New York Life Investment Management",
+  "title": "2027 New York Life Investment Management - Investments and Market Data Internship",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4466039782"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "internship-not-summer"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4466039782",
+  "date_posted": "2026-11-22",
+  "age_days": 1,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "b33f9d47b4bece21",
+  "company": "iCapital",
+  "title": "Portfolio Management - Summer 2027 Intern",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4493222193"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4493222193",
+  "date_posted": "2026-11-20",
+  "age_days": 3,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "c73a84428ea900bf",
+  "company": "Andreessen Horowitz",
+  "title": "Research Intern, Frontier",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4485624988"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "internship-not-summer"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4485624988",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "ff939200a444d237",
+  "company": "Red Bull Distribution Company",
+  "title": "Sales Trainee - Brooklyn, NY",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4493202603"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4493202603",
+  "date_posted": "2026-11-20",
+  "age_days": 3,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "192f9c8a15ea2032",
+  "company": "Mondrian Alpha",
+  "title": "Crypto Trade Support - Global Hedge Fund - Chicago - Large Comp Package",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4478204416"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4478204416",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "25fdb76ac96b8b1e",
+  "company": "Eagle Seven",
+  "title": "Energy Trader",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4493306283"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4493306283",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "7b853cab6919c563",
+  "company": "Peak6",
+  "title": "Trading Associate - 2027",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4451811920"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4451811920",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "4531933d049467da",
+  "company": "The Options Clearing Corporation (OCC)",
+  "title": "Summer Intern - Market Risk",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4477446830"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Greater Chicago Area",
+  "loc_bucket": "Chicago",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4477446830",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "094707da088eb66e",
+  "company": "BMO Capital Markets",
+  "title": "Analyst, Global Markets Corporate Banking",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4469244391"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4469244391",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "e6d180e29c74a974",
+  "company": "Hightower Advisors",
+  "title": "Portfolio Trading Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4492999629"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4492999629",
+  "date_posted": "2026-11-20",
+  "age_days": 3,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "454ccabb48c3d20e",
+  "company": "Old National Bank",
+  "title": "Treasury Management Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4493202492"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4493202492",
+  "date_posted": "2026-11-20",
+  "age_days": 3,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "edb35ebb2bca9fc8",
+  "company": "Northern Trust",
+  "title": "Trader, Brokerage",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4458920350"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4458920350",
+  "date_posted": "2026-11-22",
+  "age_days": 1,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "d3735e678221a086",
+  "company": "Aegon Asset Management",
+  "title": "Emerging Markets Credit Research Analyst - Aegon AM",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4481983890"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4481983890",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "5c508a245a39f92b",
+  "company": "UL Solutions",
+  "title": "2027 Campus Full Time: Finance Development Program Associate",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4466913971"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4466913971",
+  "date_posted": "2026-11-22",
+  "age_days": 1,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "2af6ed7f7130dd79",
+  "company": "Fitch Ratings",
+  "title": "Associate Analyst Program, Fitch Ratings, Chicago - 2027",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4485110531"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4485110531",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "575b089c74e69f75",
+  "company": "Aegon Asset Management",
+  "title": "Research Analyst II - Aegon AM",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4480743119"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4480743119",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "6031362ce6266723",
+  "company": "The Brattle Group, Inc.",
+  "title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005",
+  "date_posted": "2026-11-20",
+  "salary": "1,850-1,850 weekly",
+  "description": "**Please note that while we accept applications for our internship position starting in the fall, we will not begin actively contacting candidates for interviews until/after November 2026.**\n\n**Our Summer Internship Opportunity:**\n\nThis internship program will provide you with the opportunity to apply the economic concepts you’re learning in the classroom in a professional services setting. It will also help you to improve your research and data analysis skills as well as learn to manage and prioritize tasks. You will work side by side with internationally recognized experts in financial economics, corporate finance, energy, competition, and regulatory economics.\n\n**Securities Intern Role**\n\nAs a Research Analyst intern at The Brattle Group, you will be integral to our project teams, collaborating with senior consultants and experts. Your responsibilities will include:\n\n* **Quantitative Models and Solutions:** You'll build financial, economic, and operational models using Excel (e.g. valuation models, estimating cost of capital). You may also build models and create innovative data-based solutions for clients using programming languages, for example in Python, R, SAS, Stata, and VBA.\n* **Qualitative Research and Literature Review:** You'll conduct comprehensive research, including financial statements, market analysis, literature reviews, document examination, and writing memos to provide insights and support expert reports.\n* **Supporting Expert Witnesses:** You'll assist in preparing expert reports and presentations, helping our experts present complex economic and financial concepts clearly in legal and regulatory contexts.\n* **Collaborating with Team Members:** Effective communication and teamwork are critical. You'll work closely with colleagues at all levels, contributing to the development of robust and innovative solutions for our clients.\n\n**Typical Assignments Might Include:**\n\n* **Accounting:** Assessing a company’s internal controls to identify manipulation and any improper revenue recognition. Identifying patterns of fraud through tracing analysis, flow of funds, and review of financial statements.\n* **Bankruptcy and Restructuring:** Evaluating restructuring plans, financial disclosures and analyzing recoveries to creditors.\n* **Securities Regulation:** Examining firm trading activities and earnings to assess likelihood of illegal behavior.\n* **Valuation:** Creating models to assess value of financial assets, intangible property and securities.\n* **White Collar Fraud Investigations:** Analyzing large databases of documents and financial information to identify fraud and money laundering, and financial impact on the market.\n\nYou will work in a collaborative atmosphere where dedication to project success and individual career and professional development are emphasized. You will have the opportunity to discover where your strengths and interests lie and how you can best apply your skills. The work environment is collegial; and there is significant, on-going contact between senior and junior staff.\n\n**The Candidate**\n\nThe ideal candidates will be pursuing, and possess:\n\n* An undergraduate degree in a quantitative discipline (e.g. finance, economics, business, accounting, computer science), with strong academic performance. Successful applicants typically have a GPA of 3.7 or higher (based on a 4.0 scale).\n* Great teamwork and leadership skills. Our project work is done almost exclusively on teams, so it’s critical that our RAs work well with others.\n* Intellectual curiosity and creativity. We are looking for candidates who consistently want to learn more and approach problems with creativity.\n* A high degree of ownership and commitment. Successful RAs are committed to delivering their best work product, taking ownership of their work, and engaging in excellent client services.\n* General finance knowledge, familiarity with financial concepts and interest in learning more.\n* Strong communication skills.\n\n**To Be Considered for the Research Analyst Intern Position:**\n\nPlease submit the following materials as soon as possible via the application below.\n\n* Cover Letter\n* Resume\n* Transcript(s) (unofficial copies accepted)\n\n*To streamline the process, please use your school-issued email address on your application.*\n\n*The anticipated base gross salary for this position in Chicago, IL is $1,850.00 per week.*\n\n**EQUAL OPPORTUNITY**\n\nThe Brattle Group is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, creed, religion, citizenship status, national origin, ancestry, sex, gender identity and expression, age, height, weight, domestic partner status, Acquired Immune Deficiency Syndrome or HIV status (AIDS/HIV status), genetic information, sexual orientation, disability (where the applicant or employee is qualified to perform the essential functions of the job with or without reasonable accommodation), marital status, veteran status, political affiliation, drug or alcohol abuse or alcoholism, or any other characteristic protected under applicable law.\n\nWe encourage all applicants to click here to review our full Equal Employer Opportunity Statement.\n\n**THE EMPLOYER**\n\nThe Brattle Group answers complex economic, finance, and regulatory questions for corporations, law firms, and governments around the world. We are distinguished by the clarity of our insights and the credibility of our experts, which include leading international academics and industry specialists. Brattle has 500 talented professionals across North America, Europe, and Asia-Pacific. For more information, please visit brattle.com.",
+  "age_days": 3,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "0b8c71f14221e178",
+  "company": "Peak6",
+  "title": "Trading Bootcamp Micro-Internship - Summer 2027",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4451831710"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4451831710",
+  "date_posted": "2026-11-21",
+  "age_days": 2,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "94a003ffe0a87b97",
   "company": "William Blair",
   "title": "Research Analyst - U.S. Growth & Core (Financials)",
@@ -121,6 +760,94 @@
   "closed_why": "removed from company job system"
  },
  {
+  "id": "4dce8c770fef8927",
+  "company": "Northern Trust",
+  "title": "Municipal Bond Trader",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "workday": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Chicago-IL/Municipal-Bond-Trader_R146981"
+  },
+  "sources": [
+   "workday"
+  ],
+  "flags": [],
+  "location": "Chicago, IL",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Chicago-IL/Municipal-Bond-Trader_R146981",
+  "ats_req_id": "R146981",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-10-23",
+  "description": "About Northern Trust \n\n As a global leader in innovative wealth management, asset servicing, asset management and banking services, Northern Trust (Nasdaq: NTRS) is proud to guide the world’s most successful individuals, families, corporations and institutions. \n\n Since 1889, we have aligned our efforts with our three guiding Principles That Endure: Service, Expertise, and Integrity. Together, they reflect the three cornerstones of business conduct which we strive to instill in our employees, whom we call partners, and to provide to our clients and the communities we serve worldwide. \n\n With more than 135 years of financial experience and over 24,000 partners, we serve the world’s most sophisticated clients using leading technology and exceptional service. \n\n Position Summary: \n Northern Trust Asset Management is seeking an experienced fixed income trader responsible for the execution of buy and sell orders across client portfolios. The role is primarily focused on taxable and tax-exempt municipal bonds, with opportunities to support electronic trading across other fixed income sectors, including corporate credit and rates products. This role partners closely with Portfolio Managers and fellow traders to ensure efficient execution across a broad range of investment strategies including ETFs, active and index-based funds, institutional accounts, separately managed accounts (SMAs), and wealth management portfolios. \n\n Duties and Responsibilities \n ·       Execute primary and secondary market municipal bond transactions across all sectors in accordance with portfolio manager direction, client objectives, and investment guidelines. \n ·       Maintain a thorough understanding of the factors influencing bond valuations, including market conditions, supply and demand dynamics, technical factors, relative value considerations, and sector fundamentals. \n ·       Develop and maintain strong relationships with broker-dealers and trading counterparties to source liquidity, evaluate market opportunities, and achieve best execution. \n ·         \n ·       Coordinate tax-loss harvesting, account liquidations, invest-ups, cash deployment, and other portfolio-transition activities, including the receipt, execution, and settlement of related trading orders. \n ·       Collaborate with portfolio managers on portfolio positioning, trading strategy, cash deployment strategies, and implementation decisions consistent with client objectives and prevailing market conditions. \n ·       Maintain a strong understanding of fixed income investment vehicles, market structure, security characteristics, pricing methodologies, industry trends, and regulatory requirements. \n ·       Provide portfolio and market analysis to support investment decisions, client communications, and business development efforts for current and prospective clients. \n ·       Partner with technology, operations, compliance, and external vendors to test, troubleshoot, and improve municipal trading platforms, data flows, reporting, and system integrations. \n ·       Identify and implement process improvements, automation, controls, and analytical tools that increase trading efficiency, reduce operational risk, and improve scalability. \n ·       Contribute to electronic trading coverage across other fixed income sectors, including corporate credit, government securities, and rates products, as needed. \n\n Competencies / Skills \n\n ·       Expertise in electronic fixed income trading, with extensive proficiency across trading platforms including MarketAxess, Tradeweb, and Bloomberg. \n ·       Preferred experience with OMS and EMS systems such as Aladdin, Perform, and Adroit. \n ·       Comprehensive knowledge of fixed income markets, investment strategies, portfolio construction, risk management, and credit fundamentals. \n ·       Strong dealer relationship management skills, with a demonstrated ability to source liquidity, negotiate effectively, and achieve best execution for client portfolios. \n ·       Excellent communication, analytical, and collaboration skills, with the ability to partner effectively with portfolio managers, traders, research analysts, and operational teams. \n\n Experience: \n ·       Preferred candidates will have a minimum of three-five years municipal bond trading experience. Candidates with investment-grade or corporate bond trading experience will also be considered, provided they have some exposure to or experience in municipal bond trading. \n\n Salary Range:\n$160,100 - 272,300 USD \n Salary range is a good faith estimate of base pay. Northern Trust provides a comprehensive benefits package including retirement benefits (401k and pension), health and welfare benefits (medical, dental, vision, spending accounts and disability), paid time off, parental and caregiver leave, life & accident insurance, and other voluntary and well-being benefits. Northern Trust also provides a discretionary bonus program that may include an equity component. \n\n Work Authorization \n\n Applicants must be authorized to work in the U.S. without the need for employment-based visa sponsorship now or in the future. Northern Trust will not sponsor applicants for U.S. work visa status for this opportunity (no sponsorship is available for H-1B, L-1, TN, O-1, E-3, H-1B1, F-1, J-1, OPT, CPT or any other employment-based visa). \n\n Working with Us \n\n As a Northern Trust partner, you will be part of a flexible and collaborative work culture, which has a strong history of financial strength and stability. Movement within the organization is encouraged, senior leaders are accessible, and you can take pride in working for a company committed to an inclusive workplace and assisting the communities we serve.\n\n Philanthropy is deeply rooted in Northern Trust’s history and is an essential element of our culture. Employees around the world give their time and talent to work for the greater good of their communities. \n\n Reasonable Accommodation \n\n Northern Trust is committe",
+  "age_days": 31,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "cb8fbffbad8e863c",
+  "company": "Northern Trust",
+  "title": "Market Associate (Internal Wholesaler)",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "workday": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Chicago-IL/Market-Associate--Internal-Wholesaler-_R163526-1"
+  },
+  "sources": [
+   "workday"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Chicago, IL",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Chicago-IL/Market-Associate--Internal-Wholesaler-_R163526-1",
+  "ats_req_id": "R163526",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-10-29",
+  "description": "About Northern Trust \n\n As a global leader in innovative wealth management, asset servicing, asset management and banking services, Northern Trust (Nasdaq: NTRS) is proud to guide the world’s most successful individuals, families, corporations and institutions. \n\n Since 1889, we have aligned our efforts with our three guiding Principles That Endure: Service, Expertise, and Integrity. Together, they reflect the three cornerstones of business conduct which we strive to instill in our employees, whom we call partners, and to provide to our clients and the communities we serve worldwide. \n\n With more than 135 years of financial experience and over 24,000 partners, we serve the world’s most sophisticated clients using leading technology and exceptional service. \n\n Duties and Responsibilities: \n\n Under general supervision (but works independently most of the time) sells ETF, Mutual Funds, Separately Managed Accounts, Direct Indexing, Alternatives and Multi Asset Class products and services to prospective clients generating revenue for the bank. \n Cross sells Northern Trust's products and services and maintains ongoing relationships with clients. \n Assists in identifying new prospects by researching potential needs and prioritizing and producing a business plan\n Assists in preparing sales presentations to clients utilizing knowledge of our products and services\n Manages territorial responsibilities including contact management database and client reporting\n Utilizes knowledge of bank's investment, trust, custody and securities products and services to work with other internal partners and recommend new services or products to clients where possible\n Will handle a high volume of inbound sales related requests focused on products and account maintenance with an expectation to proactively respond.\n Maintains thorough knowledge of our products and services by initiating frequent contact with partners and keeping abreast of laws and regulations affecting the industry\n Maintains knowledge of competitors and their products and services\n Accountable for the performance/profitability of the area as compared to the plan\n May have direct interaction with committees and/or senior management\n Able to serve as a key subject matter expert and mentor to other more junior level employees\n May manage daily operational activities and supervise day-to-day work of junior level employees (but not a formal management role)\n Delivers a work product that requires less revision\n Able to facilitate discussions and reach decisions\n\n Skills and Experience: \n A college or university degree and/or relevant proven work experience is required. \n NASD Series 7 and 63 required or able to obtain within first 90 days . \n Knowledge of investment management areas across all products and segments such as fixed income, active and passive equities, cash, securities, and international, as well as, other Northern products and services, usually acquired through related work experience, is required to respond to client's needs.\n Ability to communicate and sell Northern products and services to generate revenue for the bank.\n Knowledge of securities industry products and services in order to compete with other financial institutions.\n\n Salary Range:\n$70,000-110,000 \n Salary range is a good faith estimate of base pay. Northern Trust provides a comprehensive benefits package including retirement benefits (401k and pension), health and welfare benefits (medical, dental, vision, spending accounts and disability), paid time off, parental and caregiver leave, life & accident insurance, and other voluntary and well-being benefits. Northern Trust also provides a discretionary bonus program that may include an equity component. \n\n Work Authorization \n\n Applicants must be authorized to work in the U.S. without the need for employment-based visa sponsorship now or in the future. Northern Trust will not sponsor applicants for U.S. work visa status for this opportunity (no sponsorship is available for H-1B, L-1, TN, O-1, E-3, H-1B1, F-1, J-1, OPT, CPT or any other employment-based visa). \n\n Working with Us \n\n As a Northern Trust partner, you will be part of a flexible and collaborative work culture, which has a strong history of financial strength and stability. Movement within the organization is encouraged, senior leaders are accessible, and you can take pride in working for a company committed to an inclusive workplace and assisting the communities we serve. \n\n Philanthropy is deeply rooted in Northern Trust’s history and is an essential element of our culture. Employees around the world give their time and talent to work for the greater good of their communities. \n\n Reasonable Accommodation \n\n Northern Trust is committed to working with and providing adjustments to individuals with health conditions and disabilities. If you need a reasonable accommodation for any part of the employment process, please email our HR Service Center at MyHRHelp@ntrs.com , or alternatively you can discuss your individual requirements with the recruiter you are working with.\nTime type: Full time",
+  "age_days": 25,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "79f3435033be504b",
+  "company": "Northern Trust",
+  "title": "Institutional Sales Executive - Corporate Segment - East Coast",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "workday": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/New-York-NY/Institutional-Distribution-Executive_R153126"
+  },
+  "sources": [
+   "workday"
+  ],
+  "flags": [
+   "old-posting (71d)"
+  ],
+  "location": "New York, NY",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/New-York-NY/Institutional-Distribution-Executive_R153126",
+  "ats_req_id": "R153126",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-09-13",
+  "description": "About Northern Trust \n\n As a global leader in innovative wealth management, asset servicing, asset management and banking services, Northern Trust (Nasdaq: NTRS) is proud to guide the world’s most successful individuals, families, corporations and institutions. \n\n Since 1889, we have aligned our efforts with our three guiding Principles That Endure: Service, Expertise, and Integrity. Together, they reflect the three cornerstones of business conduct which we strive to instill in our employees, whom we call partners, and to provide to our clients and the communities we serve worldwide. \n\n With more than 135 years of financial experience and over 24,000 partners, we serve the world’s most sophisticated clients using leading technology and exceptional service. \n\n Role Summary: \n Northern Trust Asset Management (NTAM) is seeking a highly motivated and experienced Institutional Sales Executive to drive new business growth across the U.S. Corporate Segment on the East Coast. This senior business development professional will be responsible for originating, developing, and closing new institutional relationships with corporate defined contribution plans, defined benefit plans, healthcare organizations, corporate investment portfolios, and sub-advisory partners.\n\n The successful candidate will partner with senior executives, investment committees, consultants, and intermediary organizations to deliver investment solutions that address evolving client needs. The role will focus on gathering assets and revenue across NTAM's full suite of investment capabilities, including equities, fixed income, alternatives, OCIO, multi-manager solutions, and customized sub-advisory partnerships.  The role also requires enterprise level collaboration across asset management, banking, and asset servicing.. \n\n Primary Responsibilities: \n New Business Development \n Develop and execute a business development strategy to drive asset and revenue growth across the East Coast Corporate Segment.\n Identify, cultivate, and close new institutional investment mandates and strategic partnerships.\n Build and maintain relationships with corporate executives, benefits leaders, investment committees, retirement plan fiduciaries, consultants, and advisors.\n Generate and manage a robust pipeline of opportunities while maintaining disciplined sales management practices and CRM reporting.\n Lead all aspects of the sales process, including prospecting, qualification, discovery, proposal development, finalist presentations, negotiations, and implementation.\n\n Sub-Advisory Business Development \n Develop and expand relationships with asset managers, retirement providers, banks, wealth managers, and other financial institutions seeking sub-advisory investment solutions.\n Identify opportunities to deliver NTAM investment capabilities through third-party products, platforms, collective investment trusts, mutual funds, ETFs, and separately managed accounts.\n Negotiate and manage strategic sub-advisory partnerships to drive long-term revenue and asset growth.\n\n Required Knowledge and Skills: \n · Institutional Investment Expertise - Comprehensive understanding of institutional asset management and capital markets, including equities, fixed income, alternatives, OCIO, and multi-asset investment programs. \n · Business Development and Sales Leadership - Demonstrated success sourcing, developing, and closing complex institutional investment relationships. Proven ability to generate new assets and revenue through consultative selling.\n · Enterprise Mindset - Experience working within a large, multi-disciplinary asset management organization and the ability to navigate complex organizations to deliver solutions for clients. Demonstrated ability to collaborate across multiple business lines and functional teams.\n · Communication and Executive Presence - Exceptional presentation, negotiation, and relationship-building skills with the ability to engage effectively with C-suite executives, investment committees, consultants, and senior stakeholders.\n · Strategic Thinking - Ability to identify market opportunities, anticipate client needs, and develop creative solutions that differentiate Northern Trust Asset Management in a competitive marketplace.\n\n Experience and Qualifications: \n · 10+ years of institutional sales, business development, or relationship management experience within asset management.  \n · Demonstrated success raising assets from institutional investors and intermediary partners. \n · Direct experience developing sub-advisory relationships and strategic distribution partnerships. \n · Experience selling investment management, retirement, or OCIO solutions. \n · Proven ability to work successfully within a large, global, multi-disciplinary asset management organization. \n · Established network of institutional investors, consultants, advisors, and intermediary relationships across the East Coast. \n · Bachelor's degree required. \n · CFA, CAIA, MBA, or other advanced investment designation preferred. \n\n · Series 7 and 63 licenses \n · Ability to travel approximately 65-80%. \n\n Preferred Candidate Profile: \n · Based in New York or Boston. \n · Existing relationships within corporate retirement, healthcare, and sub-advisory channels. \n · Track record of success gathering assets across both traditional and alternative investment strategies. \n · Demonstrated ability to partner across complex organizations and leverage enterprise-wide resources to win client relationships. \n · Entrepreneurial, resilient, collaborative, and highly client focused. \n\n Salary Range:\n$158,010 - 268,640 USD \n Salary range is a good faith estimate of base pay. Northern Trust provides a comprehensive benefits package including retirement benefits (401k and pension), health and welfare benefits (medical, dental, vision, spending accounts and disability), paid time off, parental and caregiver leave, life & accident insurance, and other voluntary and well-being benefits. Northern",
+  "age_days": 71,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "4d6295566db29aef",
   "company": "Citi",
   "title": "In-Business Risk and Trading Development Analyst",
@@ -150,6 +877,60 @@
   "ats_first_seen": "2026-11-24",
   "closed_on": "2026-11-26",
   "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "5c0d71e447cc1d57",
+  "company": "MUFG",
+  "title": "CLO Structuring, Associate",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/New-York-NY/CLO-Structuring--Associate_10080691-WD-1"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/New-York-NY/CLO-Structuring--Associate_10080691-WD-1",
+  "date_posted": "2026-11-14",
+  "salary": "175,000-175,000 yearly",
+  "description": "**Do you want your voice heard and your actions to count?**\n\nDiscover your opportunity with Mitsubishi UFJ Financial Group (MUFG), one of the world’s leading financial groups. Across the globe, we’re 150,000 colleagues, striving to make a difference for every client, organization, and community we serve. We stand for our values, building long-term relationships, serving society, and fostering shared and sustainable growth for a better world.\n\nWith a vision to be the world’s most trusted financial group, it’s part of our culture to put people first, listen to new and diverse ideas and collaborate toward greater innovation, speed and agility. This means investing in talent, technologies, and tools that empower you to own your career.\n\nJoin MUFG, where being inspired is expected and making a meaningful impact is rewarded.\n\nThe selected colleague will work at an MUFG office or client sites four days per week and work remotely one day. A member of our recruitment team will provide more details.\n\nEDUCATION\n  \n\n* Degree or equivalent work experience equally preferable\n* Preferred fields of study include Finance, Accounting, Economics, Mathematics, or Business Administration\n* Master of Business Administration (MBA) or relevant graduate degree advantageous\n\nCERTIFICATIONS\n  \n\n* Financial Industry Regulatory Authority (FINRA) Securities Industry Essentials (SIE), Series 7, Series 79 and Series 63\n\nWORK EXPERIENCE\n  \n\n* Demonstrated execution experience with increasing transaction complexity and client interaction\n* Financial services or other highly regulated industry exposure preferred\n* Direct experience in warehouse lending, asset-backed securities (ABS) or collateralized loan obligation (CLO) origination and structuring, or structured credit\n* Track record of independently executing cash flow models, marketing materials, transaction documentation, and rating agency workstreams\n\nFUNCTIONAL SKILLS\n  \n\n* Established proficiency in cash flow modeling, structuring scenarios, and rating agency model submissions for warehouse, ABS, and CLO mandates\n* Demonstrated competence in lead authorship of marketing materials, indicative term sheets, and investor presentations\n* Proficient in engagement with rating agencies (Moody's, S&P, Fitch, KBRA, DBRS Morningstar) on methodology application and structural feedback\n* Independent capability in coordination across banking coverage, legal counsel, risk partners, accountants, syndicate, and sales and trading\n* Substantive experience in execution of transaction workstreams, including documentation negotiation, due diligence, marketing, and pricing\n* Comprehensive understanding of regulatory frameworks, including Regulation AB II, risk retention, and Volcker Rule covered fund considerations\n* Strong proficiency in advanced cash flow analytics, scenario modeling, and stress testing\n* Practical command of mentorship of analyst-level professionals on modeling, materials, and execution standards\n\nFOUNDATIONAL SKILLS\n  \n\n* Communicates effectively\n* Identifies multiple paths to success using analytical and critical thinking as well as decision-making skills\n* Exercises sound judgment, prioritizes effectively, and strives for continuous improvement\n* Effectively collaborates with colleagues\n* Leverages available technology to drive efficiency and results\n* Understands and applies industry trends and best practices\n* Exhibits optimism, resilience, flexibility, and openness to others' ideas\n* Values learning as a lifelong professional objective\n* Engages inclusively and with intent\n* Always acts with integrity\n\nRESPONSIBILITIES\n  \n\n* Executes financing solutions for clients secured by asset cashflows across warehouse lending and term ABS and CLO transactions\n* Owns cash flow modeling, structuring scenarios, and rating agency model submissions for warehouse, ABS, and CLO mandates\n* Drafts and quality-controls marketing materials, indicative term sheets, investor presentations, and offering memoranda\n* Generates structuring ideas and pitches in response to client objectives, asset characteristics, and capital markets conditions\n* Executes warehouse and capital markets transactions, including documentation negotiation, due diligence coordination, marketing, and pricing\n* Engages directly with rating agencies (Moody's, S&P, Fitch, KBRA, DBRS Morningstar) on methodology application and structural feedback\n* Coordinates the transaction working group across banking coverage, legal counsel, risk partners, accountants, syndicate, sales and trading, and investors\n* Analyzes market trends, asset class performance, and secondary spread movements to inform pricing and structure recommendations\n* Applies Regulation AB II, risk retention, Volcker Rule covered fund, and applicable securities law frameworks across mandates\n* Mentors analyst professionals on modeling, materials, and execution standards\n\n  \n\nThe typical base pay range for this role is $175K depending on job-related knowledge, skills, experience and location. This role may also be eligible for certain discretionary performance-based bonus and/or incentive compensation. Additionally, our Total Rewards program provides colleagues with a competitive benefits package (in accordance with the eligibility requirements and respective terms of each) that includes comprehensive health and wellness benefits, retirement plans, educational assistance and training programs, income replacement for qualified employees with disabilities, paid maternity and parental bonding leave, and paid vacation, sick days, and holidays. For more information on our Total Rewards package,\n\nMUFG Benefits Summary\n\nWe will consider for employment all qualified applicants, including those with criminal histories, in a manner consistent with the requirements of applicable state and local laws (including (i) the San Francisco Fair Chance Ordinance, (ii) the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, (iii) the Los Angeles County Fair Chanc",
+  "age_days": 9,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "3ea04da37848a7b3",
+  "company": "Rockefeller Capital Management",
+  "title": "Equity Analyst - Financials",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4483220700"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4483220700",
+  "date_posted": "2026-11-11",
+  "age_days": 12,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
  },
  {
   "id": "18e38e1748a59414",
@@ -183,6 +964,225 @@
   "min_years": 1,
   "closed_on": "2026-11-27",
   "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "8f08428d30a0b9dc",
+  "company": "Truist Securities",
+  "title": "2027 Wholesale Client Coverage & Credit Summer Intern (Internship)",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://careers.truist.com/us/en/job/TBJTBFUSR0121545EXTERNALENUS/2027-Wholesale-Client-Coverage-Credit-Summer-Intern-Internship?utm_source=indeed&utm_medium=phenom-feeds"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://careers.truist.com/us/en/job/TBJTBFUSR0121545EXTERNALENUS/2027-Wholesale-Client-Coverage-Credit-Summer-Intern-Internship?utm_source=indeed&utm_medium=phenom-feeds",
+  "date_posted": "2026-11-06",
+  "salary": "41-45 hourly",
+  "description": "**The position is described below. If you want to apply, click the Apply Now button at the top or bottom of this page. After you click Apply Now and complete your application, you'll be invited to create a profile, which will let you see your application status and any communications. If you already have a profile with us, you can log in to check status.**\n\nNeed Help?\n\n*If you have a disability and need assistance with the application, you can request a reasonable accommodation. Send an email to* *Accessibility* *(accommodation requests only; other inquiries won't receive a response).*\n\n**Regular or Temporary:**\n\nTemporary\n\n**Language Fluency:** English (Required)\n\n**Work Shift:**\n\n1st shift (United States of America)\n\n### **Please review the following job description:**\n\n**Wholesale Client Coverage & Credit Summer Analyst Program**\n\n**Position Summary**\n\nThe Wholesale Client Coverage & Credit Summer Analyst will join a 10-week program designed to build a practical foundation in commercial banking, credit analysis, risk assessment, and relationship management. Interns will combine structured learning with meaningful work on an assigned teams and a robust experience in one of several business areas designed to help them explore career paths across client coverage, credit, risk, and real estate within Wholesale Banking.\n\n**What to Expect**\n\nOver the course of this **10-week internship**, interns will start with one week of in-person training and then will complete a nine-week experience in one of the key business areas, including but not limited to Credit Analysis, Commercial Banking, Specialized Industries, Credit Risk and Portfolio Management, or Real Estate track.\n\nInterns placed in a Real Estate rotation will gain targeted exposure to commercial real estate lending, underwriting, valuation fundamentals, market analysis, and portfolio management. They will learn how financing solutions are evaluated and structured across property types and client needs while developing an understanding of the distinct risks and considerations within commercial real estate.\n\nThroughout the summer, interns will work alongside experienced professionals, contribute to team priorities, and build their understanding of financial analysis, borrower risk, client needs, transaction structure, and portfolio management. They’ll collaborate with teammates, develop analytical and professional skills, receive ongoing coaching and feedback, and apply what they've learned through a capstone project that addresses a real business or client need.\n\nBy the end of the program, they’ll have a broader understanding of the business, a stronger professional network, and valuable experience that can help prepare them for future opportunities in financial services. Upon successful completion of the summer internship, interns will be eligible to receive a full-time program analyst offer.\n\n**Essential Duties and Responsibilities**\n\nFollowing is a summary of the essential functions for this job. Other duties may be performed, both major and minor, which are not mentioned below. Specific activities may change from time to time.\n\n  \n\n* Complete one week of in-person training focused on credit fundamentals, financial analysis, commercial banking, and the Wholesale Banking client and credit process.\n* Complete a nine-week assignment in a business area such as Credit Analysis, Commercial Banking, Specialized Industries, Credit Risk and Portfolio Management, or Real Estate.\n* Gather, organize, and analyze financial statements, borrower information, industry trends, market data, transaction information, and other materials under the guidance of experienced professionals.\n* Assist with financial spreading, cash flow analysis, borrower and industry research, credit-review materials, portfolio monitoring, market analysis, or other work aligned with the assigned team.\n* Support team priorities by preparing spreadsheets, presentations, written summaries, process documentation, and project updates that clearly communicate findings and open items.\n* Learn how bankers and credit professionals evaluate client needs, borrower risk, repayment capacity, transaction structure, and ongoing portfolio performance.\n* For a Real Estate assignment, support analysis of commercial real estate lending, valuation fundamentals, property and market information, transaction structure, and portfolio-management considerations.\n* Collaborate with teammates and cross-functional partners, participate in meetings, ask informed questions, incorporate feedback, and provide timely updates on assigned work.\n* Complete and present a capstone project that addresses a real business or client need and demonstrates financial analysis, problem solving, and communication skills.\n* Participate in mentorship, networking, coaching, leader exposure, and professional-development activities throughout the internship.\n* Follow applicable policies and procedures, exercise sound judgment, and protect confidential client and company information.\n\nThe hourly wage for this position is between $41 - $45 per hour.\n\n**The Requirements**\n\n* **Currently enrolled in a bachelor’s degree program with a graduation date of December 2027–June 2028**\n* Overall GPA of 3.2 or above\n* Strong analytical and financial aptitude\n* Superior written and oral communication abilities\n* Interest in commercial lending, credit analysis, risk management, relationship banking, or commercial real estate\n* Ability to learn quickly, manage multiple priorities, and collaborate effectively in a fast-paced environment\n* Ability to work in the designated program location for the full internship period\n\n**At this time, Truist will not sponsor an applicant for employment authorization, nor will we offer any immigration-related support for this position (including H-1B, F-1 OPT, F-1 STEM OPT, F-1 CPT, J-1, TN-1 or TN-2, E-3, or sponsorship for U.S. permanent residence.)**\n\n**General Description of Available Benefits for Eligible E",
+  "age_days": 17,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "77eda537af026da3",
+  "company": "LTM Limited",
+  "title": "Specialist - Business Analysis",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://ltm.ripplehire.com/candidate/?token=xwG2zXVhcMGVpKakmm2A&lang=en&source=INDEED&ref=INDEED#detail/job/907361"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "Jersey City, NJ, USA",
+  "loc_bucket": "NJ-Hudson",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://ltm.ripplehire.com/candidate/?token=xwG2zXVhcMGVpKakmm2A&lang=en&source=INDEED&ref=INDEED#detail/job/907361",
+  "date_posted": "2026-11-19",
+  "salary": "92,432-136,600 yearly",
+  "description": "**Role description**\n\n**Job Title:** Sr. Business Analyst\n\n**Work Location:**\n\nJersey City, NJ\n\n**Required Skills:**\n\n* Experience Business Analyst and Data Analyst from the Market Risk banking domain area with experience in FRTB / GSIB calculations under Basel 3.\n* Experience in Data analysis using ETL/ SQL queries.\n* Requirements Gathering Analysis Collect business needs through interviews workshops and surveys then translate them into clear functional specifications user stories and documentation such as BRDs and process maps.\n* Acting as a Liaison Facilitate communication between nontechnical business leaders and technical teams like software developers or IT to ensure everyone aligns on project goals.\n* Process Improvement Gap Analysis Evaluate current workflows identify bottlenecks or inefficiencies and design strategies or automated solutions to save time and money.\n* Data Reporting Analysis Examine operational data key performance indicators KPIs or build dashboards using tools like Tableau or Power BI to guide leadership choices.\n* Testing Implementation Support Assist with User Acceptance Testing UAT verify that delivered solutions match business objectives and help manage organizational change.\n* Project Risk Management Support project managers by tracking milestones documenting risks and keeping deliverables on schedule.\n\n  \n**Skills**\n\n**Mandatory Skills :** BFS - Generic\n\n **Other details**\n\nActual compensation within the range will be dependent upon the individual's skills, experience, performance and internal equity.\n\nBenefits/perks listed below may vary depending on the nature of your employment with LTIMindtree (“LTIM”):\n\nBenefits and Perks:\n\n* Comprehensive Medical Plan Covering Medical, Dental, Vision\n* Short Term and Long-Term Disability Coverage\n* 401(k) Plan with Company match\n* Life Insurance\n* Vacation Time, Sick Leave, Paid Holidays\n* Paid Paternity and Maternity Leave\n\nThe range displayed on each job posting reflects the minimum and maximum salary target for the position across all US locations. Within the range, individual pay is determined by work location and job level and additional factors including job-related skills, experience, and relevant education or training. Depending on the position offered, other forms of compensation may be provided as part of overall compensation like an annual performance-based bonus, sales incentive pay and other forms of bonus or variable compensation.\n\n**Disclaimer**: The compensation and benefits information provided herein is accurate as of the date of this posting.**LTIMindtree** is an equal opportunity employer that is committed to diversity in the workplace. Our employment decisions are made without regard to race, color, creed, religion, sex (including pregnancy, childbirth or related medical conditions), gender identity or expression, national origin, ancestry, age, family-care status, veteran status, marital status, civil union status, domestic partnership status, military service, handicap or disability or history of handicap or disability, genetic information, atypical hereditary cellular or blood trait, union affiliation, affectional or sexual orientation or preference, or any other characteristic protected by applicable federal, state, or local law, except where such considerations are bona fide occupational qualifications permitted by law. **Benefits**  \nCompensation range: $92,432.00 to $136,600.00 per year  \n**About LTM**  \nLTM is an AI-centric global technology services company and the Business Creativity partner to the world’s largest and most disruptive enterprises. We bring human insights and intelligent systems together to help clients create greater value at the intersection of technology and domain expertise. Our capabilities span integrated operations, transformation, and business AI — enabling new ways of working, new productivity paradigms, and new roads to value. Together with over 87,000 employees across 40 countries and our global network of partners, LTM — a Larsen & Toubro company — owns business outcomes for our clients, helping them not just outperform the market, but to Outcreate it. Please also note that neither LTM nor any of its authorized recruitment agencies/partners charge any candidate registration fee or any other fees from talent (candidates) towards appearing for an interview or securing employment/internship. Candidates shall be solely responsible for verifying the credentials of any agency/consultant that claims to be working with LTM for recruitment. Please note that anyone who relies on the representations made by fraudulent employment agencies does so at their own risk, and LTM disclaims any liability in case of loss or damage suffered as a consequence of the same. Recruitment Fraud Alert - https://www.ltm.com/careers/recruitment-fraud-alert",
+  "age_days": 4,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "626353efd1e1f7ab",
+  "company": "Centellic",
+  "title": "Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://lbresearch.pinpointhq.com/postings/b5bc76ed-f1c6-42d7-887f-9c767423f133?utm_medium=job_board&utm_source=indeed"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://lbresearch.pinpointhq.com/postings/b5bc76ed-f1c6-42d7-887f-9c767423f133?utm_medium=job_board&utm_source=indeed",
+  "date_posted": "2026-11-03",
+  "salary": "65,000-75,000 yearly",
+  "description": "### **Description**\n\nThis is an analyst role within the Market Analysis team, with a particular focus on developing insight into the law firm mid-market and regional legal markets. Operating within the wider team structure, the role involves analyzing data from multiple sources, including proprietary datasets, to develop structured insights and produce clear, data-driven content outputs for a senior professional audience. The analyst will be responsible for driving critical insights and analysis for the legal industry.\n\n  \n\n### **Key Responsibilities**\n\nAnalysis and written output\n\n* Develop data-led content for Law.com and Law.com Compass, contributing analysis and findings from proprietary datasets on law firms and legal markets to inform law firm leadership audiences\n* Apply structured data analysis to examine firm performance, market trends, and competitive dynamics, producing insights that underpin content outputs\n* Identify patterns, trends, and relationships in data that develop clear, actionable and evidence-based conclusions\n* Produce insight-led narratives, clearly translating data analysis into written outputs\n* Design high-quality data visualisations that support content outputs and make analysis and its implications actionable for law firm leadership\n* Support the evolution of analytical outputs, shaping findings and formats to align with strategic priorities\n* Research and data support\n* Monitor the legal market on an ongoing basis, using law firm intelligence to inform analysis of market trends and competitive dynamics\n* Build relationships with law firms to support market intelligence gathering, data collection, and deeper understanding of firm priorities and regional market dynamics\n* Develop and apply working knowledge of Law.com Compass and its associated datasets to support analysis, insight generation, and content development\n* Scope, collect, and structure market data to support content development\n* Identify data gaps and contribute to shaping and sourcing new data collection initiatives\n* Validate and quality-check data to ensure accuracy, consistency, and reliability for analysis\n* Conduct secondary research using publicly available sources, including firm communications, market reports, and filings, to contextualize quantitative findings\n\nCollaboration\n\n* Work closely with the wider market analyst team on joint projects, taking ownership of defined workstreams\n* Coordinate with the Law.com editorial team where analysis overlaps with or informs news coverage\n* Liaise with the data and intelligence unit on data availability and survey outputs\n* Build relationships with key external stakeholders to support analysis and insight development\n  \n\n  \n\n### **Skills Knowledge and Expertise**\n\n  \n\n* In-depth understanding of the legal market, including law firm strategy, competitive dynamics, regional market structures, and the business of law\n* Experience across business intelligence, legal journalism, or market research, ideally with exposure to professional services or law firms\n* Degree in a relevant discipline, with a solid academic record\n* Comfortable working with data, able to interrogate and analyze large datasets, identify trends, and synthesize findings\n* Exceptional writing skills, with the ability to produce clear, well-structured, data-led outputs for a professional audience, including articles and executive-level briefings.\n* Excellent verbal communication skills, with the ability to clearly explain analysis and findings in discussions with stakeholders\n* Highly organized and self-directed, with the ability to manage and prioritize multiple workstreams independently and with limited supervision\n* A critical thinker with a strong interest in problem-solving, particularly in data-driven contexts\n* Expertise in data visualization and analytical tools, along with a working knowledge of how AI can be applied to workflows. Advanced Microsoft Office skills (Word, Excel, Outlook, PowerPoint, Teams)\n\n**About Centellic**\n\nCentellic stands at the center of the markets it serves, empowering organizations with indispensable data and insight to make critical decisions on growth, risk and opportunity.\n\nThrough proprietary data, deep market expertise and AI-enabled technology, our platforms are embedded in client workflows. That capability is underpinned by our events, which bring the market together to share perspective and deepen understanding of the issues shaping each sector. Together, they give organizations earlier visibility of emerging trends, and the clarity and confidence to act when decisions matter.\n\nAt Centellic, we’re a global intelligence and information services business, setting the standard for how critical business decisions are made.\n\n**Why Centellic?**\n\nAt Centellic, we help our clients make better decisions, and our people are at the heart of that work. Every individual plays an important role in this, bringing curiosity and high standards to everything they do.\n\nThose who thrive here take ownership, care deeply about their work and are committed to excellence. Standards are high because our people set them that way. And while we have decades of expertise, we are still growing, pushing and building something extraordinary.\n\nCentellic’s advantage is our people and the culture we’ve created together. It’s an environment where individuality is encouraged, relationships are genuine, and there’s a strong sense of purpose in what we’re building together. Collaborative, respectful and driven, we take our work seriously without taking ourselves too seriously.\n\n### **Benefits**\n\nOur people are our most valuable asset, as such, we offer a wide range of benefits to help ensure that all are supported:\n\n* 15 vacation days, 12 company holidays, three personal days, one day to volunteer at the organization of your choice, plus a day off for your birthday each year\n* Choice of three Cigna health insurance plans, two dental plans, and vision coverage.\n* Health Savings ",
+  "age_days": 20,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "37f672b3193bacf0",
+  "company": "MSCI Inc.",
+  "title": "Research Analyst & Content Writer – Private Assets R&D",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://uscareers-msci.icims.com/jobs/6047/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://uscareers-msci.icims.com/jobs/6047/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+  "date_posted": "2026-10-31",
+  "salary": "151,000-196,000 yearly",
+  "description": "Your Team Responsibilities:\n\nMSCI Private Assets is seeking a Research Analyst & Content Writer to join its Research & Development team. This is a hybrid research and writing role for someone who combines strong quantitative and analytical capability with excellence in financial writing and the ability to communicate complex investment insights clearly and accurately.\n\nEmbedded within the R&D team, the Content Researcher acts as the analytical bridge between MSCI's underlying research and the content delivered to clients and the market.\n\nThe person in this role owns the content function end-to-end: they interact with MSCI’s private asset data across private equity, private credit, private real assets and related closed-end structures; draft and refine commentary; and maintain the technical integrity of the published output.\n\nThis is not an editorial or marketing-content role. It requires someone comfortable working directly with quantitative data and research methodologies, capable of reproducing and interrogating analysis, and possessing the judgment to identify when conclusions require additional evidentiary support.\n\nYour Key Ressponsibilities:\n\n**What You’ll Do**\n\n* **Query MSCI private assets databases** and **generate original analyses and develop data insights** relevant to clients, using AI in supervised form, working closely with the Private Assets R&D team and other subject-matter experts for methodology guidance and data validation.\n* **Create clear, accurate charts and data visualizations** that communicate analytical findings to clients and the market and adhere to MSCI standards.\n* **Draft commentary** **on charts, data findings, and market trends** (leveraging AI), translating quantitative analysis into clear written insights without losing precision or nuance; refine for accuracy, tone, and adherence to MSCI voice and standards.\n* **Provide technical and analytical review of additional Private Assets content**, including content produced by Product and Marketing, external writers, and AI tools, validating factual accuracy and consistency with MSCI data and methodologies.\n* Contribute to MSCI’s recurring publications of data-driven market insights, including original content and refreshed analyses that reflect current data and market conditions; coordinate related deliverables from the broader R&D team.\n* Collaborate closely with Marketing and Communications while maintaining clear accountability for the technical and methodological integrity of R&D-supported content.\n* Help establish scalable quality-control approaches as the volume of research and AI-assisted content increases.\n* Manage recurring publication commitments and multiple workstreams to agreed deadlines while maintaining high standards of analytical and editorial quality.\n\nYour skills and experience that will help you excel:\n\n**What We’re Looking For**\n\n* Strong quantitative and analytical skills, with the ability to interrogate datasets, reproduce analysis, and critically assess whether conclusions are supported by the underlying data, along with the intellectual curiosity and confidence to challenge assumptions.\n* Strong understanding of financial markets and investment concepts; knowledge of **private assets/private markets** is strongly preferred.\n* Excellent written communication skills, with demonstrated ability to explain sophisticated financial and quantitative concepts clearly and precisely.\n* Strong charting and data-visualization skills, with the ability to present complex data clearly and accurately.\n* Experience working with financial or investment data and producing research, commentary, or other analytically driven content.\n* Ability to work effectively with academically minded researchers as well as Marketing, Product, and other commercial stakeholders.\n* High attention to detail and commitment to factual and methodological accuracy.\n* Ability to work independently, manage competing priorities, and deliver against recurring publication deadlines in a fast-paced environment.\n* Experience reviewing AI-generated content, or an understanding of the opportunities and risks associated with AI-assisted research and content production, would be advantageous.\n\n**Qualifications**\n\n* Bachelor’s degree or higher in economics, finance, statistics, mathematics, or another quantitatively oriented discipline; advanced degree advantageous.\n* Relevant experience in investment research, financial analysis, economics, quantitative research, or research-led financial writing.\n* Experience within financial services, asset management, investment research, or financial-data businesses strongly preferred.\n* Private assets/private markets experience would be particularly valuable.\n* Strong proficiency with Excel and analytical tools, including charting and data-visualization tools; experience working with research databases and/or statistical tools would be advantageous.\n* Prior financial-writing experience is desirable but **analytical capability and the ability to validate quantitative research are the critical requirements**.\n\n  \nAbout MSCI:\n\n**What we offer you**\n\n* Salary range: $151,000 - $196,000 / year plus eligible for annual bonus\n* Transparent compensation schemes and comprehensive employee benefits, tailored to your location, ensuring your financial security, health, and overall wellbeing.\n* Flexible working arrangements, advanced technology, and collaborative workspaces.\n* A culture of high performance and innovation where we experiment with new ideas and take responsibility for achieving results.\n* A global network of talented colleagues, who inspire, support, and share their expertise to innovate and deliver for our clients.\n* Global Orientation program to kickstart your journey, followed by access to our Learning@MSCI platform, AI Learning Center , LinkedIn Learning Pro and tailored learning opportunities for ongoing skills development.\n* Multi-directional career paths that offer professional growth and ",
+  "age_days": 23,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "f23ea2e5ebcd15ba",
+  "company": "Nuveen",
+  "title": "Analyst, Stewardship",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://tiaa.wd1.myworkdayjobs.com/en-US/Search/job/New-York-NY---730-Third-Avenue/Analyst--Stewardship_R261000291-1"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://tiaa.wd1.myworkdayjobs.com/en-US/Search/job/New-York-NY---730-Third-Avenue/Analyst--Stewardship_R261000291-1",
+  "date_posted": "2026-10-31",
+  "salary": "83,700-113,000 yearly",
+  "description": "This role combines sustainable investment research and analysis with direct company interaction, giving you a central part in how Nuveen implements environmental, social, and governance (ESG) initiatives across its portfolios. This role will develop deep sector expertise, build relationships with portfolio companies, and help shape voting positions and engagement priorities.  \n  \n  \n  \n**Key Responsibilities and Duties**\n\n**Proxy Voting**\n\n* + Manage end-to-end proxy voting execution for companies within their sector coverage.\n  + Analyze proxy statements, third-party research and other relevant materials to conduct a case-by-case assessment of ballot items against Nuveen’s voting guidelines.\n  + Identify situations outside the scope, or that may require deviation from, standard guidelines. Document rationale to support voting decisions and ensure votes are cast accurately and on time ahead of deadlines.\n  + Contribute research and analysis to support stewardship voting escalation strategies and thematic initiatives.\n  + Coordinate with covering analyst on non-routine and contested items to ensure alignment and that votes are executed in the best interest of clients.\n  + Monitor relevant market trends for emerging governance and sustainability issues that may warrant policy or process updates that contribute to the ongoing review and refinement of Nuveen’s proxy voting program.\n\n  \n\n**Corporate Engagements**\n\n* + Support Nuveen’s structured engagement program, prioritizing targets based on relevant issues such as materiality, ownership and sustainability or governance risk factors.\n  + Prepare materials ahead of meetings, lead direct dialogue with company management, boards, and investor relations teams on governance, climate, human capital, and other stewardship priorities.\n  + Take detailed meeting notes, track engagement outcomes, company responsiveness and other requirements consistent with stewardship priorities.\n  + Contribute to the development of Nuveen’s enterprise engagement program by helping refine existing initiatives and develop new ones based on business needs and client demand.\n\n  \n\n**Educational Requirements**\n\n* University (Degree) Preferred\n\n**Work Experience**\n\n* No Experience Required\n  \n\n**Career Level**  \n5IC\n\n**Preferred Requirements:**\n\n* 1 to 3 years of work experience\n* Bachelor's degree; coursework or interest in finance, business, sustainability, or related fields.\n* Experience in investments, stewardship, proxy voting, corporate engagement, sustainability, or responsible investing.\n* Sector experience: Energy, materials, and/or REITs (preferred)\n* Excellent attention to detail with the ability to manage multiple tasks and competing deadlines.\n* Strong research and analytical skills\n* Strong proficiency in Excel\n* Ability to work independently while also collaborating effectively across teams and with external stakeholders\n* Comfort operating in a fast-paced, evolving environment; adaptable and nimble in approach.\n* Strong written and verbal communication skills\n\nRelated SkillsAdaptability, Capital Markets, Collaboration, Continuous Improvement Mindset, Data-Based Decision Making, Environmental/Sustainability Acumen, Executive Presence, Influence, Market/Industry Dynamics, Responsible Investing, Stakeholder Engagement, Story Telling\n\n**Anticipated Posting End Date:**\n\n2026-11-05Base Pay Range: $83,700/yr - $113,000/yr\n\nActual base salary may vary based upon, but not limited to, relevant experience, time in role, base salary of internal peers, prior performance, business sector, and geographic location. In addition to base salary, the competitive compensation package may include, depending on the role, participation in an incentive program linked to performance (for example, annual discretionary incentive programs, non-annual sales incentive plans, or other non-annual incentive plans).\n\n\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\\_\n\n**Company Overview**\n\nNuveen is a global investment leader, managing public and private assets for clients around the world and on behalf of TIAA, our parent company and one of the world’s largest institutional investors. We invest in the growth of businesses, real estate, infrastructure and natural capital, providing clients with the reliability, access and foresight unique to our heritage. Our prevailing perspective on the future drives our ambition to innovate and adapt our business to the changing needs of investors - all to pursue lasting performance for our clients, our communities and our global economy. Visit www.nuveen.com to learn more about us.\n\n**Our Culture of Impact**\n\nAt TIAA, we're on a mission to build on our 100+ year legacy of delivering for our clients while evolving to meet tomorrow's challenges. We equip our associates with future-focused skills and AI tools that enable us to advance our mission. Together, we are fighting to ensure a more secure financial future for all and for generations to come. We are guided by our values: Champion Our People, Be Client Obsessed, Lead with Integrity, Own It, and Win As One. They influence every decision we make and how we work together to serve our clients every day. We thrive in a collaborative in-office environment where teams work across organizational boundaries with shared purpose, accelerating innovation and delivering meaningful results. Our workplace brings together TIAA and Nuveen's entrepreneurial spirit, where we work hard and work together to create lasting impact. Here, every associate can grow through meaningful learning experiences and development pathways—because when our people succeed, our impact on clients' lives grows stronger.\n\n**Benefits and Total Rewards**\n\nThe organization is committed to making financial well-being possible for its clients, and is equally committed to the well-being of our asso",
+  "min_years": 1,
+  "age_days": 23,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "529d5939861a2ec1",
+  "company": "Fidelity Investments",
+  "title": "Associate Analyst, Corporate Actions",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://jobs.fidelity.com/en/jobs/2135175/associate-analyst-corporate-actions/"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Jersey City, NJ, USA",
+  "loc_bucket": "NJ-Hudson",
+  "track": "fulltime",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://jobs.fidelity.com/en/jobs/2135175/associate-analyst-corporate-actions/",
+  "date_posted": "2026-10-28",
+  "salary": "48,000-91,000 yearly",
+  "description": "**Fidelity will not provide immigration sponsorship for this position.**\n\n### **Job Description:**\n\n**The Role**\n\nAs a critical member of the Operations and Service Group (OSG), the **Associate Analyst, Corporate Actions**, will provide a world-class customer experience as part of the Corporate Actions International Dividends Reconciliation team. The Associate Analyst will be responsible for operational oversight of international dividends reconciliation, including cash dividends, return of capital, and bond interest payments for foreign securities. Additional duties include assisting with other corporate action functions/adjustments and interacting with the Client Service and Support organizations as well as our global custodian, Citibank. The Associate Analyst will be a key contributor to a positive and inclusive team environment and have a strong dedication to team success.\n\n**The Expertise and Skills You Bring**\n\n  \n\n* College degree preferred or equivalent experience\n* 3 plus years of brokerage operations experience required\n* Operational experience supporting domestic and/or international corporate actions/dividends reconciliation and research\n* Working knowledge of dividend rules and regulations College degree preferred or equivalent experience\n* Positive relationship-building skills with a focus on our clients and internal business partners\n* Initiative to seek out problems, improve processes, and learn new functions\n* Flexibility, adaptability, and a desire to work in a strong team-based environment\n* Excellent interpersonal skills with the ability to collaborate, communicate effectively, and assertively with internal and external stakeholders\n* Ability to work both independently and within a dynamic team\n* Track record of end-to-end process improvement delivering tangible business results\nProficient in Excel  \n\n  \n\n**The Team**\n\nOSG provides superior customer service support to Fidelity's brokerage businesses through innovation, dedication, and commitment to excellence. The OSG Corporate Action Dividend Team provides operational excellence across the firm to various lines of business within the company. Our greatest asset is our people.\n\nFidelity’s Onsite Working Model  \nFidelity is transitioning to a full-time onsite working model through a phased rollout across regions and roles. Currently, some roles and locations require 100% onsite presence, while others require less. Onsite expectations are likely to evolve as the rollout continues. This transition does not apply to fully remote roles.\n\nThe base salary range for this position is $48,000-91,000 USD per year.\n\nPlacement in the range will vary based on job responsibilities and scope, geographic location, candidate’s relevant experience, and other factors.\n\nBase salary is only part of the total compensation package. Depending on the position and eligibility requirements, the offer package may also include bonus or other variable compensation.\n\nWe offer a wide range of benefits to meet your evolving needs and help you live your best life at work and at home. These benefits include comprehensive health care coverage and emotional well-being support, market-leading retirement, generous paid time off and parental leave, charitable giving employee match program, and educational assistance including student loan repayment, tuition reimbursement, and learning resources to develop your career. Note, the application window closes when the position is filled or unposted.\n\nPlease be advised that Fidelity’s business is governed by the provisions of the Securities Exchange Act of 1934, the Investment Advisers Act of 1940, the Investment Company Act of 1940, ERISA, numerous state laws governing securities, investment and retirement-related financial activities and the rules and regulations of numerous self-regulatory organizations, including FINRA, among others. Those laws and regulations may restrict Fidelity from hiring and/or associating with individuals with certain Criminal Histories.\n\n### **Certifications:**\n\n### **Category:**\n\nBrokerage Operations",
+  "age_days": 26,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "aa383feeedcc1cff",
+  "company": "DEEL",
+  "title": "2027 Summer Internship",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://jobs.deel.com/spiderrock-technology-solutions-llc/job-details/58c0240d-4a8e-40e9-8cd2-b25420b3e615/overview"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://jobs.deel.com/spiderrock-technology-solutions-llc/job-details/58c0240d-4a8e-40e9-8cd2-b25420b3e615/overview",
+  "date_posted": "2026-11-06",
+  "salary": "25-35 hourly",
+  "description": "Job details\n\nDepartment / Operations\n\nChicago, IL, United States\n\nIntern\n\nOn-site\n\n$25 USD - $35 USD / hourly\n\nAbout SpiderRock Technology Solutions LLC\n\nSpiderRock Technology Solutions LLC is the parent company of SpiderRock EXS LLC, SpiderRock Platform Services LLC, SpiderRock Gateway LLC, SpiderRock Platform Services UK Ltd, and SpiderRock EXS B.V. Together, these SpiderRock entities create and deploy some of the most innovative trading and risk management solutions, routing logic, as well as data and analytics services for global derivatives. Clients of SpiderRock are large asset managers, proprietary trading firms, bank trading desks, and other institutional clients located around the world.\n\n**SpiderRock Platform Services, LLC** is a technology provider that creates and deploys some of the most innovative routing techniques, trading workflows, and risk management solutions commercially available to serve large asset managers, proprietary trading firms, and trading desks around the world in equities, futures, and options. Our team of fun and highly talented development team collaborates closely with our client services team to continue to create innovative solutions and support our highly sophisticated commercial clientele. Our Chicago office is located in the financial district within a few blocks from the Chicago Board Options Exchange, the Chicago Board of Trade and the Chicago Mercantile Exchange. We are looking for 2027 Summer Interns that will learn and work on projects that they will see deployed during their internship. The following are possible summer internship roles:\n\n* Software Engineer Intern\n* Data Analyst Intern\n* Marketing Intern\n* QA Intern\n* DevOps Intern\n* IT/Network Intern\n* Client Support Analyst Intern\n* People Operations/Operations Intern\n\n**WHAT YOU WILL DO**\n\n* Ten (10) weeks in a fast-paced, dynamic, and collaborative work environment.\n* Assigned projects where you will learn, collaborate with different teams, and build your professional emotional intelligence skills.\n* Collaborate with lead developers, client service analyst, major stakeholders, and business operations.\n* Participate in daily meetings and learn project methodology concepts and implementation.\n* Attend internal SpiderVersity learning sessions that cover financial markets, programming, products, business areas, and professional/EQ.\n* Go on industry field trips (CBOE, Federal Reserve).\n* Assigned a mentor and buddy to support your success and development.\n\n**WHAT SPIDERROCK IS LOOKING FOR**\n\n* A current college student working toward a degree in Computer Science, Computer Engineering, Math, Business or equivalent.\n* Exhibits strong problem solving instincts.\n* Understanding of computer languages is a plus (i.e. C#, Python, and SQL).\n* Detailed and diligent and high propensity to learn and improve.\n* Financial markets knowledge a plus.\n* Strong work ethic, great communication and interpersonal skills.\n* Ability to work well in a team setting and work independently.\n* Loves a fast-paced, high-performing technology environment.\n* Professional and motivated attitude.\n\n**HERE'S WHAT TO EXPECT**\n\n* Highly competitive internship compensation package\n* 5 day onsite work week\n* Company equipment provided to support your professional development and responsibilities.\n* Dynamic and flexible workplace environment.\n* Work with innovative and technology forward thinking leaders.\n* Continuous learning environment that combines learning sessions, shadowing, just-in-time training, meetings, and direct mentorship.\n* See your actual work being deployed.\n* Access to unlimited snacks and beverages in our employee lounge area.\n* Catered luncheons.\n* Firm-wide company events.\n* SpiderVerse learning sessions.\n* Access to our own Zen Den - Wellness Room.\n* State of the art office with sweeping views of downtown Chicago and the Chicago River.\n* Gym membership at our building fitness center that is located on our floor.\n* Divvy bike access.\n* A fun, collaborative, and continuous learning environment.\n\n**SpiderRock** is an **Equal Opportunity Employer**",
+  "age_days": 17,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "822e23f1294a4b9e",
+  "company": "IMC Financial Markets",
+  "title": "Research Analyst Intern - Summer 2027",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://www.imc.com/us/careers/jobs/4823946101"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "internship",
+  "last_seen": "2026-11-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.imc.com/us/careers/jobs/4823946101",
+  "date_posted": "2026-11-04",
+  "salary": "165,000-165,000 yearly",
+  "description": "Intern\n\nTrading\n\nChicago\n\nOur 10-week internship is your chance to experience life as a Research Analyst at IMC through engaging and challenging training and project work. Throughout the summer, you will receive comprehensive support from a dedicated mentor to guide you in your work and professional development. We provide a highly competitive compensation package with accommodations included. The bar for talent at IMC is high and interns who meet our performance expectations will have the opportunity to secure a full-time Research Analyst position at the end of the program. Where you go from here is up to you!\n\n**Your Core Responsibilities:**\n\n* Participate in training covering options theory and core principles of financial markets\n* Develop skills throughout the summer with support and feedback from a dedicated mentor\n* Build valuable connections in an environment that recognizes and rewards problem solving, innovation and teamwork\n* Engage in professional development sessions aimed at helping you envision your future at IMC\n* Attend a full schedule of events and social activities to build valuable connections with your intern cohort and current employees\n\n**Your Skills & Experience:**\n\n* Current student at a university in the United States or Canada graduating between September 2027 and July 2028 that is pursuing an Economics, Business, Finance or related degree\n* Strong analytical skills and interest in solving complex problems\n* Thrives and is able to make decisions in a fast-paced environment\n* Not afraid to ask questions, take responsibility and learn from experience\n* A team player with a proactive mindset\n* Experience programming in python preferred, but not required\n* Intermediate proficiency in Microsoft Excel\n* Strong interest in Financial Markets\n* Must be able to start the internship on June 7, 2027\n\nYou may submit one application per role each year. We strongly encourage you to focus on applying to a single role that best matches your skills and interests. Though you may apply to multiple roles, please note that each application will be evaluated based on the specific criteria established for that particular role. If you have already applied for this position during the current recruitment season and were not selected, you may reapply when the next recruitment season begins in 2027.\n\nThe Base Salary range for the role is included below. Base salary is only one component of total compensation; all full-time, permanent positions are eligible for a discretionary bonus and benefits, including paid leave and insurance. Please visit Benefits - US | IMC Trading for more comprehensive information.\n\nBase Salary: $165,000\n\n**About Us**\n\n*IMC is a research-driven trading firm where quantitative modeling, machine learning, and engineering shape how modern markets are traded. A stabilizing force in markets since 1989, we provide liquidity across trading venues, delivering the best outcome in value and risk management to investors. Using our own technology and capital, we build proprietary systems and algorithms that operate across global markets. Our researchers, traders, and engineers work as a collective, combining rapid experimentation, advanced infrastructure, and real-time feedback to turn insight into execution and execution into advantage.*\n\nGet Notified about the latest career opportunitiesSign up to receive weekly updates on vacancies at IMC.",
+  "age_days": 19,
+  "closed_on": "2026-12-01",
+  "closed_why": "not seen on any board for 7+ days"
  },
  {
   "id": "43ed3fdc1bf1e9ed",
@@ -311,6 +1311,34 @@
   "closed_why": "removed from company careers site"
  },
  {
+  "id": "bb9a25cbd4555208",
+  "company": "Citi",
+  "title": "CFO Structurer",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "sitemap": "https://jobs.citi.com/job/new-york/cfo-structurer/287/103418104416"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [],
+  "location": "New York, NY",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.citi.com/job/new-york/cfo-structurer/287/103418104416",
+  "ats_req_id": "261010509",
+  "ats_first_seen": "2026-11-24",
+  "date_posted": "2026-11-17",
+  "description": "At Citi Markets, we win together. In a rapidly changing world, our shared vision gives us the clarity, agility and global perspectives we need to shape the future. That's why collaboration plays a central role in how we deliver for clients, develop our people, and grow our business. Our operation is uniquely global. Our client list is remarkably varied. Our product range is incredibly broad. Within Strategic Equity Solutions business, we are at the forefront of innovation in private capital markets, delivering bespoke capital raising and liquidity solutions to the world's most sophisticated alternative asset managers and institutional investors.\n\n As a Director-level ABS Structurer, you will play a pivotal role in originating, structuring, and executing asset backed securities such as Collateralised Fund Obligations (CFOs) and Rated Note Feeder (RNF) structures for Tier-1 private equity, private credit, and alternative asset managers globally. This is a high-impact, revenue-generating position at the intersection of structured credit, fund finance, and capital markets. You will work directly with C-suite executives at leading sponsors to design innovative capital raising and financing solutions that unlock liquidity from illiquid portfolios while creating investment-grade rated debt tranches for institutional investors. Our open, supportive culture empowers us to share clients, ideas, and success, creating new possibilities with every conversation and redefining the future of private capital markets.\n\n Primary Responsibilities of the Role \n Design and execute complex ABS transactions from origination through closing, including structuring multi-tiered capital stacks (Senior, Mezzanine, and Equity tranches), building sophisticated cash flow waterfall models that account for unpredictable LP distributions, J-curve dynamics, and capital call schedules, and optimizing credit enhancement mechanisms including overcollateralization tests, reserve accounts, and liquidity facilities\n Drive rating agency engagement and regulatory advisory, managing the end-to-end rating process with KBRA, Fitch, Moody's, S&P and Morningstar DBRS, preparing comprehensive collateral data tapes and rating presentations, negotiating eligibility criteria and concentration limits, and ensuring structures achieve optimal capital treatment under Solvency II, NAIC, and other regulatory frameworks\n Originate and pitch solutions to alternative asset managers, developing tailored proposals that address capital raising and liquidity needs, presenting complex financial engineering concepts to GP management teams, and building long-term strategic relationships with key decision-makers\n Contribute to the placement by engaging with debt and equity buyers, presenting the opportunity and addressing questions and investor diligence requirements\n Manage legal negotiations and transaction execution, collaborating with internal and external counsel to draft offering memoranda, indentures, credit agreements, SPV formation documents and negotiating transfer restrictions on LP interests and bankruptcy-remote structures\n Develop innovative product solutions that address evolving market needs in private capital liquidity, staying ahead of regulatory changes and market trends, and contributing to the strategic development of Citi's Strategic Equity Solutions platform\n Mentor and develop junior team members, providing technical guidance on complex modelling and structuring challenges, fostering a collaborative team environment, and contributing to knowledge-sharing initiatives across the broader Markets organization\n\n What We Need from You \n This is a Director level role, therefore we require extensive structured finance experience in Asset-Backed Securitization, Structured Credit, CLO Structuring, NAV Lending, Fund Finance, including a proven track record of successfully executing complex securitizations or bespoke fund-level financing transactions with demonstrable revenue generation\n Deep technical and quantitative expertise including mastery of advanced financial modelling (Excel, VBA, Python, or specialized structured finance software such as Intex), ability to build and stress-test complex cash flow waterfall models and strong understanding of SPV structures, bankruptcy-remote entities, and security pledge mechanics\n Comprehensive private markets knowledge with expert-level understanding of private equity, private credit, venture capital, and hedge fund mechanics including NAV calculations, capital calls, distributions, LP agreements, and GP-led transactions, as well as familiarity with fund structures across multiple jurisdictions\n Rating agency and regulatory fluency with demonstrated experience managing rating agency processes and achieving investment-grade ratings, strong grasp of insurance capital frameworks (Solvency II, NAIC/RBC) and their impact on structure design, and knowledge of UK/EU Securitisation Regulations and risk retention requirements\n Exceptional client-facing and communication skills with ability to explain highly complex financial engineering concepts to C-suite executives, sponsors, and institutional investors, strong negotiation capabilities to align conflicting stakeholder interests, and proven ability to build and maintain senior-level relationships with alternative asset managers\n Academic credentials and professional qualifications including a Bachelor's degree in Finance, Mathematics, Engineering, Economics, or a highly quantitative field (MBA, CFA, or relevant advanced degree strongly preferred), combined with strong project management skills to coordinate multi-month transactions involving sponsors, rating agencies, legal counsel, auditors, and syndication teams\n ------------------------------------------------------ \n Job Family Group: \nInstitutional Trading ------------------------------------------------------ \n Job Family: \nStructuring ------------------------------------------------------ \n Time Type:",
+  "age_days": 13,
+  "closed_on": "2026-12-01",
+  "closed_why": "removed from company careers site"
+ },
+ {
   "id": "e81876fa99e9e0b1",
   "company": "Citi",
   "title": "Banking - Investment Banking, LATAM Full-Time Analyst - NEW YORK, US 2027",
@@ -368,6 +1396,89 @@
   "min_years": 2,
   "age_days": 0,
   "closed_on": "2026-11-30",
+  "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "22130d88f222b8ca",
+  "company": "BMO Capital Markets",
+  "title": "Associate Banker",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260023608EXTERNALENUS/Associate-Banker"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "East Chicago, Indiana",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260023608EXTERNALENUS/Associate-Banker",
+  "ats_req_id": "R260023608",
+  "ats_first_seen": "2026-11-24",
+  "date_posted": "2026-11-27",
+  "description": "Application Deadline: \n\n01/21/2027 \n\n Address:\n2409 E. 141st Street \n\n Job Family Group:\nRetail Banking Sales & Service \n\n This is a part-time position typically scheduled for 20 hours per week. Bilingual proficiency in English and Spanish is preferred. \n\n Delivers exceptional service to BMO customers and prospects. Identifies customer needs and provides advice and guidance regarding financial solutions that are in the best interests of customers. Works collaboratively within the branch and through various channels with BMO partners to deliver the desired customer experience and achieve overall business objectives.\n\n Collaborates with BMO partners to identify referral opportunities that further grow the customer’s relationship with BMO beyond personal banking.\n Welcomes and guides customers as they walk into the branch lobby, and offers advice and guidance on available digital and self-serve options with the goal of making it easy, simple, and fast to bank with BMO.\n As a lobby leader, assists in conducting client conversations about banking services to recommend alternative banking channels and  provide personal banking and investment advice.\n Meets customer transaction-based needs with seamless execution.\n Reviews customer profiles and engages customers in a needs-based conversation to identify potential opportunities and address everyday banking plans and credit card needs.\n Contributes to meeting branch business results and the customer experience.\n Supports operational activities (e.g. inventory management, escalated service requests, following up on customer applications, filing, opening and closing activities).\n Acts as a key member of a collaborative and versatile branch and market team.\n Probes to understand customer personal banking and credit card needs and integrates marketing promotions and programs into customer conversations to provide strategic advice.\n Organizes work information to ensure accuracy and completeness.\n Takes the initiative to find creative approaches that make each customer’s experience feel personal.\n Looks for ways to contribute to the ongoing improvement of the overall customer experience.\n Contributes to business results and the overall experience delivered.\n May work at multiple branches or through various channels based on market needs; work schedule may differ from week to week in terms of days worked, hours, and shifts.\n Follows through on risk and compliance processes and policies to ensure we safeguard our customers’ assets, maintain their privacy, and act in their best interest.\n Keeps current with the wider financial services marketplace, the legal and regulatory environment, and our commitment to uphold the highest ethical requirements of our industry.\n Maintains current knowledge of personal banking products, practices, and trends and integrates into customer conversations.\n Identifies and reports suspicious patterns of activity that are suspected to be related to money laundering.\n Complies with legal and regulatory requirements for the jurisdiction.\n Protects the Bank's assets in compliance with all regulatory, legal, and ethical requirements.\n Completes complex & diverse tasks within given rules/limits.\n Analyzes issues and determines next steps; escalates as required.\n Broader work or accountabilities may be assigned as needed.\n Take measured risks while protecting the bank by applying our Risk Management Framework in the execution of your role, in line with our Risk Culture and within our approved Risk Appetite, making sound and risk informed decisions that align to business strategy, protect assets, and adhere to applicable policy documents (Frameworks, Policies, Standards, Procedures and Supporting documents), laws and regulations.\n Qualifications: \n Typically between 1 – 2 years of relevant experience and/or certification in related field of study desirable or an equivalent combination of education and experience.\n Canada only: Registration to sell investment products completed or in progress (must be completed within 12 months) - as appropriate for the jurisdiction.\n Confident and experienced in the use of social media, tablets, Smart phones, online tools, and applications.\n Some experience in a consultative customer service or sales roles, with a drive to deliver a personal customer experience.\n Basic knowledge of specialized sales and business banking solutions to refer to specialists.\n Passionate commitment to helping customers.\n Drive to deliver a personal customer experience.\n A focus on results and the ability to thrive in a consultative sales and team-based environment.\n Resourceful self-starter with courage and confidence to approach customers.\n Readiness to collaborate and work in different capacities as part of a team.\n Strong interpersonal skills, including the ability to build rapport and connections with customers.\n An aptitude for listening, solving problems, and responding flexibly and creatively to new challenges.\n Basic specialized knowledge.\n Verbal & written communication skills - Good.\n Organization skills - Good.\n Collaboration & team skills - Good.\n Analytical and problem solving skills - Good.\n\n Salary : \n\n$41,500.00 - $54,500.00 \n Pay Type: \nSalaried \n The above represents BMO Financial Group’s pay range and type.\n\n Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.\n\n BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view ",
+  "min_years": 1,
+  "age_days": 3,
+  "closed_on": "2026-12-01",
+  "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "9699a4ecf24eb3df",
+  "company": "Standard Chartered",
+  "title": "Financial Institutions Sales Cluster Head, Americas",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "sitemap": "https://jobs.standardchartered.com/job/New-York-Financial-Institutions-Sales-Cluster-Head%2C-Americas/1376611657/"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [],
+  "location": "New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.standardchartered.com/job/New-York-Financial-Institutions-Sales-Cluster-Head%2C-Americas/1376611657/",
+  "ats_req_id": "1376611657",
+  "ats_first_seen": "2026-11-24",
+  "description": "Financial Institutions Sales Cluster Head, Americas Job Details | Standard Chartered Bank \n\n Creating a better online experience with cookies. We care about your experience online, that’s why we use cookies to make sure our website runs smoothly while personalising your visit for your ease of use and convenience. To choose what cookies you want to accept, select “Manage cookies”. To accept all cookies for the best possible experience, select “Accept all”. If you’d like to learn more about how we use cookies and to manage your selection, visit our  Cookie Policy \n\n Manage Cookies \n\n Reject All \n\n Accept All \n\n Skip to main content \n\n Language \n\n English (United Kingdom) \n\n 한국어 (대한민국) \n\n Sign In \n\n Employee Login \n\n Language \n\n English (United Kingdom) \n\n 한국어 (대한민국) \n\n Sign In \n\n Employee Login \n\n Language \n\n English (United Kingdom) \n\n 한국어 (대한민국) \n\n Sign In \n\n Employee Login \n\n Search Jobs \n\n Job Details\n\n Financial Institutions Sales Cluster Head, Americas\n\n Job Description \n\n Apply now\n\n Requisition Number: \n\n 65273\n\n Job Location: \n\n New York, USA \n\n Global Grade: \n\n Managing Director\n\n Work Type: \n\n Office Working\n\n Employment Type: \n\n Permanent\n\n Posting Start Date: \n\n 19/11/2026\n\n Posting End Date: \n\n 30/11/2026\n\n Job Description: \n\n Key Responsibilities \n\n Strategy \n\nAs the Financial Institutions (FI) Sales Cluster Head for the Americas, you will lead the formulation and execution of a comprehensive sales strategy that aligns with the global FI vision and Standard Chartered’s overarching corporate objectives. This includes translating complex market trends, client needs, and competitive dynamics into actionable plans that define where the cluster will focus its efforts to maximize growth and market share.\n\nYou will prioritize investments and resources across FI Banks, PayTech, and Public Sector sectors, ensuring that senior leadership is aligned with the most promising opportunities. Identifying disruptive shifts and emerging trends within the FI landscape will be crucial to positioning our franchise at the forefront of innovation and client service.\n\nEffective communication of strategic directions to the cluster leadership team and maintaining disciplined execution against these priorities will be fundamental to your role.\n\n Business \n\nYou will be accountable for the financial performance of the FI Sales franchise throughout the Americas cluster, aiming for sustainable and profitable growth across all Cash and Trade products. This involves owning the client and portfolio strategies, setting clear priorities for key relationships, and optimizing the deployment of sales capacity to maximize revenue generation.\n\nDriving rigorous pipeline management, pricing discipline, and resource utilization will be imperative to meet and exceed business objectives. You will maintain and nurture senior-level relationships with strategically important clients, representing Standard Chartered with professionalism and insight during critical business discussions.\n\nCollaboration with Product, Coverage, and other internal teams will be essential to deepen client engagement and leverage comprehensive banking solutions. Additionally, you will ensure seamless connectivity between global strategy frameworks and country-specific execution, proactively addressing growth barriers and escalating issues requiring executive attention.\n\nRegular monitoring of franchise performance will allow you to intervene promptly when client outcomes or execution metrics deviate from expectations, maintaining the highest standards of service and profitability.\n\n The FI Sales Cluster Head role is a leadership position at Standard Chartered Bank, offering the unique opportunity to drive strategic growth in one of the bank's most dynamic regions – the Americas. Based in New York City, you will operate within a fast-paced, relationship-driven environment where your decisions directly impact the bank’s position in global financial markets.\n\n This role requires an individual with extensive expertise in Financial Institutions sales, a deep understanding of the financial services market, and proven experience in managing high-performing teams across multiple countries.\n\n You will serve as a key partner to senior stakeholders both within and outside the bank, shaping market strategy and driving client engagement to secure long-term, mutually beneficial partnerships. Your visionary leadership will contribute to enhancing the bank’s competitive edge and expanding our footprint in this essential market.\n\n Working full-time from the office, you will provide people leadership by fostering a collaborative, inclusive culture that encourages innovation, accountability, and continuous professional growth among your team.\n\n The FI Sales Cluster Head must demonstrate a range of professional skills and qualities to succeed in this influential role. This includes exceptional client relationship management capabilities, enabling the delivery of tailored financial solutions that meet the evolving needs of diverse client segments across business markets.\n Deep industry knowledge is crucial, especially understanding disruptive innovations impacting the FI space, such as advancements in PayTech and digital banking. The ability to effectively translate this knowledge into strategic sales initiatives and product positioning will differentiate successful candidates.\n Strategic sales planning expertise, paired with both tactical and long-term planning skills, will empower the Cluster Head to craft robust sales agendas that align with corporate priorities while remaining adaptable to market changes.\n Leadership competencies such as influencing, stakeholder management, and cross-functional collaboration are essential to build strong internal and external partnerships and ensure coordinated execution of objectives.\n\n Location and Working Style \nThis full-time leadership role is based in our New York office, providing a vibrant setting at one of the world’s prem",
+  "closed_on": "2026-12-01",
+  "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "aa18b277a0b29442",
+  "company": "Standard Chartered",
+  "title": "Fintech Coverage Banker, U.S. & Americas (NY or San Fran)",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "sitemap": "https://jobs.standardchartered.com/job/New-York-Fintech-Coverage-Banker%2C-U_S_-&amp;-Americas-%28NY-or-San-Fran%29/1377768157/"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [],
+  "location": "New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.standardchartered.com/job/New-York-Fintech-Coverage-Banker%2C-U_S_-&amp;-Americas-%28NY-or-San-Fran%29/1377768157/",
+  "ats_req_id": "1377768157",
+  "ats_first_seen": "2026-11-24",
+  "description": "Fintech Coverage Banker, U.S. & Americas (NY or San Fran) Job Details | Standard Chartered Bank \n\n Creating a better online experience with cookies. We care about your experience online, that’s why we use cookies to make sure our website runs smoothly while personalising your visit for your ease of use and convenience. To choose what cookies you want to accept, select “Manage cookies”. To accept all cookies for the best possible experience, select “Accept all”. If you’d like to learn more about how we use cookies and to manage your selection, visit our  Cookie Policy \n\n Manage Cookies \n\n Reject All \n\n Accept All \n\n Skip to main content \n\n Language \n\n English (United Kingdom) \n\n 한국어 (대한민국) \n\n Sign In \n\n Employee Login \n\n Language \n\n English (United Kingdom) \n\n 한국어 (대한민국) \n\n Sign In \n\n Employee Login \n\n Language \n\n English (United Kingdom) \n\n 한국어 (대한민국) \n\n Sign In \n\n Employee Login \n\n Search Jobs \n\n Job Details\n\n Fintech Coverage Banker, U.S. & Americas (NY or San Fran)\n\n Job Description \n\n Apply now\n\n Requisition Number: \n\n 66025\n\n Job Location: \n\n New York, USA \n\n Global Grade: \n\n Band 4\n\n Work Type: \n\n Hybrid Working\n\n Employment Type: \n\n Permanent\n\n Posting Start Date: \n\n 17/11/2026\n\n Posting End Date: \n\n 18/02/2027\n\n Job Description: \n\n Job Summary \n\n Standard Chartered is seeking a high-performing Fintech Coverage Banker to join our U.S. & Americas Fintech team within Corporate & Investment Banking (CIB) across our New York and San Francisco offices. We are open to the candidate being located in either office location.  \n\n This is a unique opportunity to help build and scale one of the banking industry’s most differentiated fintech, payments and digital assets franchises, working with some of the most innovative companies reshaping the future of money, payments, commerce and financial infrastructure. \n\n The successful candidate will take direct coverage responsibility for a portfolio of Fintech clients across the Americas, while playing a key role in the continued growth of the global franchise. The mandate spans new-client origination, strategic relationship development, revenue growth and cross-sell, as well as contributing to the strategy for selected global relationships. \n\n Working as part of Standard Chartered global Fintech franchise, the individual will partner closely with teams across Transaction Services and Digital Assets, Financial Markets and Global Banking, alongside Credit Risk, Legal and Compliance. They will identify and originate new opportunities, lead complex onboarding and due diligence processes, and bring together the Bank’s global capabilities to deliver holistic banking solutions to leading Fintech and digital asset companies from our U.S. and Americas platform to our global network. \n\n We are looking for a banker with strong commercial judgement, proven origination capability, strategic thinking and disciplined risk management, backed by relevant Fintech Coverage Banking experience. The successful candidate will be expected to develop a forward-looking view of client business models, emerging technologies, market trends and regulatory developments, while combining commercial ambition with rigorous governance, financial crime risk management and client due diligence. \n\n For the right candidate, this is an opportunity to take meaningful ownership of client relationships and help shape the next phase of growth of Standard Chartered Fintech franchise across the Americas and globally. \n\n Responsibilities \n\n Strategy \n\n Build on the current U.S. & Americas Fintech coverage strategy, with responsibility for origination, senior client engagement and the development of priority existing and prospective relationships.  Build deep relationships with senior executives and develop a comprehensive understanding of clients’ business models, strategic priorities, financial needs and growth plans. \n\n Leverage Standard Chartered’s international network to develop Americas-headquartered Fintech clients  on both the West and East Coast into global relationships and originate opportunities across markets and products. \n\n Maintain a forward-looking view across payments, digital assets, crypto, capital markets and emerging financial infrastructure, identifying both opportunities and associated risks. \n\n Translate complex business models, technologies and data into clear commercial and risk assessments, presenting effectively to senior business, credit, financial crime risk and other stakeholders. \n\n Apply strong strategic judgement to help the Bank capture growth opportunities while maintaining disciplined risk management and governance. \n\n Help shape the future strategic ambition of the Fintech franchise, identifying opportunities to deepen the Bank’s participation across the broader Fintech ecosystem, including strategic investments, partnerships and M&A-related opportunities. \n\n Develop connectivity across the Fintech investment and M&A ecosystem, building relationships with financial sponsors, venture capital investors, strategic investors, founders, advisers and other key market participants. \n\n Identify emerging companies, technologies and business models that could become future clients, strategic partners or investment opportunities, bringing a forward-looking perspective to the Bank’s Fintech strategy. \n\n Work across Coverage, Global Banking and relevant product teams to identify opportunities arising from capital raising, strategic investment, acquisitions, disposals and industry consolidation, strengthening the Bank’s position across the full lifecycle of Fintech companies. \n\n Business \n\n Act as a senior Fintech sector specialist, bringing differentiated market, regulatory and industry insight to strategic client conversations and positioning the Bank as a trusted adviser to leading Fintech companies. \n\n Maintain deep expertise across the banking needs of Fintech clients, including correspondent banking, payments, liquidity and cash management, Financial Markets, Globa",
+  "closed_on": "2026-12-01",
   "closed_why": "removed from company careers site"
  },
  {

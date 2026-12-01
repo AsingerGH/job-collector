@@ -1,38 +1,40 @@
 {
  "runner": "cloud",
- "run_at": "2026-11-30T23:26:45.150627+00:00",
- "minutes": 10.2,
- "raw": 4972,
- "kept": 289,
- "live": 791,
+ "run_at": "2026-12-01T12:23:06.283061+00:00",
+ "minutes": 11.1,
+ "raw": 5133,
+ "kept": 327,
+ "live": 770,
  "new_today": 21,
  "filter_reasons": {
-  "function": 993,
-  "seniority": 206,
-  "internship-wrong-year": 33,
-  "ok": 289,
-  "experience": 75,
-  "location": 3376
+  "function": 1092,
+  "seniority": 214,
+  "internship-wrong-year": 72,
+  "ok": 327,
+  "experience": 73,
+  "location": 3355
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 120,
+   "rows": 283,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 2,
-   "errors": 5,
-   "rows": 60,
+   "ok": 5,
+   "errors": 7,
+   "rows": 150,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 44
+   "skipped": 39
   }
  },
- "ats_ok": 60,
- "ats_failed": {},
+ "ats_ok": 59,
+ "ats_failed": {
+  "Bank of America": "403 Client Error: Forbidden for url: https://careers.bankofamerica.com/sitemap.xml"
+ },
  "coverage": {
   "Goldman Sachs": {
    "tier": 1,
@@ -54,25 +56,25 @@
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 430,
+   "open_roles_read": 413,
    "error": "",
-   "live_in_pool": 40
+   "live_in_pool": 41
   },
   "Bank of America": {
    "tier": 1,
    "method": "sitemap",
-   "ok": true,
-   "open_roles_read": 2115,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "403 Client Error: Forbidden for url: https://careers.bankofamerica.com/sitemap.xml",
    "live_in_pool": 22
   },
   "Citi": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2983,
+   "open_roles_read": 2989,
    "error": "",
-   "live_in_pool": 28
+   "live_in_pool": 27
   },
   "Wells Fargo": {
    "tier": 1,
@@ -88,13 +90,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "State Street": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 847,
+   "open_roles_read": 839,
    "error": "",
    "live_in_pool": 0
   },
@@ -102,7 +104,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 567,
+   "open_roles_read": 548,
    "error": "",
    "live_in_pool": 5
   },
@@ -136,7 +138,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 10
+   "live_in_pool": 11
   },
   "Natixis": {
    "tier": 2,
@@ -168,7 +170,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 7
+   "live_in_pool": 6
   },
   "BBVA": {
    "tier": 2,
@@ -176,13 +178,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 5
   },
   "ING": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 602,
+   "open_roles_read": 599,
    "error": "",
    "live_in_pool": 0
   },
@@ -200,7 +202,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 11
+   "live_in_pool": 12
   },
   "MUFG": {
    "tier": 2,
@@ -238,7 +240,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 749,
+   "open_roles_read": 736,
    "error": "",
    "live_in_pool": 5
   },
@@ -254,9 +256,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 408,
+   "open_roles_read": 415,
    "error": "",
-   "live_in_pool": 8
+   "live_in_pool": 6
   },
   "Scotiabank": {
    "tier": 2,
@@ -286,9 +288,9 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 929,
+   "open_roles_read": 988,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 2
   },
   "Itau BBA": {
    "tier": 2,
@@ -310,7 +312,7 @@
    "tier": 2,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 78,
+   "open_roles_read": 77,
    "error": "",
    "live_in_pool": 2
   },
@@ -326,7 +328,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1277,
+   "open_roles_read": 1106,
    "error": "",
    "live_in_pool": 2
   },
@@ -334,7 +336,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1521,
+   "open_roles_read": 1514,
    "error": "",
    "live_in_pool": 3
   },
@@ -342,7 +344,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1010,
+   "open_roles_read": 1039,
    "error": "",
    "live_in_pool": 4
   },
@@ -358,7 +360,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1932,
+   "open_roles_read": 1923,
    "error": "",
    "live_in_pool": 0
   },
@@ -400,7 +402,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 8
+   "live_in_pool": 4
   },
   "Piper Sandler": {
    "tier": 1,
@@ -416,7 +418,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 3
   },
   "Stifel": {
    "tier": 2,
@@ -430,7 +432,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 133,
+   "open_roles_read": 130,
    "error": "",
    "live_in_pool": 1
   },
@@ -584,7 +586,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Roth Capital Partners": {
    "tier": 2,
@@ -710,9 +712,9 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 29,
+   "open_roles_read": 30,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Virtu Financial": {
    "tier": 1,
@@ -806,7 +808,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 108,
+   "open_roles_read": 107,
    "error": "",
    "live_in_pool": 3
   },
@@ -854,7 +856,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 219,
+   "open_roles_read": 218,
    "error": "",
    "live_in_pool": 4
   },
@@ -862,7 +864,7 @@
    "tier": 1,
    "method": "icims",
    "ok": true,
-   "open_roles_read": 112,
+   "open_roles_read": 113,
    "error": "",
    "live_in_pool": 4
   },
@@ -870,7 +872,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 148,
+   "open_roles_read": 147,
    "error": "",
    "live_in_pool": 6
   },
@@ -886,7 +888,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 146,
+   "open_roles_read": 147,
    "error": "",
    "live_in_pool": 3
   },
@@ -902,7 +904,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 84,
+   "open_roles_read": 82,
    "error": "",
    "live_in_pool": 2
   },
@@ -910,7 +912,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 94,
+   "open_roles_read": 92,
    "error": "",
    "live_in_pool": 1
   },
@@ -936,7 +938,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 6
+   "live_in_pool": 4
   },
   "Belvedere Trading": {
    "tier": 2,
@@ -1062,7 +1064,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 168,
+   "open_roles_read": 169,
    "error": "",
    "live_in_pool": 3
   },
@@ -1208,7 +1210,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "PGIM": {
    "tier": 2,
@@ -1350,7 +1352,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 218,
+   "open_roles_read": 214,
    "error": "",
    "live_in_pool": 3
   },
@@ -1366,7 +1368,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 253,
+   "open_roles_read": 252,
    "error": "",
    "live_in_pool": 10
   },
@@ -1398,7 +1400,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 767,
+   "open_roles_read": 765,
    "error": "",
    "live_in_pool": 23
   },
@@ -1439,7 +1441,7 @@
    "url": "https://jobs.citi.com/students-graduates",
    "status": "unclear",
    "hash": "4a8c04b29387",
-   "changed": true,
+   "changed": false,
    "status_changed": false,
    "chars": 7714,
    "ok": true,
@@ -1453,17 +1455,18 @@
    "changed": false,
    "status_changed": false,
    "chars": 8006,
-   "ok": true,
-   "snippet": ""
+   "ok": false,
+   "snippet": "",
+   "error": "403 Client Error: Forbidden for url: https://careers.bankofamerica.com/en-us/students/programs/global-markets"
   },
   "Barclays - Graduate Programs (Americas)": {
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "5536298290fc",
+   "hash": "f1b595c9ed63",
    "changed": true,
    "status_changed": false,
-   "chars": 7359,
+   "chars": 6856,
    "ok": true,
    "snippet": ""
   },
