@@ -1,31 +1,37 @@
 {
  "runner": "laptop",
- "run_at": "2026-12-03T00:05:06.724420+00:00",
- "minutes": 21.2,
- "raw": 3873,
- "kept": 178,
- "live": 162,
- "new_today": 59,
+ "run_at": "2026-12-03T18:47:48.562399+00:00",
+ "minutes": 200.9,
+ "raw": 3119,
+ "kept": 87,
+ "live": 166,
+ "new_today": 3,
  "filter_reasons": {
-  "location": 2587,
-  "ok": 212,
-  "function": 866,
-  "seniority": 194,
-  "internship-wrong-year": 14
+  "ok": 115,
+  "location": 2182,
+  "seniority": 163,
+  "function": 650,
+  "internship-wrong-year": 9
  },
  "boards": {
   "linkedin": {
-   "ok": 6,
-   "errors": 7,
-   "rows": 150,
+   "ok": 0,
+   "errors": 3,
+   "rows": 0,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 15
+   "skipped": 25
   }
  },
- "ats_ok": 40,
+ "ats_ok": 34,
  "ats_failed": {
+  "Millennium": "sequence item 0: expected str instance, NoneType found",
   "Morgan Stanley": "GET https://morganstanley.eightfold.ai/api/apply/v2/jobs failed: 403 Client Error: FORBIDDEN for url: https://morganstanley.eightfold.ai/api/apply/v2/jobs?domain=morganstanley.com&query=analyst&start=0&num=10&sort_by=timestamp",
-  "Mizuho": "POST https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuhoamericas/jobs failed: HTTPSConnectionPool(host='mizuho.wd1.myworkdayjobs.com', port=443): Read timed out. (read timeout=25)"
+  "RBC Capital Markets": "POST https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/RBCGLOBAL1/jobs failed: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
+  "Mizuho": "POST https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuhoamericas/jobs failed: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
+  "TD Securities": "POST https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs failed: HTTPSConnectionPool(host='td.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/td/TD_Bank_Careers/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='td.wd3.myworkdayjobs.com', port=443): ",
+  "BMO Capital Markets": "POST https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bmo/External/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='bmo.wd3.myworkdayjobs.com', port=443): Failed to",
+  "PNC": "POST https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs failed: HTTPSConnectionPool(host='pnc.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pnc/External/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='pnc.wd5.myworkdayjobs.com', port=443): Failed to",
+  "Moelis & Company": "POST https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Experienced-Hires/jobs failed: HTTPSConnectionPool(host='moelis.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/moelis/Experienced-Hires/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='moelis.wd1.myworkd"
  },
  "coverage": {
   "Goldman Sachs": {
@@ -64,17 +70,17 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 199,
+   "open_roles_read": 201,
    "error": "",
-   "live_in_pool": 10
+   "live_in_pool": 11
   },
   "Wells Fargo": {
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 59,
+   "open_roles_read": 57,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 5
   },
   "BNY": {
    "tier": 2,
@@ -88,7 +94,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 14,
+   "open_roles_read": 12,
    "error": "",
    "live_in_pool": 0
   },
@@ -96,7 +102,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 45,
+   "open_roles_read": 47,
    "error": "",
    "live_in_pool": 2
   },
@@ -168,7 +174,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 167,
+   "open_roles_read": 168,
    "error": "",
    "live_in_pool": 1
   },
@@ -193,7 +199,7 @@
    "method": "workday",
    "ok": false,
    "open_roles_read": null,
-   "error": "POST https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuhoamericas/jobs failed: HTTPSConnectionPool(host='mizuho.w",
+   "error": "POST https://mizuho.wd1.myworkdayjobs.com/wday/cxs/mizuho/mizuhoamericas/jobs failed: ('Connection aborted.', Connection",
    "live_in_pool": 12
   },
   "MUFG": {
@@ -231,25 +237,25 @@
   "RBC Capital Markets": {
    "tier": 1,
    "method": "workday",
-   "ok": true,
-   "open_roles_read": 38,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "POST https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/RBCGLOBAL1/jobs failed: ('Connection aborted.', ConnectionResetError",
    "live_in_pool": 3
   },
   "TD Securities": {
    "tier": 1,
    "method": "workday",
-   "ok": true,
-   "open_roles_read": 149,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "POST https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs failed: HTTPSConnectionPool(host='td.wd3.myworkda",
    "live_in_pool": 6
   },
   "BMO Capital Markets": {
    "tier": 1,
    "method": "workday",
-   "ok": true,
-   "open_roles_read": 197,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "POST https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/External/jobs failed: HTTPSConnectionPool(host='bmo.wd3.myworkdayjob",
    "live_in_pool": 9
   },
   "Scotiabank": {
@@ -264,7 +270,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 47,
+   "open_roles_read": 50,
    "error": "",
    "live_in_pool": 2
   },
@@ -327,18 +333,18 @@
   "PNC": {
    "tier": 1,
    "method": "workday",
-   "ok": true,
-   "open_roles_read": 47,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "POST https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs failed: HTTPSConnectionPool(host='pnc.wd5.myworkdayjob",
    "live_in_pool": 0
   },
   "U.S. Bank": {
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 72,
+   "open_roles_read": 79,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Fifth Third": {
    "tier": 2,
@@ -352,7 +358,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 250,
+   "open_roles_read": 252,
    "error": "",
    "live_in_pool": 0
   },
@@ -392,9 +398,9 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 223,
+   "open_roles_read": 222,
    "error": "",
-   "live_in_pool": 6
+   "live_in_pool": 7
   },
   "Piper Sandler": {
    "tier": 1,
@@ -480,7 +486,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 35,
+   "open_roles_read": 33,
    "error": "",
    "live_in_pool": 2
   },
@@ -511,9 +517,9 @@
   "Moelis & Company": {
    "tier": 1,
    "method": "workday",
-   "ok": true,
-   "open_roles_read": 24,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "POST https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Experienced-Hires/jobs failed: HTTPSConnectionPool(host='moeli",
    "live_in_pool": 2
   },
   "PJT Partners": {
@@ -544,7 +550,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 51,
+   "open_roles_read": 47,
    "error": "",
    "live_in_pool": 7
   },
@@ -784,7 +790,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 134,
+   "open_roles_read": 132,
    "error": "",
    "live_in_pool": 3
   },
@@ -800,7 +806,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 96,
+   "open_roles_read": 94,
    "error": "",
    "live_in_pool": 0
   },
@@ -808,7 +814,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 69,
+   "open_roles_read": 70,
    "error": "",
    "live_in_pool": 2
   },
@@ -832,7 +838,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 106,
+   "open_roles_read": 110,
    "error": "",
    "live_in_pool": 1
   },
@@ -1055,9 +1061,9 @@
   "Millennium": {
    "tier": 2,
    "method": "eightfold",
-   "ok": true,
-   "open_roles_read": 168,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "sequence item 0: expected str instance, NoneType found",
    "live_in_pool": 2
   },
   "Balyasny": {
@@ -1104,7 +1110,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 25,
+   "open_roles_read": 24,
    "error": "",
    "live_in_pool": 0
   },
@@ -1176,7 +1182,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 162,
+   "open_roles_read": 165,
    "error": "",
    "live_in_pool": 0
   },
@@ -1192,7 +1198,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 84,
+   "open_roles_read": 85,
    "error": "",
    "live_in_pool": 8
   },
@@ -1208,7 +1214,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 129,
+   "open_roles_read": 136,
    "error": "",
    "live_in_pool": 0
   },
@@ -1232,7 +1238,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 145,
+   "open_roles_read": 146,
    "error": "",
    "live_in_pool": 0
   },
@@ -1264,7 +1270,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 50,
+   "open_roles_read": 49,
    "error": "",
    "live_in_pool": 4
   },
@@ -1328,7 +1334,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 54,
+   "open_roles_read": 55,
    "error": "",
    "live_in_pool": 0
   },
