@@ -24,6 +24,110 @@
   "description": ""
  },
  {
+  "id": "ca501d52a770815f",
+  "company": "East West Bank",
+  "title": "Credit Analyst",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4479453555"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4479453555",
+  "date_posted": "2026-12-03",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "f4b5aed46d7c823f",
+  "company": "Wells Fargo",
+  "title": "Equity Research - Securities Research Associate - Chemicals",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4497890968"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4497890968",
+  "date_posted": "2026-12-03",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "2f6625daf68562ff",
+  "company": "J.P. Morgan",
+  "title": "Investment Banking - Financial Institutions Group - FinTech, Wealth, & Asset Management - Analyst",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4445322502"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4445322502",
+  "date_posted": "2026-12-03",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "870d43158f870393",
+  "company": "Clearwater Analytics (CWAN)",
+  "title": "Client Support Analyst",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "indeed": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Chicago/Client-Servicing-Associate_R11629-1"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "asks-2yrs"
+  ],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Chicago/Client-Servicing-Associate_R11629-1",
+  "date_posted": "2026-12-03",
+  "salary": "48,000-62,000 yearly",
+  "description": "Hedge Fund Client Servicing Analysts are responsible for delivering top-notch operational support and fostering strong relationships with Clearwater's global clients. They excel in addressing inquiries related to investment and accounting matters, serving as a vital link between clients and internal teams. These analysts play a pivotal role in delivering prompt, precise, and comprehensive responses to client queries, with the ultimate objective of efficiently resolving a substantial number of issues while ensuring that clients become enthusiastic advocates of Clearwater.\n\n**Responsibilities:**\n\n* Manage client inquiries & requests on various topics across investment accounting, asset classes and financial markets.\n* Deliver timely and accurate information regarding Financial Statements & Analytics Reporting.\n* Complete operational tasks such as account set up, client lockdowns, compliance, reconciliation validation.\n* Collaborate directly with clients to build valuable relationships and enhance their experience as a Clearwater user.\n* Validate investment data against available third-party market data sources and show proficiency in proprietary internal tools for reconciling investment transactions.\n* Effectively navigates through knowledge base and documentation, using internal tools and resources to proactively solve client queries and problems.\n* Manage workflow based on productivity and quality metrics; organizing your day to prioritize high importance or critical work.\n* Take on a variety of team and client related, long-term projects that may involve collaboration with other internal teams.\n* Deal with some of the more complex client queries.\n* Assist in training, developing, and coaching more junior staff members, and conduct oversight on their work.\n\n**Required Skills:**\n\n* Strong understanding of investment accounting, financial statements, amortization, interest income, and other accounting concepts.\n* Familiarity with the core offering of Accounting, Compliance, Risk, and Performance reports.\n* Intermediate understanding of fixed income and equity investments; a basic knowledge of alternative security types preferred.\n* Prior experience in finance and/or accounting.\n* Strong computer skills, including proficiency in Microsoft Office.\n* Excellent attention to detail and strong documentation skills.\n* Outstanding verbal and written communication skills.\n* Strong organizational and interpersonal skills.\n* Exceptional problem-solving abilities.\n\n**Education and Experience:**\n\n* Bachelor’s degree or higher in Accounting or Financial/Business-related field.\n* 2+ years of relevant experience.\n\n**Salary Range**\n\n$48,000.00 - $62,000.00\n\n*This is the pay range the Company believes it will pay for this position at the time of this posting. Consistent with applicable law, compensation will be determined based on relevant experience, other job-related qualifications/skills, and geographic location (to account for comparative cost of living). The Company reserves the right to modify this pay range at any time. For this role, benefits include: health/vision/dental insurance, 401(k), PTO, parental leave, and medical leave, STD/LTD insurance benefits. Clearwater Analytics is An Equal Opportunity/Affirmative Action Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability or veteran status, age or any other federally protected class.*",
+  "min_years": 2,
+  "age_days": 0
+ },
+ {
   "id": "bdf8d357ea3a2fbe",
   "company": "Citi",
   "title": "Client - Global Strategy & Macro Group, Full Time Analyst, New York City - US, 2027",
@@ -550,10 +654,12 @@
   "title": "Markets Support Analyst",
   "first_seen": "2026-12-03",
   "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4497864228"
+   "linkedin": "https://www.linkedin.com/jobs/view/4497864228",
+   "indeed": "https://careers.bankofamerica.com/en-us/job-detail/26043832/markets-support-analyst-new-york-new-york-united-states"
   },
   "sources": [
-   "linkedin"
+   "linkedin",
+   "indeed"
   ],
   "flags": [
    "absent-from-company-site"
@@ -568,7 +674,9 @@
   "primary_url": "https://www.linkedin.com/jobs/view/4497864228",
   "date_posted": "2026-12-02",
   "age_days": 1,
-  "description": ""
+  "salary": "26-40 hourly",
+  "description": "**Job Description:**\n\nAt Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delivering for our clients, teammates, communities and shareholders every day.\n  \n  \nBeing a Great Place to Work and providing a culture of caring is core to how we drive Responsible Growth. We are intentional about fostering an inclusive workplace where every teammate has the opportunity to succeed, build a career and contribute to our shared success. This includes attracting and developing exceptional talent, recognizing and rewarding performance, and supporting our teammates’ physical, emotional, and financial wellness through affordable, competitive and flexible benefits.\n  \n  \nWe value the unique perspectives individuals bring from all backgrounds and career paths - whether shaped by military service, community college education, or a wide range of work and life experiences. These journeys foster resilience, leadership and innovation, strengthening our workforce and positively impact the communities we serve.\n  \n  \nBank of America is committed to an in-office culture that supports collaboration, engagement, and career development. Our approach includes clear in-office expectations, while providing an appropriate level of flexibility based on role-specific responsibilities and business needs.\n  \n  \nAt Bank of America, you can build a successful career with opportunities to learn, grow, and make an impact. Join us!\n\n  \n  \n\n**Job Description:**\n  \nThis job is responsible for providing operational support for securities, loans, exchange traded derivatives and over the counter derivatives across multiple lines of business through the lifecycle of a trade. Key responsibilities include handling trading and operational activities before deadlines, maintaining internal systems and providing operational support to internal partners. Job expectations include maintaining a high degree of accuracy with customers and data to ensure compliance with regulations and policies.\n\n  \n  \n\n**LOB Job Description**:\n\nThis job is responsible for managing one or more major operations segments for a site, region, or product line within the bank's internal operations.\n\n  \n  \n\n**Responsibilities:**\n\n* Support the processing of Corporate Action events, interest payments, redemptions, exchanges, tender offers, and other mandatory and voluntary events.\n* Review event notifications and ensure information is captured accurately and processed within required deadlines.\n* Monitor daily exceptions, breaks, and unreleased events, escalating issues promptly when required.\n* Assist with cash and position reconciliations and investigate discrepancies with internal teams.\n* Partner with Operations, Settlements, Reconciliation, and other support teams to resolve event-related issues.\n* Follow established controls, procedures, and escalation protocols to reduce operational and financial risk.\n* Maintain accurate supporting documentation and contribute to daily reporting and management updates.\n* Develop an understanding of the Corporate Actions lifecycle, including key dates, entitlements, elections, payments, and settlement impacts.\n* Identify opportunities to improve processes, controls, and efficiency through automation and technology.\n* Build strong working relationships across teams while developing technical knowledge of financial markets and securities.\n  \n\n  \n\n**Required Qualifications:**\n\n* Bachelor’s degree or 1-2 years of experience in corporate actions and operations\n* Strong attention to detail with the ability to perform accurately in a deadline-driven environment.\n* Strong analytical and problem-solving skills, with the ability to identify and escalate exceptions appropriately.\n* Effective written and verbal communication skills.\n* Ability to prioritize multiple tasks and meet daily processing deadlines.\n* Strong organizational skills and a demonstrated sense",
+  "min_years": 1
  },
  {
   "id": "75398010486f7730",
@@ -1149,6 +1257,59 @@
   "date_posted": "2026-12-02",
   "age_days": 1,
   "description": ""
+ },
+ {
+  "id": "39e3877c7af4f58f",
+  "company": "Southeast Asia Market, LLC",
+  "title": "Logistics Coordinator",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "indeed": "https://app.eddy.com/careers/southeastasiamarket/229b49a8-1fcf-4fac-8fcb-70cae628f7d3?source=INDEED"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "Brooklyn, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://app.eddy.com/careers/southeastasiamarket/229b49a8-1fcf-4fac-8fcb-70cae628f7d3?source=INDEED",
+  "date_posted": "2026-12-02",
+  "salary": "26-26 hourly",
+  "description": "Job Title: Logistics Coordinator\n\nCompany: Southeast Asia Food Group (SAFG)\n\nLocation: Brooklyn, NY (On-Site)\n\nReports To: Director of Warehouse & Logistics Operations\n\nAbout Southeast Asia Food Group (SAFG) Since 1988, SAFG is the premier distributor of Asian grocery and produce in the NY Tri-State Area. We supply nearly 1,000 diverse B2B clients with 4,000+ authentic ingredients, operating on strict core values: Trust, Teamwork, Ownership.\n\nAbout the Role We are seeking a Logistics Coordinator to direct our daily delivery operations in support of our drivers. The coordinator is responsible for ensuring consistent, timely and accurate delivery to customers. You are the primary point of contact for drivers, facilitating daily load, roll out and on route troubleshooting. You are equal parts operator, troubleshooter and analyst. You effectively combine your boots on the ground experience with critical KPI data analysis to systematically resolve issues that drive on time performance and deliveries per hour.\n\n### **Core Responsibilities**\n\nDriver Line Management & Supervision\n\n* Line Management & Policy Ownership: Serve as the direct line manager for drivers, driving full accountability for shift policies, attendance, punctuality, and performance standards. Enforce company policies directly and escalate disciplinary measures or consequences when necessary.\n* Daily Shift Execution: Oversee shift start and end routines, ensuring drivers clock in and out on time. Inspect vehicles returning to the warehouse for cleanliness and ensure no undelivered items or returns remain on board.\n* Document Control: Collect, organize, and properly file all returned customer invoices, shipping documents, and processed returns at the end of each route.\n\nFleet Maintenance Logs: Keep accurate records of vehicle maintenance schedules, ensuring all 20+ vans and box trucks are fully functional, properly equipped, and safe to operate.\n\nActive Dispatch & Route Management\n\n* Live Fleet Tracking: Monitor the fleet via our logistics tracking system, evaluating driver progress and route efficiency in real-time.\n* Dynamic Adjustments: Create, adjust, and re-sequence daily routes based on business demand, traffic constraints, and available drivers on shift.\n* Issue Resolution: Serve as the first point of contact for drivers experiencing on-road issues. Rapidly mobilize rescue plans for vehicle breakdowns, accidents, missing products, or delays. Ensure drivers follow strict accident protocols, including obtaining statements and photos.\n\nRoute Optimization & KPI Analysis\n\n* KPI Dashboard Monitoring: Leverage KPI dashboards to track key operational metrics in real time, focusing on Deliveries Per Hour (DPH) and % On-Time Delivery to identify bottleneck areas and route inefficiencies.\n* Data-Driven Route Refinement: Analyze historical route performance and delivery data alongside to systematically improve route and drive efficiency\n* Incorporate Driver Feedback. Marry qualitative geographic knowledge and driver feedback with data to drive decision-making\n\n### **Qualifications & Requirements**\n\n* Experience: 1–3+ years of experience in dispatching, fleet coordination, or logistics administration, preferably within a distribution, grocery, or food service environment.\n* Geographic Knowledge: Deep understanding of NY Tri-State area geography and the unique routing challenges of navigating New York City traffic and loading docks.\n* Technical Skills: Proficiency with routing/dispatch software, GPS tracking systems, and basic data entry (Excel, Google Sheets).\n* Problem Solving: Proven ability to manage time-sensitive situations, prioritize urgent tasks, and make rapid logistical decisions.\n* Driving Record: Valid Driver’s License with a clean driving record.\n\n### **Preferred Qualifications**\n\n* Bilingual: Fluency in Mandarin, Cantonese, or Spanish\n* Industry Background: Prior experience in perishable goods, cold-chain logistics, or commercial food delivery\n\n### **What We O",
+  "min_years": 1,
+  "age_days": 1
+ },
+ {
+  "id": "d91dc70e603d05d6",
+  "company": "Guidepoint",
+  "title": "Associate, Guidepoint Labs",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "indeed": "https://grnh.se/g79oizmz2us"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://grnh.se/g79oizmz2us",
+  "date_posted": "2026-12-02",
+  "salary": "70,000-70,000 yearly",
+  "description": "**About Guidepoint Labs**\n\nFrontier models have already absorbed most of the public internet and generalist tasks, but they still lack the tacit judgment of experts who do complex professional work for a living. Bridging this gap requires identifying, verifying, and engaging a significant number of experts across many, often niche, domains over an extended period of time. And the specificity matters: not a physician, but an investigator who has actually run a Phase III oncology trial; not a generalist consultant, but a reimbursement lead who has negotiated with payers.\n\nGuidepoint Labs' human data team is leading the way to solve exactly that problem for frontier model builders and researchers building frontier models, having access on day one to millions of vetted experts across effectively every industry and deep into the sub-specialties, along with mature governance, compliance, and confidentiality infrastructure.\n\n**Overview**\n\nAs an Associate on the Guidepoint Labs team, you will play a central role in delivering a fast, high-quality client experience. You will learn how to assess each client's specific research needs, identify the types of experts best suited to address them, and deliver targeted expert matches through engagement with Guidepoint's global network of more than 2 million Advisors and recruitment of new experts into this network.\n\nThis hiring track will support frontier AI labs and applied AI companies on human data projects, as well as traditional expert network requests across healthcare, general industry, and other research-intensive areas. You should be comfortable working on intellectually complex topics, quickly learning unfamiliar industries, and translating technical, scientific, healthcare, or market research questions into targeted expert-search strategies.\n\nThis is a high-performing, client-centric team that develops talent through hands-on mentorship, coaching, and leadership support. Strong performers take on increasing leadership, commercial responsibility, and client ownership.\n\n**This is a hybrid position based out of our New York City office.**\n\n**What You Will Do**\n\n* **Engage and recruit experts.** Engage experts in Guidepoint's existing network and recruit new ones for human data projects such as AI training, evaluation, and RL environment work, as well as phone consultations directly with clients.\n\n* **Source and qualify**. Source credentialed professionals (e.g., physicians, lawyers, engineers, financial analysts, scientists) and assess both their credentials and their willingness to engage in AI training and evaluation projects.\n\n* **Research to find the right expert**. Independently conduct targeted research across LinkedIn, press releases, company websites, case studies, and other public sources to identify professionals with highly specific technical, scientific, healthcare, market, or industry expertise.\n\n* **Turn client needs into expert profiles.** Break down complex client questions into clear expert profiles, sourcing strategies, and screening criteria. Define the sourcing strategy for each request based on project scope, urgency, and target expert profile.\n\n* **Vet by phone.** Lead cold outreach, phone-based vetting, and screening conversations to evaluate whether experts have the depth, relevance, and credibility needed for nuanced research requests, and prepare high-quality profiles for client consideration.\n\n* **Support diverse requests.** Support requests across healthcare, general industry, AI, technology, science, engineering, and other research-intensive topics.\n\n* **Partner with delivery.** Work with Guidepoint Labs delivery and operations teams to staff expert projects.\n\n* **Manage your queue.** Balance multiple fast-moving client requests and competing deadlines while maintaining a high standard of execution.\n\n**What You Have**\n\n* Bachelor's degree, with a minimum 3.0 GPA\n\n* Authorization to work in the United States without the need for current or future employer-sp",
+  "age_days": 1
  },
  {
   "id": "4f61cf540b9fd87c",
@@ -2098,7 +2259,7 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
@@ -2106,7 +2267,7 @@
   "date_posted": "2026-12-01",
   "salary": "128,100-192,200 yearly",
   "description": "Job Description:\n\nWe invent the new to help the world move forward. Combining powerful analytics and deeper insights with bigger ideas and innovative solutions, we free up our clients’ potential, thereby fulfilling our own. Take it seriously. Make it fun. Know it matters.\n\nA a Wholesale Distribution Zone Leader you will play a critical role in developing and executing strategies to enhance our relationships and engagement with brokers and MGAs, ensuring our success and driving business growth. This leadership position requires a combination of strategic thinking, relationship management, organizational influence, and a deep understanding of our products and service offering.\n\n**What you’ll be doing**\n\nWhat will your essential responsibilities include?\n\n**Strategic Planning and Business Development**\n\n* Develop and execute zonal distribution strategies, plans and goals aligned with company financial goals.\n* Maintain a deep understanding of company's products and appetite to find, promote and engage best in class broker and MGA portfolios aligned with company offerings.\n* Leverage broker and MGA relationships to influence opportunity access and promote colleague engagement needed to achieve company plans.\n* Remain updated on competitor activities and solutions, share insights with leadership and underwriting teams and support development of alternatives promoting continued growth\n\n**Relationship and Stakeholder Management**\n\n* Raise company's profile by building and supporting robust relationships with brokers, MGAs and underwriters (direct and delegated) to promote consistent market access for all business units and prevent channel conflict.\n* Function as a primary Zonal interface and lead broker and MGA representative, serving as a trusted advisor and escalation point.\n* Facilitate cross-business unit / product collaboration in the development and execution of broker plans.\n* Represent the company at Zonal industry events, conferences and meetings while serving as key Zonal contact for brokerage and MGA leaders, office presidents and brokers.\n\n**Pipeline Oversight**\n\n* Maintain ownership of broker new business submission volume and MGA new business opportunity pipelines by tracking and reporting key metrics including a) brokerage submission counts and hit ratios, and b) MGA opportunity count, due-diligence completion rates and timeframes.\n* Maintain MGA new business opportunity due-diligence plan and milestone completion on schedule and coordinate underwriting engagement with MGA prospects through completion of due-diligence phase.\n* Find cross sale opportunities at the broker team / broker contact level and promote corresponding underwriter engagement aimed at creating multi-product broker contact relationships.\n* Find cross sale opportunities by MGA and promote open brokerage access and / or delegated authority engagement across multiple business units.\n\n**Market Intelligence & Strategic Insight**\n\n* Contribute to development and maintenance of broker and MGA programs data with Wholesale Distribution team Analyst as subject matter expert for corresponding Zone.\n* Translate market intelligence and insights into actionable recommendations for portfolio positioning and appetite refinement.\n\nYou will report to the Head of Broker Management- Wholesale\n\n**What you’ll be doing**\n\nWe’re looking for someone who has these abilities and skills:\n\n**Required Skills and Abilities:**\n\n* Bachelor’s degree in business, finance, or a related field; advanced degree preferred\n* Proven experience with broker management and distribution, preferably in the insurance industry.\n\n**Desired Skills and Abilities:**\n\n* Relationship Management: proven track record of successfully managing broker and underwriter relationships and driving business growth whilst working within a matrix organization with multiple internal stakeholders\n* Analysis: Analytical mindset with the ability to interpret data and make strategic decisions.\n* Negotiation: excellent com",
-  "age_days": 1
+  "age_days": 2
  },
  {
   "id": "4ee358385034769a",
@@ -2272,7 +2433,7 @@
   "first_seen": "2026-12-01",
   "urls": {
    "sitemap": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000193148EXTERNALENCA/Analyst-US-Group-Risk-Management-Rotational-Program-2027",
-   "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193148&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193148%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D0736a6e8-ede7-11f1-aec0-39d9a279d482%26rx_job%3DR-0000193148%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T000405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+   "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193148&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193148%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D0736a6e8-ede7-11f1-aec0-39d9a279d482%26rx_job%3DR-0000193148%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T120405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
   },
   "sources": [
    "sitemap",
@@ -2444,7 +2605,7 @@
    "linkedin"
   ],
   "flags": [],
-  "location": "New York, NY, USA",
+  "location": "New York, New York, United States",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-03",
@@ -2731,13 +2892,13 @@
   "location": "New York City Metropolitan Area",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-03",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4497205184",
   "date_posted": "2026-12-01",
-  "age_days": 0,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -3339,13 +3500,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4471068648",
   "date_posted": "2026-11-30",
-  "age_days": 2,
+  "age_days": 3,
   "description": ""
  },
  {
@@ -4386,32 +4547,6 @@
   "age_days": 23
  },
  {
-  "id": "4d6a49da1e107ba8",
-  "company": "Stripe",
-  "title": "Large User Sales Managers, Platform Partnerships",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "greenhouse": "https://stripe.com/jobs/search?gh_jid=8368638"
-  },
-  "sources": [
-   "greenhouse"
-  ],
-  "flags": [],
-  "location": "New York, NY; Chicago, IL or San Francisco, CA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-03",
-  "status": "live",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://stripe.com/jobs/search?gh_jid=8368638",
-  "ats_req_id": "See Opening ID",
-  "ats_first_seen": "2026-11-29",
-  "date_posted": "2026-11-10",
-  "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Platform Sales team is a highly consultative, enterprise sales team that is responsible for some of Stripe’s largest and fastest growing partners. Stripe helps software platforms offer more value to their customers by embedding Stripe’s powerful payments technology into their solution. As a Platform Sales Manager, you will play a critical role on our go-to-market leadership bench-- leading a team of AEs to make payments-as-a-service a competitive advantage for high-growth organizations.\n\n What you’ll do \n\n Drive sales growth through successful leadership, organizational planning, customer service and outstanding execution \n\n Oversee the expansion of Stripe’s footprint with global saas platforms\n\n Make hiring decisions, honing our ideal candidate profile and onboarding strategy\n\n Create structure and focus for GTM ideas and product sales campaigns that the product team is exploring. Drive execution and measurement. Analyze results and make recommendations for action in a timely manner.\n\n Define key sales support mechanisms, processes, and programs to meet the rapid growth of the business and achieve revenue attainment and market development objectives\n\n Build a world-class organization and write the playbook for the era of monetizing payments on platform\n\n Responsibilities \n\n Lead a team of sophisticated Existing Business, Platform AEs focused on expanding our global footprint with enterprise SaaS platforms\n\n Drive deal strategy and partner across the business to ensure healthy pipeline, funnel conversion, win rate, and margin preservation across the portfolio\n\n Effectively work cross-functionally across the organization to shape Stripe's product roadmap and drive best practices on selling and forecasting\n\n Engage with the largest strategic opportunities, leading executive relationships \n\n Being accountable for delivering revenue growth\n\n Who you are \n\n We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. \n\n Minimum requirements \n\n 12+ years of relevant enterprise sales experience\n\n 3+ years of people management experience\n\n Ability to hire, coach, and motivate a high-performance sales team\n\n Ability to articulate complex, technical concepts and translate them into business-relevant terms\n\n Demonstrated quantitative and analytical skills\n\n Preferred qualifications   \n\n Thrives in fast-paced settings with a high-level of autonomy and can create clarity and structure \n\n A knack for working well with a wide range of stakeholders, both internally and externally\n\n Experience scoping and managing strategic projects with input from cross-functional teams\n\n Prior experience in financial services, the payments industry, or with the card networks",
-  "age_days": 23
- },
- {
   "id": "10034942ad07840c",
   "company": "Stripe",
   "title": "Account Executive, SMB Hunter",
@@ -4736,6 +4871,34 @@
   "date_posted": "2026-09-24",
   "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\n About the team \n\n Stripe has a growing focus on our Renewals business and opportunity to drive growth. Our team provides strategic & operational partnership to those specialized sellers, cross-functional product partners, and leadership. Partnership is provided across three pillars:\n\n Strategy and planning\n\n Operations\n\n Analytics and insights\n\n Within the GTM Strategy & Operations organization, our team, the renewals team of our GTM Post Sales Strategy & Operations is focused on driving business changes across business operations, insights, process, and tooling. We facilitate incremental Stripe productivity improvements to help our specialized sellers deliver key revenue results for their remit and drive Stripe Revenue.  We are a global team with resources in the Americas, Europe and Asia Pacific. \n\n What you’ll do \n\n Our team is still very nascent, with the majority of our near term focus on building business foundations, which necessarily entails a focus on operational projects (process design, business cadences, systems work). This analyst is a critical person to the foundations and scale of the Renewals business. Their role includes: measuring and providing insights on performance, forecasting, and process improvement. \n\n Responsibilities :\n\n Set annual and quarterly SOKRs and track performance.\n\n Build actionable reports and insights for leadership reporting forums.\n\n Prepare for QBRs and other leadership meetings.\n\n Examine operational or financial data to uncover trends and guide decision-making.\n\n System and operational workflow management analysis and investigation.\n\n Improve business processes through data driven decisions.\n\n Who you are \n\n We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\n Minimum requirements \n\n 5+ years of operations experience in a software solutions or technology company.\n\n 3+ years working with a GTM or Sales organization.\n\n Strong comfort with LLM and AI tooling (e.g. Cursor, Claude Code or Open AI)\n\n Data Analytics (Google Sheets/Excel data manipulation, SQL).\n\n Business and operational SLA reporting.\n\n Communicate clearly, proactively, and concisely.\n\n Self-starter and comfortable dealing with ambiguity.\n\n Preferred qualifications :\n\n Tableau or SFDC report development experience.\n\n Experience as a User and Report developer",
   "age_days": 70
+ },
+ {
+  "id": "4d6a49da1e107ba8",
+  "company": "Stripe",
+  "title": "Large User Sales Managers, Platform Partnerships",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "greenhouse": "https://stripe.com/jobs/search?gh_jid=8209647"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (76d)"
+  ],
+  "location": "New York, NY; Chicago, IL or San Francisco, CA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://stripe.com/jobs/search?gh_jid=8209647",
+  "ats_req_id": "See Opening ID",
+  "ats_first_seen": "2026-11-29",
+  "date_posted": "2026-09-18",
+  "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Platform Sales team is a highly consultative, enterprise sales team that is responsible for some of Stripe’s largest and fastest growing partners. Stripe helps software platforms offer more value to their customers by embedding Stripe’s powerful payments technology into their solution. As a Platform Sales Manager, you will play a critical role on our go-to-market leadership bench-- leading a team of AEs to make payments-as-a-service a competitive advantage for high-growth organizations.\n\n What you’ll do \n\n Drive sales growth through successful leadership, organizational planning, customer service and outstanding execution \n\n Oversee the expansion of Stripe’s footprint with global saas platforms\n\n Make hiring decisions, honing our ideal candidate profile and onboarding strategy\n\n Create structure and focus for GTM ideas and product sales campaigns that the product team is exploring. Drive execution and measurement. Analyze results and make recommendations for action in a timely manner.\n\n Define key sales support mechanisms, processes, and programs to meet the rapid growth of the business and achieve revenue attainment and market development objectives\n\n Build a world-class organization and write the playbook for the era of monetizing payments on platform\n\n Responsibilities \n\n Lead a team of sophisticated Existing Business, Platform AEs focused on expanding our global footprint with enterprise SaaS platforms\n\n Drive deal strategy and partner across the business to ensure healthy pipeline, funnel conversion, win rate, and margin preservation across the portfolio\n\n Effectively work cross-functionally across the organization to shape Stripe's product roadmap and drive best practices on selling and forecasting\n\n Engage with the largest strategic opportunities, leading executive relationships \n\n Being accountable for delivering revenue growth\n\n Who you are \n\n We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. \n\n Minimum requirements \n\n 12+ years of relevant enterprise sales experience\n\n 3+ years of people management experience\n\n Ability to hire, coach, and motivate a high-performance sales team\n\n Ability to articulate complex, technical concepts and translate them into business-relevant terms\n\n Demonstrated quantitative and analytical skills\n\n Preferred qualifications   \n\n Thrives in fast-paced settings with a high-level of autonomy and can create clarity and structure \n\n A knack for working well with a wide range of stakeholders, both internally and externally\n\n Experience scoping and managing strategic projects with input from cross-functional teams\n\n Prior experience in financial services, the payments industry, or with the card networks",
+  "age_days": 76
  },
  {
   "id": "d38534b381c365ee",
@@ -5064,7 +5227,7 @@
    "asks-2yrs",
    "old-posting (106d)"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-03",
@@ -5309,7 +5472,7 @@
   "title": "Payments- Treasury Services- Deal Pricing Associate",
   "first_seen": "2026-11-28",
   "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4480343351"
+   "linkedin": "https://www.linkedin.com/jobs/view/4498132945"
   },
   "sources": [
    "linkedin"
@@ -5321,13 +5484,13 @@
   "location": "Jersey City, NJ, USA",
   "loc_bucket": "NJ-Hudson",
   "track": "fulltime",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-03",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4480343351",
   "date_posted": "2026-11-28",
-  "age_days": 1,
+  "age_days": 5,
   "description": ""
  },
  {
@@ -5582,6 +5745,36 @@
   "date_posted": "2026-11-27",
   "age_days": 2,
   "description": ""
+ },
+ {
+  "id": "f86c18e3ab0f0244",
+  "company": "State Street",
+  "title": "Implementation Specialist - IBOR / Post Trade / Swift - Officer -- Charles River Development",
+  "first_seen": "2026-11-27",
+  "urls": {
+   "sitemap": "https://careers.statestreet.com/global/en/job/STSTGLOBALR794304EXTERNALENGLOBAL/Implementation-Specialist-IBOR-Post-Trade-Swift-Officer-Charles-River-Development"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "asks-2yrs",
+   "reappeared 2026-12-03"
+  ],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR794304EXTERNALENGLOBAL/Implementation-Specialist-IBOR-Post-Trade-Swift-Officer-Charles-River-Development",
+  "ats_req_id": "R-794304",
+  "ats_first_seen": "2026-12-03",
+  "date_posted": "2026-12-01",
+  "description": "Work location for this role can be:  Burlington / Boston MA, Stamford CT \n\n Candidates should possess strong knowledge with two of the three below or all - Post Trade, Swift, and IBOR. \n\n What we are looking for \n Consultants serve as subject matter experts in the implementation and upgrade of the Charles River Investment Management Solution (CRIMS). Their contributions include defining client requirements, configuring and tuning the solution to the client’s business and technical needs, training clients, testing workflows and resolving issues before taking the client live. Consultants are expected to demonstrate basic understanding of the entire CRIMS offering and as well as basic proficiency in Investment Solutions or Technology. The ideal candidate will have at least 2 – 3+ years of hands-on experience gained in the financial industry working for a consultancy or software vendor.\n\n Why this job is important to us \n The team you will be joining is a part of Charles River Development (or CRD), that became a part of State Street in 2018. CRD helps create enterprise investment management software solutions for large institutions in the areas of institutional investment, wealth management and hedge funds. Together we have created the first open front-to-back platform - State Street Alpha, that was launched in 2019. Join us if delivering next generation infrastructure, using emerging technologies like AI and Blockchain sounds like a challenge you are up for.\n\n What you will be responsible for \n • Serve as subject-matter expert within CRIMS implementation and upgrade projects. Analyze and evaluate requirements while providing product expertise and guidance throughout the project. Ensure the solution meets the client’s business needs and that the client is prepared to assume ownership and operate the solution after go-live.\n • Assist other members of the Professional Services team and pro-actively develop and share best practices.\n • Educate clients on the functionality provided by CRIMS. Advise on best practices regarding the implementation and operation of Charles River solutions and services.\n • Monitor and evaluate client requirements to identify potential enhancements to Charles River solutions and services. Document and communicate product improvements as part of client-specific implementation projects or in response to trends in the marketplace.\n • Contribute to software quality by clearly communicating defects to Technical Support and Product Management. Support the defect resolution process by providing clear descriptions of defects and validating the resulting fixes. Identify errors and mistakes in documentation and suggest corrections and improvements.\n\n What we value \n • Experience supporting or implementing investment management solutions within a bank, hedge fund, asset manager or wealth management firm. Experience with order management and compliance solutions is especially valuable.\n •   Post trade experience with middle-office workflows, security life cycle events, corporate action processing, daily position reconciliation. \n • Experience with post-trade workflows, trade confirmation via matching platforms, such as, CTM, TradeNeXus, etc. would be a plus. \n • Looking for candidates with Business Systems Analyst experience/skillset. \n • Proficiency with SQL is a must. \n • Knowledge of multi-tier technical architectures, messaging systems, and relational database structures is a plus.\n • A strong record of customer service. Consultants must understand customer needs and build effective relationships.\n • Team player who shares knowledge and experience openly. Takes initiative to keep other team members informed by contributing to “Best Practices” library. Mentor less-experienced colleagues while leveraging the expertise of more-experienced colleagues.\n • Must be customer driven, be able to work within a team environment, and be focused on providing a high quality of service to the customer.\n • Strong time management sk",
+  "min_years": 2,
+  "age_days": 2
  },
  {
   "id": "cb6bb40699c92c0c",
@@ -6463,7 +6656,7 @@
   "title": "Sell Side Research Associate, Travel, Leisure, & Transportation",
   "first_seen": "2026-11-25",
   "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4485041182"
+   "linkedin": "https://www.linkedin.com/jobs/view/4406722221"
   },
   "sources": [
    "linkedin"
@@ -6475,13 +6668,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-11-27",
+  "last_seen": "2026-12-03",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4485041182",
   "date_posted": "2026-11-25",
-  "age_days": 2,
+  "age_days": 8,
   "description": ""
  },
  {
@@ -11953,6 +12146,36 @@
   "description": "Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City, New York, NY, United States of America | Baird Careers \n\n Skip to main content \n\n Back to jobs \n\n Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City\n\n We partner with institutional investors globally, providing equity and macroeconomic research, sales, trading, corporate access and institutional conferences expertise and capabilities to support our clients’ investment processes and objectives.\n\n New York , NY \n\n |\n\n Equity Sales & Trading \n\n |\n\n R20261061 \n\n |\n\n On-Site \n\n Apply Now \n\n Are you looking to gain real world experience in a thriving, global financial services firm with an award-winning culture? Consider a shadow week experience and start building your career at Baird.\n The Sales & Trading Shadow Week is designed to occur one week before the candidate’s full time summer internship begins. \n Shadow Week Location, Availability and Hours: \n The Shadow Week will occur onsite in our New York City office. \n Students must be available to work full time for the duration of the one-week unpaid experience.\n Shadow Week Dates: Monday, May 17th - Friday, May 21st, 2027\n As a Sales & Trading Shadow Week Participant, you will: \n Have the opportunity to shadow experienced sales associates and traders in a structured team environment\n Be exposed to a broad array of research products which are marketed to the investment management, mutual fund, pension fund and hedge fund community\n Become educated on the function of U.S. equity markets, along with the intricacies of Baird’s sales teams and trading systems, including exposure to Baird’s sales trading and principal trading desk\n What we look for: \n Candidates must be enrolled in an undergraduate or graduate degree in Business or a related field, with interest in equity capital markets\n Have solid analytical and sales skills as well as strong interpersonal capabilities and work ethic\n What makes this opportunity great: \n Fast paced environment that will enable you to grow as a professional\n Unique culture that values diverse backgrounds and perspectives while emphasizing teamwork and a strong sense of partnership\n Direct access to Equity Capital Market leaders gives students insight into the markets and Sell-Side business\n #LI-DNI \n\n Related Jobs\n\n Institutional Equities Sales & Trading Shadow Week (August 2027) - Milwaukee \n\n Save \n\n Saved \n\n Milwaukee, WI \n\n Investment Banking Vice President, Healthcare \n\n Save \n\n Saved \n\n New York, NY \n\n Senior Compliance Officer - Institutional Fixed Income \n\n Save \n\n Saved \n\n Milwaukee, WI \n\n More About Our Firm\n\n Honored to be a Best Place to Work\n\n More than 20 consecutive years of recognition as a great workplace makes Baird a destination of choice for extraordinary people from across our industry.\n\n The Baird Way\n\n What we call The Baird Way is the foundation of core beliefs we share, the promise we make to each other and the inspiration for our mission.\n\n Our Multicultural Community Conference \n\n This conference unites colleagues from all corners of our firm to honor and celebrate the contributions of our ethnically diverse associates.\n\n Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City\n\n Open sharing options \n\n Save \n\n Saved \n\n Apply Now \n\n Commitment to Inclusion & Diversity\n\n Striving to be a best place to work for all. \n\n Baird is committed to inclusion & diversity for our clients, our associates and the communities where we live and work. This commitment stems from our culture of integrity, genuine concern for others and respect for the individual. We view inclusion & diversity as an ongoing journey – one of shared responsibility, continuous improvement and a focus on progress. We invite you to join us as we work together to foster an environment where diversity unites rather than divides us. \n\n Learn More\n\n Discover the Baird Difference\n\n We put people first, creating a workplace where everyone can thriv"
  },
  {
+  "id": "c0987e5aab910644",
+  "company": "U.S. Bank",
+  "title": "BTIG: Research, Equity Research Associate, Analyst (Chemicals)",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "sitemap": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260034239EXTERNALENGLOBAL/BTIG-Research-Equity-Research-Associate-Analyst-Chemicals"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-03"
+  ],
+  "location": "New York, NY",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260034239EXTERNALENGLOBAL/BTIG-Research-Equity-Research-Associate-Analyst-Chemicals",
+  "ats_req_id": "2026-0034239",
+  "ats_first_seen": "2026-12-03",
+  "date_posted": "2026-12-02",
+  "description": "At U.S. Bank, we’re on a journey to do our best. Helping the customers and businesses we serve to make better and smarter financial decisions and enabling the communities we support to grow and succeed.  We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bank gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at—all from Day One.\n\n BTIG is a global financial services firm specializing in institutional trading, investment banking, research and related brokerage services. Following our acquisition by U.S. Bancorp in 2026, we combine BTIG’s high-touch, client-first approach with the scale and stability of the nation’s fifth largest commercial bank. We take pride in attracting the best and brightest individuals from diverse backgrounds and mindsets, and we continue to foster a culture where entrepreneurial spirit thrives—now supported by the resources and long-term commitment of U.S. Bancorp.\n\n Job Description \n BTIG seeks an Associate to support the Equity Research team in the Chemicals and Electronic Materials space. This individual will be responsible for assisting a Senior Analyst in covering the Chemicals and Electronics/Semis materials sector, with the potential to broaden out into other related Basic Materials subsectors. The main concentration of this role will be conducting primary research, including financial analysis, due diligence on industry trends, company management and strategies. The ideal candidate will be a self-starter, highly motivated and hard-working individual. \n\n Duties & Responsibilities: \n\n Prepare financial models for use in analysis, company updates and recommendations for clients \n Keep senior analysts abreast of daily news flow, commodity price fluctuations, and relevant macroeconomic data \n Conduct industry and company-specific research through channel checks, supply chain analysis, speaking with industry experts and distributors, and other primary data collection methods for use in research reports \n Assist in writing comprehensive reports on research ideas; investment themes, data analysis; industry/company breaking news; and initiations of coverage \n As associates develop, they will maintain relationships with company management teams; industry contacts; internal sales and trading personnel; and institutional investors \n\n Requirements & Qualifications: \n\n Bachelor's degree required; advanced degrees in relevant fields are highly valued but not mandatory \n 1-3 years of experience in investment banking or equity research preferred \n Strong work ethic, resourcefulness, and the ability to think critically and creatively \n Ability to create and maintain financial models and forecasts \n Demonstrated interest in the Chemicals or broader Basic Materials space \n Excellent written and verbal communication skills \n Ability to thrive in a fast-paced, deadline-driven environment \n Solid work ethic and superior attention to detail \n Series SIE, 63, 86 & 87 licensing preferred, but not required upon hiring \n\n Compensation:  \n Salary range is based on a variety of factors including, but not limited to, location, years of applicable experience, skills, qualifications, licensure and certifications, and other business and organization needs. \n The current estimated base salary range for this role is $90,000.00 - $150,000.00 per year. Please note that certain positions are eligible for additional forms of compensation such as discretionary bonus or overtime.  \n\n If there’s anything we can do to accommodate a disability during any portion of the application or hiring process, please refer to our  disability accommodations for applicants . \n\n Benefits:  \n Our approach to benefits and total rewards considers our team members’ whole selves and what may be needed to thrive in and outside work. That's why our bene",
+  "min_years": 1,
+  "age_days": 1
+ },
+ {
   "id": "8a432b513bb54644",
   "company": "UBS",
   "title": "Research - US Exchanges, Rating Agencies & Biz Services",
@@ -12072,7 +12295,7 @@
   "flags": [
    "reappeared 2026-12-01"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, NY",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-03",
@@ -12930,7 +13153,7 @@
    "asks-2yrs",
    "associate-title"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, NY",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-03",
@@ -12962,7 +13185,7 @@
    "associate-title",
    "reappeared 2026-12-01"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-03",
@@ -13879,13 +14102,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-11-26",
+  "last_seen": "2026-12-03",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4486450619",
   "date_posted": "2026-11-02",
-  "age_days": 24,
+  "age_days": 31,
   "description": ""
  },
  {
@@ -14529,7 +14752,7 @@
   "flags": [
    "old-posting (132d)"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "chicago",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-03",
@@ -14778,6 +15001,34 @@
   "age_days": 184
  },
  {
+  "id": "ef45958063346ad3",
+  "company": "Jane Street",
+  "title": "Quantitative Trader",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "greenhouse": "https://www.janestreet.com/join-jane-street/apply/8573523002?gh_jid=8573523002"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (185d)"
+  ],
+  "location": "New York, New York, United States",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.janestreet.com/join-jane-street/apply/8573523002?gh_jid=8573523002",
+  "ats_req_id": "R-1072",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-06-01",
+  "description": "About the Position\n\n Our goals are to give you a real sense of what it's like to work as a Quantitative Trader at Jane Street while also providing a truly unparalleled educational experience. You'll be paired with experienced quantitative traders who will teach you how to identify market signals, analyze and execute strategies, construct quantitative models, conduct statistical analysis, and build trading intuition.\n\n At Jane Street, the lines between research, technology, and trading are intentionally blurry, and you’ll have access to petabytes of data, a computing cluster with hundreds of thousands of cores, and a growing GPU cluster containing tens of thousands of high-end GPUs. We don't believe in \"one-size-fits-all\" modeling solutions; we are open to and excited about applying all different types of statistical and ML techniques, from linear models to deep learning, depending on what best fits a given problem. You'll work closely with two different mentors on projects relating to their day-to-day work, giving you a sense of the variety of problems we solve every day. Past projects have included analyzing new or existing datasets, training predictive models, simulating potential new trading strategies, writing tools that we use in production, and even working to answer big-picture questions we haven't yet figured out.\n\n During the internship, your work is reinforced with intensive classes, workshops, and team-based mock trading sessions. These will expose you to many of the dynamics we observe in real markets, illustrate the role that we play in making markets more efficient, and help build intuition for how we think about both trading and collaborating.\n\n As a quantitative trading intern, you'll also have the opportunity to participate in one \"elective\" based on your interests. Electives consist of targeted classes and immersive activities, and are designed to give you a deeper and more nuanced look into one of the many aspects of what quantitative trading can look like at Jane Street:\n\n Machine Learning, Modeling, and Data Science \n\n You'll learn how Jane Street applies advanced machine learning and statistical techniques to make models and predictions using large datasets of both real and simulated market data. You'll learn how to train and use a variety of ML models, and gain an understanding of the differences between textbook machine learning and its application to noisy and complex financial data. \n\n Algorithmic Trading and Market Microstructure \n\n You'll learn the end-to-end process of developing an algorithmic trading strategy. You'll analyze market data to develop a tradable fair value and implement a trading strategy in Python. Your algorithmic strategy will connect directly to simulated markets with different market structures, and you will learn how to optimize your strategy given the unique attributes of each market. You will discover how various market dynamics affect strategy behavior and learn how real-world trading differs from simulation.\n\n Trading Strategy and Scenarios \n\n You’ll be introduced to a rotating set of new trading scenarios inspired by real events on a particular trading desk. You’ll work in teams on multiple mock trading sessions related to each scenario and use the time between sessions to refine your strategies, write recaps, and hear how the story played out in real life from our seasoned full-time traders who lived through it.\n\n About You\n\n If you’ve never thought about a career in finance, you’re in good company. Many of us were in the same position before working here. If you have a curious mind, a collaborative spirit, and a passion for solving interesting problems, we have a feeling you’ll fit right in. We’re more interested in how you think and learn than what you currently know. You should be:\n\n A strong quantitative thinker (no specific degree or major is required)\n\n A clear and effective verbal and written communicator\n\n Someone who enjoys working collaboratively on a team\n\n Eag",
+  "age_days": 185
+ },
+ {
   "id": "0d5ee4767ce114d6",
   "company": "IMC Trading",
   "title": "Systematic Index Options Trader ",
@@ -14824,7 +15075,7 @@
    "asks-2yrs",
    "old-posting (197d)"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-03",
@@ -15377,33 +15628,5 @@
   "date_posted": "2020-08-17",
   "description": "Position Overview: \n\n Manage global trading platform readiness: pre-trading & post-trading\n\n Provide monitoring and support for end to end transaction flow across the trading platform\n\n Quickly identify, analyze and correct alerts & issues and/or escalate to minimize trade flow impact and preempt outages\n\n Incident management: create and send reports following established process\n\n Intensive interaction with trading community, back office operations, brokers, exchanges, development and infrastructure teams\n\n Support scheduled changes: application deployments, network implementations and server maintenance\n\n Oversee automated processes, scheduled jobs and regular reports\n\n Manage users’ requests: track requests, review approvals, updates, resolution, closure, etc.\n\n Identify inefficiencies such as repetitive activities, manual processes and suboptimum tools/workflows to drive continuous improvements via automation, collaboration with internal and external teams\n\n Required Qualifications: \n\n Hands on trade flow support experience a must\n\n Proficient in Linux OS\n\n Proficiency with Bash and a scripting language such as Python or Perl required\n\n Detailed practical knowledge of FIX. Ideally, familiarity with native exchange protocols\n\n Experience in SQL (PostgreSQL, MySQL, MS SQL)\n\n Familiarity with Kdb+ is a plus\n\n Working knowledge with TCP/IP, multicast, tcpdump, clocking (PTP, NTP) – a plus\n\n Bachelor’s Degree in Computer Science, Engineering or related subject\n\n Highly organized, detailed, control oriented, enjoys solving problems and brings in a \"take charge\" attitude\n\n Strong verbal/written communication skills required to support daily interaction with brokers, exchanges, and internal teams\n\n Self-motivated individual that takes initiatives and has an ownership & accountability mindset\n\n Must show the ability to make quick decisions and establish priorities in a multi-tasking & fast-paced environment\n\n Experience with the Atlassian stack (JIRA, Service Desk, Confluence, Bitbucket, Bamboo), Elastic Stack and Nagios\n\n Knowledge of ITIL is an advantage\n\n The minimum base salary for this role is $100,000 if located in New York.  This expectation is based on available information at the time of posting.  This role may be eligible for discretionary bonuses, which could constitute a significant portion of total compensation.  This role may also be eligible for benefits, such as health, dental, and other wellness plans, as well as 401(k) contributions.  Successful candidates’ compensation and benefits will be determined in consideration of various factors.",
   "age_days": 2299
- },
- {
-  "id": "ef45958063346ad3",
-  "company": "Jane Street",
-  "title": "Quantitative Trader",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "greenhouse": "https://www.janestreet.com/join-jane-street/apply/4794171002?gh_jid=4794171002"
-  },
-  "sources": [
-   "greenhouse"
-  ],
-  "flags": [
-   "old-posting (2332d)"
-  ],
-  "location": "New York, New York, United States",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-03",
-  "status": "live",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.janestreet.com/join-jane-street/apply/4794171002?gh_jid=4794171002",
-  "ats_req_id": "2512",
-  "ats_first_seen": "2026-11-23",
-  "date_posted": "2020-07-15",
-  "description": "About the Position\n\n Our goals are to give you a real sense of what it's like to work as a Quantitative Trader at Jane Street while also providing a truly unparalleled educational experience. You'll be paired with experienced quantitative traders who will teach you how to identify market signals, analyze and execute strategies, construct quantitative models, conduct statistical analysis, and build trading intuition.\n\n At Jane Street, the lines between research, technology, and trading are intentionally blurry, and you’ll have access to petabytes of data, a computing cluster with hundreds of thousands of cores, and a growing GPU cluster containing tens of thousands of high-end GPUs. We don't believe in \"one-size-fits-all\" modeling solutions; we are open to and excited about applying all different types of statistical and ML techniques, from linear models to deep learning, depending on what best fits a given problem. You'll work closely with two different mentors on projects relating to their day-to-day work, giving you a sense of the variety of problems we solve every day. Past projects have included analyzing new or existing datasets, training predictive models, simulating potential new trading strategies, writing tools that we use in production, and even working to answer big-picture questions we haven't yet figured out.\n\n During the internship, your work is reinforced with intensive classes, workshops, and team-based mock trading sessions. These will expose you to many of the dynamics we observe in real markets, illustrate the role that we play in making markets more efficient, and help build intuition for how we think about both trading and collaborating.\n\n As a quantitative trading intern, you'll also have the opportunity to participate in one \"elective\" based on your interests. Electives consist of targeted classes and immersive activities, and are designed to give you a deeper and more nuanced look into one of the many aspects of what quantitative trading can look like at Jane Street:\n\n Machine Learning, Modeling, and Data Science \n\n You'll learn how Jane Street applies advanced machine learning and statistical techniques to make models and predictions using large datasets of both real and simulated market data. You'll learn how to train and use a variety of ML models, and gain an understanding of the differences between textbook machine learning and its application to noisy and complex financial data. \n\n Algorithmic Trading and Market Microstructure \n\n You'll learn the end-to-end process of developing an algorithmic trading strategy. You'll analyze market data to develop a tradable fair value and implement a trading strategy in Python. Your algorithmic strategy will connect directly to simulated markets with different market structures, and you will learn how to optimize your strategy given the unique attributes of each market. You will discover how various market dynamics affect strategy behavior and learn how real-world trading differs from simulation.\n\n Trading Strategy and Scenarios \n\n You’ll be introduced to a rotating set of new trading scenarios inspired by real events on a particular trading desk. You’ll work in teams on multiple mock trading sessions related to each scenario and use the time between sessions to refine your strategies, write recaps, and hear how the story played out in real life from our seasoned full-time traders who lived through it.\n\n About You\n\n If you’ve never thought about a career in finance, you’re in good company. Many of us were in the same position before working here. If you have a curious mind, a collaborative spirit, and a passion for solving interesting problems, we have a feeling you’ll fit right in. We’re more interested in how you think and learn than what you currently know. You should be:\n\n A strong quantitative thinker (no specific degree or major is required)\n\n A clear and effective verbal and written communicator\n\n Someone who enjoys working collaboratively on a team\n\n Eag",
-  "age_days": 2332
  }
 ]

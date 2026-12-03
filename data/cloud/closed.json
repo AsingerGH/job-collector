@@ -3066,37 +3066,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "c0987e5aab910644",
-  "company": "U.S. Bank",
-  "title": "BTIG: Research, Equity Research Associate, Analyst (Chemicals)",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "indeed": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260034239EXTERNALENGLOBAL/BTIG-Research-Equity-Research-Associate-Analyst-Chemicals?utm_source=indeed&utm_medium=phenom-feeds"
-  },
-  "sources": [
-   "indeed"
-  ],
-  "flags": [
-   "absent-from-company-site",
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260034239EXTERNALENGLOBAL/BTIG-Research-Equity-Research-Associate-Analyst-Chemicals?utm_source=indeed&utm_medium=phenom-feeds",
-  "date_posted": "2026-11-02",
-  "salary": "90,000-150,000 yearly",
-  "description": "At U.S. Bank, we’re on a journey to do our best. Helping the customers and businesses we serve to make better and smarter financial decisions and enabling the communities we support to grow and succeed. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bank gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at—all from Day One.\n\nBTIG is a global financial services firm specializing in institutional trading, investment banking, research and related brokerage services. Following our acquisition by U.S. Bancorp in 2026, we combine BTIG’s high-touch, client-first approach with the scale and stability of the nation’s fifth largest commercial bank. We take pride in attracting the best and brightest individuals from diverse backgrounds and mindsets, and we continue to foster a culture where entrepreneurial spirit thrives—now supported by the resources and long-term commitment of U.S. Bancorp.\n\n**Job Description**\n-------------------\n\nBTIG seeks an Associate to support the Equity Research team in the Chemicals and Electronic Materials space. This individual will be responsible for assisting a Senior Analyst in covering the Chemicals and Electronics/Semis materials sector, with the potential to broaden out into other related Basic Materials subsectors. The main concentration of this role will be conducting primary research, including financial analysis, due diligence on industry trends, company management and strategies. The ideal candidate will be a self-starter, highly motivated and hard-working individual.\n\n**Duties & Responsibilities:**\n\n  \n\n* Prepare financial models for use in analysis, company updates and recommendations for clients\n* Keep senior analysts abreast of daily news flow, commodity price fluctuations, and relevant macroeconomic data\n* Conduct industry and company-specific research through channel checks, supply chain analysis, speaking with industry experts and distributors, and other primary data collection methods for use in research reports\n* Assist in writing comprehensive reports on research ideas; investment themes, data analysis; industry/company breaking news; and initiations of coverage\n* As associates develop, they will maintain relationships with company management teams; industry contacts; internal sales and trading personnel; and institutional investors\n\n**Requirements & Qualifications:**\n\n  \n\n* Bachelor's degree required; advanced degrees in relevant fields are highly valued but not mandatory\n* 1-3 years of experience in investment banking or equity research preferred\n* Strong work ethic, resourcefulness, and the ability to think critically and creatively\n* Ability to create and maintain financial models and forecasts\n* Demonstrated interest in the Chemicals or broader Basic Materials space\n* Excellent written and verbal communication skills\n* Ability to thrive in a fast-paced, deadline-driven environment\n* Solid work ethic and superior attention to detail\n* Series SIE, 63, 86 & 87 licensing preferred, but not required upon hiring\n\n**Compensation:**\n\n* Salary range is based on a variety of factors including, but not limited to, location, years of applicable experience, skills, qualifications, licensure and certifications, and other business and organization needs.\n* The current estimated base salary range for this role is $90,000.00 - $150,000.00 per year. Please note that certain positions are eligible for additional forms of compensation such as discretionary bonus or overtime.\n\nIf there’s anything we can do to accommodate a disability during any portion of the application or hiring process, please refer to our disability accommodations for applicants.\n\n**Benefits:**\n\nOur approach to benefits and total rewards considers our team members’ whole selves and what may be needed to thrive in and outside work. That's why our benefits are designed to help you and your family boost your health, protect your financial security and give you peace of mind. Our benefits include the following:\n\n* Healthcare (medical, dental, vision)\n* Basic term and optional term life insurance\n* Short-term and long-term disability\n* Pregnancy disability and parental leave\n* 401(k) and employer-funded retirement plan\n* Paid vacation (from two to five weeks depending on salary grade and tenure)\n* Up to 11 paid holiday opportunities\n* Adoption assistance\n* Sick and Safe Leave accruals of one hour for every 30 worked, up to 80 hours per calendar year unless otherwise provided by law\n\nReview our full benefits available by employment status here.\n\nU.S. Bank is an equal opportunity employer. We consider all qualified applicants without regard to race, religion, color, sex, national origin, age, sexual orientation, gender identity, disability or veteran status, and other factors protected under applicable law.\n\n**E-Verify**\n\nU.S. Bank participates in the U.S. Department of Homeland Security E-Verify program in all facilities located in the United States and certain U.S. territories. The E-Verify program is an Internet-based employment eligibility verification system operated by the U.S. Citizenship and Immigration Services.\n\nU.S. Bank will consider qualified applicants with arrest or conviction records for employment. U.S. Bank conducts background checks consistent with applicable local laws, including the Los Angeles County Fair Chance Ordinance and the California Fair Chance Act as well as the San Francisco Fair Chance Ordinance. U.S. Bank is subject to, and conducts background checks consistent with the requirements of Section 19 of the Federal Deposit Insurance Act (FDIA). In addition, certain positions may also be subject to the requirements of FINRA, NMLS registration, Reg Z, Reg G, OFAC, the NFA, the FCPA, the Bank Secrecy Act, the SAFE Act, and/or federal guidelines applicable to an a",
-  "min_years": 1,
-  "age_days": 22,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "77315f849f56b616",
   "company": "tradethenews.com",
   "title": "Salesperson",
@@ -9884,38 +9853,6 @@
   "age_days": 1,
   "closed_on": "2026-12-03",
   "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "f86c18e3ab0f0244",
-  "company": "State Street",
-  "title": "Implementation Specialist - IBOR / Post Trade / Swift - Officer -- Charles River Development",
-  "first_seen": "2026-11-27",
-  "urls": {
-   "sitemap": "https://careers.statestreet.com/global/en/job/STSTGLOBALR794304EXTERNALENGLOBAL/Implementation-Specialist-IBOR-Post-Trade-Swift-Officer-Charles-River-Development"
-  },
-  "sources": [
-   "sitemap"
-  ],
-  "flags": [
-   "asks-2yrs",
-   "reappeared 2026-12-01"
-  ],
-  "location": "New York, New York",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-02",
-  "status": "closed",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR794304EXTERNALENGLOBAL/Implementation-Specialist-IBOR-Post-Trade-Swift-Officer-Charles-River-Development",
-  "ats_req_id": "R-794304",
-  "ats_first_seen": "2026-12-01",
-  "date_posted": "2026-12-01",
-  "description": "Work location for this role can be:  Burlington / Boston MA, Stamford CT \n\n Candidates should possess strong knowledge with two of the three below or all - Post Trade, Swift, and IBOR. \n\n What we are looking for \n Consultants serve as subject matter experts in the implementation and upgrade of the Charles River Investment Management Solution (CRIMS). Their contributions include defining client requirements, configuring and tuning the solution to the client’s business and technical needs, training clients, testing workflows and resolving issues before taking the client live. Consultants are expected to demonstrate basic understanding of the entire CRIMS offering and as well as basic proficiency in Investment Solutions or Technology. The ideal candidate will have at least 2 – 3+ years of hands-on experience gained in the financial industry working for a consultancy or software vendor.\n\n Why this job is important to us \n The team you will be joining is a part of Charles River Development (or CRD), that became a part of State Street in 2018. CRD helps create enterprise investment management software solutions for large institutions in the areas of institutional investment, wealth management and hedge funds. Together we have created the first open front-to-back platform - State Street Alpha, that was launched in 2019. Join us if delivering next generation infrastructure, using emerging technologies like AI and Blockchain sounds like a challenge you are up for.\n\n What you will be responsible for \n • Serve as subject-matter expert within CRIMS implementation and upgrade projects. Analyze and evaluate requirements while providing product expertise and guidance throughout the project. Ensure the solution meets the client’s business needs and that the client is prepared to assume ownership and operate the solution after go-live.\n • Assist other members of the Professional Services team and pro-actively develop and share best practices.\n • Educate clients on the functionality provided by CRIMS. Advise on best practices regarding the implementation and operation of Charles River solutions and services.\n • Monitor and evaluate client requirements to identify potential enhancements to Charles River solutions and services. Document and communicate product improvements as part of client-specific implementation projects or in response to trends in the marketplace.\n • Contribute to software quality by clearly communicating defects to Technical Support and Product Management. Support the defect resolution process by providing clear descriptions of defects and validating the resulting fixes. Identify errors and mistakes in documentation and suggest corrections and improvements.\n\n What we value \n • Experience supporting or implementing investment management solutions within a bank, hedge fund, asset manager or wealth management firm. Experience with order management and compliance solutions is especially valuable.\n •   Post trade experience with middle-office workflows, security life cycle events, corporate action processing, daily position reconciliation. \n • Experience with post-trade workflows, trade confirmation via matching platforms, such as, CTM, TradeNeXus, etc. would be a plus. \n • Looking for candidates with Business Systems Analyst experience/skillset. \n • Proficiency with SQL is a must. \n • Knowledge of multi-tier technical architectures, messaging systems, and relational database structures is a plus.\n • A strong record of customer service. Consultants must understand customer needs and build effective relationships.\n • Team player who shares knowledge and experience openly. Takes initiative to keep other team members informed by contributing to “Best Practices” library. Mentor less-experienced colleagues while leveraging the expertise of more-experienced colleagues.\n • Must be customer driven, be able to work within a team environment, and be focused on providing a high quality of service to the customer.\n • Strong time management skills including the ability to manage multiple projects in parallel.\n • Strong problem-solving skills. Analytical thinker who can decompose complex issues into components and perform root cause analysis.\n\n Education & Preferred Qualifications \n • Four (4) year degree in a business or technical field such as Finance, Mathematical Finance, Economics, Engineering, or Computer Science. An advanced degree or industry certification such as the CFA is a strong plus.\n • 2-3+ years experience\n\n Additional Requirements \n The ability to travel to client sites throughout the United States and Canada as well as the ability to work effectively when remote from clients. Travel of 15 – 25%.\n\n Salary Range: \n$75,000 - $123,750 Annual \n The range quoted above applies to the role in the primary location specified. If the candidate would ultimately work outside of the primary location above, the applicable range could differ. \n\n Employees are eligible to participate in State Street’s comprehensive benefits program, which includes: our retirement savings plan (401K) with company match; insurance coverage including basic life, medical, dental, vision, long-term disability, and other optional additional coverages; paid-time off including vacation, sick leave, short term disability, and family care responsibilities; access to our Employee Assistance Program; incentive compensation including eligibility for annual performance-based awards (excluding certain sales roles subject to sales incentive plans); and, eligibility for certain tax advantaged savings plans. \n For a full overview, visit https://hrportal.ehr.com/statestreet/Home . \n\n About State Street \n\n Across the globe, institutional investors rely on us to help them manage risk, respond to challenges, and drive performance and profitability. We keep our clients at the heart of everything we do, and smart, engaged employees are essential to our continued success.\n\n We are committed to fostering an environment where every employee feels ",
-  "min_years": 2,
-  "age_days": 1,
-  "closed_on": "2026-12-03",
-  "closed_why": "removed from company careers site"
  },
  {
   "id": "1fa45584dae76a56",
