@@ -4064,33 +4064,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "fc47d365dc1186dd",
-  "company": "Morgan Stanley",
-  "title": "Equity Research – Associate, Softlines/Apparel/Footwear (New York)",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4454482566"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4454482566",
-  "date_posted": "2026-11-11",
-  "age_days": 13,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "3ea04da37848a7b3",
   "company": "Rockefeller Capital Management",
   "title": "Equity Analyst - Financials",
@@ -11669,6 +11642,36 @@
   "description": "About Us : \n Founded more than 15 years ago and headquartered in Chicago, the DV Group of financial services firms has grown to more than 600 people operating throughout North America and in Europe. Since spinning out of a large brokerage firm in 2016, DV Trading has rapidly scaled as an independent proprietary trading firm utilizing its own capital, trading strategies, and risk management methodologies to provide liquidity to worldwide financial markets and hedging opportunities to commodity producers and users. Now, DV group affiliates include two broker dealers, a cryptocurrency market making firm, and a bourgeoning investment adviser. \n\n DV Commodities is a division within DV Group that specializes in trading commodities markets, including crude oil, refined products, natural gas, power, emissions, metals, softs, and agriculture. DV Commodities' risk management, world-class technology, and talented traders have enabled it to become one of the world’s largest liquidity providers and risk allocators in the energy and commodities spaces. DV Commodities currently has over 35 desks, with traders and staff located in London, New York, Chicago, Houston, and Dubai.\n\n Overview:\n As a Trading Intern, you'll work closely with our teams to learn about different types of trading strategies, ranging from Market Making in Oil Products to Fundamental Discretionary approaches in Gas & Power. We aim to have you rotate on at least 2 desks to give you the chance to explore what trading style fits best with your skill set. You will be asked to build and maintain applications that assist trading activities, whether it is through the creation of new Analytics Dashboards or novel ideas which you back-test and present to us. \n\n You will be mentored by both senior and junior traders, with constant exposure to senior leadership. We foster a culture that encourages cross desk cooperation. If you want to understand how we navigate trading a wide range of commodities markets, this internship is an exciting opportunity. Strong intern candidates are considered for full-time roles upon graduation. \n\n Requirements: \n\n Currently pursuing a degree in Mathematics, Statistics, Economics, Computer Science, Engineering or a related field and expected to graduate by Summer 2028 \n\n Strong interest in trading and model development \n\n High level of proficiency with Python and Excel \n\n Strong work ethic and ability to learn quickly in a fast-paced, high-pressure setting \n\n Demonstrated ability to learn and apply new concepts \n\n Excellent communication skills and ability to work in a team environment \n\n Ability to work onsite at our New York office 5 days a week \n\n Compensation: $50.00 per hour\n\n DV is not accepting unsolicited resumes from search firms. Only search firms with valid, written agreements with DV should submit resumes in response to DV’s posted positions. All resumes submitted by search firms to DV via e-mail, the Internet, personal delivery, facsimile, or any other method without a valid written agreement shall be deemed the sole property of DV, and no fee will be paid in the event the candidate is hired by DV. DV is proud to be an equal opportunity employer and committed to creating an inclusive environment for all employees.",
   "age_days": 105,
   "closed_on": "2026-11-30",
+  "closed_why": "removed from company job system"
+ },
+ {
+  "id": "b5eb5b25234095ef",
+  "company": "Stripe",
+  "title": "Account Executive, Platforms - Hunter",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "greenhouse": "https://stripe.com/jobs/search?gh_jid=8077971"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (120d)"
+  ],
+  "location": "Chicago, IL",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-04",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://stripe.com/jobs/search?gh_jid=8077971",
+  "ats_req_id": "See Opening ID",
+  "ats_first_seen": "2026-11-29",
+  "date_posted": "2026-08-06",
+  "description": "Who we are \n\n About Stripe\n\n Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world's largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\n About the team\n\n The Platform Sales team works with B2B software platforms to help them facilitate payments for their customers using our Stripe Connect product. Software platforms, also known as B2B Indirect, are software platform businesses that serve other businesses. Platforms already using Stripe include Shopify, Lightspeed, and Mindbody.\n\n As a key member of the Stripe Platforms team, you'll manage and elevate relationships with a named account list while identifying new growth opportunities and ways Stripe can exceed expectations. This role will be dedicated to accounts tied to the East territory. Location requirements are listed below.\n\n If you're motivated, smart, persistent, and a great teammate, we want to hear from you.\n\n What you'll do\n\n As an Account Executive (New Business), you'll create partnerships between Stripe and the most innovative and fastest-growing software platforms in the world by helping them understand how the Stripe online commerce infrastructure can make payments a competitive advantage for their businesses.\n\n Responsibilities\n\n Directly manage and nurture a named account list and develop account plans for winning and expanding business with upper-middle-market and enterprise companies\n\n Build and maintain key relationships with C-level executives, while orchestrating the right executive touchpoints\n\n Contribute to shaping our platform partnership strategy and building repeatable processes and scaled engagement models\n\n Develop outbound strategies to create and nurture opportunities\n\n Own the full sales cycle from lead to close for upper-middle-market and enterprise companies\n\n Develop relationships with executive stakeholders at new and existing clients\n\n Work with company leaders from multiple functions (e.g., Engineering, Product, and Finance) to lead complex product workshops and financial analyses\n\n Lead and contribute to team projects to develop and refine our sales process\n\n Engage with Product and Engineering teams to help drive product strategy\n\n Who you are\n\n You're an adept salesperson and relationship manager capable of engaging in business-level and technical conversations at multiple levels of the organization, including the CTO, COO, and CFO. You have experience working with upper-middle-market and enterprise companies. You have an in-depth understanding of the buyer journey and can lead a complex, multi-party sale in a highly consultative manner. You're used to building value in competitive situations and enjoy working on products that require deep product understanding, combined with technical knowledge. You have a problem-solving focus and enjoy digging into business models and helping customers quantify their investment decisions. You get excited about prospecting, and are capable of independently leading a sales cycle from start to finish. Finally, you enjoy building—you like to actively participate in the development of our sales process, the articulation of our value proposition, and the creation of key tools and assets.\n\n If you're motivated, smart, persistent, and a great teammate, we want to hear from you.\n\n Minimum requirements\n\n Locations: New York, NY; San Francisco, CA; Seattle, WA; Chicago, IL\n\n 10+ years of sales experience, preferably selling a technical product, with a track record of top performance\n\n Extensive experience directly selling a technology product or service, preferably at an API-first company, with a record of top performance\n\n A proven track record of moving sales processes forward from inception to close by leading complex, multi-party sales in a highly consultative manner, understanding strategies and applying a value proposition\n\n Listening skills and ability to become a trusted resource for decision-makers across technology and finance organizations within software companies\n\n An ability to understand complex technical problems and how Stripe solutions address them\n\n A positive attitude and tireless work ethic when encountering blockers to success, whether external or internal\n\n Strong presentation skills\n\n Proven ability to lead complex negotiations involving bespoke commercial agreements\n\n Superior verbal and written communication skills\n\n Ability to operate in a highly ambiguous and fast-paced environment\n\n Strong interest in technology and a deep understanding of the industry\n\n Experience in or excitement in learning about financial technology infrastructure\n\n Fastidious approach to CRM hygiene and experience using thorough sales forecasting metrics on a weekly and quarterly basis and communicating them in a succinct manner",
+  "age_days": 120,
+  "closed_on": "2026-12-04",
   "closed_why": "removed from company job system"
  },
  {
