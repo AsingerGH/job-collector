@@ -1,34 +1,34 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-05T11:02:36.815317+00:00",
- "minutes": 12.1,
- "raw": 5235,
- "kept": 441,
- "live": 521,
- "new_today": 21,
+ "run_at": "2026-12-05T23:00:23.151616+00:00",
+ "minutes": 9.5,
+ "raw": 5096,
+ "kept": 394,
+ "live": 524,
+ "new_today": 23,
  "filter_reasons": {
-  "function": 1132,
-  "ok": 441,
-  "seniority": 322,
+  "function": 1060,
+  "ok": 394,
+  "seniority": 300,
   "internship-wrong-year": 42,
   "experience": 72,
-  "location": 3226
+  "location": 3228
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 491,
+   "rows": 441,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 5,
-   "errors": 7,
-   "rows": 150,
+   "ok": 2,
+   "errors": 3,
+   "rows": 60,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 39
+   "skipped": 46
   }
  },
  "ats_ok": 59,
@@ -64,7 +64,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2115,
+   "open_roles_read": 2114,
    "error": "",
    "live_in_pool": 23
   },
@@ -72,7 +72,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 3061,
+   "open_roles_read": 3049,
    "error": "",
    "live_in_pool": 26
   },
@@ -96,7 +96,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 848,
+   "open_roles_read": 924,
    "error": "",
    "live_in_pool": 1
   },
@@ -202,7 +202,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 7
+   "live_in_pool": 9
   },
   "MUFG": {
    "tier": 2,
@@ -240,7 +240,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 779,
+   "open_roles_read": 763,
    "error": "",
    "live_in_pool": 7
   },
@@ -256,9 +256,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 423,
+   "open_roles_read": 420,
    "error": "",
-   "live_in_pool": 7
+   "live_in_pool": 6
   },
   "Scotiabank": {
    "tier": 2,
@@ -288,7 +288,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1015,
+   "open_roles_read": 996,
    "error": "",
    "live_in_pool": 2
   },
@@ -328,7 +328,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1137,
+   "open_roles_read": 1063,
    "error": "",
    "live_in_pool": 2
   },
@@ -360,7 +360,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1920,
+   "open_roles_read": 1922,
    "error": "",
    "live_in_pool": 0
   },
@@ -1462,10 +1462,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "a18616d2beec",
+   "hash": "7b7eebb647eb",
    "changed": true,
    "status_changed": false,
-   "chars": 7035,
+   "chars": 7069,
    "ok": true,
    "snippet": ""
   },
