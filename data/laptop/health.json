@@ -1,25 +1,25 @@
 {
  "runner": "laptop",
- "run_at": "2026-12-04T00:05:09.947205+00:00",
- "minutes": 16.9,
- "raw": 3700,
- "kept": 120,
- "live": 168,
- "new_today": 5,
+ "run_at": "2026-12-05T01:26:58.326400+00:00",
+ "minutes": 18.4,
+ "raw": 3745,
+ "kept": 147,
+ "live": 189,
+ "new_today": 16,
  "filter_reasons": {
-  "ok": 156,
-  "location": 2510,
-  "seniority": 202,
-  "function": 819,
+  "ok": 182,
+  "location": 2511,
+  "seniority": 206,
+  "function": 833,
   "internship-wrong-year": 13
  },
  "boards": {
   "linkedin": {
-   "ok": 0,
-   "errors": 3,
-   "rows": 0,
+   "ok": 2,
+   "errors": 4,
+   "rows": 50,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 25
+   "skipped": 22
   }
  },
  "ats_ok": 40,
@@ -50,7 +50,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 3
   },
   "Bank of America": {
    "tier": 1,
@@ -58,7 +58,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Citi": {
    "tier": 1,
@@ -66,13 +66,13 @@
    "ok": true,
    "open_roles_read": 200,
    "error": "",
-   "live_in_pool": 11
+   "live_in_pool": 12
   },
   "Wells Fargo": {
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 59,
+   "open_roles_read": 61,
    "error": "",
    "live_in_pool": 5
   },
@@ -96,15 +96,15 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 49,
+   "open_roles_read": 48,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 4
   },
   "Deutsche Bank": {
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 109,
+   "open_roles_read": 110,
    "error": "",
    "live_in_pool": 11
   },
@@ -160,7 +160,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 64,
+   "open_roles_read": 67,
    "error": "",
    "live_in_pool": 1
   },
@@ -168,9 +168,9 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 176,
+   "open_roles_read": 179,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "ING": {
    "tier": 2,
@@ -192,15 +192,15 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 98,
+   "open_roles_read": 97,
    "error": "",
-   "live_in_pool": 12
+   "live_in_pool": 13
   },
   "MUFG": {
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 120,
+   "open_roles_read": 118,
    "error": "",
    "live_in_pool": 13
   },
@@ -210,7 +210,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Nomura": {
    "tier": 1,
@@ -232,7 +232,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 42,
+   "open_roles_read": 41,
    "error": "",
    "live_in_pool": 4
   },
@@ -240,7 +240,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 149,
+   "open_roles_read": 144,
    "error": "",
    "live_in_pool": 6
   },
@@ -248,7 +248,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 200,
+   "open_roles_read": 202,
    "error": "",
    "live_in_pool": 10
   },
@@ -264,7 +264,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 52,
+   "open_roles_read": 48,
    "error": "",
    "live_in_pool": 2
   },
@@ -320,7 +320,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 40,
+   "open_roles_read": 41,
    "error": "",
    "live_in_pool": 1
   },
@@ -328,7 +328,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 51,
+   "open_roles_read": 49,
    "error": "",
    "live_in_pool": 0
   },
@@ -336,7 +336,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 79,
+   "open_roles_read": 83,
    "error": "",
    "live_in_pool": 2
   },
@@ -352,7 +352,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 252,
+   "open_roles_read": 255,
    "error": "",
    "live_in_pool": 0
   },
@@ -360,7 +360,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 95,
+   "open_roles_read": 91,
    "error": "",
    "live_in_pool": 1
   },
@@ -392,7 +392,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 222,
+   "open_roles_read": 221,
    "error": "",
    "live_in_pool": 7
   },
@@ -408,9 +408,9 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 205,
+   "open_roles_read": 203,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Stifel": {
    "tier": 2,
@@ -458,7 +458,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Cantor Fitzgerald": {
    "tier": 1,
@@ -808,7 +808,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 70,
+   "open_roles_read": 68,
    "error": "",
    "live_in_pool": 2
   },
@@ -832,7 +832,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 112,
+   "open_roles_read": 114,
    "error": "",
    "live_in_pool": 1
   },
@@ -938,7 +938,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Wolverine Trading": {
    "tier": 2,
@@ -978,7 +978,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Headlands Technologies": {
    "tier": 2,
@@ -1176,7 +1176,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 165,
+   "open_roles_read": 162,
    "error": "",
    "live_in_pool": 0
   },
@@ -1186,7 +1186,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Neuberger Berman": {
    "tier": 2,
@@ -1200,7 +1200,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 130,
+   "open_roles_read": 129,
    "error": "",
    "live_in_pool": 0
   },
@@ -1328,7 +1328,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 55,
+   "open_roles_read": 59,
    "error": "",
    "live_in_pool": 0
   },
@@ -1402,7 +1402,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   }
  },
  "program_pages": {}

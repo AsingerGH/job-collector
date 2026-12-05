@@ -2123,58 +2123,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "1d4e361f8fea390b",
-  "company": "Bank of America",
-  "title": "Associate: Global Research, Commodity Analyst",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4464969565"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4464969565",
-  "date_posted": "2026-11-12",
-  "age_days": 12,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "06da3d546af9ff45",
-  "company": "Wealthsimple",
-  "title": "Quantitative Trader",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4481155942"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4481155942",
-  "date_posted": "2026-11-12",
-  "age_days": 12,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "664ead1e561b3956",
   "company": "Jefferies",
   "title": "Quantitative Analyst, CLO Portfolio Management",
@@ -2839,34 +2787,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "bd38a5adbfdde110",
-  "company": "Raymond James",
-  "title": "Fixed Income Trading Associate (Structured Products) - New York",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4441068946"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "absent-from-company-site",
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4441068946",
-  "date_posted": "2026-11-11",
-  "age_days": 13,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "4f910b2a690b7f83",
   "company": "Selby Jennings",
   "title": "Quant Trader | Intraday",
@@ -3298,33 +3218,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "170b0f3826eea38d",
-  "company": "SMBC Nikko",
-  "title": "Associate, Systematic Trading Strategist",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4482133116"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4482133116",
-  "date_posted": "2026-11-12",
-  "age_days": 12,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "c579399fc8ae388b",
   "company": "Mondrian Alpha",
   "title": "Trade Support/Application Analyst | NYC",
@@ -3396,33 +3289,6 @@
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4485751361",
-  "date_posted": "2026-11-24",
-  "age_days": 0,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "7fb8b461f56d2132",
-  "company": "BTIG",
-  "title": "BTIG: Research, Equity Research Associate, Analyst (Chemicals)",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4486450619"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4486450619",
   "date_posted": "2026-11-24",
   "age_days": 0,
   "closed_on": "2026-12-02",
