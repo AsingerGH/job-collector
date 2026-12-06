@@ -1,37 +1,37 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-05T23:00:23.151616+00:00",
- "minutes": 9.5,
- "raw": 5096,
- "kept": 394,
- "live": 524,
- "new_today": 23,
+ "run_at": "2026-12-06T10:59:29.686920+00:00",
+ "minutes": 9.3,
+ "raw": 5113,
+ "kept": 388,
+ "live": 510,
+ "new_today": 11,
  "filter_reasons": {
-  "function": 1060,
-  "ok": 394,
-  "seniority": 300,
-  "internship-wrong-year": 42,
-  "experience": 72,
-  "location": 3228
+  "function": 1037,
+  "ok": 388,
+  "seniority": 288,
+  "internship-wrong-year": 38,
+  "experience": 67,
+  "location": 3295
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 441,
+   "rows": 381,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 2,
+   "ok": 1,
    "errors": 3,
-   "rows": 60,
+   "rows": 30,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 46
+   "skipped": 47
   }
  },
- "ats_ok": 59,
+ "ats_ok": 60,
  "ats_failed": {
   "Millennium": "sequence item 0: expected str instance, NoneType found"
  },
@@ -42,7 +42,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 8
+   "live_in_pool": 6
   },
   "Morgan Stanley": {
    "tier": 1,
@@ -58,13 +58,13 @@
    "ok": true,
    "open_roles_read": 419,
    "error": "",
-   "live_in_pool": 29
+   "live_in_pool": 28
   },
   "Bank of America": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2114,
+   "open_roles_read": 2115,
    "error": "",
    "live_in_pool": 23
   },
@@ -72,7 +72,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 3049,
+   "open_roles_read": 3035,
    "error": "",
    "live_in_pool": 26
   },
@@ -90,13 +90,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "State Street": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 924,
+   "open_roles_read": 916,
    "error": "",
    "live_in_pool": 1
   },
@@ -104,7 +104,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 445,
+   "open_roles_read": 441,
    "error": "",
    "live_in_pool": 7
   },
@@ -114,7 +114,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 5
+   "live_in_pool": 3
   },
   "UBS": {
    "tier": 1,
@@ -256,7 +256,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 420,
+   "open_roles_read": 418,
    "error": "",
    "live_in_pool": 6
   },
@@ -288,7 +288,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 996,
+   "open_roles_read": 997,
    "error": "",
    "live_in_pool": 2
   },
@@ -306,7 +306,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Citizens JMP": {
    "tier": 2,
@@ -328,7 +328,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1063,
+   "open_roles_read": 1052,
    "error": "",
    "live_in_pool": 2
   },
@@ -336,7 +336,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1481,
+   "open_roles_read": 1630,
    "error": "",
    "live_in_pool": 1
   },
@@ -344,9 +344,9 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1261,
+   "open_roles_read": 1101,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 4
   },
   "Fifth Third": {
    "tier": 2,
@@ -360,7 +360,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1922,
+   "open_roles_read": 1924,
    "error": "",
    "live_in_pool": 0
   },
@@ -402,7 +402,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 2
   },
   "Piper Sandler": {
    "tier": 1,
@@ -738,7 +738,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 2
   },
   "BGC Group": {
    "tier": 2,
@@ -866,7 +866,7 @@
    "ok": true,
    "open_roles_read": 111,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 2
   },
   "Optiver": {
    "tier": 1,
@@ -1026,7 +1026,7 @@
    "ok": true,
    "open_roles_read": 2,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "FalconX": {
    "tier": 2,
@@ -1388,6 +1388,14 @@
    "error": "",
    "live_in_pool": 1
   },
+  "ION Group": {
+   "tier": 2,
+   "method": "lever",
+   "ok": true,
+   "open_roles_read": 103,
+   "error": "",
+   "live_in_pool": 10
+  },
   "Lincoln International": {
    "tier": 2,
    "method": "greenhouse",
@@ -1463,7 +1471,7 @@
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
    "hash": "7b7eebb647eb",
-   "changed": true,
+   "changed": false,
    "status_changed": false,
    "chars": 7069,
    "ok": true,
