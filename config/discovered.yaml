@@ -15,10 +15,20 @@
   tenant: baird
   dc: wd1
   site: Careers
+- name: Capital One
+  ats: workday
+  tenant: capitalone
+  dc: wd12
+  site: Capital_One
 - name: Capstone Investment Advisors
   ats: greenhouse
   token: capstoneinvestmentadvisors
   auto: true
+- name: Citi
+  ats: workday
+  tenant: citi
+  dc: wd5
+  site: '2'
 - name: Coinbase
   ats: greenhouse
   token: coinbase
@@ -49,6 +59,10 @@
 - name: IMC Trading
   ats: greenhouse
   token: imc
+- name: ION Group
+  ats: lever
+  token: ion
+  auto: true
 - name: J.P. Morgan
   ats: oracle
   host: jpmc.fa.oraclecloud.com
@@ -63,6 +77,11 @@
   ats: greenhouse
   token: lincolninternational
   auto: true
+- name: Mizuho
+  ats: workday
+  tenant: mizuho
+  dc: wd1
+  site: mizuhoamericas
 - name: Nasdaq
   ats: workday
   tenant: nasdaq
