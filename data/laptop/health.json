@@ -1,17 +1,17 @@
 {
  "runner": "laptop",
- "run_at": "2026-12-07T00:05:16.994797+00:00",
+ "run_at": "2026-12-07T18:11:09.539083+00:00",
  "minutes": 16.8,
- "raw": 3648,
- "kept": 123,
- "live": 189,
- "new_today": 0,
+ "raw": 3796,
+ "kept": 121,
+ "live": 191,
+ "new_today": 2,
  "filter_reasons": {
-  "ok": 158,
-  "location": 2478,
-  "seniority": 201,
-  "function": 798,
-  "internship-wrong-year": 13
+  "location": 2576,
+  "ok": 156,
+  "function": 849,
+  "seniority": 200,
+  "internship-wrong-year": 15
  },
  "boards": {
   "linkedin": {
@@ -22,9 +22,8 @@
    "skipped": 25
   }
  },
- "ats_ok": 40,
+ "ats_ok": 41,
  "ats_failed": {
-  "Millennium": "sequence item 0: expected str instance, NoneType found",
   "Morgan Stanley": "GET https://morganstanley.eightfold.ai/api/apply/v2/jobs failed: 403 Client Error: FORBIDDEN for url: https://morganstanley.eightfold.ai/api/apply/v2/jobs?domain=morganstanley.com&query=analyst&start=0&num=10&sort_by=timestamp"
  },
  "coverage": {
@@ -64,7 +63,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 201,
+   "open_roles_read": 206,
    "error": "",
    "live_in_pool": 12
   },
@@ -72,7 +71,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 51,
+   "open_roles_read": 48,
    "error": "",
    "live_in_pool": 5
   },
@@ -96,15 +95,15 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 47,
+   "open_roles_read": 48,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 5
   },
   "Deutsche Bank": {
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 110,
+   "open_roles_read": 112,
    "error": "",
    "live_in_pool": 11
   },
@@ -160,7 +159,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 64,
+   "open_roles_read": 66,
    "error": "",
    "live_in_pool": 1
   },
@@ -168,7 +167,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 171,
+   "open_roles_read": 169,
    "error": "",
    "live_in_pool": 2
   },
@@ -192,7 +191,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 97,
+   "open_roles_read": 98,
    "error": "",
    "live_in_pool": 13
   },
@@ -200,7 +199,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 117,
+   "open_roles_read": 116,
    "error": "",
    "live_in_pool": 13
   },
@@ -232,7 +231,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 40,
+   "open_roles_read": 39,
    "error": "",
    "live_in_pool": 4
   },
@@ -240,7 +239,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 140,
+   "open_roles_read": 139,
    "error": "",
    "live_in_pool": 6
   },
@@ -248,7 +247,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 203,
+   "open_roles_read": 200,
    "error": "",
    "live_in_pool": 10
   },
@@ -320,7 +319,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 41,
+   "open_roles_read": 40,
    "error": "",
    "live_in_pool": 1
   },
@@ -328,7 +327,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 49,
+   "open_roles_read": 48,
    "error": "",
    "live_in_pool": 0
   },
@@ -336,7 +335,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 78,
+   "open_roles_read": 74,
    "error": "",
    "live_in_pool": 2
   },
@@ -352,7 +351,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 252,
+   "open_roles_read": 241,
    "error": "",
    "live_in_pool": 0
   },
@@ -360,7 +359,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 91,
+   "open_roles_read": 92,
    "error": "",
    "live_in_pool": 1
   },
@@ -392,7 +391,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 221,
+   "open_roles_read": 224,
    "error": "",
    "live_in_pool": 7
   },
@@ -480,7 +479,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 34,
+   "open_roles_read": 35,
    "error": "",
    "live_in_pool": 2
   },
@@ -512,7 +511,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 24,
+   "open_roles_read": 23,
    "error": "",
    "live_in_pool": 2
   },
@@ -544,7 +543,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 47,
+   "open_roles_read": 46,
    "error": "",
    "live_in_pool": 7
   },
@@ -784,7 +783,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 130,
+   "open_roles_read": 129,
    "error": "",
    "live_in_pool": 3
   },
@@ -800,7 +799,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 93,
+   "open_roles_read": 91,
    "error": "",
    "live_in_pool": 0
   },
@@ -808,7 +807,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 68,
+   "open_roles_read": 66,
    "error": "",
    "live_in_pool": 2
   },
@@ -832,7 +831,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 112,
+   "open_roles_read": 110,
    "error": "",
    "live_in_pool": 1
   },
@@ -1055,9 +1054,9 @@
   "Millennium": {
    "tier": 2,
    "method": "eightfold",
-   "ok": false,
-   "open_roles_read": null,
-   "error": "sequence item 0: expected str instance, NoneType found",
+   "ok": true,
+   "open_roles_read": 166,
+   "error": "",
    "live_in_pool": 2
   },
   "Balyasny": {
@@ -1176,9 +1175,9 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 153,
+   "open_roles_read": 160,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "AllianceBernstein": {
    "tier": 2,
@@ -1192,7 +1191,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 85,
+   "open_roles_read": 84,
    "error": "",
    "live_in_pool": 8
   },
@@ -1200,7 +1199,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 129,
+   "open_roles_read": 125,
    "error": "",
    "live_in_pool": 0
   },
@@ -1208,7 +1207,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 136,
+   "open_roles_read": 135,
    "error": "",
    "live_in_pool": 0
   },
@@ -1232,7 +1231,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 146,
+   "open_roles_read": 147,
    "error": "",
    "live_in_pool": 0
   },
@@ -1328,7 +1327,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 59,
+   "open_roles_read": 60,
    "error": "",
    "live_in_pool": 0
   },
