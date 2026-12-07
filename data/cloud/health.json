@@ -1,24 +1,24 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-07T11:19:09.311817+00:00",
- "minutes": 9.4,
- "raw": 4883,
- "kept": 320,
- "live": 489,
- "new_today": 0,
+ "run_at": "2026-12-07T23:22:08.092084+00:00",
+ "minutes": 9.3,
+ "raw": 5010,
+ "kept": 303,
+ "live": 499,
+ "new_today": 16,
  "filter_reasons": {
-  "function": 945,
-  "ok": 320,
-  "seniority": 229,
+  "function": 972,
+  "ok": 303,
+  "seniority": 234,
   "internship-wrong-year": 38,
   "experience": 67,
-  "location": 3284
+  "location": 3396
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 190,
+   "rows": 167,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
@@ -31,10 +31,8 @@
    "skipped": 48
   }
  },
- "ats_ok": 60,
- "ats_failed": {
-  "Millennium": "sequence item 0: expected str instance, NoneType found"
- },
+ "ats_ok": 61,
+ "ats_failed": {},
  "coverage": {
   "Goldman Sachs": {
    "tier": 1,
@@ -50,21 +48,21 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 10
+   "live_in_pool": 11
   },
   "J.P. Morgan": {
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 415,
+   "open_roles_read": 418,
    "error": "",
-   "live_in_pool": 28
+   "live_in_pool": 31
   },
   "Bank of America": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2114,
+   "open_roles_read": 2115,
    "error": "",
    "live_in_pool": 23
   },
@@ -72,7 +70,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2990,
+   "open_roles_read": 3018,
    "error": "",
    "live_in_pool": 26
   },
@@ -96,7 +94,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 829,
+   "open_roles_read": 832,
    "error": "",
    "live_in_pool": 1
   },
@@ -104,7 +102,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 418,
+   "open_roles_read": 461,
    "error": "",
    "live_in_pool": 7
   },
@@ -122,7 +120,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "BNP Paribas": {
    "tier": 1,
@@ -184,7 +182,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 599,
+   "open_roles_read": 598,
    "error": "",
    "live_in_pool": 0
   },
@@ -240,7 +238,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 733,
+   "open_roles_read": 764,
    "error": "",
    "live_in_pool": 6
   },
@@ -256,7 +254,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 410,
+   "open_roles_read": 419,
    "error": "",
    "live_in_pool": 6
   },
@@ -288,7 +286,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1004,
+   "open_roles_read": 995,
    "error": "",
    "live_in_pool": 2
   },
@@ -312,7 +310,7 @@
    "tier": 2,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 84,
+   "open_roles_read": 88,
    "error": "",
    "live_in_pool": 3
   },
@@ -328,7 +326,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1040,
+   "open_roles_read": 1211,
    "error": "",
    "live_in_pool": 2
   },
@@ -336,15 +334,15 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1602,
+   "open_roles_read": 1630,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "U.S. Bank": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 992,
+   "open_roles_read": 1214,
    "error": "",
    "live_in_pool": 4
   },
@@ -360,9 +358,9 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1924,
+   "open_roles_read": 1921,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 2
   },
   "M&T Bank": {
    "tier": 2,
@@ -424,7 +422,7 @@
    "tier": 2,
    "method": "icims",
    "ok": true,
-   "open_roles_read": 150,
+   "open_roles_read": 151,
    "error": "",
    "live_in_pool": 10
   },
@@ -432,7 +430,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 132,
+   "open_roles_read": 130,
    "error": "",
    "live_in_pool": 1
   },
@@ -440,9 +438,9 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 53,
+   "open_roles_read": 54,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Oppenheimer": {
    "tier": 2,
@@ -576,7 +574,7 @@
    "tier": 2,
    "method": "lever",
    "ok": true,
-   "open_roles_read": 42,
+   "open_roles_read": 41,
    "error": "",
    "live_in_pool": 3
   },
@@ -712,7 +710,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 29,
+   "open_roles_read": 27,
    "error": "",
    "live_in_pool": 2
   },
@@ -720,7 +718,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 47,
+   "open_roles_read": 45,
    "error": "",
    "live_in_pool": 0
   },
@@ -808,7 +806,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 97,
+   "open_roles_read": 95,
    "error": "",
    "live_in_pool": 3
   },
@@ -864,7 +862,7 @@
    "tier": 1,
    "method": "icims",
    "ok": true,
-   "open_roles_read": 112,
+   "open_roles_read": 111,
    "error": "",
    "live_in_pool": 2
   },
@@ -872,15 +870,15 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 142,
+   "open_roles_read": 141,
    "error": "",
-   "live_in_pool": 10
+   "live_in_pool": 9
   },
   "IMC Trading": {
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 143,
+   "open_roles_read": 140,
    "error": "",
    "live_in_pool": 9
   },
@@ -888,7 +886,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 149,
+   "open_roles_read": 150,
    "error": "",
    "live_in_pool": 3
   },
@@ -904,9 +902,9 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 79,
+   "open_roles_read": 77,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Tower Research Capital": {
    "tier": 2,
@@ -984,9 +982,9 @@
    "tier": 2,
    "method": "ashby",
    "ok": true,
-   "open_roles_read": 36,
+   "open_roles_read": 37,
    "error": "",
-   "live_in_pool": 9
+   "live_in_pool": 10
   },
   "Headlands Technologies": {
    "tier": 2,
@@ -1056,16 +1054,16 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 207,
+   "open_roles_read": 204,
    "error": "",
    "live_in_pool": 8
   },
   "Millennium": {
    "tier": 2,
    "method": "eightfold",
-   "ok": false,
-   "open_roles_read": null,
-   "error": "sequence item 0: expected str instance, NoneType found",
+   "ok": true,
+   "open_roles_read": 166,
+   "error": "",
    "live_in_pool": 3
   },
   "Balyasny": {
@@ -1080,7 +1078,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 66,
+   "open_roles_read": 65,
    "error": "",
    "live_in_pool": 3
   },
@@ -1144,7 +1142,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 28,
+   "open_roles_read": 29,
    "error": "",
    "live_in_pool": 6
   },
@@ -1152,7 +1150,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 87,
+   "open_roles_read": 86,
    "error": "",
    "live_in_pool": 5
   },
@@ -1352,7 +1350,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 226,
+   "open_roles_read": 230,
    "error": "",
    "live_in_pool": 3
   },
@@ -1360,15 +1358,15 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 11,
+   "open_roles_read": 10,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Coinbase": {
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 260,
+   "open_roles_read": 253,
    "error": "",
    "live_in_pool": 8
   },
@@ -1400,23 +1398,23 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 40,
+   "open_roles_read": 41,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 5
   },
   "Stripe": {
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 749,
+   "open_roles_read": 744,
    "error": "",
-   "live_in_pool": 22
+   "live_in_pool": 21
   },
   "Wealthsimple": {
    "tier": 2,
    "method": "ashby",
    "ok": true,
-   "open_roles_read": 31,
+   "open_roles_read": 30,
    "error": "",
    "live_in_pool": 1
   }
@@ -1437,10 +1435,10 @@
    "company": "J.P. Morgan",
    "url": "https://careers.jpmorgan.com/us/en/students/programs/cib-markets-fulltime-analyst",
    "status": "open",
-   "hash": "f0922d22ab04",
-   "changed": false,
+   "hash": "6ae3a95a9cd0",
+   "changed": true,
    "status_changed": false,
-   "chars": 14655,
+   "chars": 14651,
    "ok": true,
    "snippet": "Apply now"
   },
@@ -1470,10 +1468,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "7b7eebb647eb",
-   "changed": false,
+   "hash": "0b4f5d79cb44",
+   "changed": true,
    "status_changed": false,
-   "chars": 7069,
+   "chars": 6836,
    "ok": true,
    "snippet": ""
   },
