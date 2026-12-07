@@ -1,24 +1,24 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-06T23:02:25.483986+00:00",
- "minutes": 9.3,
- "raw": 5008,
- "kept": 339,
- "live": 511,
- "new_today": 12,
+ "run_at": "2026-12-07T11:19:09.311817+00:00",
+ "minutes": 9.4,
+ "raw": 4883,
+ "kept": 320,
+ "live": 489,
+ "new_today": 0,
  "filter_reasons": {
-  "function": 991,
-  "ok": 339,
-  "seniority": 275,
+  "function": 945,
+  "ok": 320,
+  "seniority": 229,
   "internship-wrong-year": 38,
   "experience": 67,
-  "location": 3298
+  "location": 3284
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 302,
+   "rows": 190,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
@@ -42,7 +42,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 6
+   "live_in_pool": 5
   },
   "Morgan Stanley": {
    "tier": 1,
@@ -50,13 +50,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 11
+   "live_in_pool": 10
   },
   "J.P. Morgan": {
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 422,
+   "open_roles_read": 415,
    "error": "",
    "live_in_pool": 28
   },
@@ -72,7 +72,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 3029,
+   "open_roles_read": 2990,
    "error": "",
    "live_in_pool": 26
   },
@@ -96,7 +96,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 913,
+   "open_roles_read": 829,
    "error": "",
    "live_in_pool": 1
   },
@@ -104,7 +104,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 438,
+   "open_roles_read": 418,
    "error": "",
    "live_in_pool": 7
   },
@@ -130,7 +130,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Société Générale": {
    "tier": 1,
@@ -138,7 +138,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 6
+   "live_in_pool": 5
   },
   "Natixis": {
    "tier": 2,
@@ -162,7 +162,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Santander US Capital Markets": {
    "tier": 2,
@@ -184,7 +184,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 603,
+   "open_roles_read": 599,
    "error": "",
    "live_in_pool": 0
   },
@@ -202,7 +202,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 9
+   "live_in_pool": 8
   },
   "MUFG": {
    "tier": 2,
@@ -218,7 +218,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Nomura": {
    "tier": 1,
@@ -226,7 +226,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Daiwa Capital Markets": {
    "tier": 2,
@@ -240,9 +240,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 764,
+   "open_roles_read": 733,
    "error": "",
-   "live_in_pool": 7
+   "live_in_pool": 6
   },
   "TD Securities": {
    "tier": 1,
@@ -256,7 +256,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 421,
+   "open_roles_read": 410,
    "error": "",
    "live_in_pool": 6
   },
@@ -288,7 +288,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 983,
+   "open_roles_read": 1004,
    "error": "",
    "live_in_pool": 2
   },
@@ -306,7 +306,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Citizens JMP": {
    "tier": 2,
@@ -328,7 +328,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1120,
+   "open_roles_read": 1040,
    "error": "",
    "live_in_pool": 2
   },
@@ -336,7 +336,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1380,
+   "open_roles_read": 1602,
    "error": "",
    "live_in_pool": 1
   },
@@ -344,7 +344,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1104,
+   "open_roles_read": 992,
    "error": "",
    "live_in_pool": 4
   },
@@ -834,7 +834,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Federal Reserve Bank of New York": {
    "tier": 2,
@@ -864,7 +864,7 @@
    "tier": 1,
    "method": "icims",
    "ok": true,
-   "open_roles_read": 111,
+   "open_roles_read": 112,
    "error": "",
    "live_in_pool": 2
   },
@@ -872,7 +872,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 147,
+   "open_roles_read": 142,
    "error": "",
    "live_in_pool": 10
   },
@@ -880,7 +880,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 142,
+   "open_roles_read": 143,
    "error": "",
    "live_in_pool": 9
   },
@@ -888,7 +888,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 148,
+   "open_roles_read": 149,
    "error": "",
    "live_in_pool": 3
   },
@@ -904,7 +904,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 80,
+   "open_roles_read": 79,
    "error": "",
    "live_in_pool": 2
   },
@@ -1010,7 +1010,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Maven Securities": {
    "tier": 2,
@@ -1056,7 +1056,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 206,
+   "open_roles_read": 207,
    "error": "",
    "live_in_pool": 8
   },
@@ -1328,7 +1328,7 @@
    "tier": 2,
    "method": "smartrecruiters",
    "ok": true,
-   "open_roles_read": 32,
+   "open_roles_read": 31,
    "error": "",
    "live_in_pool": 0
   },
@@ -1368,9 +1368,9 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 259,
+   "open_roles_read": 260,
    "error": "",
-   "live_in_pool": 9
+   "live_in_pool": 8
   },
   "DV Trading LLC": {
    "tier": 2,
@@ -1400,7 +1400,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 42,
+   "open_roles_read": 40,
    "error": "",
    "live_in_pool": 4
   },
@@ -1408,7 +1408,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 750,
+   "open_roles_read": 749,
    "error": "",
    "live_in_pool": 22
   },
