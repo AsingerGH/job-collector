@@ -1,25 +1,25 @@
 {
  "runner": "laptop",
- "run_at": "2026-12-05T01:26:58.326400+00:00",
- "minutes": 18.4,
- "raw": 3745,
- "kept": 147,
+ "run_at": "2026-12-07T00:05:16.994797+00:00",
+ "minutes": 16.8,
+ "raw": 3648,
+ "kept": 123,
  "live": 189,
- "new_today": 16,
+ "new_today": 0,
  "filter_reasons": {
-  "ok": 182,
-  "location": 2511,
-  "seniority": 206,
-  "function": 833,
+  "ok": 158,
+  "location": 2478,
+  "seniority": 201,
+  "function": 798,
   "internship-wrong-year": 13
  },
  "boards": {
   "linkedin": {
-   "ok": 2,
-   "errors": 4,
-   "rows": 50,
+   "ok": 0,
+   "errors": 3,
+   "rows": 0,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 22
+   "skipped": 25
   }
  },
  "ats_ok": 40,
@@ -64,7 +64,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 200,
+   "open_roles_read": 201,
    "error": "",
    "live_in_pool": 12
   },
@@ -72,7 +72,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 61,
+   "open_roles_read": 51,
    "error": "",
    "live_in_pool": 5
   },
@@ -96,7 +96,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 48,
+   "open_roles_read": 47,
    "error": "",
    "live_in_pool": 4
   },
@@ -160,7 +160,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 67,
+   "open_roles_read": 64,
    "error": "",
    "live_in_pool": 1
   },
@@ -168,7 +168,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 179,
+   "open_roles_read": 171,
    "error": "",
    "live_in_pool": 2
   },
@@ -200,7 +200,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 118,
+   "open_roles_read": 117,
    "error": "",
    "live_in_pool": 13
   },
@@ -232,7 +232,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 41,
+   "open_roles_read": 40,
    "error": "",
    "live_in_pool": 4
   },
@@ -240,7 +240,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 144,
+   "open_roles_read": 140,
    "error": "",
    "live_in_pool": 6
   },
@@ -248,7 +248,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 202,
+   "open_roles_read": 203,
    "error": "",
    "live_in_pool": 10
   },
@@ -336,7 +336,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 83,
+   "open_roles_read": 78,
    "error": "",
    "live_in_pool": 2
   },
@@ -352,7 +352,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 255,
+   "open_roles_read": 252,
    "error": "",
    "live_in_pool": 0
   },
@@ -784,7 +784,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 132,
+   "open_roles_read": 130,
    "error": "",
    "live_in_pool": 3
   },
@@ -832,7 +832,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 114,
+   "open_roles_read": 112,
    "error": "",
    "live_in_pool": 1
   },
@@ -1176,7 +1176,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 162,
+   "open_roles_read": 153,
    "error": "",
    "live_in_pool": 0
   },
@@ -1232,7 +1232,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 147,
+   "open_roles_read": 146,
    "error": "",
    "live_in_pool": 0
   },
@@ -1379,6 +1379,14 @@
    "open_roles_read": null,
    "error": "",
    "live_in_pool": 1
+  },
+  "ION Group": {
+   "tier": 2,
+   "method": "lever",
+   "ok": null,
+   "open_roles_read": null,
+   "error": "",
+   "live_in_pool": 0
   },
   "Lincoln International": {
    "tier": 2,
