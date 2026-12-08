@@ -1909,6 +1909,42 @@
   "closed_why": "removed from company job system"
  },
  {
+  "id": "f6e27aff8f5adae7",
+  "company": "J.P. Morgan",
+  "title": "Global Corporate Banking - Subsidiary Banking - Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787304",
+   "indeed": "https://JPMorganChase.contacthr.com/154287374",
+   "linkedin": "https://www.linkedin.com/jobs/view/4478771629"
+  },
+  "sources": [
+   "oracle",
+   "indeed",
+   "linkedin"
+  ],
+  "flags": [
+   "asks-2yrs"
+  ],
+  "location": "New York, NY, United States",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787304",
+  "ats_req_id": "210787304",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-11-19",
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nAs an analyst on the Global Corporate Banking team, you will be a central part of the firm's plans to further expand its successful international banking franchise.\n\nWorking in a team environment, you will have access to senior officers of the firm and senior clients. You will be challenged to perform at the highest levels of excellence and will be rewarded for their achievements in a demanding environment. You will be required to work alongside other professionals: as a team, and draw from the full spectrum of the firm's resources to develop customized financial solutions that meet the unique needs of each client in the portfolio.\n  \n  \nYou will be supporting assigned Bankers with sales and relationship management activities (marketing, execution and general client requests). You will also assume responsibility for managing internal processes for deal execution, internal approvals and business aspects of regulatory reporting.\n  \n  \nJob Responsibilities:\n  \n  \nAssisting Regional Subsidiary Bankers in managing existing client relationships and developing new client base to drive revenue growth  \nEngaging and coordinating with partners across the firm to develop proficiency across all products within the scope of Banking, Payments, Markets, Asset Management, Credit, DCM, FX, Rates, Commodities, Asset Management and Investor Services\n\n* Prepare customized pitch books and other marketing materials to help generate new business as well as review existing relationships and setups; understand clients' cash management structure and objectives to anticipate their needs.\n* Partner with Bankers and Payments Sales Managers on new bids (including RFPs), lead with pricing and profitability models, and assist with the finalization of the sale through documentation negotiation and smooth handoff to the implementation and service teams.\n* Prepare internal approval documents such as credit memos and balance sheet committee models; support credit approval and documentation process and coordinate implementation of required facilities.\n* Maintain internal reports; monitor revenue trend reporting on a monthly basis to identify crucial upward and downward portfolio trends; work with Finance and Business Management teams to ensure deals are tracked accurately for reporting.\n* Help with industry, credit, and company analysis (review financial statements, listen to and summarize investor presentations) to detect trends and themes and communicate them effectively.\n* Conduct pricing analyses and support the development of pricing strategy/recommendations, especially as it relates to Requests for Proposal (RFPs) and new client requests.\n* Help maintain existing business through a high level of customer satisfaction.\n* Partner with Relationship Management Professionals (RMPs) on the client onboarding and KYC process to ensure the Firm's adherence to legal, regulatory, and compliance requirements.\n* Lead ad-hoc projects and analyses as requested.\n\nRequire qualifications, capabilities, and skills:\n\n* Bachelor's degree with outstanding academic credentials  \n  At least 2 years of professional experience (experience in Corporate Banking, Investment Banking, Credit or Payments is a plus, but not required)  \n  Self-starter with high level of motivation, dependability, intelligence & a team player mentality  \n  Excellent verbal and written communication skills with the ability to synthesize complex problems into concise conclusions  \n  Strong time management, organization and planning skills\n* Ability to build and mobilize internal networks and resources  \n  Strong quantitative, analytical and computer skills including PowerPoint and Excel-based modeling  \n  Familiarity with J.P. Morgan processes and products a plus  \n  Proficiency with research tools including Bloomberg and FactSet\n\nPreferred qualifications, capabilities, and skills:\n\n* SIE, Series 63 & 79 license holders preferred\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportuni",
+  "age_days": 11,
+  "salary": "90,000-105,000 yearly",
+  "min_years": 2,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "3932e90796ec9131",
   "company": "J.P. Morgan",
   "title": "US Equity Research - Utilities & Midstream - Analyst",
@@ -2828,6 +2864,38 @@
   "ats_req_id": "261010258",
   "ats_first_seen": "2026-11-24",
   "closed_on": "2026-12-03",
+  "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "4d6295566db29aef",
+  "company": "Citi",
+  "title": "In-Business Risk and Trading Development Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "sitemap": "https://jobs.citi.com/job/new-york/in-business-risk-and-trading-development-analyst/287/103529638656",
+   "linkedin": "https://www.linkedin.com/jobs/view/4496944361"
+  },
+  "sources": [
+   "sitemap",
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-01"
+  ],
+  "location": "New York, NY",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-07",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.citi.com/job/new-york/in-business-risk-and-trading-development-analyst/287/103529638656",
+  "ats_req_id": "261011279",
+  "ats_first_seen": "2026-12-01",
+  "date_posted": "2026-12-01",
+  "description": "Markets In-Business Risk and Trading Development (IBR&TD) is a Front Office 1st Line of Defense team within Citi’s Markets division. IBR&TD is responsible for identifying potential, emerging and material market risks, partnering closely with the 2nd Line of Defense Risk Management to monitor, manage and analyze financial risk exposure and recommend actions that mitigate risks across asset classes globally, including Rates, FX, Spread Products, Commodities and Equities.  Also, understand, anticipate, and proactively manage stress testing results and capital resources. In addition, IBR&TD is responsible for New Activities and Trading Development, 1st line Model/Valuation Risk, Volcker Rule Office, Daily Flash P&L Reporting, Markets Recovery and Resolution Planning and Intra-day Counterparty Credit monitoring. \n\n Responsibilities \n\n Build data analytics tools that identify, quantify and analyze key market risks across Citi's trading inventory. \n Strengthen risk-weighted assets monitoring and analytics, pinpointing key drivers, emerging concentrations and opportunities to manage risk across trading portfolios. \n Support the Fundamental Review of the Trading Book program, including internal model implementation, standardized approach readiness, data analytics and model performance analysis. \n Apply knowledge of risk appetite, limits and capital frameworks to optimize and allocate risk effectively across the business. \n Track the performance of products across global markets to form a forward-looking view of material, concentration and emerging risks. \n Translate complex risk, profit and loss and market data into actionable insights for first-line market risk decisions. \n Partner with technology, quant and asset-class risk teams to develop advanced analytics tools and risk monitoring frameworks. \n Respond to regulatory inquiries and prepare deliverables related to market risk capital requirements.\n\n Required Qualifications & Skills \n\n Demonstrate strong proficiency in Python and SQL to build and maintain market risk analytics tools. \n Use Tableau, Power BI or similar dashboard tools to visualize risk, profit and loss and market data. \n Apply financial acumen and profit and loss management experience to inform risk decisions. \n Translate complex risk and market data into clear, actionable insights for technical and non-technical audiences. \n Build strong working relationships with colleagues, stakeholders and senior leaders across a large organization. \n Communicate complex topics clearly and adapt quickly to new information in a fast-moving environment. \n Hold a bachelor's degree, ideally with a concentration in engineering, statistics or finance \n\n Beneficial Skills & Qualifications \n\n Hold a master's degree \n\n What We Offer \n\n At Citi, you will build market risk expertise at the heart of a global markets business, working alongside risk, trading, quant and technology teams to shape how the firm manages financial risk. \n\n Work a hybrid schedule with 3 days in the office and 2 days working remotely from our New York office. \n Build market risk and data analytics expertise through direct exposure to Citi's global trading businesses. \n Collaborate with risk, trading, quant and technology teams across global markets. \n Access ongoing learning and development opportunities that support long-term career growth. \n Benefit from wellbeing, financial wellbeing and family support programs designed to support work-life balance. \n\n Apply today to help shape how Citi identifies, measures and manages market risk across its global trading businesses. \n ------------------------------------------------------ \n Job Family Group: \nInstitutional Trading ------------------------------------------------------ \n Job Family: \nStructuring ------------------------------------------------------ \n Time Type: \nFull time ------------------------------------------------------ \n Primary Location: \nNew York New York United States ------------------------------------------------------ \n Primary Location Full Time Salary Range: \n$110,000.00 - $125,000.00 \nIn addition to salary, Citi’s offerings may also include, for eligible employees, discretionary and formulaic incentive and retention awards. Citi offers competitive employee benefits, including: medical, dental & vision coverage; 401(k); life, accident, and disability insurance; and wellness programs. Citi also offers paid time off packages, including planned time off (vacation), unplanned time off (sick leave), and paid holidays. For additional information regarding Citi employee benefits, please visit citibenefits.com. Available offerings may vary by jurisdiction, job level, and date of hire.\n ------------------------------------------------------ \n Most Relevant Skills \nPlease see the requirements listed above. ------------------------------------------------------\n Other Relevant Skills \nFor complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------\n Anticipated Posting Close Date: \nDec 08, 2026 ------------------------------------------------------\n Automated Processing and AI \n\n We use automated processing, including artificial intelligence, for our legitimate business interests (or our reasonable and appropriate business purposes) to identify and align the candidate's skills and abilities with a specific job opening. Additionally, if you so choose, or consent, we can match your skills and abilities to other suitable roles at Citi.\n\n Importantly, all our hiring processes and decisions, including determining your suitability for a role, are conducted, checked, and decided by individuals. Our automated processing and AI do not involve relying on automatic or autonomous decision-making. Please refer to any Jurisdictional Considerations, with specific provisions for your country (where relevant) for further details.\n\n Illinois residents – AI Notice and Right \n --------------------------------------------------",
+  "age_days": 6,
+  "closed_on": "2026-12-08",
   "closed_why": "removed from company careers site"
  },
  {
@@ -5621,6 +5689,35 @@
   "description": "**COLLEGE AIDE - Personnel Management and Administration**\n==========================================================\n\n* OFFICE OF MANAGEMENT & BUDGET\n\nPosted on\n\n11/04/2026\n\n* Part-time\n\nLocation\n\nMANHATTAN\n\n* No exam required\n\nDepartment\n\nInterns/Hourly Employees\n\nSalary range: $17.50 – $17.50\n\nSave\n\n**Job Description**\n-------------------\n\nTASK FORCE: Personnel Management and Administration\n  \n  \nUNIT: Personnel Management and Administration\n  \n  \nJOB TITLE: One (1) Undergraduate College Aide\n  \n  \nCONTROL CODE: PMA-27-03  \n  \n  \n  \nSUMMARY:\n  \n  \nThe Mayor’s Office of Management and Budget (OMB) is the City government's chief financial agency. OMB's staff of analysts and experts assembles and oversees the Mayor’s expense and capital budgets, which fund the services and activities of approximately 90 City agencies and entities.\n  \n  \nPersonnel Management & Administration (PMA) is OMB’s central services department. It is responsible for designing, developing and implementing programs to meet the needs of OMB personnel and for providing timely and efficient services to OMB employees. Within PMA, the Human Resources Unit is responsible for all of OMB’s internal operations.\n  \n  \nThe intern will be responsible for personnel file management, document scanning and uploading, records retention and general administrative functions. The individual will also assist the Payroll Unit with the preparation and distribution of physical paychecks and outgoing correspondence.  \n  \n  \n  \nJOB DESCRIPTION:\n  \n  \nThe intern will be responsible for the following tasks and responsibilities:\n  \n  \n\n* Scan, organize and file personnel records and other administrative documents\n* Handle sensitive and confidential personnel documents\n* Organize and catalog documents and files including:\n* Catalog and sort files and folders.\n* Upload, categorize and maintain electronic documents in SharePoint\n* Create and organize personnel folders for newly hired employees\n* Retrieve and remove personnel files for separating employees from physical file cabinets and SharePoint\n* Shred confidential documents in accordance with established document disposal and records retention procedures\n* Assist the Payroll Unit with the preparation, organization and distribution of physical paychecks\n* Prepare and process outgoing mail, including UPS shipments and other employee-related correspondence\n* Provide general administrative support to ensure the timely and accurate processing of personnel records and related documentation\n* Perform other related duties as assigned\n\n  \nQUALIFICATIONS:\n  \n  \n\n* Good organizational and problem-solving skills.\n* Must have outstanding communication and interpersonal skills.\n* Ability to maintain confidentiality and handle sensitive information.\n* Must have excellent attention to detail and execute responsibilities with a sense of urgency and follow-through.\n* Must have proficiency in Microsoft Office (Excel, Word, Outlook and PowerPoint) or the ability to learn new technology quickly.\n\n  \nPreferred Skills:\n  \n  \n\n* Microsoft Office\n* SharePoint\n* Experience dealing with confidential personnel documents\n\n  \n  \nREQUIREMENTS:\n  \n  \nUndergraduate interns must be currently enrolled or accepted into an accredited college or university. Strong analytical, research and communications skills are required. Candidates must have familiarity in MS Word and Excel\n  \n  \nCompensation/Duration:\n  \n  \nUndergraduate Intern $17.50 per hour\n  \n  \nADDITIONAL INFORMATION:\n  \n  \nThe internship is available during the fall and spring semesters of the 2026 to 2027 school year. The internship will be part-time, with a maximum of 17 hours per week when school is in session. The schedule will be worked out with the selected candidate based on availability. The work must be done during the regular workday, between 8:00 a.m. and 6:00 p.m. – no evenings or weekends.\n  \n  \nA cover letter is required to be considered for this position. Applications submitted without a cover letter will not be considered.\n  \n  \nSUBMISSION OF A RESUME IS NOT A GUARANTEE THAT YOU WILL RECEIVE AN INTERVIEW; ONLY THOSE CANDIDATES UNDER CONSIDERATION WILL BE CONTACTED.\n  \n  \nStudies have shown that women, people of color, and other under-represented groups are less likely\n  \nto apply for jobs unless they believe they are able to perform every task in the job description. We are interested in finding the best candidate for the job and will consider any equivalent combination of knowledge, skills, education, and experience to meet the qualifications. If you are interested in applying, we encourage you to think broadly about your background and skill set for the role\n  \n  \nWORK LOCATION:\n  \n  \nThis is an in-person position at OMB’s offices at 255 Greenwich Street.\n  \n  \nTHE OFFICE OF MANAGEMENT AND BUDGET AND THE CITY OF NEW YORK ARE INCLUSIVE EQUAL OPPORTUNITY EMPLOYERS COMMITTED TO RECRUITING AND RETAINING A DIVERSE WORKFORCE AND PROVIDING A WORK ENVIRONMENT THAT IS FREE FROM DISCRIMINATION AND HARASSMENT BASED UPON ANY LEGALLY PROTECTED STATUS OR PROTECTED CHARACTERISTIC, INCLUDING BUT NOT LIMITED TO AN INDIVIDUAL'S SEX, RACE, COLOR, ETHNICITY, NATIONAL ORIGIN, AGE, RELIGION, DISABILITY, SEXUAL ORIENTATION, VETERAN STATUS, GENDER IDENTITY, OR PREGNANCY.\n  \n  \nYou must be a City resident within 90 days of the date of appointment and you must be legally eligible to work in the United States.\n  \n  \nCOLLEGE AIDE (ALL CITY DEPTS) - 10209\n\n  \n  \n\n**Minimum Qualifications**\n--------------------------\n\n  \n  \n\nFor Assignment Level I:\n  \nMatriculation at an accredited college or graduate school. Employment is conditioned upon continuance as a student in a college or graduate school.\n  \nFor Assignment Level II (Information Technology):\n  \nMatriculation at an accredited college or graduate school. Employment is conditioned upon continuance as a student in a college or graduate school with a specific course of study in information technology, computer science, management i",
   "age_days": 19,
   "closed_on": "2026-12-02",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "556c113517a16bd7",
+  "company": "Deutsche Bank",
+  "title": "Quantitative Trader",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Quantitative-Trader_R0457997",
+   "linkedin": "https://www.linkedin.com/jobs/view/4488024495"
+  },
+  "sources": [
+   "indeed",
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Quantitative-Trader_R0457997",
+  "date_posted": "2026-11-06",
+  "salary": "150,000-170,000 yearly",
+  "description": "**Job Description:**\n--------------------\n\n**Job Title: Quantitative Trader**\n\n**Location: New York, NY**\n\n**Overview**\n\nDeutsche Bank New York Branch seeks a Quantitative Trader in New York, NY to develop innovations in quantitative trading, including opportunities for automation. Requires a Master’s degree in Finance, Financial Engineering, or related field or equivalent, and two (2) years of experience managing and running electronic trading strategies across asset classes, including pricing, execution, liquidity management, inventory management, position management, and real-time risk management in fast-moving market environments; developing, designing, validating, back-testing, and implementing electronic trading strategies using database languages including KDB/SQL, Python for systematic trading, and trading analytics workflows; performing advanced statistical analysis and modelling including performance attribution, market impact analysis, transaction cost analysis (TCA), financial modelling, and quantitative risk management; applying advanced mathematical and quantitative methods, including probability theory, and optimization techniques, to analyze, develop, and validate pricing models across asset classes; collaborating cross-functionally with traders, quantitative researchers, sales, and technology teams to design and enhance electronic trading infrastructure, including automation, execution optimization, liquidity distribution, and data-driven trading decision frameworks across electronic trading platforms. Salary range: $150,000.00 – $170,000.00/year. This position is eligible for Deutsche Bank's Employee Referral Incentive Program.\n\n**Deutsche Bank Benefits**\n\nAt Deutsche Bank, we recognize that our benefit programs have a profound impact on our colleagues. That’s why we are focused on providing benefits and perks that enable our colleagues to live authentically and be their whole selves, at every stage of life. We provide access to physical, emotional, and financial wellness benefits that allow our colleagues to stay financially secure and strike balance between work and home. Click here to learn more!\n\nWe strive for a culture in which we are empowered to excel together every day. This includes acting responsibly, thinking commercially, taking initiative and working collaboratively.\n  \nTogether we share and celebrate the successes of our people. Together we are Deutsche Bank Group.\n  \nWe welcome applications from all people and promote a positive, fair and inclusive work environment.\n  \n  \nQualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status or other characteristics protected by law. Click these links to view \"Deutsche Bank’s Equal Opportunity Policy Statement\" and the following notices: \"EEOC Know Your Rights\" ; \"Employee Rights and Responsibilities under the Family and Medical Leave Act\" ; and \"Employee Polygraph Protection Act\" .\n\nWe strive for a culture in which we are empowered to excel together every day. This includes acting responsibly, thinking commercially, taking initiative and working collaboratively.\n\nTogether we share and celebrate the successes of our people. Together we are Deutsche Bank Group.\n\nWe welcome applications from all people and promote a positive, fair and inclusive work environment.\n\nQualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status or other characteristics protected by law. Click these links to view Deutsche Bank’s Equal Opportunity Policy Statement and the following notices: EEOC Know Your Rights ; Employee Rights and Responsibilities under the Family and Medical Leave Act ; and Employee Polygraph Protection Act .",
+  "age_days": 24,
+  "closed_on": "2026-12-08",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -8650,6 +8747,38 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "1f2e8a49a95dd594",
+  "company": "Santander US Capital Markets",
+  "title": "CIB Associate, Market Risk",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "indeed": "https://www.santandercareers.com/job/new-york/cib-associate-market-risk/1771/102862816272",
+   "linkedin": "https://www.linkedin.com/jobs/view/4486215818"
+  },
+  "sources": [
+   "indeed",
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.santandercareers.com/job/new-york/cib-associate-market-risk/1771/102862816272",
+  "date_posted": "2026-11-05",
+  "salary": "135,000-180,000 yearly",
+  "description": "**It Starts With You:**\n\nSantander is a global leader and innovator in the financial services industry and is evolving from a high-impact brand into a technology-driven organization. Our people are at the heart of this journey and together, we are driving a customer-centric transformation that values bold thinking, innovation, and the courage to challenge what’s possible. This is more than a strategic shift. It’s a chance for driven professionals to grow, learn, and make a real difference.\n\n  \n  \n\nIf you are interested in exploring the possibilities **We Want to Talk to You!**\n\nThe Market Risk Associate is part of a team responsible for market risk management, valuation oversight, risk infrastructure and risk reporting for a broad range of growing markets businesses including agency and non-agency securitized products, rates, credit, equity and convertibles.\n\n  \n  \n\n* Provide day-to-day support of the risk management infrastructure\n* Perform daily risk reporting and performance analysis, including investigation and explanation of material changes\n* Perform ad hoc risk analysis and support senior risk managers\n* Participate in regulatory projects and change management efforts\n* Utilize Python scripting (or similar languages) to automate routine tasks and improve the efficiency of the risk monitoring process.\n* Engage in valuation of complex securities\n* Support Market Risk governance activities ranging from limit monitoring to the development and maintenance of risk procedures and control frameworks.\n* Partner with Trading, Finance, Operations, Technology and other control functions to resolve risk issues and implement solutions.\n  \n\n  \n\n**What You Bring:**\n\n  \n\nTo perform this job successfully, an individual must be able to perform each essential duty satisfactorily. The requirements listed below are representative of the knowledge, skill, and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\n\n**Education:**\n\n  \n\n* Bachelor’s degree in quantitative discipline, masters in a technical field (MS in financial mathematics) preferred.\n  \n\n**Qualifications:**\n\n* 1-4 years of experience in Market Risk, Quantitative Development, or Financial Market Technology.\n* Strong knowledge of Microsoft Office and solid Python experience\n* Solid knowledge of financial products, market risk metrics and valuation techniques.\n* Strong reporting, project management and organizational skills\n* Solid quantitative skills\n* Strong analytical curiosity, communication skills and demonstrated ability to independently investigate problems, develop conclusions and communicate findings clearly to stakeholders.\n* Knowledge of Bloomberg, Intex and other data vendors preferred.\n  \n\n  \n\n**Certifications:**\n\n  \n  \n\n* No Certifications listed for this job.\n  \n\n  \n\n**It Would Be Nice For You To Have:**\n\n  \n  \n\n* Established work history or equivalent demonstrated through a combination of work experience, training, military service, or education.\n  \n\n  \n\n**Work Authorization & Sponsorship:**\n  \nApplicants must be legally authorized to work in the United States on a full-time basis without requiring employer sponsorship to commence employment.\n\n  \n  \n\n**What Else You Need To Know:**\n\nThe base pay range for this position is posted below and represents the annualized salary range. For hourly positions (non-exempt), the annual range is based on a 40-hour work week. The exact compensation may vary based on skills, experience, training, licensure and certifications and location.\n\n**Base Pay Range:**\n\nMinimum:\n\n$135,000.00 USD\n\nMaximum:\n\n$180,000.00 USD\n\n**We Value Your Impact:**\n\nYour contribution matters and it’s recognized. You can expect a fair and competitive rewards package that reflects the impact you create and the value you deliver. We know rewards go beyond numbers. Offering more than just a paycheck our benefits are designed to support you, your family and your well-being, now and into the future. Santander Benefits - 2026 Santander OnGoing/NH eGuide (foleon.com)\n\n**Risk Culture:**\n\nWe embrace a strong risk culture and all of our professionals at all levels are expected to take a proactive and responsible approach toward risk management.\n\n**EEO Statement:**\n\nAt Santander, we value and respect differences in our workforce. We actively encourage everyone to apply. Santander is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, genetics, disability, age, veteran status or any other characteristic protected by law.\n  \n  \n**Working Conditions:**\n\nFrequent minimal physical effort such as sitting, standing and walking is required for this role. Depending on location, occasional moving and lifting light equipment and/or furniture may be required.\n  \n  \n**Employer Rights:**\n\nThis job description does not list all of the job duties of the job. You may be asked by your supervisors or managers to perform other duties. You may be evaluated in part based upon your performance of the tasks listed in this job description. The employer has the right to revise this job description at any time. This job description is not a contract for employment and either you or the employer may terminate your employment at any time for any reason.\n\n**What** **To Do Next****:**\n\nIf this sounds like a role you are interested in, then please apply.\n\nWe are committed to providing an inclusive and accessible application process for all candidates. If you require any assistance or accommodation due to a disability or any other reason, please contact us at TAOps@santander.us to discuss your needs.",
+  "min_years": 1,
+  "age_days": 25,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "5a61b961c212785f",
   "company": "Goldman Sachs",
   "title": "Global Banking & Markets, Prime Client Services, Associate - New York",
@@ -9889,6 +10018,39 @@
   "closed_why": "removed from company careers site"
  },
  {
+  "id": "230404afdee8fa7c",
+  "company": "J.P. Morgan",
+  "title": "VaR and Capital Coverage - Market Risk  - Analyst",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807617",
+   "indeed": "https://JPMorganChase.contacthr.com/154332177",
+   "linkedin": "https://www.linkedin.com/jobs/view/4494482347"
+  },
+  "sources": [
+   "oracle",
+   "indeed",
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, United States",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807617",
+  "ats_req_id": "210807617",
+  "ats_first_seen": "2026-11-24",
+  "date_posted": "2026-11-24",
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nMarket Risk VaR & Capital oversight for Fixed Income Financing, Global Rates and Currencies and Emerging Markets Lines of Business\n\n**Description**\n\nJoin us to drive impactful change across the Fixed Income Financing and Macro asset classes, supporting a dynamic market making business spanning Fixed Income Financing, G10/EM Rates and FX. You'll collaborate with talented teams and leverage cutting-edge technology to modernize risk oversight. This is your opportunity to make a significant impact on the firm's regulatory capital framework. Be part of a team where your expertise and ideas truly matter. As a member of the Market Risk VaR & Capital Coverage Team in Market Risk Management, you oversee market risk regulatory capital for the **Fixed Income Financing** business, working closely with teams across the Commercial and Investment Bank with exposure to other Macro asset classes including **Global Rates & Rates Exotics** as well as **Currencies & Emerging Markets**. You help us understand and manage risk, drive strategic initiatives, and support the implementation of future regulatory frameworks. Together, we create a robust and forward-looking risk management environment.\n\n**Job Responsibilities**\n\n* Oversee the Firm's Market Risk Regulatory Capital framework for Fixed Income Financing.\n* Utilize trading analysis tools to monitor risk exposures and profit and loss drivers across Fixed Income Financing/Macro portfolios\n* Follow Macro markets and analyse price movements impacting trading portfolios (e.g., Rates, Spreads, Volatility, FX etc)\n* Develop expertise in a wide range of Rates and FX products and associated market risk factors\n* Govern risk management metrics and regulatory capital measures, including VaR and Stressed VaR\n* Provide regulatory capital expertise to Risk, Finance, and Front Office teams\n* Collaborate with Market Risk Coverage and Trading Desks to assess capital impacts of new products and risk-taking activities\n* Support implementation of future regulatory frameworks, such as FRTB\n* Lead data science and infrastructure initiatives to modernize VaR and capital oversight (e.g., automation, data quality, controls, explainability)\n* Partner across Market Risk Management, Quantitative Research, Product Control, Technology, and Data Science teams\n\n**Required Qualifications, Capabilities, and Skills**\n\n* Market risk experience in the **Fixed Income Financing** asset class, or similar (e.g. Rates/FX/Credit with strong transferable risk framework experience)\n* Experience working in a fast-paced environment, responding to market events and collaborating with cross-functional teams\n* Excellent written and verbal communication skills\n* Strong project management skills with ability to drive initiatives to completion\n* Bachelor's degree\n* Strong process and control mindset\n\n**Preferred Qualifications, Capabilities, and Skills**\n\n* Experience with coding and data science (e.g., Python, SQL, data visualization)\n* Master's degree or MBA\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**  \n  \n  \n\nOur professionals in our Corporate Functions cover a diverse range of areas from finance and risk to human resources and marketing. Our corporate teams are an essential part of our company, ensuring that we're setting our businesses, clients, customers and employees up for success.\n\n  \n\nRisk Management helps the firm understand, manage and anticipate risks in a constantly changing environment. The work covers areas such as evaluating country-specific risk, understanding regulatory changes and determining credit worthiness. Risk Management provides independent oversight and maintains an effective control environment.",
+  "age_days": 6,
+  "salary": "135,000-150,000 yearly",
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "dd362e484aca9865",
   "company": "BMO Capital Markets",
   "title": "Commercial Portfolio Analyst",
@@ -9949,6 +10111,35 @@
   "age_days": 3,
   "closed_on": "2026-12-01",
   "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "711f049e38828211",
+  "company": "BMO Capital Markets",
+  "title": "Analyst, Global Markets Corporate Banking",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260027631EXTERNALENUS/Analyst-Global-Markets-Corporate-Banking"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260027631EXTERNALENUS/Analyst-Global-Markets-Corporate-Banking",
+  "ats_req_id": "R260027631",
+  "ats_first_seen": "2026-11-24",
+  "date_posted": "2026-11-26",
+  "description": "Application Deadline: \n\n01/30/2027 \n\n Address:\n151 W 42nd Street \n\n Job Family Group:\nCapital Mrkts Sales & Service \n\n BMO Capital Markets is a leading, full-service financial services provider. We offer corporate and investment banking, treasury management, as well as research and advisory services to clients around the world. #bmocapitalmarkets\n\n The Analyst will be part of Global Markets Corporate Banking team that is responsible for Account Management of the Hedge Funds client segment. The Analyst will support Account Management in making hedge fund credit recommendations, including due diligence and credit analysis on current and prospective clients. The Analyst will be responsible for a diversified set of Global Markets trading products to BMO Capital Markets hedge fund clients. The Analyst will further support Account Management in a variety of other monitoring and portfolio management responsibilities.\n Credit Risk and Financial Analysis \n Research and analyze financial and operating information relating to Hedge Funds and other asset managers.\n Prepare concise, accurate and well-reasoned written credit applications for both new and existing transactions for presentation to Credit; process the applications through BMO’s lending systems.\n Assess financial soundness of counterparties including hedge fund strategy, asset allocation, leverage levels, and access to liquidity and margin, among other fund characteristics.  \n Complete internal risk ratings for Hedge Fund counterparties\n Coordinate and track monthly credit activities, including annual reviews, interim reviews, new deals, and monthly trigger/covenant monitoring.\n Support credit analysis across a range of financing products, including but not limited to repo, securities-based lending (SBL), total return swaps (TRS), and Prime Brokerage, and derivatives trading products, developing a strong foundation in hedge fund financing structures.\n Account Management Support \n Support Account Managers in managing a diverse portfolio of Hedge Fund accounts.  This includes: Preparing written credit reviews as noted above\n Participate in credit due diligence meetings / calls\n Continuous monitoring of limits and exposures as well as operating performance\n Monitoring Hedge Fund industry and regulatory updates\n Other portfolio management activities as required\n\n Provide analytical findings to Account Managers including input on credit risks and related mitigants.\n Expert knowledge of Bank policies and standards to ensure portfolio adheres to BMO’s policies and procedures.\n Support the review and coordination of trading and credit documentation (e.g., ISDA, GMRA) in partnership with Legal.\n Contribute to ad hoc credit activities related to the Hedge Funds portfolio.\n Support Global Markets areas on portfolio management needs and growth initiatives of the business.\n Partner with Sales, Trading, Credit Risk, Market Risk, Collateral Management, Legal, Client On-Boarding and AML/KYC in support of credit activities for the Hedge Funds portfolio.\n Qualifications \n Undergraduate/MBA degree in finance, economics, or accounting with outstanding academic achievement.\n 0-2 years of relevant experience; internship experience in credit, markets, or hedge fund/asset management is a strong plus.\n Strong oral, written, and interpersonal skills, with the ability to collaborate effectively in a high-performing team environment.\n Excellent analytical and problem-solving skills in business, finance, and credit.\n Self-starter with strong attention to detail, able to manage multiple clients and tasks in an organized, timely manner under limited supervision.\n Proficiency with MS Excel is required; experience with Bloomberg is an asset. Use of AI tools (e.g., Copilot) to support research, analysis, and reporting is required as part of the team's workflow; familiarity with automation tools such as Python or VBA is a plus.\n Knowledge of capital markets, global markets products, and the hedge fund industry is an asset; familiarity with risk metrics (e.g., VaR, DV01) and trading/credit documentation (e.g., ISDA, GMRA) is a plus.\n Prior exposure to credit analysis is preferred.\n\n The salary range for this role is $95,000 up to $110,000 USD (subject to the candidate meeting the specific skills, experience, education, and qualification requirements).\n\n Salary : \n\n Pay Type: \nSalaried \n The above represents BMO Financial Group’s pay range and type.\n\n Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.\n\n BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view more details of our benefits, please visit:  https://jobs.bmo.com/global/en/Total-Rewards \n\n About Us \n\n At BMO we are driven by a shared Purpose: Boldly Grow the Good in business and life. It calls on us to create lasting, positive change for our customers, our communities and our people. By working together, innovating and pushing boundaries, we transform lives and businesses, and power economic growth around the world.\n\n As a member of the BMO team you are valued, respected and heard, and you have more ways to grow and make an impact.  We strive to help you make an impact from day one – for yourself and our customers.  We’ll support you with the tools and resources you need to reach new milestones, as you help our customers reach theirs. From in-depth training and coaching, to manager support and network-building opportunities, we",
+  "min_years": 0,
+  "age_days": 4,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
  },
  {
   "id": "9699a4ecf24eb3df",
@@ -11948,6 +12139,67 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "df9af68f6d80f54d",
+  "company": "BMO Capital Markets",
+  "title": "Equity Research Associate – U.S. Financials – Brokers, Asset Managers & Trust Banks",
+  "first_seen": "2026-11-25",
+  "urls": {
+   "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260026347EXTERNALENUS/Equity-Research-Associate-U-S-Financials-Brokers-Asset-Managers-Trust-Banks"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260026347EXTERNALENUS/Equity-Research-Associate-U-S-Financials-Brokers-Asset-Managers-Trust-Banks",
+  "ats_req_id": "R260026347",
+  "ats_first_seen": "2026-11-25",
+  "date_posted": "2026-11-30",
+  "description": "Application Deadline: \n\n10/30/2026 \n\n Address:\n151 W 42nd Street \n\n Job Family Group:\nCustomer Solutions \n\n BMO Capital Markets is a leading, full-service financial services provider. We offer corporate and investment banking, treasury management, as well as research and advisory services to clients around the world. #bmocapitalmarkets\n\n We are seeking a Senior Equity Research Associate or VP to join our U.S. Financials team. The associate will be an integral member of the team, will work closely with the senior analyst and two other team members to develop and market all equity research products. The role requires strong analytical / critical thinking skills, solid communication skills (with a drive for client interaction) a passion for the stock market, keen attention to detail, and a strong work ethic.\n\n The work environment involves collaboration, co-ordination and a shared knowledge base with the analyst and rest of the team but equally values independence, initiative, idea generation and a sense of ownership for the work.\n\n Ideal Candidate: \n\n Our ideal candidate is fully licensed and has a minimum of three to five plus years of equity research experience in the U.S. Financials space with a strong financial background and a desire to help create, launch and support new research. Strong accounting and finance skills, strong communication skills (both verbal for client interactions as well as written) a passion for the stock market and the ability to work on a fast-paced equity research team are critical.\n\n Responsibilities include, but are not limited to: \n\n Building and maintaining detailed company models (IS/BS/CF)\n Analyzing financial statements and news related to industry coverage\n Analyze company filings (10-K, 10-Q, earnings releases) and company transcripts\n Writing equity research reports and over time, formulating investment theses\n Participation in site visits and management meetings\n Maintaining, sourcing and analyzing industry data\n Communicating investment recommendations to internal and external clients\n Collaborate in developing tools and processes to gather industry and company-related news that can then be disseminated to clients as one-off products or incorporated in the group’s normal research product\n Work to establish industry, regulatory and political relationships to help better predict and/or handicap industry trends or company-related events\n\n Experience/Skills \n\n A combination of writing skills, technical knowledge and skills in equity research, finance or accounting demonstrated through relevant work and educational experience is required. Prior industry experience in the brokerage, asset management and exchange sectors is not required but could be a benefit.  Candidates must have a clear and proven track record of achievement throughout their education and career. Other necessary attributes include:\n\n Exceptional written and verbal communication skills\n Strong organizational skills and comfort managing various/shifting priorities\n Client service mindset and ability to prioritize client needs with accuracy\n The ability to interact professionally with company management teams and clients (analysts and portfolio managers)\n A keen interest in and demonstrated understanding of Equity Research\n A positive attitude, intellectual curiosity, the ability to learn quickly and strong attention to detail\n Superior work ethic, self-motivated and the ability to work both collaboratively as well as independently\n Ability to manage a heavy workload and meet stringent deadlines, often in a time-constrained, high-pressure environment\n Flexibility to work irregular and extended hours\n Solid technology skills with robust knowledge of Excel, Word, PowerPoint, Bloomberg and/or FactSet. Familiarity with Dealogic, Preqin and Morningstar would also be a positive.\n Demonstrated use of AI in the workplace\n CFA Charter or working towards the CFA designation is a plus\n\n Education \n\n Bachelor’s degree is required. A post-secondary degree in a related field of study is a plus. U.S. only.\n\n We thank all applicants for their interest; however, only those selected for an interview will be contacted.\n\n Senior Research Associate Salary Range: \n The salary range for this role is $150,000 up to $180,000 USD (subject to the candidate meeting the specific skills, experience, education, and qualification requirements)\n\n VP, Equity Research Salary Range: \n The salary range for this role is $200,000 up to $250,000 USD (subject to the candidate meeting the specific skills, experience, education, and qualification requirements)\n\n Salary : \n\n Pay Type: \nSalaried \n The above represents BMO Financial Group’s pay range and type.\n\n Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.\n\n BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view more details of our benefits, please visit:  https://jobs.bmo.com/global/en/Total-Rewards \n\n About Us \n\n At BMO we are driven by a shared Purpose: Boldly Grow the Good in business and life. It calls on us to create lasting, positive change for our customers, our communities and our people. By working together, innovating and pushing boundaries, we transform lives and businesses, and power economic growth around the world.\n\n As a member of the BMO team you are valued, respected and heard, and you have more ways to grow and make an impact.  We strive to help you make an impact from da",
+  "age_days": 0,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "7321cc4efcd7d46b",
+  "company": "J.P. Morgan",
+  "title": "Margin & Collateral Analyst",
+  "first_seen": "2026-11-25",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811515",
+   "indeed": "https://JPMorganChase.contacthr.com/154341246"
+  },
+  "sources": [
+   "oracle",
+   "indeed"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, United States",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811515",
+  "ats_req_id": "210811515",
+  "ats_first_seen": "2026-11-25",
+  "date_posted": "2026-11-25",
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nTreasury Operations is responsible for forecasting funding requirements to support the Global Clearing business and the Global Treasury function. The team ensures all Clearing House margin obligations are met through the effective deployment of cash and non-cash collateral, while balancing time-sensitive requests from Client Service and Global Treasury.\n\nAs a **Margin & Collateral Analyst** within Treasury Operations, you will support daily funding projections and collateral movements to ensure margin requirements are met efficiently and in line with established controls. The role requires regular interaction with local and global stakeholders, including Client Service, Global Treasury, and Operations partners, as well as frequent collaboration with Technology and Project Delivery teams to support process enhancements and strategic initiatives.\n\n**Job responsibilities**\n\n* Project funding requirements to support the Global Clearing business and the Global Treasury team\n* Forecast funding needs to support trading activity\n* Settle cash and collateral movements in line with market standards and Clearing House cut-offs\n* Manage collateral and cash movements instructed by Global Treasury and Client Service teams\n* Reconcile cash and collateral positions and balances\n* Maintain an understanding of regulatory and Client Money controls impacting daily processes; adhere to controls at all times\n* Interact daily with JPM Custody teams, Financial Control, and Treasury Services to resolve issues and process transactions\n* Coordinate with Treasury Operations teams in EMEA and APAC to provide global coverage\n* Participate in project working groups to support new products and new markets\n* Drive strategic improvements through partnership with technology and by developing/self-solving tools\n* Prioritize competing requests in a fast-paced environment and deliver under strict deadlines with limited supervision\n\n**Required qualifications, capabilities and skills**\n\n* Strong analytical skills; control-focused mindset; ability to work independently under strict deadlines\n* Ability to think strategically and challenge existing processes; proactive problem-solving approach\n* Strong relationship-building and communication skills, with the ability to work effectively with global and local stakeholders\n* Excellent time management and organizational skills; ability to prioritize in a busy, high-pressure environment\n* Intermediate Excel skills\n* Basic understanding of securities\n* Desire and ability to work in a fast-paced environment; self-motivated, enthusiastic, and eager to learn\n\n**Preferred qualifications, capabilities and skills**\n\n* Background in Finance/Accounting/Economics/Business management\n* Treasury Operations experience\n* Experience in an operational, financial services, and/or customer service environment\n* Previous exposure to financial products and derivatives instruments\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",
+  "age_days": 5,
+  "salary": "58,200-79,500 yearly",
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "b53f88f52cab78b5",
   "company": "J.P. Morgan",
   "title": "PricingDirect Evaluator - Municipal Bond - Analyst",
@@ -13902,6 +14154,114 @@
   "closed_why": "removed from company job system"
  },
  {
+  "id": "4203891e91a72586",
+  "company": "Affirm",
+  "title": "Quantitative Analyst II (Capital Structuring & Analytics)",
+  "first_seen": "2026-11-28",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4495369385"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4495369385",
+  "date_posted": "2026-11-28",
+  "age_days": 2,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "878840f63ba5c6ed",
+  "company": "Citi",
+  "title": "US Rates Strategist - Treasury Trading",
+  "first_seen": "2026-11-28",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4486915646"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4486915646",
+  "date_posted": "2026-11-27",
+  "age_days": 3,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "e054ad355139bc3c",
+  "company": "Conventus",
+  "title": "Associate, DSCR Capital Markets",
+  "first_seen": "2026-11-28",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4495319640"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York City Metropolitan Area",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4495319640",
+  "date_posted": "2026-11-27",
+  "age_days": 3,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "ecf41e8bbc2a53e8",
+  "company": "Intercontinental Exchange",
+  "title": "Analyst, Listings, Capital Markets & ETFs",
+  "first_seen": "2026-11-28",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4480124150"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4480124150",
+  "date_posted": "2026-11-27",
+  "age_days": 3,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "82c55760febeeb05",
   "company": "J.P. Morgan",
   "title": "Quantitative Trading & Research - Systematic Trading - Associate",
@@ -13979,6 +14339,31 @@
   "date_posted": "2026-11-27",
   "age_days": 2,
   "closed_on": "2026-12-07",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "6fcee4aa6a34626e",
+  "company": "Mizuho",
+  "title": "Investment & Corporate Banking - Equity Capital Markets, Analyst",
+  "first_seen": "2026-11-28",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4480553601"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4480553601",
+  "date_posted": "2026-11-28",
+  "age_days": 2,
+  "closed_on": "2026-12-08",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -14100,6 +14485,31 @@
   "closed_why": "removed from company job system"
  },
  {
+  "id": "4812ea2bd5158fdf",
+  "company": "T3 Global",
+  "title": "Derivatives Trader",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4452691365"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Jersey City, NJ, USA",
+  "loc_bucket": "NJ-Hudson",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4452691365",
+  "date_posted": "2026-11-28",
+  "age_days": 2,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "183aa7acbac5c513",
   "company": "A.P. Moller - Maersk",
   "title": "Fuel Trader",
@@ -14147,6 +14557,33 @@
   "date_posted": "2026-11-27",
   "age_days": 2,
   "closed_on": "2026-12-07",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "8d9b6ae0e628c6d3",
+  "company": "RBC Capital Markets",
+  "title": "Credit Algo Quant",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4462726330"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4462726330",
+  "date_posted": "2026-11-28",
+  "age_days": 2,
+  "closed_on": "2026-12-08",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -14302,6 +14739,33 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "9abc5a55a75faa22",
+  "company": "Santander US Capital Markets",
+  "title": "Private Debt Mobilization - Sales, Associate",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4460496918"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4460496918",
+  "date_posted": "2026-11-28",
+  "age_days": 2,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "63e14e4872b03592",
   "company": "Ares Management",
   "title": "Analyst, Multi-Asset Portfolio Solutions (MAPS)",
@@ -14324,6 +14788,37 @@
   "date_posted": "2026-11-27",
   "age_days": 2,
   "closed_on": "2026-12-07",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "ba1595e113b5852f",
+  "company": "BMO Capital Markets",
+  "title": "Associate Banker",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260030520EXTERNALENUS/Associate-Banker"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Manhattan Beach, California",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260030520EXTERNALENUS/Associate-Banker",
+  "ats_req_id": "R260030520",
+  "ats_first_seen": "2026-11-30",
+  "date_posted": "2026-11-16",
+  "description": "Application Deadline: \n\n11/29/2026 \n\n Address:\n2612 N. Sepulveda Blvd \n\n Job Family Group:\nRetail Banking Sales & Service \n\n This is a part time position scheduled for 30 hrs per week. \n\n Delivers exceptional service to BMO customers and prospects. Identifies customer needs and provides advice and guidance regarding financial solutions that are in the best interests of customers. Works collaboratively within the branch and through various channels with BMO partners to deliver the desired customer experience and achieve overall business objectives.\n\n Collaborates with BMO partners to identify referral opportunities that further grow the customer’s relationship with BMO beyond personal banking.\n Welcomes and guides customers as they walk into the branch lobby, and offers advice and guidance on available digital and self-serve options with the goal of making it easy, simple, and fast to bank with BMO.\n As a lobby leader, assists in conducting client conversations about banking services to recommend alternative banking channels and  provide personal banking and investment advice.\n Meets customer transaction-based needs with seamless execution.\n Reviews customer profiles and engages customers in a needs-based conversation to identify potential opportunities and address everyday banking plans and credit card needs.\n Contributes to meeting branch business results and the customer experience.\n Supports operational activities (e.g. inventory management, escalated service requests, following up on customer applications, filing, opening and closing activities).\n Acts as a key member of a collaborative and versatile branch and market team.\n Probes to understand customer personal banking and credit card needs and integrates marketing promotions and programs into customer conversations to provide strategic advice.\n Organizes work information to ensure accuracy and completeness.\n Takes the initiative to find creative approaches that make each customer’s experience feel personal.\n Looks for ways to contribute to the ongoing improvement of the overall customer experience.\n Contributes to business results and the overall experience delivered.\n May work at multiple branches or through various channels based on market needs; work schedule may differ from week to week in terms of days worked, hours, and shifts.\n Follows through on risk and compliance processes and policies to ensure we safeguard our customers’ assets, maintain their privacy, and act in their best interest.\n Keeps current with the wider financial services marketplace, the legal and regulatory environment, and our commitment to uphold the highest ethical requirements of our industry.\n Maintains current knowledge of personal banking products, practices, and trends and integrates into customer conversations.\n Identifies and reports suspicious patterns of activity that are suspected to be related to money laundering.\n Complies with legal and regulatory requirements for the jurisdiction.\n Protects the Bank's assets in compliance with all regulatory, legal, and ethical requirements.\n Completes complex & diverse tasks within given rules/limits.\n Analyzes issues and determines next steps; escalates as required.\n Broader work or accountabilities may be assigned as needed.\n Take measured risks while protecting the bank by applying our Risk Management Framework in the execution of your role, in line with our Risk Culture and within our approved Risk Appetite, making sound and risk informed decisions that align to business strategy, protect assets, and adhere to applicable policy documents (Frameworks, Policies, Standards, Procedures and Supporting documents), laws and regulations.\n Qualifications: \n Typically between 1 – 2 years of relevant experience and/or certification in related field of study desirable or an equivalent combination of education and experience.\n Canada only: Registration to sell investment products completed or in progress (must be completed within 12 months) - as appropriate for the jurisdiction.\n Confident and experienced in the use of social media, tablets, Smart phones, online tools, and applications.\n Some experience in a consultative customer service or sales roles, with a drive to deliver a personal customer experience.\n Basic knowledge of specialized sales and business banking solutions to refer to specialists.\n Passionate commitment to helping customers.\n Drive to deliver a personal customer experience.\n A focus on results and the ability to thrive in a consultative sales and team-based environment.\n Resourceful self-starter with courage and confidence to approach customers.\n Readiness to collaborate and work in different capacities as part of a team.\n Strong interpersonal skills, including the ability to build rapport and connections with customers.\n An aptitude for listening, solving problems, and responding flexibly and creatively to new challenges.\n Basic specialized knowledge.\n Verbal & written communication skills - Good.\n Organization skills - Good.\n Collaboration & team skills - Good.\n Analytical and problem solving skills - Good.\n\n Salary : \n\n$45,000.00 - $75,000.00 \n Pay Type: \nSalaried \n The above represents BMO Financial Group’s pay range and type.\n\n Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.\n\n BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view more details of our benefits, please visit:  https://jobs.bmo.com/glo",
+  "min_years": 1,
+  "age_days": 14,
+  "closed_on": "2026-12-08",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -14352,6 +14847,191 @@
   "description": "Position Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. As a Portfolio Analytics and Strategy Specialist within PNC's Independent Risk Management organization, you will be based in Pittsburgh, PA.\n\nThe Portfolio Analytics and Strategy Specialist will provide enterprise-level oversight of credit portfolio positioning, risk-adjusted performance, and strategic governance. This role combines deep expertise in credit risk, portfolio analytics, regulatory compliance, and executive-level engagement. The individual will collaborate with senior stakeholders, ALCO (Asset and Liability Committee), and Credit governance forums to ensure robust risk management practices and deliver actionable insights that influence strategic decisions. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n Provides financial and regulatory reporting and analyses to maintain adequate controls over the financial and regulatory reporting processes. Responsible for running complex business performance, risk and operational analytics. May include the development of analytical methods/models to assess market, credit and/or operational risk of new and existing financial products. \n\n Leverages business / product expertise to rigorously analyze large datasets, improve risk adjusted returns, deliver profitable growth, and communicate conclusions. Synthesizes analytical results and develops, recommends, and implements business strategies that improve lending decisions, assist in managing risk, increase revenues, reduce exposure to losses, meet business goals, and improve performance. Establishes baselines for strategies and tracks actual performance to expectations. \n\n Applies predictive models, third party data, and other tools to develop and execute appropriate segmentation and targeting for acquisition and portfolio strategies to provide insight into portfolio risk. Manages engagements with internal and external information suppliers ensuring solution is fit for purpose while maintaining appropriate governance and oversight. \n\n Works with business, credit, data, and model development partners to design, develop, and monitor test designs and analytical reporting to track and enhance strategies. Designs / enhances standard reporting suites for regular product / portfolio reviews. \n\n Collaborates with the line of business, Finance, and Risk partners to assess and establish credit risk appetite and to understand its implications, as well as to establish policies and procedures governing the identification, monitoring, and management of risk appetite. \n\n PNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n Customer Focused - Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n Managing Risk - Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.\n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Preferred Skills \nAnalytical Thinking, Credit Risks, Data Analytics, Financial Analysis, Microsoft Power Business Intelligence (BI), Model Development, Operational Risks, Quantitative Models, Risk Appetite, Tableau (Software) \n\n Competencies \nAnalytical Approach, Banking Products, Big Data Management and Analytics, Business Analytics, Credit Risk, Mathematics of Financial Instruments, Operational Risk, Performance Measurement, Predictive Analytics, Pricing Models and Analytics, Regulatory Environment - Financial Services, Risk Management Banking \n\n Work Experience \nRoles at this level typically require a university / college degree, with 5+ years of industry-relevant experience. Specific certifications are often required. In lieu of a degree, a comparable combination of education, job specific certification(s), and experience (including military service) may be considered. \n\n Education \nBachelors \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nNo Required License(s) \n\n Pay Transparency \n\nBase Salary: $91,000.00 – $202,000.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 07/27/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to help meet your needs now and in the future. Depending on your eligibility, options for full-time employees include: medical/prescription drug coverage (with a Health Savings Account feature), dental and vision options; employee and spouse/child life insurance; short and long-term disability protection; 401(k) with PNC match, pension and stock purchase plans; dependent care reimbursement account; back-up child/elder care; adoption, surrogacy, and doula reim",
   "age_days": 5,
   "closed_on": "2026-12-05",
+  "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "1aaff5dbb5445827",
+  "company": "Société Générale",
+  "title": "ETD Electronic Sales/Trader",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4496369902"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4496369902",
+  "date_posted": "2026-11-30",
+  "age_days": 0,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "db60ca8e5c0efd13",
+  "company": "D.A. Davidson Companies",
+  "title": "Institutional Equities – Sales Trader",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4427124970"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4427124970",
+  "date_posted": "2026-11-29",
+  "age_days": 1,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "723dd2ad741cc41d",
+  "company": "Santander US Capital Markets",
+  "title": "Trade Finance Origination Associate",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4429848890"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4429848890",
+  "date_posted": "2026-11-29",
+  "age_days": 1,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "0247864bd1c50ff6",
+  "company": "T3 Global",
+  "title": "Proprietary Trader",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4452682619"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Hoboken, NJ, USA",
+  "loc_bucket": "NJ-Hudson",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4452682619",
+  "date_posted": "2026-11-28",
+  "age_days": 2,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "e43d43d9e9ec2ff2",
+  "company": "Hermès",
+  "title": "Sales Specialist, Meatpacking",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4487374168"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4487374168",
+  "date_posted": "2026-11-28",
+  "age_days": 2,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "1d0426220b637669",
+  "company": "BOGGI MILANO",
+  "title": "Sales Advisor - NYC",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4431990097"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-11-30",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4431990097",
+  "date_posted": "2026-11-28",
+  "age_days": 2,
+  "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "1533b6b700ba91db",
+  "company": "Truist Securities",
+  "title": "2027 Wholesale Analyst Programs: Client Coverage & Credit",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "sitemap": "https://careers.truist.com/us/en/job/TBJTBFUSR0122263EXTERNALENUS/2027-Wholesale-Analyst-Programs-Client-Coverage-Credit",
+   "indeed": "https://careers.truist.com/us/en/job/TBJTBFUSR0122263EXTERNALENUS/2027-Wholesale-Analyst-Programs-Client-Coverage-Credit?utm_source=indeed&utm_medium=phenom-feeds",
+   "linkedin": "https://www.linkedin.com/jobs/view/4496533005"
+  },
+  "sources": [
+   "sitemap",
+   "indeed",
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-03",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://careers.truist.com/us/en/job/TBJTBFUSR0122263EXTERNALENUS/2027-Wholesale-Analyst-Programs-Client-Coverage-Credit",
+  "ats_req_id": "R0122263",
+  "ats_first_seen": "2026-12-01",
+  "date_posted": "2026-12-02",
+  "description": "The position is described below. If you want to apply, click the Apply Now button at the top or bottom of this page. After you click Apply Now and complete your application, you'll be invited to create a profile, which will let you see your application status and any communications. If you already have a profile with us, you can log in to check status. \n\n Need Help? \n\n If you have a disability and need assistance with the application, you can request a reasonable accommodation. Send an email to Accessibility (accommodation requests only; other inquiries won't receive a response). \n\n Regular or Temporary: \nRegular \n Language Fluency:  English (Required)\n\n Work Shift: \n1st shift (United States of America) \n\n Please review the following job description: \n\nThe Wholesale Client Coverage & Credit Analyst participates in a two-year rotational program designed to build a strong foundation in commercial banking, credit analysis, risk assessment, portfolio management, and relationship management. Through formal training and rotational assignments, the analyst evaluates financial and industry information, supports credit and client-coverage activities, and develops the technical skills, business judgment, and client perspective needed for a future role as a credit professional or banker. \n\n The Role: \n\n As a Wholesale Client Coverage & Credit Analyst, you will build a strong foundation in commercial banking, credit analysis, risk assessment, and relationship management. This two-year program is designed to help early career talent develop the technical skills, business knowledge, and client perspective needed for a future career as a credit professional or banker.\n\n The program begins with hands-on training focused on credit fundamentals, financial analysis, and real-world client scenarios. After initial training, analysts complete two rotations that deepen credit experience and broaden exposure across Wholesale Banking.\n\n Year 1: Analysts are placed on a credit team to develop core skills in underwriting, financial analysis, portfolio management, and risk assessment.\n Year 2: Analysts rotate into another credit team or a banking role, based on business needs and the analyst’s program path.\n\n Throughout the program experience analysts gain exposure to key areas that shape the client experience and credit process, for example: \n Credit Analysis : Evaluate financial performance, industry trends, borrower risk, and repayment capacity.\n Commercial Banking : Learn how relationship teams support clients through lending, treasury solutions, and strategic advice.\n Specialized Industries : Understand industry-specific client needs, business models, and underwriting considerations.\n Credit Risk & Portfolio Management : See how lenders assess, monitor, and manage credit exposure over the life of a client relationship.\n Real Estate : Gain exposure to real estate lending, underwriting, valuation fundamentals, market analysis, and portfolio management. Participants may work alongside teams supporting Commercial Real Estate, Real Estate Corporate Banking, National Real Estate, Grandbridge, and Community Capital businesses to understand how financing solutions are structured across diverse property types and client segments.\n\n What to Expect: \n\n Throughout the program, analysts will strengthen their analytical thinking, business judgment, and problem-solving skills while building a practical understanding of credit and client coverage.\n\n Analysts receive formal technical training, mentorship, networking opportunities, exposure to business leaders, and meaningful project work designed to accelerate professional growth.\n\n At the conclusion of the two-year program, analysts will be considered for permanent placement opportunities based on performance, skills, role availability, and business needs. Geographic opportunities may be available across the Truist footprint.\n\n Essential Job Duties: \n Following is a summary of the essential functions for this job. Other duties may be performed, both major and minor, which are not mentioned below. Specific activities may change from time to time.\n\n Participate in an initial 4–6 week immersive training program designed to build foundational knowledge in credit fundamentals, financial statement and cash flow analysis, risk assessment, and commercial banking. Apply concepts through hands-on exercises, case studies, and real-world client scenarios in preparation for rotational assignments.\n\n Following initial training, analysts will apply these skills in rotational assignments, with responsibilities varying based on business area and assignment and generally including:\n\n Analyze borrower financial statements, tax returns, cash flow, leverage, liquidity, repayment capacity, industry conditions, and other relevant information to assess creditworthiness and risk.\n Prepare financial spreads, projections, sensitivity analyses, risk-rating support, credit presentations, and written summaries for new requests, renewals, amendments, and periodic reviews.\n Support underwriting and transaction execution by gathering diligence, identifying key risks and mitigants, evaluating proposed terms, and coordinating with banking, credit, legal, operations, and risk partners.\n Assist with portfolio management activities, including annual reviews, covenant monitoring, exposure tracking, risk-rating evaluation, exception follow-up, and identification of emerging credit concerns.\n Make initial recommendations for credit worthiness of clients based on the analysis of client financial statements; make initial recommendations of action steps needed for client portfolios and highlighting emerging credit concerns, based on portfolio reviews. Make minor decisions on work execution.\n Support relationship and coverage teams in understanding client businesses, industries, financing needs, and opportunities to deliver lending, treasury, and other Wholesale Banking solutions.\n For assignments involving real estate,",
+  "age_days": 1,
+  "salary": "85,000-93,500 yearly",
+  "closed_on": "2026-12-08",
   "closed_why": "removed from company careers site"
  },
  {
