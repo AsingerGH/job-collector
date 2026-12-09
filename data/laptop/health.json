@@ -1,31 +1,30 @@
 {
  "runner": "laptop",
- "run_at": "2026-12-08T00:05:15.565769+00:00",
- "minutes": 19.4,
- "raw": 3701,
- "kept": 140,
- "live": 208,
- "new_today": 16,
+ "run_at": "2026-12-09T00:05:18.013602+00:00",
+ "minutes": 17.0,
+ "raw": 3728,
+ "kept": 132,
+ "live": 218,
+ "new_today": 8,
  "filter_reasons": {
-  "location": 2436,
-  "ok": 174,
-  "function": 866,
-  "seniority": 210,
-  "internship-wrong-year": 15
+  "location": 2487,
+  "ok": 167,
+  "function": 856,
+  "seniority": 202,
+  "internship-wrong-year": 16
  },
  "boards": {
   "linkedin": {
-   "ok": 2,
-   "errors": 6,
-   "rows": 50,
+   "ok": 1,
+   "errors": 3,
+   "rows": 25,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 20
+   "skipped": 24
   }
  },
- "ats_ok": 40,
+ "ats_ok": 41,
  "ats_failed": {
-  "Morgan Stanley": "GET https://morganstanley.eightfold.ai/api/apply/v2/jobs failed: 403 Client Error: FORBIDDEN for url: https://morganstanley.eightfold.ai/api/apply/v2/jobs?domain=morganstanley.com&query=analyst&start=0&num=10&sort_by=timestamp",
-  "Nasdaq": "POST https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs failed: 403 Client Error: Forbidden for url: https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs"
+  "Morgan Stanley": "GET https://morganstanley.eightfold.ai/api/apply/v2/jobs failed: 403 Client Error: FORBIDDEN for url: https://morganstanley.eightfold.ai/api/apply/v2/jobs?domain=morganstanley.com&query=analyst&start=0&num=10&sort_by=timestamp"
  },
  "coverage": {
   "Goldman Sachs": {
@@ -50,7 +49,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 5
   },
   "Bank of America": {
    "tier": 1,
@@ -66,13 +65,13 @@
    "ok": true,
    "open_roles_read": 204,
    "error": "",
-   "live_in_pool": 13
+   "live_in_pool": 14
   },
   "Wells Fargo": {
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 48,
+   "open_roles_read": 49,
    "error": "",
    "live_in_pool": 5
   },
@@ -96,7 +95,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 49,
+   "open_roles_read": 53,
    "error": "",
    "live_in_pool": 5
   },
@@ -106,7 +105,7 @@
    "ok": true,
    "open_roles_read": 111,
    "error": "",
-   "live_in_pool": 11
+   "live_in_pool": 13
   },
   "UBS": {
    "tier": 1,
@@ -160,7 +159,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 69,
+   "open_roles_read": 71,
    "error": "",
    "live_in_pool": 1
   },
@@ -168,7 +167,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 172,
+   "open_roles_read": 177,
    "error": "",
    "live_in_pool": 2
   },
@@ -192,7 +191,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 97,
+   "open_roles_read": 98,
    "error": "",
    "live_in_pool": 13
   },
@@ -232,7 +231,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 41,
+   "open_roles_read": 42,
    "error": "",
    "live_in_pool": 5
   },
@@ -240,7 +239,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 141,
+   "open_roles_read": 146,
    "error": "",
    "live_in_pool": 6
   },
@@ -248,7 +247,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 192,
+   "open_roles_read": 197,
    "error": "",
    "live_in_pool": 10
   },
@@ -264,7 +263,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 48,
+   "open_roles_read": 49,
    "error": "",
    "live_in_pool": 2
   },
@@ -320,7 +319,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 40,
+   "open_roles_read": 41,
    "error": "",
    "live_in_pool": 1
   },
@@ -328,7 +327,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 49,
+   "open_roles_read": 48,
    "error": "",
    "live_in_pool": 0
   },
@@ -336,7 +335,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 78,
+   "open_roles_read": 85,
    "error": "",
    "live_in_pool": 2
   },
@@ -352,7 +351,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 237,
+   "open_roles_read": 249,
    "error": "",
    "live_in_pool": 0
   },
@@ -360,7 +359,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 92,
+   "open_roles_read": 94,
    "error": "",
    "live_in_pool": 1
   },
@@ -392,7 +391,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 221,
+   "open_roles_read": 222,
    "error": "",
    "live_in_pool": 7
   },
@@ -408,7 +407,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 203,
+   "open_roles_read": 204,
    "error": "",
    "live_in_pool": 1
   },
@@ -480,7 +479,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 35,
+   "open_roles_read": 34,
    "error": "",
    "live_in_pool": 2
   },
@@ -544,7 +543,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 45,
+   "open_roles_read": 47,
    "error": "",
    "live_in_pool": 7
   },
@@ -783,9 +782,9 @@
   "Nasdaq": {
    "tier": 2,
    "method": "workday",
-   "ok": false,
-   "open_roles_read": null,
-   "error": "POST https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs failed: 403 Client Error: Forbidden ",
+   "ok": true,
+   "open_roles_read": 0,
+   "error": "",
    "live_in_pool": 3
   },
   "Intercontinental Exchange": {
@@ -800,15 +799,15 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 91,
+   "open_roles_read": 94,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 2
   },
   "CME Group": {
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 65,
+   "open_roles_read": 62,
    "error": "",
    "live_in_pool": 2
   },
@@ -832,7 +831,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 107,
+   "open_roles_read": 105,
    "error": "",
    "live_in_pool": 1
   },
@@ -1056,7 +1055,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 166,
+   "open_roles_read": 170,
    "error": "",
    "live_in_pool": 2
   },
@@ -1104,7 +1103,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 17,
+   "open_roles_read": 16,
    "error": "",
    "live_in_pool": 0
   },
@@ -1176,9 +1175,9 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 160,
+   "open_roles_read": 166,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "AllianceBernstein": {
    "tier": 2,
@@ -1192,7 +1191,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 83,
+   "open_roles_read": 80,
    "error": "",
    "live_in_pool": 8
   },
@@ -1200,7 +1199,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 124,
+   "open_roles_read": 126,
    "error": "",
    "live_in_pool": 0
   },
@@ -1208,7 +1207,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 134,
+   "open_roles_read": 130,
    "error": "",
    "live_in_pool": 0
   },
@@ -1232,7 +1231,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 147,
+   "open_roles_read": 144,
    "error": "",
    "live_in_pool": 0
   },
@@ -1264,7 +1263,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 49,
+   "open_roles_read": 50,
    "error": "",
    "live_in_pool": 4
   },
@@ -1328,7 +1327,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 61,
+   "open_roles_read": 64,
    "error": "",
    "live_in_pool": 0
   },
@@ -1370,7 +1369,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Global X ETFs": {
    "tier": 2,
