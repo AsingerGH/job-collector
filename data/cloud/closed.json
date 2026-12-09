@@ -1170,35 +1170,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "0cf381a7cf7f250d",
-  "company": "NYU Langone Health",
-  "title": "Research Data Associate",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "indeed": "https://jobs.silkroad.com/NYULangone/NYULHCareers/jobs/128138/?source=Indeed.com"
-  },
-  "sources": [
-   "indeed"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://jobs.silkroad.com/NYULangone/NYULHCareers/jobs/128138/?source=Indeed.com",
-  "date_posted": "2026-11-21",
-  "salary": "53,797-53,797 yearly",
-  "description": "NYU Grossman School of Medicine is one of the nation's top-ranked medical schools. For 175 years, NYU Grossman School of Medicine has trained thousands of physicians and scientists who have helped to shape the course of medical history and enrich the lives of countless people. An integral part of NYU Langone Health, the Grossman School of Medicine at its core is committed to improving the human condition through medical education, scientific research, and direct patient care. At NYU Langone Health, equity and inclusion are fundamental values. We strive to be a place where our exceptionally talented faculty, staff, and students of all identities can thrive. We embrace inclusion and individual skills, ideas, and knowledge.\n  \n  \n*For more information, go to* *med.nyu.edu*, and interact with us on *LinkedIn*, *Glassdoor*, *Indeed*, *Facebook*, *X* *and* *Instagram*.\n\n**Position Summary:**  \nWe have an exciting opportunity to join our team as a Research Data Associate.\n  \n  \nThe Research Data Associate (RDA) will provide technical and administrative support for clinical and translational research studies conducted through the Center for Cognitive Neurology (CCN) and affiliated research programs at NYU Langone Health, with a primary focus on supporting the MONITOR-AD study. The position will assist with research data collection, entry, validation, quality control, and maintenance of accurate participant records across multiple research databases and electronic data capture systems.  \nWorking under the supervision of research data management leadership and in collaboration with research coordinators, investigators, and laboratory personnel, the RDA will support research data management activities, including data verification, discrepancy resolution, preparation of datasets for national research repositories, and maintenance of study documentation. The position will also support biospecimen processing, inventory management, specimen tracking, and biorepository operations in accordance with established research protocols and standard operating procedures.  \nThe position requires strong organizational skills, attention to detail, and the ability to manage multiple research-related tasks while ensuring data integrity, accurate documentation, and compliance with institutional policies and regulatory requirements.\n\n**Job Responsibilities:**\n\n* Provides research data management and technical support for clinical and translational research studies, including MONITOR-AD and other assigned projects.\n* Collects, enters, reviews, and maintains clinical and research data in REDCap and other electronic data capture systems, ensuring accuracy, completeness, and consistency with source documentation.\n* Performs data quality control, validation, and reconciliation; identifies discrepancies, resolves data queries, and obtains missing or corrected information.\n* Assists with preparing, validating, and submitting research datasets to national research repositories and other designated data-sharing platforms, including resolving submission errors and queries.\n* Maintains accurate electronic case report forms, research records, and data tracking logs, and assists with preparing datasets, reports, and summaries for investigators and collaborating institutions.\n* Performs biospecimen processing, including specimen handling, centrifugation, aliquoting, labeling, and preparation for storage or shipment in accordance with established protocols.\n* Supports biorepository operations, including specimen receipt, inventory management, retrieval, storage, distribution, and maintenance of accurate records in laboratory information management systems.Performs specimen inventory quality control and reconciliation, verifies specimen identifiers and documentation, and assists with resolving discrepancies.\n* Prepares specimen collection and processing kits, maintains laboratory supplies, and assists with packaging and shipping biological materials in accordance with established procedures.\n* Collaborates with investigators, research coordinators, laboratory personnel, and data management staff to support accurate and timely collection, management, and transfer of research data and biological materials.\n* Maintains research documentation, safeguards confidential participant information, and follows institutional policies, IRB requirements, HIPAA regulations, and established research protocols.\n* Performs other related duties as assigned.\n\n  \n\n**Minimum Qualifications:**  \nTo qualify you must have a Associate's degree plus one year related experience or equivalent combination of education and experience. Computer literate with good interpersonal, writing and verbal communication skills.\n\n**Preferred Qualifications:**  \nBachelor's degree in a health science, biological science, public health, psychology, computer science, or related field, or an equivalent combination of education and relevant experience, consistent with institutional requirements. Strong organizational skills, attention to detail, and ability to maintain accurate research records. Proficiency with Microsoft Office applications, particularly Excel. Ability to learn and use electronic data capture systems and research databases. Effective written and verbal communication skills. Ability to work independently and collaboratively in a multidisciplinary research environment. Previous experience in clinical research, research data management, or a laboratory research setting. Familiarity with REDCap, electronic case report forms, or other research data management systems. Experience with data entry, quality control, data validation, or research reporting. Familiarity with research data preparation, validation, and submission to national repositories or collaborative research databases. Experience with biospecimen processing, specimen tracking, laboratory information management systems, or biorepository operations.  \nUnderstanding of research protocols, HIPAA, IRB requireme",
-  "age_days": 3,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "aca1a02d6be1ca38",
   "company": "Zip Co",
   "title": "Treasury Analyst",
@@ -1909,6 +1880,39 @@
   "closed_why": "removed from company job system"
  },
  {
+  "id": "58329ffe5c9c76f2",
+  "company": "J.P. Morgan",
+  "title": "Quantitative Trading & Research - Algorithmic Execution - Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808419",
+   "indeed": "https://JPMorganChase.contacthr.com/154332234",
+   "linkedin": "https://www.linkedin.com/jobs/view/4494487249"
+  },
+  "sources": [
+   "oracle",
+   "indeed",
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, United States",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808419",
+  "ats_req_id": "210808419",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-11-23",
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nThe Quantitative Trading & Research (QTR) Algorithmic Execution group is looking for an associate with the focus on algorithmic execution across macro. The ATS group is one of the biggest execution algo providers. The objective is to research, implement and support state-of-the art algorithmic execution strategies for institutional clients\n\n**Job summary**\n\nAs an Analyst or Associate in our Algorithmic Execution team, you will collaborate closely with sales and technology partners to design, implement, and support cutting-edge trading strategies. Your work will directly impact the efficiency and success of institutional trading, leveraging advanced analytics and technology to deliver best-in-class solutions.\n\n**Job responsibilities**\n\n* Partner with sales to identify and design algorithmic trading solutions tailored to client needs\n* Own algorithmic trading risk and resolve day-to-day execution issues\n* Analyze trading data to identify patterns and revenue opportunities\n* Formulate, analyze, and back test execution strategies\n* Collaborate across teams to deliver innovative solutions and share insights\n* Provide regular reporting and updates to senior stakeholders\n* Maintain strong controls in accordance with company policies and regulatory requirements\n\n**Required qualifications, capabilities, and skills**\n\n* Degree in computer science or other quantitative field\n* Strong Java coding skills and experience in algorithmic execution\n* Ability to analyze large data sets and extract actionable insights\n* Excellent communication skills, able to articulate complex concepts clearly\n* Attention to detail, adaptable, and eager to learn\n* Inclusive leadership and collaboration skills\n\n**Preferred qualifications, capabilities, and skills**\n\n* Interest in client interaction and engagement\n* Interest in market microstructures and quantitative trading\n* Experience in data handling using KDB\n* Familiarity with modern front-end and cloud technologies\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",
+  "age_days": 8,
+  "salary": "110,000-125,000 yearly",
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "f6e27aff8f5adae7",
   "company": "J.P. Morgan",
   "title": "Global Corporate Banking - Subsidiary Banking - Analyst",
@@ -1973,6 +1977,34 @@
   "age_days": 7,
   "salary": "110,000-125,000 yearly",
   "closed_on": "2026-12-02",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "75249326c0bbed78",
+  "company": "J.P. Morgan",
+  "title": "Product Sales Specialist [Multiple Positions Available]",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808695"
+  },
+  "sources": [
+   "oracle"
+  ],
+  "flags": [],
+  "location": "Jersey City, NJ, United States",
+  "loc_bucket": "NJ-Hudson",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808695",
+  "ats_req_id": "210808695",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-11-23",
+  "description": "Build relationships across diverse client teams. Drive targeting campaigns.",
+  "age_days": 8,
+  "closed_on": "2026-12-09",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -3509,6 +3541,39 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "5cc16eafda1acd4b",
+  "company": "Morgan Stanley",
+  "title": "Equity Research – Analyst/Associate, Utilities & Clean Tech Associate (New York)",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://morganstanley.eightfold.ai/careers/job?domain=morganstanley.com&pid=549801216267",
+   "linkedin": "https://www.linkedin.com/jobs/view/4487360547"
+  },
+  "sources": [
+   "indeed",
+   "linkedin"
+  ],
+  "flags": [
+   "asks-2yrs",
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://morganstanley.eightfold.ai/careers/job?domain=morganstanley.com&pid=549801216267",
+  "date_posted": "2026-11-06",
+  "salary": "110,000-200,000 yearly",
+  "description": "**Research**\n\nMorgan Stanley Investment Research is uniquely committed to being an essential part of our clients' investment process. We strive to be the sell-side research provider that best understands the buy side. Through relevant and timely conversations with leading investors, we focus resources on risk-reward essentials: identifying the investor debates, assessing the potential outcomes, and uncovering the evidence our clients need to validate their investment decisions. Our equity analysts cover some 3,000 stocks; our economists, strategists and fixed income analysts cover all major regions and other asset classes around the globe.\n\n  \n\n**Equity Research**\n\nThe Equity Research department is responsible for researching macroeconomic and microeconomic conditions, along with company fundamentals. It also collects and analyses financial information to make investment recommendations on stocks in specific sectors. Research analysts build financial models to explore alternative scenarios, examine industries and communicate with companies and investors. Equity Research team members discuss their analysis and investment recommendations in research notes. A career in investment research at Morgan Stanley demands a commitment to excellence and a passion for the markets as well as the highest level of integrity.\n\nWe are seeking an **Analyst-level** or **Associate-level** individualto join our Clean Energy & Utilities Research Team in New York City\n\n  \n\n* Create and maintain financial and industry models, leveraging skills in accounting, finance, and economics\n* Translate company, industry, sector, market, and alternative data into insightful research reports with clear investment debates, differentiated conclusions, and actionable stock calls\n* Collaborate with cross-functional teams to produce larger industry and thematic reports, including research spanning Autos, Thematic, Tech/Data Centers, Industrials, E&P, Midstream, and Policy\n* Develop and maintain relationships with management of companies under coverage, investor relations personnel, industry specialists, and other key opinion leaders\n* Engage with institutional investors by responding to in-depth questions, addressing bespoke requests, and helping communicate the team’s highest-conviction views\n* Support internal sales and trading teams with timely analysis of sector breaking news\n* Adopt and apply AI-enabled research tools judiciously to accelerate information gathering, model maintenance, data analysis, and workflow execution while maintaining analytical rigor, source verification, and quality control\n* Conduct industry diligence and primary research through surveys, expert conference calls, and channel checks to evaluate industry trends\n  \n\nThe candidate will have 2 to 5 years of professional experience in Finance or Accounting\n\n* 2–5 years of professional experience in equity research or investment banking, including significant experience with the clean energy or the utilities sectors\n* Proven experience using Excel to build and maintain financial models; advanced Excel proficiency is required\n* Strong written and verbal communication skills, with the ability to present analysis clearly, defend conclusions, and contribute positively in client-facing discussions\n* Demonstrated interest in public markets and a genuine curiosity about what drives stock performance, investor debates, and valuation\n* Comfort adopting AI-enabled tools and new technologies to improve research efficiency, with the judgment to verify outputs, protect data integrity, and apply tools appropriately\n* Demonstrated strong attention to detail and commitment to accuracy\n* Ability to adapt quickly and work well under pressure\n* High EQ, strong personal drive, intellectual curiosity, organizational discipline, and a team-oriented mindset\n* CFA designation or progress toward CFA preferred\n\n**WHAT YOU CAN EXPECT FROM MORGAN STANLEY:**\n\nAt Morgan Stanley, we raise, manage and allocate capital for our clients – helping them reach their goals. We do it in a way that’s differentiated – and we’ve done that for 90 years. Our values - putting clients first, doing the right thing, leading with exceptional ideas, committing to diversity and inclusion, and giving back - aren’t just beliefs, they guide the decisions we make every day to do what's best for our clients, communities and more than 80,000 employees in 1,200 offices across 42 countries. At Morgan Stanley, you’ll find an opportunity to work alongside the best and the brightest, in an environment where you are supported and empowered. Our teams are relentless collaborators and creative thinkers, fueled by their diverse backgrounds and experiences. We are proud to support our employees and their families at every point along their work-life journey, offering some of the most attractive and comprehensive employee benefits and perks in the industry. There’s also ample opportunity to move about the business for those who show passion and grit in their work.\n\nTo learn more about our offices across the globe, please copy and paste https://www.morganstanley.com/about-us/global-offices into your browser.\n\nExpected base pay rates for the role will be between $110,000 and $125,000 per year for Analyst, and between $150,000 and $200,000 per year for Associate, at the commencement of employment. However, base pay if hired will be determined on an individualized basis and is only part of the total compensation package, which, depending on the position, may also include commission earnings, incentive compensation, discretionary bonuses, other short and long-term incentive packages, and other Morgan Stanley sponsored benefit programs.\n\nMorgan Stanley is an equal opportunity employer committed to building and maintaining a workforce that is diverse in experience and background. Our recruiting efforts reflect our strong commitment to a culture of inclusion, where individuals are hired, developed, and advanced based on their skill",
+  "min_years": 2,
+  "age_days": 25,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "a40d5a41b673aff2",
   "company": "Kpler",
   "title": "Account Executive, New Business — Metals & Agriculture",
@@ -4826,6 +4891,38 @@
   "description": "**The position is described below. If you want to apply, click the Apply Now button at the top or bottom of this page. After you click Apply Now and complete your application, you'll be invited to create a profile, which will let you see your application status and any communications. If you already have a profile with us, you can log in to check status.**\n\nNeed Help?\n\n*If you have a disability and need assistance with the application, you can request a reasonable accommodation. Send an email to* *Accessibility* *(accommodation requests only; other inquiries won't receive a response).*\n\n**Regular or Temporary:**\n\nRegular\n\n**Language Fluency:** English (Required)\n\n**Work Shift:**\n\n1st shift (United States of America)\n\n### **Please review the following job description:**\n\nResponsible for the general servicing and support of the Financial Advisors. This includes administrative and operational support, business development assistance, and providing a consistent and effective level of client servicing when the Financial Advisor is unavailable.\n\nESSENTIAL DUTIES AND RESPONSIBILITIES\n\nFollowing is a summary of the essential functions for this job. Other duties may be performed, both major and minor, which are not mentioned below. Specific activities may change from time to time.\n\n1. Assist Financial Advisors in servicing clients including preparing financial plans, conducting investment research and completing client trades and transactions.\n\n2. Receive and place orders as directed from Financial Advisor and assigned clients. Reply to queries regarding general market information such as quotes and news, as well as trading and order features such as GTC expiration dates and settlement.\n\n3. Process corporate actions where a license is warranted, such as tender offers, optional dividends and the exercise of warrants and rights.\n\n4. Schedule and confirm client appointments, enter data in SalesForce, create meeting agendas and summaries, prepare/coordinate marking events and perform general administrative functions such as answer and return calls, manage the expense report process, prepare routine client correspondence and perform maintenance of client records.\n\n5. Manage the financial advisor's calendar to maximize the appointments' productivity by minimizing travel time and anticipating the time frame required for presentation and answering of questions.\n\n6. Maximize sales opportunities by contacting potential investment clients based on internal and bank leads. Use product and industry knowledge to identify existing client, account, and product attributes that present sales potential.\n\n7. Provide operational guidance to Financial Advisors ranging from systems navigation to document fulfillment.\n\n8. Ensure new business paperwork is accurately successfully submitted. This includes preparing forms to be presented to clients, obtaining appropriate signatures, submission and follow-up of new account documentation.\n\n9. Mitigate risk through appropriate authentication standards. This includes the authentication of incoming and outgoing client calls. Required to perform authentication callbacks for high risk transactions, such as third party distributions, profile changes and wires.\n\n10. Maintain a professional environment and create a positive impression.\n\n11. Submit and process certain operational requests as instructed by the Financial Advisor and/or client. These may include: funds distributions, deposits of checks, journals, client and account updates, ACAT initiation and other operational tasks.\n\n12. Work in coordination with the Financial Advisor to ensure certain reports are reviewed and addressed, such as insufficient funds for periodic distributions and RMDs not met.\n\n13. May assist with physical branch location needs, such as opening, closing, general requests for maintenance or service.\n\nQUALIFICATIONS\n\nRequired Qualifications:\n\nThe requirements listed below are representative of the knowledge, skill and/or ability required. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions.\n\n1. Bachelor's degree or equivalent experience and related training.\n\n2. Experience in the securities industry and/or a sales assistant role.\n\n3. Knowledge of securities markets and brokerage accounts.\n\n4. Knowledge of the features and attributes of annuity products.\n\n5. FINRA SIE, Financial Industry Regulatory Authority (FINRA) Series 7 and Series 66 licenses.\n\n6. Exceptional telephone skills and the ability to appropriately interact with clients of all experience levels regarding securities transactions and brokerage accounts.\n\n7. Effective time management skills.\n\n8. Ability to communicate effectively and professionally with clients, managers and other teammates.\n\n9. Ability to evaluate, assimilate and utilize detailed and complex written and verbal technical information.\n\n10. Ability to work in a self-directed fashion.\n\n11. Demonstrated proficiency in basic computer applications, such as Microsoft Office software products.\n\nPreferred Qualifications:\n\n1. Three years of experience in the securities industry.\n\n2. Previous sales and/or banking experience.\n\n3. Bachelor's degree in business, accounting, finance, banking or equivalent education and related training.\n\n4. Demonstrated experience in a call center or brokerage office environment, preferably focusing on outbound sales calls.\n\nThe annual base salary for this position is $65,000 - $80,000.\n\n**General Description of Available Benefits for Eligible Employees of Truist Financial Corporation:** All regular teammates (not temporary or contingent workers) working 20 hours or more per week are eligible for benefits, though eligibility for specific benefits may be determined by the division of Truist offering the position. Truist offers medical, dental, vision, life insurance, disability, accidental death and dismemberment, tax-preferred savings accounts, and a 401k plan to teammates. Teammates also receive no ",
   "age_days": 11,
   "closed_on": "2026-12-02",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "60690bf87c7f8dd6",
+  "company": "J.P. Morgan",
+  "title": "Quantitative Trading & Research - EM Rates - Associate",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://JPMorganChase.contacthr.com/154175151",
+   "linkedin": "https://www.linkedin.com/jobs/view/4488706601"
+  },
+  "sources": [
+   "indeed",
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site",
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://JPMorganChase.contacthr.com/154175151",
+  "date_posted": "2026-11-07",
+  "salary": "150,000-200,000 yearly",
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\n**Team Overview**\n-----------------\n\nThe EM Rates Quantitative Trading team in New York is a dynamic team responsible for coordinating with the larger team to determine the desk's profitability. This team covers a wide range of responsibilities, including designing, trading, and execution strategies across **EM Rates products** — Bonds, Interest Rate Swaps (IRS), FX Swaps, and Repo on Government Bonds.\n\n**Job Summary**\n---------------\n\nAs an Analyst or Associate within Quantitative Trading & Research (QTR) EM Rates Quantitative Trading team, you will work as part of the QTR front-office team on the trading floor in Sao Paulo or New York. Given the dynamic nature of the environment, this role is tailored for an individual who is responsible, independent, and able to work in smooth coordination with the larger team to determine the desk's profitability. You will get a chance to cover a wide range of responsibilities, including designing trading and execution strategies for EM Rates products (Bonds, IRS, FX Swaps, and Repo Government Bonds); researching micro-patterns and trends; building, maintaining, and upgrading applications and tools; and supporting day-to-day operations.\n\n**Job Responsibilities**\n------------------------\n\n* Create, modify, and implement algorithmic orders to execute EM Rates products—Bonds, IRS, FX Swaps, and Repo Government Bonds—for clients and internal manual traders.\n* Work closely with Technology to develop scalable, low-latency infrastructure that meets business needs.\n* Leverage internal and non-public sources of liquidity to optimize electronic price discovery and hedging across EM Rates instruments.\n* Review, monitor, and track daily P&L from electronic market-making activity.\n* Contribute to the design and enhancement of electronic market-making trading systems across Bonds, IRS, FX Swaps, and Repo Government Bonds.\n* Perform statistical analysis of algorithmic order execution for internal use and to drive iterative improvements.\n* Understand and consistently follow the firm's approach and policies for managing risk in the EM Rates business, as well as applicable legal and regulatory requirements.\n\n**Required Qualifications, Capabilities, and Skills**\n-----------------------------------------------------\n\n* Demonstrate a strong interest in market microstructure and quantitative trading, with particular relevance to EM Rates products (Bonds, IRS, FX Swaps, and Repo Government Bonds).\n* Strong design and programming skills are essential, with a primary focus on object-oriented programming languages (**C++**, **Java**, **C#**, etc.) and **Python**.\n* Apply agile development practices within a front-office trading environment and exhibit excellent verbal and written communication skills, as the position involves frequent interaction with different teams across the firm, including many non-technical users.\n* Think strategically and creatively when faced with problems and opportunities, eagerly seeking new ways of doing things and understanding the benefits of leveraging the firm's scale.\n* Understanding of different types of risk and the ability to discuss in detail ways of managing those risks within EM Rates markets is required.\n* Ability to communicate concepts and ideas, both verbally and via documentation, and defend their validity while tailoring messages to different audiences.\n\n**Preferred Qualifications, Capabilities, and Skills**\n\n* A degree in Engineering, Mathematics, Physics, Computer Science, or an equivalent discipline\n* Direct experience with agile software methodologies.\n* Experience in macro markets, particularly EM Rates products such as Bonds, IRS, FX Swaps, and Repo on Government Bonds.\n* General trading concepts and terminology, is strongly preferred, as is experience working with electronic venues relevant to these products.\n* Demonstrated proficiency with AI-assisted coding tools (e.g., Copilot-style code generation and completion assistants)\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation",
+  "age_days": 24,
+  "closed_on": "2026-12-09",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -12115,34 +12212,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "cc2f947a4c51430f",
-  "company": "PNC",
-  "title": "Asset Management Group Undergraduate Intern",
-  "first_seen": "2026-11-25",
-  "urls": {
-   "sitemap": "https://careers.pnc.com/global/en/job/R242550/Asset-Management-Group-Undergraduate-Intern"
-  },
-  "sources": [
-   "sitemap"
-  ],
-  "flags": [],
-  "location": "Phoenix, Arizona; Chicago, Illinois; Dallas, Texas",
-  "loc_bucket": "Chicago",
-  "track": "internship",
-  "last_seen": "2026-11-27",
-  "status": "closed",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://careers.pnc.com/global/en/job/R242550/Asset-Management-Group-Undergraduate-Intern",
-  "ats_req_id": "R242550",
-  "ats_first_seen": "2026-11-25",
-  "date_posted": "2026-11-25",
-  "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a(n) Asset Management Group Intern within PNC's Asset Management Group organization, you will be based in Phoenix, Dallas, or Chicago. \n\n Participates as an intern in the PNC summer internship program.\n Performs or assists with the core activities of the group by applying knowledge learned to drive business results (e.g. deal, sales, or process support, internal or external customer interaction, or supporting internal projects). Works under supervision and may have limited approval and/or exception authority.\n Participates in social learning within the organization (e.g. identifies and networks with business representatives and peers, participates in mentoring, job shadowing and community outreach)\n\n To learn more about this opportunity, please watch this video . \n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Competencies \nAccuracy and Attention to Detail, Analytical Thinking, Effective Communications, Flexibility and Adaptability, Information Capture, Initiative, Products and Services, Self-Directed Growth and Development \n\n Work Experience \nRoles at this level are filled by recent university / college graduates with little or no professional experience, but possessing relevant skills. Includes individuals joining the organization through a Corporate development/ training program. In lieu of a degree, a comparable combination of education, job specific certification(s), and experience (including military service) may be considered. \n\n Education \nNo Degree \n\n Language Assessments \n\nNo Required or Preferred Language Assessments  \n\n Pay Transparency \n\nBase Salary: $18.00 – $35.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 11/25/2026, although it may be longer with business discretion. \n\n Disability Accommodations Statement \n\n If an accommodation is required to participate in the application process, please contact us via email at AccommodationRequest@pnc.com . Please include “accommodation request” in the subject line title and be sure to include your name, the job ID, and your preferred method of contact in the body of the email. Emails not related to accommodation requests will not receive responses.  Applicants may also call 877-968-7762 and say \"Workday\" for accommodation assistance. All information provided will be kept confidential and will be used only to the extent required to provide needed reasonable accommodations. \n\n At PNC we foster an inclusive and accessible workplace.  We provide reasonable accommodations to employment applicants and qualified individuals with a disability who need an accommodation to perform the essential functions of their positions. \n\n Equal Employment Opportunity (EEO) \n\n PNC provides equal employment opportunity to qualified persons regardless of race, color, sex, religion, national origin, age, sexual orientation, gender identity, disability, veteran status, or other categories protected by law. \n\n This position is subject to the requirements of Section 19 of the Federal Deposit Insurance Act (FDIA) and, for any registered role, the Secure and Fair Enforcement for Mortgage Licensing Act of 2008 (SAFE Act) and/or the Financial Industry Regulatory Authority (FINRA), which prohibit the hiring of individuals with certain criminal history. \n\n California Residents \n\n Refer to the California Consumer Privacy Act Privacy Notice to gain understanding of how PNC may use or disclose your personal information in our hiring practices.",
-  "age_days": 2,
-  "closed_on": "2026-11-29",
-  "closed_why": "removed from company careers site"
- },
- {
   "id": "5a5e562f61c6676a",
   "company": "BNY",
   "title": "2027 BNY Analyst Program – Credit and Trading - (New York, NY)",
@@ -14261,6 +14330,31 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "7f34b758c331e4e5",
+  "company": "Deutsche Bank",
+  "title": "Junior Desk Strategist – Agency CMO & MBS Desk",
+  "first_seen": "2026-11-28",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4462774128"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4462774128",
+  "date_posted": "2026-11-28",
+  "age_days": 3,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "6fcee4aa6a34626e",
   "company": "Mizuho",
   "title": "Investment & Corporate Banking - Equity Capital Markets, Analyst",
@@ -14283,6 +14377,31 @@
   "date_posted": "2026-11-28",
   "age_days": 2,
   "closed_on": "2026-12-08",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "50804f5e949822ed",
+  "company": "Fiera Capital",
+  "title": "Portfolio Analyst",
+  "first_seen": "2026-11-28",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4461352308"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4461352308",
+  "date_posted": "2026-11-28",
+  "age_days": 3,
+  "closed_on": "2026-12-09",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -14376,6 +14495,34 @@
   "closed_why": "removed from company job system"
  },
  {
+  "id": "c6bfcb1327218d30",
+  "company": "Stripe",
+  "title": "Account Executive, Product Crypto/Stablecoins",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "greenhouse": "https://stripe.com/jobs/search?gh_jid=8412977"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [],
+  "location": "NYC, SF",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-08",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://stripe.com/jobs/search?gh_jid=8412977",
+  "ats_req_id": "See Opening ID",
+  "ats_first_seen": "2026-11-29",
+  "date_posted": "2026-11-24",
+  "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Bridge team helps businesses build and scale stablecoin-powered financial products and global money movement through a single API. Our virtual accounts let international consumers and businesses access, store, and spend US dollars, while our payouts infrastructure helps platforms disburse funds globally.\n\n We collaborate across product, compliance, legal, and operations as we develop Stripe Crypto’s go-to-market approach and build a durable sales culture. Our team has built financial infrastructure at Coinbase, Square, Brex, Upstart, DoorDash, and Airbnb, and we’re focused on making stablecoins a practical foundation for global payments.\n\n What you’ll do \n\n As an Account Executive (New Business), you’ll help grow Bridge by turning qualified demand and outbound prospecting into successful customer relationships. You’ll own the commercial journey from first conversation through launch, translating business and technical needs into practical solutions and working with internal partners to deliver strong outcomes. You’ll also use data and field insights to improve how the team sells and how Stripe Crypto scales.\n\n Responsibilities \n\n Close qualified inbound leads and develop outbound opportunities through networking, cold calling, and lead follow-up\n\n Lead discovery conversations to understand prospects’ business needs and identify relevant Bridge solutions\n\n Manage the full sales cycle, from identifying opportunities through negotiation and close, and partner with customers and internal teams to get them live\n\n Build and maintain client relationships that support satisfaction, repeat business, and account growth\n\n Meet or exceed monthly, quarterly, and annual sales targets while providing detailed and accurate sales forecasts\n\n Collaborate with product, risk, operations, and other internal teams to deliver effective solutions for clients\n\n Lead and contribute to team projects that develop and refine the sales process and help shape the Bridge and Stripe sales culture\n\n Who you are \n\n We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\n Minimum requirements \n\n 3-8 years of sales experience managing the full sales cycle for new accounts at a high-growth payments, financial technology, crypto, or technology company\n\n A track record of exceeding sales quotas, closing net-new and upsell opportunities, and managing complex pricing or commercial negotiations\n\n Experience using data to prioritize accounts, build business cases, and track outcomes, including familiarity with customer relationship management tools, Excel, and basic SQL, or demonstrated comfort with comparable data tools and analysis\n\n Ability to understand technical product requirements, explain solutions across multiple technology products, and work with product, risk, and operations teams to deliver customer outcomes\n\n Strong written and verbal communication, negotiation, and relationship-building skills, with the ability to prioritize a high-volume territory and work persistently through ambiguity in a fast-paced environment\n\n Enterprise AEs must be in their current role for a minimum of 24 months at the time of application.   \n\n Product Sales AE’s must be in their current role for a minimum of 24 months at the time of application.\n\n Velocity AEs must be in their current role for a minimum of 18 months at the time of application. \n\n Preferred qualifications \n\n Experience managing a large book of accounts or a high-velocity sales motion\n\n In-office Expectations \n\n This is an in-office role. Office-assigned Stripes in most of our locations are currently expected to spend at least 50% of the time in a given month in their local office or with users. This expectation may vary depending on role, team and location. This approach helps strike a balance between bringing people together for in-person collaboration and learning from each other, while supporting flexibility when possible.",
+  "age_days": 14,
+  "closed_on": "2026-12-09",
+  "closed_why": "removed from company job system"
+ },
+ {
   "id": "3524ff632c078cb6",
   "company": "Stripe",
   "title": "Account Executive, Strategics",
@@ -14432,6 +14579,61 @@
   "age_days": 60,
   "closed_on": "2026-12-08",
   "closed_why": "removed from company job system"
+ },
+ {
+  "id": "67a09d44025405f4",
+  "company": "J.P. Morgan",
+  "title": "Systematic Credit Trading - FICC ETF Trader - Associate",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4399805699"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site",
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4399805699",
+  "date_posted": "2026-11-29",
+  "age_days": 2,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "4179a4a3883cc40f",
+  "company": "Morgan Stanley",
+  "title": "Institutional Equity Division – Associate, Fund Services - Portfolio Analytics (New York)",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4448214080"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4448214080",
+  "date_posted": "2026-11-28",
+  "age_days": 3,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
  },
  {
   "id": "4812ea2bd5158fdf",
@@ -14506,6 +14708,31 @@
   "date_posted": "2026-11-27",
   "age_days": 2,
   "closed_on": "2026-12-07",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "3aa3219df498a003",
+  "company": "Morgan Stanley",
+  "title": "Registered Client Relationship Analyst",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4487315723"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4487315723",
+  "date_posted": "2026-11-28",
+  "age_days": 3,
+  "closed_on": "2026-12-09",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -14688,6 +14915,33 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "5445abad5fb4cf33",
+  "company": "Mizuho",
+  "title": "Investment & Corporate Banking - ABS Origination – Associate",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4480546817"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4480546817",
+  "date_posted": "2026-11-29",
+  "age_days": 2,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "9abc5a55a75faa22",
   "company": "Santander US Capital Markets",
   "title": "Private Debt Mobilization - Sales, Associate",
@@ -14797,6 +15051,31 @@
   "age_days": 5,
   "closed_on": "2026-12-05",
   "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "3c73091092efd463",
+  "company": "Dartmouth Partners",
+  "title": "Fixed Income Strategist",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4496201863"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4496201863",
+  "date_posted": "2026-11-30",
+  "age_days": 1,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
  },
  {
   "id": "1aaff5dbb5445827",
@@ -15014,6 +15293,139 @@
   "closed_why": "removed from company careers site"
  },
  {
+  "id": "5c661ba92898eb33",
+  "company": "Green Key Resources",
+  "title": "Private Equity Deal Support",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4496361207"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4496361207",
+  "date_posted": "2026-11-30",
+  "age_days": 1,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "9cf3641fca6d038f",
+  "company": "J.P. Morgan",
+  "title": "Securities Services - Private Equity Fund Administration - Associate",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4207819487"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site",
+   "associate-title"
+  ],
+  "location": "Brooklyn, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4207819487",
+  "date_posted": "2026-11-30",
+  "age_days": 1,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "90f854b2c2812850",
+  "company": "BNY",
+  "title": "Specialist, Market and Liquidity Risk II",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4496375110"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4496375110",
+  "date_posted": "2026-11-30",
+  "age_days": 1,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "3c9fbde5b503774e",
+  "company": "Mizuho",
+  "title": "Investment & Corporate Banking - Structured Products Structuring and Analytics - Associate",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4480544933"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4480544933",
+  "date_posted": "2026-11-29",
+  "age_days": 2,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "08e8ff510e4a6f24",
+  "company": "TEAM",
+  "title": "Social Media Analyst",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "indeed": "https://teamwass.wd5.myworkdayjobs.com/en-US/WassermanCareers/job/USA-NY---Brooklyn-Dumbo/Social-Media-Analyst_R5864"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "Brooklyn, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://teamwass.wd5.myworkdayjobs.com/en-US/WassermanCareers/job/USA-NY---Brooklyn-Dumbo/Social-Media-Analyst_R5864",
+  "date_posted": "2026-12-01",
+  "salary": "60,000-68,000 yearly",
+  "description": "**THE·TEAM is proud to provide representation and marketing services to talent, brands and properties across 28 countries and more than 70 cities worldwide. Our brands and properties group partners with iconic brands and rights holders to turn relevance into revenue through integrated strategy and consulting, creative, live experiences and commercialization. We help clients understand, connect to and inspire global audiences by bringing together brands, properties and talent/creators to build meaningful relationships that drive measurable business outcomes.**\n\n  \n\n**Shaped by our belief in the unifying power of sports, music and entertainment, THE·TEAM leads with intelligence, ideas and influence. For more information, please visit** **the.team** **.**\n\n  \n\n**JOB OVERVIEW:**\n\n  \n\nThe Strategy & Consulting Insights team is dedicated to identifying opportunities that help our clients push strategic and creative boundaries. We utilize a variety of social listening, research, and analytics tools to provide holistic reporting that helps guide digital strategies and ensures our clients are able to maximize returns from every effort across their portfolio.\n\n  \n\nWe’re looking for a Social Media Analyst that is ready to collaborate with multiple teams to support global tech and entertainment brands. Regular reporting includes talent vetting, owned performances cross-platform, audience development, and creative insights for recommendations.\n\n  \n\n**This is a hybrid role - 3 days on site out of our NYC DUMBO office or Raleigh, NC.**\n\n  \n\n**WHAT YOU'LL DO:**\n\n  \n\n* Support our best-in-class client base by partnering with creative and strategy teams to provide insights that elevate their social media presence\n* Track project KPIs and collaborate on a reporting roadmap that supports brand initiatives across priority social platforms\n* Translate large datasets into actionable insights and present those findings across the organization to a variety of audiences\nOwn measurement systems for your clients including managing data collection and recommending opportunities for additional streamlining  \n\n  \n\n**WHAT WE'RE LOOKING FOR:**\n\n  \n\n* 1-2 years of experience doing social media reporting and insights, preferably on campaigns that have integrated influencer marketing or talent partnerships\n* Advanced experience with Excel\n* Experience working in social media data, with an understanding of social performance metrics with the ability to identify why content is/isn’t successful\n* Familiarity working in social media monitoring tools, social media management tools, and social listening tools (CreatorIQ, Sprinklr, Meltwater, Brandwatch, ListenFirst etc.)\n* Experience working with data visualization and presentation software (PowerPoint, Google Slides, Looker Studio, Tableau, Keynote etc.)\n* Written and verbal communication skills, with the ability to build strong relationships (both internally and with clients)\n* Ability to conduct high level analysis and provide insights in a consumable format that provides creative and strategy teams with actionable next steps\n* Has a finger on the pulse of emerging social trends and platforms, and can think critically about how to implement those best practices for our clients\nAI fluency- Comfort using AI-powered tools to enhance strategic workstreams—such as research synthesis, insight development, brainstorming, and presentation development. Uses AI responsibly while applying human judgment to shape clear, client-ready strategy.  \n\n**WHAT WE OFFER:**\n\n  \n\n* **Professional Development** : Take advantage of our learning and development programs, mentorship opportunities, and career advancement support.\n* **Generous Time Off** : Enjoy generous paid time off and holiday allowances to recharge and spend time with loved ones.\n* **Parental Leave** : We provide paid parental leave to support your family during important life events.\n* **Retirement Plan** : 401k plan including contribution matching.\n* **Healthcare** : Medical, dental, vision, FSA/HSA, life and disability coverage options.\n* **Ancillary** : Critical illness, identity protection, pet insurance, 529 plans and more\n* **Commuter Benefits** : Access support for travel and commuting needs, where available\n\n  \n\n**Salary Transparency:**\n\n*Base salary range: $60,000- $68,000, plus bonus potential if applicable for role. Actual base salary is dependent on several factors including but not limited to; market dynamics, location and region, experience, specialized skills/training (education), level of responsibility, budgetary considerations, tenure at the company (for current employees), etc. The salary range listed is just one component of the total compensation package for employees. Compensation decisions are dependent on circumstances of each role.*\n\n*THE·TEAM does not discriminate on the basis of race, sex, color, religion, age, national origin, marital status, disability, veteran status, genetic information, sexual orientation, gender identity or any other reason prohibited by law in provision of employment opportunities and benefits.*",
+  "min_years": 1,
+  "age_days": 0,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "06e31a44d027e71b",
   "company": "PNC",
   "title": "Bilingual Spanish Relationship Banker Business Specialist",
@@ -15039,6 +15451,115 @@
   "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a Relationship Banker Business Specialist within PNC's Retail Banking organization, you will be based in Chicago, IL.\n\n Acquires and expands share of wallet for Consumer and Business Banking opportunities under 2MM in sales revenue. Achieves business results through leadership of and productive collaboration with a wide range of ecosystem partners. Responsible for proactive lead generation and appointments conducted inside and outside of branch. Delivers a differentiated client experience from acquisition through onboarding and servicing.\n Proactive lead management and referral generation--Leverages experience and acquired knowledge of bank products and services and positions appropriately to grow share of wallet and attract new consumer and business households. Responsible for managing and growing Business Banking relationships under 2MM in sales revenue. Takes action, using client information from various sources and translates to actionable sales strategy and tactics. Generates quality referrals to ecosystem partners. Leverages tools and protocols to maximize business results.\n Develop ecosystem leadership inside and outside of the branch as a COI. Works across a broad range of ecosystem partners, including PNCWM, PNC Private Bank, Business Banking and Mortgage. Identifies the resource or team of resources best equipped to meet client needs and introduces the client accordingly. Holds partners accountable for routine updates and referral follow up.\n Client experience and Hospitality management--differentiates the client experience through advanced conversation skills. Delivers client well-being through tailored solutions aligned with clients’ wholistic needs, including deposits, lending, cash management, payments, and investing. Solves clients’ problems courteously and with urgency, escalating where necessary. Acts as an advocate for clients and prospects across product, support, operations or other departments within PNC, identifying trends and unique needs of the client.\n Works with branch team to help them identify consumer and business banking opportunities to create referrals. Works closely with the Branch Manager and Business Banker to follow up on independent opportunities to expand share of wallet with consumer and business clients.\n Creates client loyalty and grow client share of wallet through a differentiated client experience. Performs lobby engagement activities to connect with clients and position PNC products to meet their needs. Educates clients on options for managing financial transactions by leveraging technology, tools and resources. Applies product and procedural knowledge to identify, mitigate and solve customer problems effectively to drive customer loyalty.\n Manages risk through adherence to all policies and procedures, demonstrating sound judgment within established limits. Demonstrates a heightened scrutiny to identify and avoid loss. Participates in branch daily operations, ensuring they are completed in an efficient and accurate manner.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nAccountability, Banking, Client Loyalty, Customer Experience (CX), Customer Service, Identifying Opportunities, Leveraging Technology, Proactive Sales \n\n Competencies \nBanking Products, Business Acumen, Customer Experience Management., Digital Awareness, Effective Communications, Managing Multiple Priorities, Matrix Management, Prospecting., Selling., Understanding Customer Needs \n\n Work Experience \nRoles at this level typically require a university / college degree with \n\n Education \nBachelors \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nCandidates being considered for this position will be subject to additional background checks as required by Consumer Financial Protection Bureau regulations. This position requires the ability to serve as a Notary Public in the applicable state. \n\n Language Assessments \nSpanish Speaking - Required  \n\n Pay Transparency \n\nBase Salary: $63,000.00 – $105,000.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 11/30/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to",
   "age_days": 0,
   "closed_on": "2026-12-07",
+  "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "1e3ca6ed97b0716a",
+  "company": "Citizens JMP",
+  "title": "Associate II - Advisory",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "indeed": "https://jobs.citizensbank.com/job/new-york/associate-ii-advisory/288/104046282384"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.citizensbank.com/job/new-york/associate-ii-advisory/288/104046282384",
+  "date_posted": "2026-12-01",
+  "salary": "175,000-225,000 yearly",
+  "description": "**Description**\n\n**Investment Banking Associate II – Digital Infrastructure**\n\nCommercial Banking\n\nNew York, New York\n\n**Description**\n\nCitizens is seeking Investment Banking Associates to join its Digital Infrastructure Capital Markets & Advisory team in our New York office. The team advises leading companies and financial sponsors globally on M&A, capital raising and other strategic transactions across the Digital Infrastructure sector. Its principal focus is data center operators and the broader ecosystem of services and technology businesses supporting data center development and operation, as well as fiber and broadband. Associates work directly with six Managing Directors and four Directors, alongside a 16-person junior team comprising two Vice Presidents, five Associates and nine Analysts. Citizens has a long-standing track record in Digital Infrastructure, and the team’s Managing Directors average more than 25 years of industry and transaction experience. Learn more about Citizens’ Digital Infrastructure practice: https://www.citizensbank.com/corporate-finance/industries/digital-infrastructure.aspx.\n\nAssociates take day-to-day ownership of assigned transaction workstreams and serve as a key point of contact for clients. The role combines hands-on financial analysis and transaction execution with significant exposure to senior bankers, direct client interaction and responsibility for guiding Analysts. Associates contribute across all stages of a transaction and help develop client relationships.\n\n**Primary responsibilities include:**\n\n* Managing assigned transaction workstreams, coordinating timelines and deliverables with clients, senior bankers and external advisers, and tracking outstanding issues through resolution\n* Preparing for and participating in meetings with current and prospective clients, leading discussions within assigned areas of responsibility and managing related follow-up\n* Building and reviewing dynamic financial models, business valuations and transaction scenarios\n* Drafting and reviewing information memoranda, management presentations and other transaction-related documents, translating financial analysis and diligence findings into clear, accurate client and investor materials\n* Conducting and coordinating industry, company and transaction due diligence; assessing key business drivers and risks; and incorporating findings into financial analyses and transaction materials\n* Directing and reviewing Analysts’ work, providing actionable feedback and maintaining high standards for analytical rigor, accuracy and presentation\n* Preparing and reviewing pitch and business origination materials, supporting senior bankers’ analysis of strategic alternatives and participating in presentations to clients and prospects\n* Developing sector expertise and tracking relevant companies, investors and transaction activity across Digital Infrastructure and its supporting services and technology ecosystem to inform client advice and business development\n\n**Qualifications, Education, Certifications and/or Other Professional Credentials**\n\n* 3+ years of relevant M&A experience in investment banking, transaction advisory or a comparable role required; prior investment banking experience strongly preferred. Analysts with three or more years of relevant experience who have demonstrated the ability to perform Associate-level responsibilities are encouraged to apply.\n* Experience in Digital Infrastructure, Infrastructure / Industrial Services, Industrial Technology or related sectors is highly preferred.\n* Resourcefulness, intellectual curiosity and sound judgment, including knowing when to work independently and when to seek guidance\n* Clear, concise oral and written communication, with the ability to explain complex financial and business information and produce client-ready materials\n* Strong accounting, financial modeling, valuation and Excel skills, including the ability to build analyses, review others’ work and explain the implications\n* Excellent attention to detail and a strong commitment to analytical accuracy and quality control\n* A proactive approach to taking ownership of deliverables and identifying and resolving issues\n* Strong work ethic and a collaborative approach, with a high degree of humility, maturity and integrity\n* Ability to manage multiple transaction workstreams and competing deadlines efficiently in a fast-paced environment\n* Please note that U.S. Immigration sponsorship or work visa is not available for this position and candidates must have permanent authorization to work in the U.S.\n\n**Hours & Work Schedule**\n\n* Hours per Week: 40 +\n* Work Schedule: Monday to Friday\n* In-Office Expectation: Four days per week\n\n**Pay Transparency**\n\nThe salary range for this position is $175,000 - $225,000 per year, plus an opportunity to earn an annual discretionary bonus. Actual pay is based on various factors including but not limited to the work location, and relevant skills and experience.\n\nWe offer competitive pay, comprehensive medical, dental and vision coverage, retirement benefits, maternity/paternity leave, flexible work arrangements, education reimbursement, wellness programs and more. Note, Citizens’ paid time off policy exceeds the mandatory, paid sick or paid time-away policy of every local and state jurisdiction in the United States.\n\nFor an overview of our benefits, visit https://jobs.citizensbank.com/benefits(opens in new window).\n\n*Some job boards have started using jobseeker-reported data to estimate salary ranges for roles. If you apply and qualify for this role, a recruiter will discuss accurate pay guidance.*\n\n**Equal Employment Opportunity**\n\nCitizens, its parent, subsidiaries, and related companies (Citizens) provide equal employment and advancement opportunities to all colleagues and applicants for employment without regard to age, ancestry, color, citizenship, physical or mental disability, perceived disability or history or record of a disability",
+  "age_days": 0,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "f3f0beaae88d0e5f",
+  "company": "Neuberger",
+  "title": "Research Analyst",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4426139601"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4426139601",
+  "date_posted": "2026-11-29",
+  "age_days": 2,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "89301508a87b8ab6",
+  "company": "Arch Capital Group Ltd.",
+  "title": "Credit Analyst",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4477720341"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York City Metropolitan Area",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-01",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4477720341",
+  "date_posted": "2026-11-29",
+  "age_days": 2,
+  "closed_on": "2026-12-09",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "c1013582e7ceac0c",
+  "company": "RBC Capital Markets",
+  "title": "Client Associate",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "sitemap": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000193932EXTERNALENCA/Client-Associate"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Rochester, New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-08",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000193932EXTERNALENCA/Client-Associate",
+  "ats_req_id": "R-0000193932",
+  "ats_first_seen": "2026-12-03",
+  "date_posted": "2026-12-08",
+  "description": "Job Description \n\n What is the opportunity? \n\n Embrace RBC Wealth Management’s core values and inclusive culture as an integral part of our branch serving financial advisors and our clients.  As a Client Associate/Registered Client Associate, become a trusted resource to our clients, advisors and branch. Use your administrative and operational skills to help our advisors manage and grow their business.  Demonstrate a client first approach as you meet compliance standards, research and resolve problems, onboard new accounts, process and maintain account records, implement technology changes and prepare correspondence in a fast paced, professional and collaborative environment. \n\n At RBC Wealth Management, your career progression matters to us. We offer training, development and learning resources so you continue to grow your career in a way that matters to you.  \n\n What will you do? \n\n Build and maintain professional relationships with clients by assisting them and answering account questions.\n Take initiative to handle account inquiries and customer needs and escalate to financial advisors when appropriate.\n Adhere to compliance standards by obtaining and maintaining appropriate account documentation and communicate with clients about items needed.\n Facilitate the transfer of funds and securities, complete trades in client accounts, and process checks, wires and ACH’s in a timely manner.\n Maintain confidentiality in accordance with RBC’s Code of Conduct.\n\n What do you need to succeed? \n\n Must-have \n\n Bachelor’s degree or job-related experience\n Strong soft skills including verbal and written communication, people, organizational, and client service skills\n Attention to detail coupled with the mindset of how you can make advisors more efficient and effective\n Series 7 and 66 (or 63/65) licenses or the willingness to get licensed within 12 months of hire\n Ability to adapt to a rapidly changing business and technology environment\n\n Nice-to-have \n\n Current FINRA registrations\n Financial services experience\n\n What’s in it for you? \n\n We thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. We care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual. \n\n A comprehensive Total Rewards Program include competitive compensation and flexible benefits, such as 401(k) program with company-matching contributions, health, dental, vision, life, disability insurance, and paid-time off.\n Leaders who support your development through coaching and managing opportunities.\n Ability to make a difference and lasting impact.\n Work in a dynamic, collaborative, progressive, and high-performing team.\n Opportunities to do challenging work.\n Opportunities to build close relationships with clients.\n\n The expected salary range for the Client Associate position is $40,000- $60,000, depending on your experience, skills, and registration status, market conditions and business needs. You have the potential to earn more through RBC’s discretionary variable compensation program which gives you an opportunity to increase your total compensation, provided the business meets its performance targets and you meet your individual goals. \n\n RBC’s compensation philosophy and principles recognize the importance of a highly qualified global workforce and plays a critical role in attracting, engaging and retaining talent that: \n\n Drives RBC’s high-performance culture\n Enables collective achievement of our strategic goals\n Generates sustainable shareholder returns and above market shareholder value\n\n Job Skills \nCustomer Knowledge, Customer Service, Customer Service Management, Group Problem Solving, Identifying Sales Opportunities, Interpersonal Relationship Management, Oral Communications, Perseverance and Follow-Through, Product Services, Sales Activities \n\n Additional Job Details \n Address: \n\n80 LINDEN OAKS:ROCHESTER City: \n\nRochester Country: \n\nUnited States of America Work hours/week: \n\n40 Employment Type: \n\nFull time Platform: \n\nWEALTH MANAGEMENT Job Type: \n\nRegular Pay Type: \n\nSalaried Posted Date: \n\n2026-12-02 Application Deadline: \n\n2026-12-09 Note : Applications will be accepted until 11:59 PM on the day prior to the application deadline date above \n\n Our Employment Opportunities \n\n At RBC, we are guided by living shared values of Client First, Integrity, Collaboration, Respect and Excellence and winning together as One RBC. We believe an inclusive workplace that has diverse perspectives is core to our continued growth as one of the largest and most successful banks in the world. Maintaining a workplace where our employees feel supported to perform at their best, effectively collaborate, drive innovation, and grow professionally helps to bring our Purpose to life and create value for our clients and communities. RBC strives to deliver this through policies and programs intended to foster a workplace based on respect, belonging and opportunity for all.\n\n Join our Talent Community \n\n Stay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you. \n\n Expand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com . \n\n RBC is presently inviting candidates to apply for this existing vacancy. Applying to this posting allows you to express your interest in this current career opportunity at RBC. Qualified applicants may be contacted to review their resume in more detail.",
+  "age_days": 0,
+  "closed_on": "2026-12-09",
   "closed_why": "removed from company careers site"
  },
  {
