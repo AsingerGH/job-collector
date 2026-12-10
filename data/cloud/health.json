@@ -1,34 +1,34 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-09T23:27:32.834594+00:00",
- "minutes": 10.4,
- "raw": 5577,
- "kept": 500,
- "live": 562,
- "new_today": 58,
+ "run_at": "2026-12-10T11:54:31.695968+00:00",
+ "minutes": 9.4,
+ "raw": 5585,
+ "kept": 480,
+ "live": 563,
+ "new_today": 7,
  "filter_reasons": {
-  "function": 1226,
-  "ok": 500,
-  "seniority": 310,
-  "internship-wrong-year": 54,
-  "experience": 94,
-  "location": 3393
+  "function": 1259,
+  "seniority": 312,
+  "ok": 480,
+  "internship-wrong-year": 56,
+  "experience": 89,
+  "location": 3389
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 681,
+   "rows": 727,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 1,
-   "errors": 5,
-   "rows": 30,
+   "ok": 0,
+   "errors": 3,
+   "rows": 0,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 45
+   "skipped": 48
   }
  },
  "ats_ok": 61,
@@ -54,9 +54,9 @@
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 448,
+   "open_roles_read": 438,
    "error": "",
-   "live_in_pool": 33
+   "live_in_pool": 31
   },
   "Bank of America": {
    "tier": 1,
@@ -70,7 +70,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 3041,
+   "open_roles_read": 3059,
    "error": "",
    "live_in_pool": 23
   },
@@ -94,7 +94,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 926,
+   "open_roles_read": 844,
    "error": "",
    "live_in_pool": 0
   },
@@ -102,7 +102,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 517,
+   "open_roles_read": 491,
    "error": "",
    "live_in_pool": 8
   },
@@ -238,7 +238,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 787,
+   "open_roles_read": 771,
    "error": "",
    "live_in_pool": 5
   },
@@ -254,7 +254,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 419,
+   "open_roles_read": 417,
    "error": "",
    "live_in_pool": 3
   },
@@ -286,7 +286,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1028,
+   "open_roles_read": 1073,
    "error": "",
    "live_in_pool": 2
   },
@@ -310,7 +310,7 @@
    "tier": 2,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 88,
+   "open_roles_read": 89,
    "error": "",
    "live_in_pool": 2
   },
@@ -326,7 +326,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1100,
+   "open_roles_read": 1098,
    "error": "",
    "live_in_pool": 2
   },
@@ -334,7 +334,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1712,
+   "open_roles_read": 1763,
    "error": "",
    "live_in_pool": 2
   },
@@ -342,7 +342,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1230,
+   "open_roles_read": 1251,
    "error": "",
    "live_in_pool": 4
   },
@@ -430,7 +430,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 136,
+   "open_roles_read": 134,
    "error": "",
    "live_in_pool": 1
   },
@@ -510,7 +510,7 @@
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 162,
+   "open_roles_read": 164,
    "error": "",
    "live_in_pool": 3
   },
@@ -710,7 +710,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 27,
+   "open_roles_read": 26,
    "error": "",
    "live_in_pool": 2
   },
@@ -806,7 +806,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 101,
+   "open_roles_read": 100,
    "error": "",
    "live_in_pool": 3
   },
@@ -878,7 +878,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 139,
+   "open_roles_read": 140,
    "error": "",
    "live_in_pool": 9
   },
@@ -966,7 +966,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 45,
+   "open_roles_read": 41,
    "error": "",
    "live_in_pool": 2
   },
@@ -1062,7 +1062,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 171,
+   "open_roles_read": 172,
    "error": "",
    "live_in_pool": 3
   },
@@ -1350,7 +1350,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 223,
+   "open_roles_read": 226,
    "error": "",
    "live_in_pool": 2
   },
@@ -1366,7 +1366,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 255,
+   "open_roles_read": 254,
    "error": "",
    "live_in_pool": 8
   },
@@ -1398,7 +1398,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 41,
+   "open_roles_read": 42,
    "error": "",
    "live_in_pool": 4
   },
@@ -1406,9 +1406,9 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 739,
+   "open_roles_read": 738,
    "error": "",
-   "live_in_pool": 21
+   "live_in_pool": 23
   },
   "Wealthsimple": {
    "tier": 2,
@@ -1468,10 +1468,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "f91b3a179a96",
+   "hash": "551a78cb28d1",
    "changed": true,
    "status_changed": false,
-   "chars": 6954,
+   "chars": 6771,
    "ok": true,
    "snippet": ""
   },
