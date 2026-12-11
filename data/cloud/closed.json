@@ -1042,6 +1042,39 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "5d90c553c3b8841b",
+  "company": "Lincoln International",
+  "title": "Research Analyst, Capital Advisory",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4476834790",
+   "greenhouse": "http://www.lincolninternational.com/greenhouse/?gh_jid=8267537"
+  },
+  "sources": [
+   "linkedin",
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (63d)"
+  ],
+  "location": "New York, NY",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-11",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8267537",
+  "date_posted": "2026-10-09",
+  "age_days": 63,
+  "ats_req_id": "524",
+  "ats_first_seen": "2026-11-23",
+  "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, private funds and capital markets advisory, and valuations and fairness opinions. The global enterprise is comprised of a tightly integrated team of more than 1,400 professionals in more than 30 offices in 14 countries, offering an unobstructed perspective on the global private capital markets, backed by superb execution and a deep commitment to client success. With extensive industry knowledge and relationships, timely market intelligence and strategic insights, we forge deep, productive client relationships that endure for decades. Connect with us to learn more at www.lincolninternational.com . \n\n At Lincoln International, we know that the success of our global organization is a direct outcome of the strength of our people. We encourage diversity of thought and create talent density by attracting, retaining and engaging high performers from all demographics, backgrounds and perspectives. We value diversity, equity and inclusion as a catalyst to foster innovation and creative problem solving, access the best candidates and adapt to a highly dynamic, competitive environment. We know that employing a diverse team and valuing the unique perspectives of our people allows us to better understand and serve the needs of our clients.\n\n Lincoln International is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We encourage you to read more about our commitment to diversity and Environmental, Social & Governance (ESG) efforts .\n\n Lincoln International follows a hybrid work structure with an emphasis on in office collaboration.\n\nOur employees work in our New York office Monday through Thursday each week, with the option to work remotely or from the office on Fridays. Our office is located at 299 Park Ave. \n\n Duties & Responsibilities: \n\n The Research Analyst position within the Capital Advisory Group provides an excellent opportunity to support expanding our business development efforts for our restructuring and creditor rights business. The Research Analyst will serve as the anchor for this initiative with regards to research, analytics, and overall organization. The Research Analyst may have the opportunity to evolve / transition into a traditional Transaction Analyst in the Capital Advisory Group over time as well. Responsibilities at Lincoln International are often more entrepreneurial than at other firms providing self-motivated individuals with many opportunities to contribute to a dynamic and growing platform. Successful Analysts are assertive, motivated self-starters with the desire and potential to succeed in a fast-paced, entrepreneurial environment.\n\n Key responsibilities include: \n\n Identifying and maintaining a database of potential target businesses / clients\n\n Maintaining an external watch list along with related credit profiles\n\n Preparing and completing “idea books” to pitch to target businesses / clients\n\n Preparing marketing materials for meetings with potential clients\n\n Interacting with clients and preparing meeting deliverables and follow ups\n\n Tracking the capital markets and analyzing any changes within the markets\n\n Supporting the senior members of the Capital Advisory Group (specifically within the creditor business marketing initiative)\n\n Qualifications: \n\n The Analyst position at Lincoln International is extremely challenging, offers an excellent learning experience and provides a solid foundation upon which an individual can build a future business career. Interested candidates should meet the following requirements:\n\n Bachelor's degree in Finance, Accounting, Economics or a related field from top tier institution; strong academic record\n\n 1-2 years of professional experience in corporate finance, equity research (or similar), accounting, or related field preferred.\n\n Analytic foundation with understanding of financial statements and proficient Microsoft Excel skills\n\n Strong writing skills and experience with PowerPoint and Microsoft Word\n\n Effective organizational skills and the aptitude to manage people and work products\n\n Self-motivated and experienced in taking initiative on thoughtful research and related analysis\n\n Strong communication skills and experience interacting with teammates and clients\n\n Additional Information: \n\n Lincoln International is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status.\n\n The salary range for this role is $75,000-$85,000 on an annual basis. This is the lowest to highest salary we in good faith believe we would pay for this role at the time of this posting. We may ultimately pay more or less than the posted range, and the range may be modified in the future. This range is only applicable for jobs to be performed in New York.  An employee’s pay position within the salary range will be based on several factors including, but not limited to, relevant education, qualifications, certifications, experience, skills, seniority, geographic location, performance, shift, travel requirements, revenue-based metrics, and business or organizational needs.  \n\n This job is also eligible for bonus pay.\n\n We offer a comprehensive package of benefits to eligible employees.\n\n You can apply for this role through LinkedIn or Lincoln’s Company Page, or through Lincoln’s Internal Jobs Board if you are a current employee.\n\n Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable.",
+  "min_years": 1,
+  "closed_on": "2026-12-11",
+  "closed_why": "removed from company job system"
+ },
+ {
   "id": "3c5209ad13ea75b8",
   "company": "Homecare Homebase",
   "title": "Associate Analyst Program, Fitch Ratings, New York - 2027",
@@ -1142,31 +1175,6 @@
   "tier": 2,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4491971027",
-  "date_posted": "2026-11-20",
-  "age_days": 3,
-  "closed_on": "2026-12-01",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "864ba870a59ea2e5",
-  "company": "PNC",
-  "title": "Field Exam Analyst - Business Credit",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4493218468"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-23",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4493218468",
   "date_posted": "2026-11-20",
   "age_days": 3,
   "closed_on": "2026-12-01",
@@ -2057,37 +2065,6 @@
   "salary": "90,000-105,000 yearly",
   "min_years": 2,
   "closed_on": "2026-12-08",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "3932e90796ec9131",
-  "company": "J.P. Morgan",
-  "title": "US Equity Research - Utilities & Midstream - Analyst",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809842",
-   "indeed": "https://JPMorganChase.contacthr.com/154257071"
-  },
-  "sources": [
-   "oracle",
-   "indeed"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809842",
-  "ats_req_id": "210809842",
-  "ats_first_seen": "2026-11-23",
-  "date_posted": "2026-11-17",
-  "description": "**JOB DESCRIPTION**  \n  \n  \n\n**Job Summary:**\n\nAre you intellectually curious, highly communicative, an efficient writer, and good at building relationships, triangulating data, and solving puzzles? You have found the right team!\n\nAs an Analyst in Equity Research covering Utilities & Midstream, you will become an industry expert, helping to conduct and facilitate industry analysis and company-specific coverage. This involves core research ranging from dissecting earnings releases and regulatory filings to assessing relevant news events, modeling financial statements and industry dynamics, performing detailed valuation work, writing research notes and sector pieces, and speaking to internal and external clients and management teams about the stocks and sector. You will work with our partners in both Sales and Trading to provide comprehensive client coverage, including fulfilling client requests for market updates and market intelligence. Research is fast-paced, demanding and intellectually stimulating. We look for candidates who possess strong accounting, finance, quantitative and business writing and communication skills, as well as modelling, forecasting, and valuation experience.\n\n**Corporate and Investment Banking - Research**\n\nOne of the world's most highly respected advisory franchises, J.P. Morgan's fundamental and quantitative research provides thoughtful and differentiated analyses on sectors and companies and actionable ideas and thematic insights that empower our clients to make well-informed investment and strategic decisions.\n\nJob Responsibilities:\n\n* Build and maintain Excel-based models to forecast company financials and project industry dynamics\n* Perform detailed valuation work to support stock recommendations\n* Analyze complex data sets, news releases, regulatory filings, and industry events to shape your view of the industry and companies under coverage\n* Write research notes on covered companies and sector reports and prepare presentations\n* Build relationships and communicate effectively with internal and external clients, industry experts, and management teams\n* Fulfill client requests in a timely and thorough manner\n* Demonstrate intellectual curiosity and seek to generate ideas for differentiated research product\n\nRequired Qualifications:\n\n* FINRA licenses Series 86 and Series 87\n* Two to three years of experience in equity research and/or investment banking\n* Strong accounting, finance, quantitative and business communication skills, as well as modelling, forecasting, and valuation experience\n* Advanced level of proficiency in Excel\n* Ability to multi-task and collaborate within a team environment as well as work independently\n* High level of organizational skills, excellent attention to detail, and a proven ability to meet deadlines in a dynamic environment\n* Passion for the markets and interest in the Utilities & Midstream sector\n\nPreferred qualifications:\n\n* CFA charterholder or progress towards CFA\n* Some coding capabilities – e.g., VBA, Python\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",
-  "age_days": 7,
-  "salary": "110,000-125,000 yearly",
-  "closed_on": "2026-12-02",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -4144,33 +4121,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "8405de078463f1ed",
-  "company": "Neuberger",
-  "title": "Research Associate",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4484521728"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4484521728",
-  "date_posted": "2026-11-20",
-  "age_days": 4,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "90e4906ac292c21e",
   "company": "Alexander Chapman",
   "title": "L/S Consumer Equity Analyst",
@@ -4384,6 +4334,40 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "c1faf4c0efb7fe91",
+  "company": "Global X ETFs",
+  "title": "Associate, Portfolio Management - QFI",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4466889926",
+   "ashby": "https://jobs.ashbyhq.com/global-x-etfs/c8414af3-199b-47fb-bc3e-01147619d376"
+  },
+  "sources": [
+   "linkedin",
+   "ashby"
+  ],
+  "flags": [
+   "asks-2yrs",
+   "associate-title"
+  ],
+  "location": "New York, NY",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-11",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.ashbyhq.com/global-x-etfs/c8414af3-199b-47fb-bc3e-01147619d376",
+  "date_posted": "2026-11-16",
+  "age_days": 25,
+  "ats_req_id": "c8414af3-199b-47fb-bc3e-01147619d376",
+  "ats_first_seen": "2026-11-29",
+  "description": "Role Summary\n\nGlobal X ETFs is seeking a highly motivated professional to join the Quantitative & Fixed Income Investment (QFI) Team. This is a buy-side ETF portfolio management role; the PM Associate will work alongside senior Portfolio Managers and Traders in the day-to-day management of a growing suite of ETFs spanning equities, fixed income, and derivatives in both index-based and actively managed strategies. The role operates in a trading-desk environment and combines continuous intraday portfolio monitoring and implementation with the development of reporting, analytics, and automation. The PM Associate will regularly collaborate with Trading & Capital Markets, Portfolio Administration, Risk, Compliance, Technology, and Product Development.\n\nThe PM Associate is expected to manage concurrent market-driven priorities, exercise judgment under time constraints, and communicate and escalate issues promptly. The ideal candidate is self-directed, takes ownership of recurring responsibilities through to completion, and brings a strong foundation in portfolio management or trading, ideally within the ETF ecosystem.\n\n\n\nKey Responsibilities\n\n - Support the ETF portfolio management and investment process across a suite of funds with distinct investment objectives, including:\n\n - Monitor positions, cash, fund flows, exposures, performance, and scheduled events throughout the trading day\n\n - Prepare trade recommendations across equities, fixed income, and derivatives, including futures, swaps, and listed and FLEX options, in support of portfolio rebalances, creation/redemption activity, and cash management\n\n - Investigate portfolio and operational exceptions, communicate findings, and escalate issues to the team in a timely manner\n\n - Build, maintain, and enhance the reporting, analytics, and operational infrastructure used to manage the funds, using Excel, Python, SQL, and AI-enabled automation\n\n - Support new product and fund enhancement initiatives by evaluating portfolio implementation, operational, structural, and governance considerations\n\n\n\nQualifications\n\n - 2-5 years of professional experience in a time-sensitive investment, trading, or operational environment, ideally in portfolio management or trading within the ETF ecosystem\n\n - A track record of owning recurring processes with daily or intraday deadlines and following them through to completion\n\n - Advanced Excel skills and demonstrated working proficiency with Python or SQL; experience using AI tools for research, analysis, and workflow automation a plus\n\n - Strong analytical and problem-solving skills, with excellent attention to detail and concise, effective communication\n\n - Experience with Bloomberg and OMS/EMS platforms such as AIM, EMSX, Aladdin, or Charles River a plus\n\n - Bachelor’s degree required; CFA charterholder or progress toward CFA designation a plus\n\n\n\nCompensation Range: $135,000-145,000 plus annual bonus\n\nGlobal X does not accept unsolicited resumes or candidate profiles from recruitment agencies, search firms, or third-party recruiters.\n\n\n\nCompensation & Benefits\n\nGlobal X offers a competitive total compensation package, including base salary, annual performance bonus, and a comprehensive benefits program:\n\n - Competitive base salary with annual performance-based bonus\n\n - Comprehensive medical, dental, and vision insurance\n\n - 401(k) retirement plan with company matching\n\n - Generous paid time off and company holidays\n\n - Professional development and continuing education opportunities\n\n - Hybrid work flexibility\n\n - Life and disability insurance\n\n - Wellness programs and employee assistance program (EAP)\n\n\n\nAbout Global X\n\nGlobal X was founded in 2008. For more than fifteen years, our mission has been empowering investors with unexplored and intelligent solutions. Our product lineup features a wide range of ETF strategies and more than $94 billion in assets under management as of June 30, 2026. While we are distinguished for our thematic, income, and international ETFs, we also offer core and other funds to suit a wide range of investment objectives. Explore our ETFs, research and insights, and more at www.globalxetfs.com http://www.globalxetfs.com.\n\nGlobal X is a member of Mirae Asset Financial Group (Mirae Asset), a global leader in financial services, with $1 trillion in assets under management worldwide as of May 31, 2026. Mirae Asset has an extensive global ETF platform ranging across the U.S., Australia, Brazil, Canada, Colombia, Europe, Hong Kong, India, Japan, Korea,\n\n",
+  "min_years": 2,
+  "closed_on": "2026-12-11",
+  "closed_why": "removed from company job system"
+ },
+ {
   "id": "3ea04da37848a7b3",
   "company": "Rockefeller Capital Management",
   "title": "Equity Analyst - Financials",
@@ -4515,6 +4499,40 @@
   "description": "**Company Profile:**\n\n  \n\nMorgan Stanley is a leading global financial services firm providing a wide range of investment banking, securities, investment, and wealth management services. The Firm's employees serve clients worldwide, including corporations, governments, and individuals from more than 1,200 offices in 43 countries.\n\n  \n\nIn the Research division, we offer timely, integrated analysis of companies, sectors, markets, and economies, helping clients with their most critical decisions.\n\n  \n\n**What you’ll do in the role:**\n\n  \n\nMorgan Stanley & Co. LLC is seeking an Associate, Research in New York, New York to Provide financial analysis reports and materials for individual industries and sectors-specific companies. Analyze industry data to develop an industry-specific vision. Update and create financial models. Analyze emerging trends in an industry or macro-economy. Assess relative stock valuations and review findings with team as well as internal and external clients. Build relationships with global colleagues, salespeople, traders and external investing clients. Combine quantitative processes with fundamental insights to identify industry key performance indicator, develop sector-specific signals, build conviction on a call, predict stock returns, and track company specific risks. Develop, back-test, and implement statistics models, machine learning, and Al to test the efficacy of sector data. Explore and evaluate alternative data to gain insights into new alpha and develop trading strategies. Build tools to query, clean, analyze raw data through databases, and work closely with technology team to ensure data quality and delivery. Publish leading research insight notes and present at industry conferences. Actively source new ideas and collaborate with other research teams. Collaborate with sales and marketing, providing quant proof statements to both internal and external clients. Telecommuting permitted up to 1 day per week.\n\n  \n\n**What you’ll bring to the role:**\n\n* Requires a Master’s in Computational Finance, Financial Engineering, or a related field of study.\n\n* Requires any amount of experience with the following skills:\n\n* Deep Neural Networks;\n* Long Short-Term Memory (LSTM);\n* Convolutional Neural Networks;\n* Tree-based Methods including Decision Trees and Random Forest;\n* Principal Component Analysis (PCA) and Dimensionality reduction;\n* Lasso Regression, Ridge Regression, and Logistic Regression;\n* Classification including k-Nearest Neighbor;\n* Time-series Modelling including Autoregressive Integrated Moving Average (ARIMA)-based methods;\n* Financial Modelling, Statistical Analysis, and Big Data Analysis;\n* Forecasting and Probability Theory;\n* Data Set Evaluation;\n* Back-testing;\n* Geospatial Analysis;\n* Python, Git, Linux, Q/KDB, and SQL;\n* MS Office Suite;\n* Investment Report Writing;\n* Microeconomics and Macroeconomics; and\n* Stochastic Calculus\n\n**WHAT YOU CAN EXPECT FROM MORGAN STANLEY:**\n\nAt Morgan Stanley, we raise, manage and allocate capital for our clients – helping them reach their goals. We do it in a way that’s differentiated – and we’ve done that for 90 years. Our values - putting clients first, doing the right thing, leading with exceptional ideas, committing to diversity and inclusion, and giving back - aren’t just beliefs, they guide the decisions we make every day to do what's best for our clients, communities and more than 80,000 employees in 1,200 offices across 42 countries. At Morgan Stanley, you’ll find an opportunity to work alongside the best and the brightest, in an environment where you are supported and empowered. Our teams are relentless collaborators and creative thinkers, fueled by their diverse backgrounds and experiences. We are proud to support our employees and their families at every point along their work-life journey, offering some of the most attractive and comprehensive employee benefits and perks in the industry. There’s also ample opportunity to move about the business for those who show passion and grit in their work.\n\nTo learn more about our offices across the globe, please copy and paste https://www.morganstanley.com/about-us/global-offices into your browser.\n\nExpected base pay rates for the role will be between $200,000 and $200,000 per year at the commencement of employment. However, base pay if hired will be determined on an individualized basis and is only part of the total compensation package, which, depending on the position, may also include commission earnings, incentive compensation, discretionary bonuses, other short and long-term incentive packages, and other Morgan Stanley sponsored benefit programs.\n\nMorgan Stanley is an equal opportunity employer committed to building and maintaining a workforce that is diverse in experience and background. Our recruiting efforts reflect our strong commitment to a culture of inclusion, where individuals are hired, developed, and advanced based on their skills and talents.\n\nOur workforce reflects a broad cross-section of the global communities in which we operate, bringing a variety of backgrounds, talents, perspectives, and experiences.\n\nFor more information, please visit : https://www.morganstanley.com/people-opportunities/eeo .",
   "closed_on": "2026-12-11",
   "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "18e38e1748a59414",
+  "company": "RBC Capital Markets",
+  "title": "Research Associate, Internet",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "sitemap": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000183727EXTERNALENCA/Research-Associate-Internet",
+   "linkedin": "https://www.linkedin.com/jobs/view/4454054027"
+  },
+  "sources": [
+   "sitemap",
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-01"
+  ],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000183727EXTERNALENCA/Research-Associate-Internet",
+  "ats_req_id": "R-0000183727",
+  "ats_first_seen": "2026-12-01",
+  "date_posted": "2026-12-09",
+  "description": "Job Description \n\n What is the Opportunity? \n\n Research Associate responsible for fundamental analysis of companies in the Internet Sector.\n\n What will you do? \n Assist in the development and detailed modeling of company specific financial models\n\n Coordinate, generate and maintain research reports, presentations and databases\n\n Provide research support to analyst as required\n\n Develop an expertise in the Internet Sector\n\n Support and answer client queries as they relate to the sector\n\n Conduct proprietary channel check work\n\n Proactively identify operational risks/ control deficiencies in the business\n\n Review and comply with Firm Policies applicable to your business activities\n\n Escalate operational risk loss events, control deficiencies and risks that you identify to your line manager and the relevant risk and control functions promptly\n\n What do you need to succeed? \n\n Must have: \n Undergraduate degree or similar qualification with a focus on Business, Mathematics or other quantitative fields\n\n FINRA Licensing Requirements – Series 7, 63, 86, 87, SIE\n\n Other Required Qualifications: \n Undergraduate degree or similar qualification with a focus on Business, Mathematics or other quantitative fields\n\n Previous exposure to equity research/capital markets or 1-2+ years of experience within the Internet, Telecommunications/Datacenter, or other TIMT sectors\n\n Excellent writing and communications skills\n\n Strong PC skills specifically in Microsoft Office applications and sourcing data from the internet and various technology publications\n\n Superior customer service focus and attitude for internal and external clients\n\n Ability to perform under pressure and meet time sensitive deadlines, sometimes for extended periods of time\n\n Commitment to task and an attention to detail\n\n Ability to prioritize work and multi-task responsibilities\n\n Self-starter - must be organized and able to work independently and often with abstract/complex concepts\n\n Good interpersonal skills and the ability to work and coordinate effectively within a team environment\n\n AUTHORITIES, IMPACT, RISK \n Regular interaction with clients\n\n Supporting Senior Analyst\n\n KEY RELATIONSHIPS \n Internal Clients including sales and trading\n\n External clients as required\n\n WORKING CONDITIONS \n The work environment is based on an office/trading floor, thus little physical effort is required\n\n The office environment can be a high stress environment that requires quick turnaround and decision making\n\n What’s in it for you? \n We thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. We care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual.\n A comprehensive Total Rewards Program include competitive compensation and flexible benefits, such as 401(k) program with company-matching contributions, health, dental, vision, life, disability insurance, and paid-time off.\n\n Leaders who support your development through coaching and managing opportunities.\n\n Ability to make a difference and lasting impact.\n\n Work in a dynamic, collaborative, progressive, and high-performing team.\n\n Opportunities to do challenging work.\n\n Opportunities to build close relationships with clients.\n\n The expected salary range for this particular position is $100,000 - $160,000, depending on your experience, skills, and registration status, market conditions and business needs.\n You have the potential to earn more through RBC’s discretionary variable compensation program which gives you an opportunity to increase your total compensation, provided the business meets its performance targets and you meet your individual goals.\n RBC’s compensation philosophy and principles recognize the importance of a highly qualified global workforce and plays a critical role in attracting, engaging and retaining talent that:\n Drives RBC’s high-performance culture\n\n Enables collective achievement of our strategic goals\n\n Generates sustainable shareholder returns and above market shareholder value\n\n Job Skills \nAdaptability, Critical Thinking, Customer Service, Detail-Oriented, Financial Engineering, Financial Statement Analysis, Investments Analysis, Personal Development, Personal Initiative, Teamwork \n\n Additional Job Details \n Address: \n\nBROOKFIELD PLACE FKA 3 WORLD FINANCIAL CENTER, 200 VESEY STREET:NEW YORK City: \n\nNew York Country: \n\nUnited States of America Work hours/week: \n\n40 Employment Type: \n\nFull time Platform: \n\nCAPITAL MARKETS Job Type: \n\nRegular Pay Type: \n\nSalaried Posted Date: \n\n2026-08-11 Application Deadline: \n\n2026-12-18 Note : Applications will be accepted until 11:59 PM on the day prior to the application deadline date above \n\n Our Employment Opportunities \n\n At RBC, we are guided by living shared values of Client First, Integrity, Collaboration, Respect and Excellence and winning together as One RBC. We believe an inclusive workplace that has diverse perspectives is core to our continued growth as one of the largest and most successful banks in the world. Maintaining a workplace where our employees feel supported to perform at their best, effectively collaborate, drive innovation, and grow professionally helps to bring our Purpose to life and create value for our clients and communities. RBC strives to deliver this through policies and programs intended to foster a workplace based on respect, belonging and opportunity for all.\n\n Join our Talent Community \n\n Stay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you. \n\n Expand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com . \n\n RBC is presently inviting candidates to apply for this existing vacancy. Applying to thi",
+  "min_years": 1,
+  "age_days": 0,
+  "closed_on": "2026-12-11",
+  "closed_why": "removed from company careers site"
  },
  {
   "id": "baa8f2ecde5c4e60",
@@ -10324,39 +10342,6 @@
   "closed_why": "removed from company careers site"
  },
  {
-  "id": "230404afdee8fa7c",
-  "company": "J.P. Morgan",
-  "title": "VaR and Capital Coverage - Market Risk  - Analyst",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807617",
-   "indeed": "https://JPMorganChase.contacthr.com/154332177",
-   "linkedin": "https://www.linkedin.com/jobs/view/4494482347"
-  },
-  "sources": [
-   "oracle",
-   "indeed",
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, United States",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-30",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807617",
-  "ats_req_id": "210807617",
-  "ats_first_seen": "2026-11-24",
-  "date_posted": "2026-11-24",
-  "description": "**JOB DESCRIPTION**  \n  \n  \n\nMarket Risk VaR & Capital oversight for Fixed Income Financing, Global Rates and Currencies and Emerging Markets Lines of Business\n\n**Description**\n\nJoin us to drive impactful change across the Fixed Income Financing and Macro asset classes, supporting a dynamic market making business spanning Fixed Income Financing, G10/EM Rates and FX. You'll collaborate with talented teams and leverage cutting-edge technology to modernize risk oversight. This is your opportunity to make a significant impact on the firm's regulatory capital framework. Be part of a team where your expertise and ideas truly matter. As a member of the Market Risk VaR & Capital Coverage Team in Market Risk Management, you oversee market risk regulatory capital for the **Fixed Income Financing** business, working closely with teams across the Commercial and Investment Bank with exposure to other Macro asset classes including **Global Rates & Rates Exotics** as well as **Currencies & Emerging Markets**. You help us understand and manage risk, drive strategic initiatives, and support the implementation of future regulatory frameworks. Together, we create a robust and forward-looking risk management environment.\n\n**Job Responsibilities**\n\n* Oversee the Firm's Market Risk Regulatory Capital framework for Fixed Income Financing.\n* Utilize trading analysis tools to monitor risk exposures and profit and loss drivers across Fixed Income Financing/Macro portfolios\n* Follow Macro markets and analyse price movements impacting trading portfolios (e.g., Rates, Spreads, Volatility, FX etc)\n* Develop expertise in a wide range of Rates and FX products and associated market risk factors\n* Govern risk management metrics and regulatory capital measures, including VaR and Stressed VaR\n* Provide regulatory capital expertise to Risk, Finance, and Front Office teams\n* Collaborate with Market Risk Coverage and Trading Desks to assess capital impacts of new products and risk-taking activities\n* Support implementation of future regulatory frameworks, such as FRTB\n* Lead data science and infrastructure initiatives to modernize VaR and capital oversight (e.g., automation, data quality, controls, explainability)\n* Partner across Market Risk Management, Quantitative Research, Product Control, Technology, and Data Science teams\n\n**Required Qualifications, Capabilities, and Skills**\n\n* Market risk experience in the **Fixed Income Financing** asset class, or similar (e.g. Rates/FX/Credit with strong transferable risk framework experience)\n* Experience working in a fast-paced environment, responding to market events and collaborating with cross-functional teams\n* Excellent written and verbal communication skills\n* Strong project management skills with ability to drive initiatives to completion\n* Bachelor's degree\n* Strong process and control mindset\n\n**Preferred Qualifications, Capabilities, and Skills**\n\n* Experience with coding and data science (e.g., Python, SQL, data visualization)\n* Master's degree or MBA\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**  \n  \n  \n\nOur professionals in our Corporate Functions cover a diverse range of areas from finance and risk to human resources and marketing. Our corporate teams are an essential part of our company, ensuring that we're setting our businesses, clients, customers and employees up for success.\n\n  \n\nRisk Management helps the firm understand, manage and anticipate risks in a constantly changing environment. The work covers areas such as evaluating country-specific risk, understanding regulatory changes and determining credit worthiness. Risk Management provides independent oversight and maintains an effective control environment.",
-  "age_days": 6,
-  "salary": "135,000-150,000 yearly",
-  "closed_on": "2026-12-08",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "1e5e284026ab339d",
   "company": "J.P. Morgan",
   "title": "Quantitative Counterparty - Wholesale Credit Risk - Associate",
@@ -11023,33 +11008,6 @@
   "date_posted": "2026-11-24",
   "salary": "100,000-120,000 yearly",
   "description": "**Active Fixed Income Research Analyst**\n========================================\n\nUnited States - New York\n\nResearch\n\nAsset Management\n\nJob Reference #\n\n345411BR\n\nCity\n\nNew York\n\nJob Type\n\nFull Time\n\nKey responsibilities\n\nDo you have solid knowledge of financial markets and an interest in fixed income research? Are you able to turn detailed credit analysis into clear investment recommendations? We’re looking for a Fixed Income Research Analyst to:\n  \n  \n\n* conduct detailed fundamental credit analysis of approximately 50–60 US financial issuers, primarily investment grade\n* monitor and research relevant economic, industry and company data, including company filings, transcripts and quarterly results\n* make investment recommendations and provide credit updates to global portfolio management teams, as well as to external clients when required\n* monitor existing portfolio holdings and proactively generate trade ideas for portfolio implementation\n* work with analysts and portfolio managers across the globe to collaborate on investment ideas, including relative value opportunities across the capital structure\n* use artificial intelligence tools to enhance and help evolve the research process\n* build relationships across the fixed income platform and UBS Asset Management, as well as with sell-side analysts and company management\n\nThe team\n\nYou’ll be working in the Fixed Income Research Team in New York or Chicago with a seasoned group of analysts. Our team is responsible for identifying well researched, original and actionable investment ideas. As a credit analyst, you will play a vital role in further enhancing our fixed income research capabilities.\n\nYour skills and experience\n\n* solid knowledge of and interest in financial markets\n* bachelor’s degree, Chartered Financial Analyst qualification or progress towards it, is a plus\n* ideally experience at an asset management firm or investment bank, preferably within fixed income, or equivalent experience\n* excellent analytical, verbal and written communication skills\n* able to take initiative, learn quickly and work independently\n* willingness to use artificial intelligence tools to support research activities\n* able to manage multiple tasks, prioritize effectively and meet deadlines\n* knowledge of and programming experience with statistical software applications, such as R or Python, is a plus\n\nAbout us\n\nUBS is a leading and truly global wealth manager and the leading universal bank in Switzerland. We also provide diversified asset management solutions and focused investment banking capabilities. Headquartered in Zurich, Switzerland, UBS is present in more than 50 markets around the globe.\n  \nWe know that great work is never done alone. That’s why we place collaboration at the heart of everything we do. Because together, we’re more than ourselves. Want to find out more? Visit ubs.com/careers.\n\nHow we hire\n\nWe may request you to complete one or more assessments during the application process. Learn more\n\nSalary information\n\nThe indicative gross base salary range as a full-time equivalent role:\n  \n\n* United States - New York - New York min USD 100000 - max USD 120000 /annum\n\n  \nThe expected salary for this role will be determined by relevant factors which may include but are not limited to, role-required experience, qualifications, education, location and skill level. UBS offers a range of competitive benefits and for further information, please visit ubs.com/employee-benefits. We may, at our sole discretion, provide additional variable compensation or awards.\n\nJoin us\n\nAt UBS, we know that it's our people, with their diverse skills, experiences and backgrounds, who drive our ongoing success. We’re dedicated to our craft and passionate about putting our people first, with new challenges, a supportive team, opportunities to grow and flexible working options when possible. Our inclusive culture brings out the best in our employees, wherever they are on their career journey. And we use artificial intelligence (AI) to work smarter and more efficiently. We also recognize that great work is never done alone. That’s why collaboration is at the heart of everything we do. Because together, we’re more than ourselves.\n  \nWe’re committed to disability inclusion and if you need reasonable accommodation/adjustments throughout our recruitment process, you can always contact us.\n\nDisclaimer / Policy statements\n\nUBS is an Equal Opportunity Employer. We respect and seek to empower each individual and support the diverse cultures, perspectives, skills and experiences within our workforce.\n\n**Active Fixed Income Research Analyst | UBS - Experienced professionals - job boards**\n=======================================================================================",
-  "age_days": 3,
-  "closed_on": "2026-12-05",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "daf2d64ea6a564a5",
-  "company": "Metropolitan Transportation Authority",
-  "title": "Transit Management Analyst Series",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "indeed": "https://careers.mta.org/jobs/18515944-transit-management-analyst-series"
-  },
-  "sources": [
-   "indeed"
-  ],
-  "flags": [],
-  "location": "Brooklyn, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-27",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://careers.mta.org/jobs/18515944-transit-management-analyst-series",
-  "date_posted": "2026-11-24",
-  "salary": "67,933-120,439 yearly",
-  "description": "**Job ID:** 18201\n\n**Business Unit:** New York City Transit\n\n**Location:** Brooklyn, NY, United States\n\n**Regular/Temporary:** Provisional\n\n**Department:** Infrastructure Engineering\n\n**Date Posted:** Nov 24, 2026\n\n**Description**\n\n**JOB INFORMATION:**\n\nTitle:\n\nTransit Management Analyst Series\n\n  \n\nAuthority:\n\nTA\n\n  \n\nDepartment:\n\nSubways\n\n  \n\nDivision/Unit:\n\nMOW / Engineering\n\n  \n\nLocation:\n\n130 Livingston Street\n\n  \n\nHours:\n\n8:00 AM – 4:00 PM\n\n  \n  \n\nReporting Manager (if Applicable):\n\nManager, In-House Structural Defect Reduction\n\n  \n\nDeadline (if Applicable):\n\n12/08/2026\n\n  \n  \n\n**Compensation**\n\n**TA - Non Rep**\n\n  \n\nAssistant Transit Management Analyst I\n\n$67,933\\* - $80,421\n\n  \n\nAssistant Transit Management Analyst II\n\n$78,874\\* - $87,847\n\n  \n\nAssociate Transit Management Analyst\n\n$89,162\\* - $115,445\n\n**POSIT****I****ON SUMMARY:**\n\nThe Transit Management Analyst Series provides EAM system administration, reporting, and data analytics support for MOW Engineering's Defect Reduction Program by managing infrastructure defect data, developing reports and dashboards, supporting capital projects, integrating inspection data, improving data quality and workflows, and ensuring timely defect tracking and closure to support accurate reporting, compliance, and safe, reliable transit operations.\n\n  \n\n**RESPONSIBILITIES:**\n\n* Provide essential reporting systems and data support for MOW Engineering’s Defect Reduction Program by maintaining and optimizing the Enterprise Asset Management (EAM) system.\n* Manage and validate structural defect data across subway, elevated, viaduct, bridges, overpass, open-cut structure, vent, special and station infrastructure.\n* Develop monthly 'A' priority defects reports for stakeholders, vent defect analysis, dashboards, and data models using Excel and Power BI to support defect tracking and capital projects.\n* Support data integration from field inspections and consultant reports, updating consultant defects report data for special inspection in EAM, troubleshoot system issues, and improve data workflows.\n* Supports C&D by providing updated defect list from EAM database.\n* Collaborate closely with engineers, inspectors, and EAM leadership to enhance data governance, improve defect quality and tracking accuracy.\n* Timely close the defect in EAM database after in-house and contractor finish any infrastructure repair so that MOW engineering can get updated and accurate defect summary from EAM for defect analysis.\n* Support operational efficiency, and maintain compliance with reporting, audit, and documentation standards required for safe and uninterrupted transit service.\n  \n\n**EDUCATION AND EXPERIENCE:**\n\n  \n\n**Assistant Transit Management Analyst I & II**\n\n  \n\n* A baccalaureate degree from an accredited college or university and one year of satisfactory full-time professional experience working in budget administration, accounting, economic or financial administration, engineering, in management or methods of analysis, operations research, organization research or program evaluation, personnel or public administration, staff development, employment program planning or administration, security management; or general administration.\n\n* A combination of education and/or experience equivalent to “1” above. Graduate education in business administration, public administration, public policy, engineering, engineering technology, economics, architecture, mathematics, physics, computer science, finance, accounting, transportation planning, industrial psychology, urban planning/studies, human resources management, labor relations, operations research, security management or in a related area, may be substituted for professional experience at the rate of 30 semester credits from an accredited college for one year of experience. However, all candidates must have a baccalaureate degree.\n\n**Special Note:**\n\n* To be eligible for placement in Assignment Level II, individuals must have either a master's degree from an accredited college or university in a major described in “2” above; or\n\n* After meeting the minimum qualification requirements, one additional year of professional experience as described in “1” above.\n\n**Associate Transit Management Analyst**\n\n  \n\n* A master's degree from an accredited college or university in business administration, public administration, public policy, engineering, engineering technology, economics, architecture, mathematics, physics, computer science, finance, accounting, transportation planning, industrial psychology, urban planning/studies, human resources management, labor relations, operations research, security management or in a related area, and one year of full‐time satisfactory professional experience working in budget administration, accounting, economic or financial administration, engineering, in management or methods analysis, operations research, organizational research or program evaluation, personnel or public administration, staff development, employment program planning or administration, security management; or general administration; or\n\n* A baccalaureate degree from an accredited college or university; and three years of full-time satisfactory experience as described in \"1\" above.\n\n**DESIRED SKILLS:**\n\n* Excellent verbal and written communication skills.\n\n* Ability to work independently and as part of a team.\n* Knowledge of MS Office suite and internet and mobile applications, as well as Micro Station and nonconformity databases.\n* Knowledge of structural inspection of concrete and steel.\n* Ability to read and write technical drawings and correspondence.\n* In-depth knowledge of construction design and code issues covering multiple city agencies.\n  \n\n**SELECTION METHOD**\n\n  \n\nBased on evaluation of education, skills, experience, interview, and written assessment.\n\nAll selected candidates will be subject to a full background investigation that includes employment and education. Discrepancies may lead to dismissal.\n\n  \n\n**OT",
   "age_days": 3,
   "closed_on": "2026-12-05",
   "closed_why": "not seen on any board for 7+ days"
