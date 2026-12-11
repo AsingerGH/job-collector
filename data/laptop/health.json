@@ -1,25 +1,25 @@
 {
  "runner": "laptop",
- "run_at": "2026-12-09T00:05:18.013602+00:00",
- "minutes": 17.0,
- "raw": 3728,
- "kept": 132,
- "live": 218,
- "new_today": 8,
+ "run_at": "2026-12-11T00:05:08.823357+00:00",
+ "minutes": 17.9,
+ "raw": 3800,
+ "kept": 142,
+ "live": 189,
+ "new_today": 14,
  "filter_reasons": {
-  "location": 2487,
-  "ok": 167,
-  "function": 856,
-  "seniority": 202,
-  "internship-wrong-year": 16
+  "location": 2507,
+  "ok": 175,
+  "function": 894,
+  "seniority": 206,
+  "internship-wrong-year": 18
  },
  "boards": {
   "linkedin": {
-   "ok": 1,
-   "errors": 3,
-   "rows": 25,
+   "ok": 2,
+   "errors": 4,
+   "rows": 50,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 24
+   "skipped": 22
   }
  },
  "ats_ok": 41,
@@ -33,7 +33,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 2
   },
   "Morgan Stanley": {
    "tier": 1,
@@ -41,7 +41,7 @@
    "ok": false,
    "open_roles_read": null,
    "error": "GET https://morganstanley.eightfold.ai/api/apply/v2/jobs failed: 403 Client Error: FORBIDDEN for url: https://morganstan",
-   "live_in_pool": 4
+   "live_in_pool": 1
   },
   "J.P. Morgan": {
    "tier": 1,
@@ -57,23 +57,23 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 2
   },
   "Citi": {
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 204,
+   "open_roles_read": 208,
    "error": "",
-   "live_in_pool": 14
+   "live_in_pool": 13
   },
   "Wells Fargo": {
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 49,
+   "open_roles_read": 70,
    "error": "",
-   "live_in_pool": 5
+   "live_in_pool": 4
   },
   "BNY": {
    "tier": 2,
@@ -95,7 +95,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 53,
+   "open_roles_read": 54,
    "error": "",
    "live_in_pool": 5
   },
@@ -105,7 +105,7 @@
    "ok": true,
    "open_roles_read": 111,
    "error": "",
-   "live_in_pool": 13
+   "live_in_pool": 14
   },
   "UBS": {
    "tier": 1,
@@ -113,7 +113,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 0
   },
   "BNP Paribas": {
    "tier": 1,
@@ -159,17 +159,17 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 71,
+   "open_roles_read": 65,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "BBVA": {
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 177,
+   "open_roles_read": 176,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "ING": {
    "tier": 2,
@@ -185,7 +185,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Mizuho": {
    "tier": 1,
@@ -199,7 +199,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 117,
+   "open_roles_read": 119,
    "error": "",
    "live_in_pool": 13
   },
@@ -209,7 +209,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "Nomura": {
    "tier": 1,
@@ -217,7 +217,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Daiwa Capital Markets": {
    "tier": 2,
@@ -231,7 +231,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 42,
+   "open_roles_read": 41,
    "error": "",
    "live_in_pool": 5
   },
@@ -239,7 +239,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 146,
+   "open_roles_read": 151,
    "error": "",
    "live_in_pool": 6
   },
@@ -247,7 +247,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 197,
+   "open_roles_read": 207,
    "error": "",
    "live_in_pool": 10
   },
@@ -257,15 +257,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "CIBC Capital Markets": {
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 49,
+   "open_roles_read": 52,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Macquarie": {
    "tier": 1,
@@ -313,13 +313,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Truist Securities": {
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 41,
+   "open_roles_read": 40,
    "error": "",
    "live_in_pool": 1
   },
@@ -327,7 +327,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 48,
+   "open_roles_read": 46,
    "error": "",
    "live_in_pool": 0
   },
@@ -335,7 +335,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 85,
+   "open_roles_read": 87,
    "error": "",
    "live_in_pool": 2
   },
@@ -351,7 +351,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 249,
+   "open_roles_read": 246,
    "error": "",
    "live_in_pool": 0
   },
@@ -359,7 +359,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 94,
+   "open_roles_read": 98,
    "error": "",
    "live_in_pool": 1
   },
@@ -391,7 +391,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 222,
+   "open_roles_read": 221,
    "error": "",
    "live_in_pool": 7
   },
@@ -479,7 +479,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 34,
+   "open_roles_read": 35,
    "error": "",
    "live_in_pool": 2
   },
@@ -511,7 +511,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 23,
+   "open_roles_read": 21,
    "error": "",
    "live_in_pool": 2
   },
@@ -543,7 +543,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 47,
+   "open_roles_read": 51,
    "error": "",
    "live_in_pool": 7
   },
@@ -577,7 +577,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Roth Capital Partners": {
    "tier": 2,
@@ -591,7 +591,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 1,
+   "open_roles_read": 2,
    "error": "",
    "live_in_pool": 0
   },
@@ -729,7 +729,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "BGC Group": {
    "tier": 2,
@@ -783,7 +783,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 0,
+   "open_roles_read": 2,
    "error": "",
    "live_in_pool": 3
   },
@@ -799,7 +799,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 94,
+   "open_roles_read": 96,
    "error": "",
    "live_in_pool": 2
   },
@@ -807,9 +807,9 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 62,
+   "open_roles_read": 58,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "MIAX": {
    "tier": 2,
@@ -865,7 +865,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 0
   },
   "IMC Trading": {
    "tier": 2,
@@ -929,7 +929,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Belvedere Trading": {
    "tier": 2,
@@ -1041,7 +1041,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Point72": {
    "tier": 1,
@@ -1055,7 +1055,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 170,
+   "open_roles_read": 172,
    "error": "",
    "live_in_pool": 2
   },
@@ -1073,7 +1073,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "ExodusPoint": {
    "tier": 2,
@@ -1103,7 +1103,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 16,
+   "open_roles_read": 14,
    "error": "",
    "live_in_pool": 0
   },
@@ -1175,7 +1175,7 @@
    "tier": 1,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 166,
+   "open_roles_read": 174,
    "error": "",
    "live_in_pool": 2
   },
@@ -1191,7 +1191,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 80,
+   "open_roles_read": 78,
    "error": "",
    "live_in_pool": 8
   },
@@ -1199,15 +1199,15 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 126,
+   "open_roles_read": 127,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "PGIM": {
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 130,
+   "open_roles_read": 132,
    "error": "",
    "live_in_pool": 0
   },
@@ -1231,7 +1231,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 144,
+   "open_roles_read": 139,
    "error": "",
    "live_in_pool": 0
   },
@@ -1271,7 +1271,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 111,
+   "open_roles_read": 112,
    "error": "",
    "live_in_pool": 5
   },
@@ -1327,7 +1327,7 @@
    "tier": 2,
    "method": "workday",
    "ok": true,
-   "open_roles_read": 64,
+   "open_roles_read": 65,
    "error": "",
    "live_in_pool": 0
   },
@@ -1377,7 +1377,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "ION Group": {
    "tier": 2,
@@ -1393,7 +1393,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 0
   },
   "Stripe": {
    "tier": 2,
