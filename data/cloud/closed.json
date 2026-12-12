@@ -319,34 +319,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "dc0f5f9cc1a42ccf",
-  "company": "J.P. Morgan",
-  "title": "Systematic Derivatives - Associate",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4467962748"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "absent-from-company-site",
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4467962748",
-  "date_posted": "2026-11-21",
-  "age_days": 3,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "ce097cdb834f79aa",
   "company": "Santander US Capital Markets",
   "title": "2027 Market Risk Summer Intern",
@@ -482,31 +454,6 @@
   "primary_url": "https://www.linkedin.com/jobs/view/4477658386",
   "date_posted": "2026-11-22",
   "age_days": 2,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "3471d192d06e5e94",
-  "company": "HSBC",
-  "title": "Analyst, Corporate Sales (FX & Rates)",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4456347921"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4456347921",
-  "date_posted": "2026-11-21",
-  "age_days": 3,
   "closed_on": "2026-12-02",
   "closed_why": "not seen on any board for 7+ days"
  },
@@ -4099,35 +4046,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "f34ff7592e588d02",
-  "company": "J.P. Morgan",
-  "title": "PricingDirect Evaluator - High Yield Fixed Income - Analyst",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "indeed": "https://JPMorganChase.contacthr.com/154063285"
-  },
-  "sources": [
-   "indeed"
-  ],
-  "flags": [
-   "absent-from-company-site"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://JPMorganChase.contacthr.com/154063285",
-  "date_posted": "2026-10-30",
-  "salary": "90,250-120,000 yearly",
-  "description": "**JOB DESCRIPTION**  \n  \n  \n\nAre you ready to make an impact in the fast-moving world of fixed income? Join a team where you can deepen your market expertise, strengthen your quantitative and technology skills, and contribute to pricing solutions used by clients across global markets. You'll have opportunities to work with market data, advanced analytics, and innovative technology while collaborating with experienced professionals and building skills that can support your long-term career growth.\n\nAs an Analyst or Associate in our High Yield Fixed Income team, you will join a revenue-generating team that delivers independent pricing and analytics for over 3 million fixed income and derivative instruments, using real-time market intelligence from buy-side and sell-side market participants. This role offers a balanced mix of market monitoring, real-time pricing, model research, and software development.\n\n**Job responsibilities**\n\n* Generate daily valuations across multiple market closes, including market data collection and analysis, price generation, quality control, and responses to client queries\n* Monitor markets and produce real-time pricing updates as needed\n* Develop and maintain statistical and machine learning models to improve pricing and quality control processes\n* Build and enhance pricing methodologies, models, and supporting infrastructure to increase valuation accuracy and speed\n* Partner with trading desks, market participants, and research teams to strengthen market knowledge and instrument-level pricing understanding\n* Deliver first-class service by addressing client questions and concerns via email, calls, and in-person discussions\n* Identify and develop new areas of product growth by exploring and testing new ideas independently\n\n**Required qualifications, capabilities, and skills**\n\n* Solid understanding of fixed income products and data science fundamentals\n* Strong quantitative skills with clear, logical problem-solving ability; strong software development skills in Python and Excel VBA, with the ability to learn new technologies quickly\n* Ability to collect and analyze large volumes of market information and incorporate insights into valuation frameworks and pricing models\n* Working knowledge of machine learning, statistical, and artificial intelligence techniques\n* Ability to perform in a fast-paced environment with real-time market pressures while maintaining accuracy and discipline\n* Strong client focus and ability to manage day-to-day stakeholder interactions effectively\n* Bachelor's degree or higher, ideally in Financial Engineering, Quantitative Finance, Statistics, or Economics\n\n**Preferred qualifications, capabilities, and skills**\n\n* Prior valuation experience in fixed income products (high yield, loans, or other credit products) and/or derivatives\n* Experience working with large financial datasets in Python; familiarity with SQL and/or Tableau/data visualization tools is a plus\n* Familiarity with large language models and AI tools (e.g., Copilot)\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",
-  "age_days": 25,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "799eb50c73c7531c",
   "company": "Goldman Sachs",
   "title": "Asset & Wealth Management, Private Wealth Management, Goldman Sachs Trust Company, Trust Analyst - New York",
@@ -5132,33 +5050,6 @@
   "salary": "20-22 hourly",
   "description": "* We have an opening for a full time **FOOD SERVICE WORKER** position.\n* **Location:** Hudson River Trading - 175 Greenwich Street, 76th Floor, New York, NY 10007. *Note: online applications accepted only.*\n* **Schedule**: Full time; Monday through Friday, hours may vary. More details upon interview.\n* **Requirement**: Previous food service experience is preferred.\n* **Pay Range:** $20.00 per hour to $22.00 per hour.\n\n**We Make Applying Easy!** Want to apply to this job via text messaging? Text **JOB** to 75000 and **search requisition ID** **number** **1588626**.\n\n*The advertised program is a conversational recruiting assistant that helps you apply to jobs with Compass Group. Message frequency varies. Message and data rates may apply. Text STOP to opt out or HELP for help. Terms and conditions:* *http://olivia.paradox.ai/moSkg*\n\n***This position is eligible for an Employee Referral Bonus! If you know someone that is qualified for this role, please use the ‘job search’ in PeopleHub to refer your referral and email them a link to apply. Your referral will be able to apply by clicking the link in the email. You can check the status through your profile, accessible via Careers in PeopleHub, by clicking on ‘referral tracking.’ For Employee Referral guidelines, FAQs and the Compass Employee Referral Policy, email MyReferral@compass-usa.com.***\n\nBecome part of Restaurant Associates, the industry’s leading provider of dining and event catering for some of the nation's most prestigious museums, performing arts centers and corporations! **Voted Glassdoor's Employee Choice Awards**- *Best Places to work***This is R/A****!**\n\n**Job Summary**\n---------------\n\n**Summary:** Prepares, presents and serves food as needed.\n  \n  \n**Essential Duties and Responsibilities:**\n\n* Performs prep work such as washing, peeling, cutting and seeding fruits and vegetables.\n* Weighs and measures designated ingredients.\n* Carries pans, kettles and trays of food to and from work stations, stove and refrigerator in accordance with safety standards.\n* Stores food in designated areas following wrapping, dating, food safety and rotation procedures.\n* Cleans work areas, equipment and utensils.\n* Distributes supplies, utensils and portable equipment.\n* Utilizes approved food recipes and production standards to ensure proper quality, serving temperatures and standard portion control.\n* Serves customers in a friendly, efficient manner following outlined steps of service.\n* Resolves customer concerns and relays relevant information to supervisor.\n* Ensures compliance with company service standards and inventory and cash control procedures.\n* Assures compliance with all sanitation and safety requirements.\n* Performs other duties as assigned.\n\n**Associates at Restaurant Associates are offered many fantastic benefits.**\n\nBoth full-time and part-time positions offer the following benefits to associates:\n\n* Retirement Plan\n* Associate Shopping Program\n* Health and Wellness Programs\n* Discount Marketplace\n* Identity Theft Protection\n* Pet Insurance\n* Voluntary Benefits, including Critical Illness Insurance, Accident Insurance, Hospital Indemnity Insurance, Legal Services, and Choice Auto and Home Program\n\nIn addition, full-time positions also offer the following benefits to associates:\n\n* Medical\n* Dental\n* Vision\n* Life Insurance/AD\n* Disability Insurance\n* Commuter Benefits\n* Employee Assistance Program\n* Flexible Spending Accounts (FSAs)\n\nAbides by all Company policies and procedures including but not limited to:\n\n* The use of a medium weight cut gloves when handling or using knives, peelers, choppers, mandolins or cleaning a slicer.\n* The use of oven mitts, fryer gloves or steamer gloves when handling hot pans from ovens, warmers or steamtables.\n* The use of slip-resistant shoes and proper lifting techniques.\n\n*Associates may also be eligible for paid and/or unpaid time off benefits in accordance with applicable federal, state, and local laws.* *For positions in Washington State, Maryland, or to be performed Remotely,* *click here* *or copy/paste the link below for paid time off benefits information.*\n\nhttps://www.compass-usa.com/wp-content/uploads/2023/08/2023\\_WageTransparency\\_RA.pdf\n\n**About Compass Group: Achieving leadership in the foodservice industry**\n\nCompass Group is an equal opportunity employer. At Compass, we are committed to treating all Applicants and Associates fairly based on their abilities, achievements, and experience without regard to race, national origin, sex, age, disability, veteran status, sexual orientation, gender identity, or any other classification protected by law.\n\nQualified candidates must be able to perform the essential functions of this position satisfactorily with or without a reasonable accommodation. Disclaimer: this job post is not necessarily an exhaustive list of all essential responsibilities, skills, tasks, or requirements associated with this position. While this is intended to be an accurate reflection of the position posted, the Company reserves the right to modify or change the essential functions of the job based on business necessity.\n\nCertain positions may require Florida Level 2 background screening. Details: https://info.flclearinghouse.com/\n\nApplications are accepted on an ongoing basis.\n\n*We will consider for employment all qualified applicants, including those with a criminal history (including relevant driving history), in a manner consistent with all applicable federal, state, and local laws, including the City of Los Angeles’ Fair Chance Initiative for Hiring Ordinance, the San Francisco Fair Chance Ordinance, and the New York Fair Chance Act.*",
   "age_days": 18,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "cd616f5561e2473f",
-  "company": "Société Générale",
-  "title": "Fixed Income Electronic Trading- Programmer Analyst",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "indeed": "https://careers.societegenerale.com/en/job-offers/fixed-income-electronic-trading-programmer-analyst-26000D8N-en"
-  },
-  "sources": [
-   "indeed"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://careers.societegenerale.com/en/job-offers/fixed-income-electronic-trading-programmer-analyst-26000D8N-en",
-  "date_posted": "2026-10-30",
-  "salary": "76,000-160,000 yearly",
-  "description": "**Responsibilities**\n--------------------\n\nThe position is for a C#/.NET developer to join the Fixed Income electronic trading team. This team develops and maintains software solutions, supporting price streaming, RFQ workflows, Order Management Systems (OMS), and straight-through processing of electronic trades. Our applications interface with multiple external electronic trading platforms and exchanges, including Bloomberg, Tradeweb, BrokerTec, among others.\n\nThe role focuses on the development of our strategic trading tool, enabling dealer-to-client and inter-dealer trading across the Fixed Income market. Responsibilities encompass both client-side and server-side development. The candidate will be actively involved throughout the full software development lifecycle, including specification definition, coding, testing, documentation, deployment, and ongoing support.\n\nThe successful candidate is expected to adhere to Agile methodologies, continuous delivery practices, and change management processes to ensure high-quality and timely software delivery.\n\nPrimary tasks include, but are not limited to:\n\n* Design, develop, and enhance Fixed Income electronic trading platforms supporting desks such as: US Linear Rates, US Treasuries, LATAM, FX.\n* Deliver client side and server side .NET/C# components for real time trading and pricing applications.\n* Collaborate closely with traders, sales, and product stakeholders to translate business requirements into clear technical specifications.\n* Partner with senior developers and architects to propose, review, and implement scalable technical designs.\n* Estimate development effort, manage priorities, and ensure timely and high quality delivery of assigned initiatives.\n* Develop robust, well tested, maintainable code aligned with internal engineering standards.\n* Actively follow CI/CD pipelines, release orchestration, and change management processes.\n* Provide 2nd and 3rd level production support, including incident analysis and resolution in a trading time sensitive context.\n* Coordinate and participate in software release rollouts and post implementation validation.\n* Communicate clear status updates, risks, and dependencies to management and stakeholders.\n* Collaborate effectively with infrastructure, networking, middleware, and other development teams.\n\n**Profile required**\n--------------------\n\nEducation\n\n* Bachelor’s or master’s degree in computer science, Engineering, or a related field\n* Degree or coursework in Finance is a strong advantage\n\nTechnical Skills (Required)\n\n* Strong foundation in object-oriented design and programming principles\n* Advanced proficiency in C# and .NET\n* Solid understanding of design patterns, including MVVM\n* Hands on experience with Git based source control\n* Working knowledge of Agile / Scrum methodologies\n* Experience with Dependency Injection and Entity Framework\n* Familiarity with CI/CD pipelines and tools such as TeamCity and Jenkins\n* Experience with multithreaded or concurrent systems\n\nTechnical Skills (Preferred / Plus)\n\n* Knowledge of Fixed Income products and market structure\n* Prior exposure to Electronic Trading platforms and workflows\n\nThe candidate will be supervised by senior developers but after the training period, success will depend on how autonomously the candidate can work. All design decisions will need to be reviewed by a senior developer prior to implementation.\n\n**Business insight**\n--------------------\n\nSociete Generale is committed to offering an inclusive recruitment experience to all candidates. If you require any reasonable accommodations during the recruitment process, please do not hesitate to let our Recruiters know.\n\n**OUR CULTURE:**  \nAt Societe Generale, we live by our 4 core values of commitment, responsibility, team spirit and innovation. We are engaged and demonstrate consideration for others. We act ethically and with courage. We focus our talent and energy on collective success. We experiment and propose new ideas. This way, we maximize our ability to serve client needs and anticipate market changes. Societe Generale is committed to strengthening bonds with colleagues, communities, and the world in which we live, because relationships are at the heart of how we operate. For more information about our Culture and Conduct initiatives, please visit this link (https://americas.societegenerale.com/en/careers/get-know-culture/)\n\n**DIVERSITY, INCLUSION & BELONGING (“DIB”):**  \nOur DIB Mission: Recruit, develop, retain and advance a talented workforce that is united in our efforts to leverage our talent and further develop an inclusive environment that will enhance our competitive position and deliver innovative solutions to our clients. It seeks to foster an environment where employee differences are valued and where all employees feel engaged, supported, respected, and informed. For more information about our DIB initiatives, please visit this link: https://americas.societegenerale.com/en/careers/get-know-diversity/\n\n**COMPENSATION:**  \nBase salary range does not include overtime pay, bonus and/or other benefits, where applicable. Actual base salary offer will vary based on skills and experience. The role is eligible for an annual discretionary bonus and includes a competitive benefits package including 401(k) plan with company match, medical/dental/vision, and other benefits for fertility, wellness, student loans and commuters.\n\n**Diversity and Inclusion**\n---------------------------\n\nSociete Generale is an equal opportunity employer, and we are proud to make diversity a strength for our company. We are committed to recognizing and promoting the talents and achievements of our employees and staff, regardless of race, religion, color, national origin, sex, disability, age, gender, sexual orientation, and any other characteristic or status protected under applicable law.",
-  "age_days": 25,
   "closed_on": "2026-12-02",
   "closed_why": "not seen on any board for 7+ days"
  },
@@ -9311,35 +9202,6 @@
   "salary": "100,000-140,000 yearly",
   "description": "Firm Risk Management\n  \nFirm Risk Management (FRM) supports Morgan Stanley to achieve its business goals by partnering with business units across the Firm to realize efficient risk-adjusted returns, acting as a strategic advisor to the Board and protecting the Firm from exposure to losses as a result of credit, market, liquidity, operational, model, and other risks.\n  \n  \nBackground on the Position\n  \nThe role will reside within the Firm Risk Management's Market Risk Department (MRD) which is a team dedicated to providing independent market risk oversight across the Morgan Stanley's trading and banking activities. The position is for a junior Market Risk Manager working in the XVA Coverage team which oversees firm's CVA (Credit Valuation Adjustment), FVA (Funding Valuation Adjustment) and other related/emerging VAs on the firm's counterparty.\n  \n  \nPrimary Responsibilities\n  \n> Maintain on-going dialogue with trading desks and Front Office support groups regarding positioning, market developments, trading strategies, limit usage, and risk representation of new and/or exotic trades.\n  \n> Monitor market risks through the review of portfolio risk sensitivities, Value-at-risk (VaR), stress scenario analysis and limit monitoring.\n  \n> Support projects involving your coverage area, such as market risk modelling enhancements, development of stress tests, or regulatory initiatives (e.g. Fundamental Review of the Trading Book).\n  \n> Collaborate closely with colleagues from the global Market Risk Department and other support groups, including Model Risk Management Finance & Technology. Experience\n  \n> 2 Years + experience in a trading or a market risk department is a plus\n  \n> Curiosity and self-motivation to develop expertise in financial products, markets, and risk management practices\n  \n> Ability to synthesize complex problems and conceptualize appropriate solutions\n  \n> Proactive with the ability to work as both part of a close-knit team and independently\n  \n> Strong IT skills are desired to facilitate data analysis, competence MS Excel, VBA, and SQL\n  \n> Excellent communication skills for written, graphical and verbal presentation, with high competency in PowerPoint\n  \n> Knowledge of market risk concepts like VaR and regulatory activities like CCAR is a plus\n  \n> Product expertise in Fixed Income and/or Equity products including derivatives is desired\n\n**WHAT YOU CAN EXPECT FROM MORGAN STANLEY:**\n\nAt Morgan Stanley, we raise, manage and allocate capital for our clients – helping them reach their goals. We do it in a way that’s differentiated – and we’ve done that for 90 years. Our values - putting clients first, doing the right thing, leading with exceptional ideas, committing to diversity and inclusion, and giving back - aren’t just beliefs, they guide the decisions we make every day to do what's best for our clients, communities and more than 80,000 employees in 1,200 offices across 42 countries. At Morgan Stanley, you’ll find an opportunity to work alongside the best and the brightest, in an environment where you are supported and empowered. Our teams are relentless collaborators and creative thinkers, fueled by their diverse backgrounds and experiences. We are proud to support our employees and their families at every point along their work-life journey, offering some of the most attractive and comprehensive employee benefits and perks in the industry. There’s also ample opportunity to move about the business for those who show passion and grit in their work.\n\nTo learn more about our offices across the globe, please copy and paste https://www.morganstanley.com/about-us/global-offices into your browser.\n\nExpected base pay rates for the role will be between $100,000 and $140,000 year at the commencement of employment. However, base pay if hired will be determined on an individualized basis and is only part of the total compensation package, which, depending on the position, may also include commission earnings, incentive compensation, discretionary bonuses, other short and long-term incentive packages, and other Morgan Stanley sponsored benefit programs.\n\nMorgan Stanley is an equal opportunity employer committed to building and maintaining a workforce that is diverse in experience and background. Our recruiting efforts reflect our strong commitment to a culture of inclusion, where individuals are hired, developed, and advanced based on their skills and talents.\n\nOur workforce reflects a broad cross-section of the global communities in which we operate, bringing a variety of backgrounds, talents, perspectives, and experiences.\n\nFor more information, please visit : https://www.morganstanley.com/people-opportunities/eeo .",
   "age_days": 27,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "d3e5028b016d9163",
-  "company": "Morgan Stanley",
-  "title": "Fixed Income Division - Municipal Securities - Municipal Capital Markets / Municipal Lending - Associate (New York)",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "indeed": "https://morganstanley.eightfold.ai/careers/job?domain=morganstanley.com&pid=549801069907"
-  },
-  "sources": [
-   "indeed"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://morganstanley.eightfold.ai/careers/job?domain=morganstanley.com&pid=549801069907",
-  "date_posted": "2026-10-29",
-  "salary": "150,000-200,000 yearly",
-  "description": "Morgan Stanley is a leading global financial services firm providing a wide range of investment banking, securities, investment management and wealth management services. The Firm's employees serve clients worldwide including corporations, governments, and individuals from more than 1,200 offices in 43 countries.\n\n  \n  \n\nAs a market leader, the talent and passion of our people is critical to our success. Together, we share a common set of values rooted in integrity, excellence, and strong team ethic. Morgan Stanley can provide a superior foundation for building a professional career - a place for people to learn, to achieve and grow. A philosophy that balances personal lifestyles, perspectives and needs is an important part of our culture.\n\n  \n  \n\n**Department Profile**\n\nThe Fixed Income Division is comprised of Interest Rate and Currency Products, Credit Products and Distribution. Professionals in the Division assess and actively manage risk, trade securities, and structure as well as execute innovative transactions in the fast-paced and constantly changing global markets. Morgan Stanley aligns its municipal investment banking, underwriting, sales, trading, lending, and M&A advisory in one integrated organizational group under the umbrella of the Municipal Securities Division.\n\n  \n  \n\n**Background on the Team**\n\nWithin Municipal Securities, the Municipal Capital Markets / Municipal Lending team is made up of experienced municipal market professionals focused on delivering financing solutions, capital markets expertise and transaction execution services to municipal and not-for-profit clients. The Municipal Capital Markets team focuses on public-market financing solutions, municipal tender transactions, new product development and investor analytics and marketing, while the Municipal Lending team focuses on direct lending, direct purchases, bridge financing and ongoing portfolio management.\n\n  \n  \n\nWithin this multi-faceted group, the Associate will support municipal capital markets activities, including municipal tender transactions, new municipal product development, investor analytics and investor marketing for public-market municipal transactions. The role will focus on analyzing financing structures, evaluating market conditions, and supporting transaction pricing and execution. The Associate will also support municipal lending activities, including direct lending, direct purchases, bridge loans, credit analysis, deal execution and ongoing portfolio monitoring.\n\n  \n\nQualified Associate candidates will benefit from broad exposure to the municipal market through underwriting, structuring, lending and transaction execution activities. Qualified candidates will work with Public Finance investment bankers, internal credit and risk functions, municipal and not-for-profit borrowers, investors, sales, trading and other capital markets professionals.\n\n  \n  \n\n**Primary Responsibilities**\n\nMunicipal Capital Markets\n\n* Support the structuring, marketing and execution of municipal capital markets transactions, including tender offers and other liability management solutions.\n* Assist in the development and evaluation of new municipal financing products and innovative transaction structures.\n* Conduct investor analytics, including analysis of investor demand, market trends, pricing dynamics and transaction performance.\n* Develop investor marketing materials and support investor outreach for public-market municipal transactions.\n* Collaborate with Public Finance bankers, sales, trading and other internal stakeholders to develop financing solutions and support transaction execution.\n\nMunicipal Lending\n\n* Support the origination, structuring and execution of municipal lending transactions, including direct loans, direct purchases and bridge financing.\n* Perform financial and credit analysis, including cash flow modeling, debt capacity analysis and evaluation of borrower creditworthiness.\n* Calculate and analyze transaction economics, including loan pricing, expected returns, profitability and sensitivity to funding costs and credit assumptions.\n* Prepare transaction materials and support due diligence, internal credit approvals, documentation and closing processes.\n* Monitor the municipal lending portfolio, including borrower financial performance, covenant compliance and ongoing credit developments.\n* Coordinate with Public Finance bankers, credit, risk, legal and other internal stakeholders throughout the lending transaction lifecycle.\n  \n\n  \n\n**Qualifications**\n\n* Undergraduate degree\n* Developed understanding of the municipal market\n* Experience in municipal public finance, debt capital markets, municipal lending, credit analysis or another applicable structured finance/fixed income role\n* Strong analytical and quantitative skills with advanced proficiency in Microsoft Excel and PowerPoint\n* Experience with programming languages such as Python or VBA are a plus\n* Excellent communication and presentation skills – written and verbal\n* Curious, inquisitive, collaborative, attention to detail, analytical, self-starting, team-oriented\n* Eager to use new technologies and data-driven approaches to enhance municipal capital markets, lending execution and portfolio monitoring processes\n* Ability to perform in a fast-paced, dynamic environment and simultaneously manage multiple high priority projects\n  \n\n**WHAT YOU CAN EXPECT FROM MORGAN STANLEY:**\n\nAt Morgan Stanley, we raise, manage and allocate capital for our clients – helping them reach their goals. We do it in a way that’s differentiated – and we’ve done that for 90 years. Our values - putting clients first, doing the right thing, leading with exceptional ideas, committing to diversity and inclusion, and giving back - aren’t just beliefs, they guide the decisions we make every day to do what's best for our clients, communities and more than 80,000 employees in 1,200 offices across 42 countries. At Morgan Stanley, you’ll find an opportunity to work a",
-  "age_days": 26,
   "closed_on": "2026-12-02",
   "closed_why": "not seen on any board for 7+ days"
  },
@@ -17797,6 +17659,37 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "2af56b5a23cc74f3",
+  "company": "BMO Capital Markets",
+  "title": "Analyst, Corporate Banking- Treasury & Payment Solutions",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260025077EXTERNALENUS/Analyst-Corporate-Banking-Treasury-Payment-Solutions"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "old-posting (86d)"
+  ],
+  "location": "Chicago, Illinois",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-08",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260025077EXTERNALENUS/Analyst-Corporate-Banking-Treasury-Payment-Solutions",
+  "ats_req_id": "R260025077",
+  "ats_first_seen": "2026-12-03",
+  "date_posted": "2026-09-13",
+  "description": "Application Deadline: \n\n09/30/2026 \n\n Address:\n320 S Canal Street \n\n Job Family Group:\nCapital Mrkts Sales & Service \n\n Please note the base salary for this role is $80,000 USD. \n\n The Analyst is a key member of the Treasury & Payment Solutions (TPS) team and provides sales, implementation, portfolio management, analytical, and client support to Treasury & Payment Solutions Vice Presidents and Directors. The role supports assigned client portfolios by coordinating client requests, onboarding and implementation activities, pricing and billing support, Salesforce documentation, Client Business Reviews, and portfolio administration.\n The Analyst works closely with Sales Officers, Corporate and Investment Banking partners, product teams, implementation partners, documentation teams, and client service colleagues. Success in the role requires strong organization, attention to detail, proactive communication, sound judgment, and the ability to manage a high volume of work with competing priorities in a fast-paced client environment.\n Sales Officer & Client Support\n Act as a day-to-day support partner to assigned Sales Officers and provide responsive support for client and internal partner requests.\n Gather and organize information required to advance opportunities through the sales process, including client requirements, product information, implementation details, and supporting documentation.\n Prepare pre-call planning materials, client and prospect research, pitchbooks, RFP responses, Client Business Reviews (CBRs), and post-meeting follow-up materials.\n Support client communications regarding product information, pricing, onboarding requirements, implementation status, and service requests, with guidance from the Sales Officer as appropriate.\n Coordinate internal resources and partners to support sales, onboarding, implementation, and portfolio activities.\n Provide clear status updates and proactively identify open actions, dependencies, timing risks, and items requiring escalation.\n Implementation & Onboarding Support\n Coordinate onboarding activities, including AML/KYC requirements, account opening, documentation collection, implementation requests, and service setup.\n Prepare and submit implementation and account-opening requests using established systems, procedures, and available job aids.\n Track implementation milestones and follow up with clients and internal partners on outstanding requirements.\n Coordinate with Solution Delivery Consultants, documentation teams, product partners, and client service teams as appropriate.\n Validate that required client, product, billing, and documentation information is complete before submission.\n Escalate delays, risks, client concerns, or unresolved dependencies when additional support is required.\n Pricing, Billing & Deposit Support\n Support preparation of pricing proposals, repricing requests, Deposit Pricing Models (DPM), Pricing Exception Tool (PET) requests, and waiver requests.\n Gather required financial information and prepare clear supporting rationale for pricing and approval requests, with guidance as appropriate.\n Assist with preliminary billing reviews, pricing validation, service setup review, and waiver-renewal tracking.\n Help confirm that approved pricing, rates, services, and waivers are accurately reflected in client setup and billing.\n Support accurate documentation and setup practices that reduce operational risk and rework.\n Portfolio Management & Salesforce Discipline\n Maintain accurate and timely Salesforce opportunities, call activity, notes, pipeline updates, and portfolio records.\n Participate in portfolio review and pipeline discussions with Sales Officers and coverage partners.\n Track client opportunities, implementation status, pricing renewals, waiver expirations, service changes, and account-maintenance requests.\n Support preparation of portfolio reports, client trend analysis, and opportunity identification using available financial and transaction information.\n Maintain current and complete client documentation in applicable systems and files.\n Use available internal systems, prior examples, procedures, and job aids to research and validate information before submission or escalation.\n Communication, Ownership & Execution\n Take ownership of assigned work and maintain visibility from intake through completion.\n Identify next steps, dependencies, risks, and required follow-up activities with guidance appropriate to experience level.\n Manage multiple priorities and competing deadlines while maintaining accuracy and service quality.\n Communicate proactively when a deadline, client request, or implementation activity is at risk.\n Ask timely, well-framed questions and apply prior coaching and available resources to new assignments.\n Collaborate effectively across teams and contribute to a culture of accountability, continuous learning, and client focus.\n Risk, Controls & Client Experience\n Identify and escalate potential operational, compliance, documentation, implementation, or client-service risks.\n Complete assigned work in accordance with applicable policies, procedures, standards, and controls.\n Support timely completion of AML/KYC, account-opening, implementation, and documentation requirements.\n Maintain the accuracy and completeness of work products and self-review deliverables before submission.\n Contribute to a consistent and professional client experience across communications and deliverables.\n Education\n Bachelor's degree or equivalent combination of education and relevant experience.\n CTP designation, progress toward CTP, or other treasury-related certification is an asset.\n Experience\n 1–3 years of experience in treasury management, cash management, banking, implementation support, client service, sales support, operations, risk, analytics, or a related financial-services environment.\n Experience supporting corporate, commercial, institutional, or financial-services clients is preferred.\n Experience coordi",
+  "min_years": 1,
+  "age_days": 86,
+  "closed_on": "2026-12-12",
+  "closed_why": "removed from company careers site"
+ },
+ {
   "id": "c1013582e7ceac0c",
   "company": "RBC Capital Markets",
   "title": "Client Associate",
@@ -19250,36 +19143,6 @@
   "age_days": 0,
   "closed_on": "2026-12-10",
   "closed_why": "removed from company job system"
- },
- {
-  "id": "72c430363518601d",
-  "company": "PNC",
-  "title": "Regional Client Experience Associate",
-  "first_seen": "2026-12-11",
-  "urls": {
-   "sitemap": "https://careers.pnc.com/global/en/job/R242898/Regional-Client-Experience-Associate"
-  },
-  "sources": [
-   "sitemap"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, New York",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-11",
-  "status": "closed",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://careers.pnc.com/global/en/job/R242898/Regional-Client-Experience-Associate",
-  "ats_req_id": "R242898",
-  "ats_first_seen": "2026-12-11",
-  "date_posted": "2026-12-11",
-  "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a(n) Regional Client Experience Associate within PNC's Retail Branking organization, you will be based in Penn Plaza supporting multiple branches within the region. \n\n Delivers a unique customer experience aimed at improving customer financial wellbeing and creating loyalty while increasing share of wallet. Processes a variety of customer interactions. Educates customers on alternatives available for their financial interactions. Identifies banking opportunities during the customer interaction and refers as appropriate.\n Identifies opportunities through meaningful conversations with customers, making appropriate referrals to branch staff.\n Performs lobby engagement activities to connect with customers and position PNC products to meet their needs. Educates customers on options for managing financial transactions by leveraging technology, tools and resources.\n Applies product and procedural knowledge to solve customer's problems.\n Adheres to all policies and procedures, demonstrating sound judgment within established limits. Ensures teller and branch daily operations and maintenance transactions are completed in an efficient and accurate manner.\n Supports proactive sales conversations through internal and outbound interactions with a defined sales process including, service to sales, teller interactions, and effective lobby engagement, ultimately elevating client loyalty.\n Supports customer loyalty and helps to grow customer share of wallet through a differentiated customer experience. Applies basic product and procedural knowledge to help identify, mitigate and resolve customer problems effectively to drive customer loyalty.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nAccountability, Banking, Branch Banking, Client Loyalty, Customer Experience (CX), Customer Service, Identifying Opportunities, Leveraging Technology, Proactive Sales \n\n Competencies \nAccuracy and Attention to Detail, Banking Products, Digital Awareness, Effective Communications, Fraud Detection and Prevention, Managing Multiple Priorities, Matrix Management, Problem Solving, Understanding Customer Needs \n\n Work Experience \nRoles at this level typically do not require a university / college degree, high school diploma or GED, however may require related experience or product knowledge to accomplish primary duties. Typically \n\n Education \nNo Degree \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nNo Required License(s) \n\n Language Assessments \n\nNo Required or Preferred Language Assessments  \n\n Pay Transparency \n\nBase Salary: $40,500.00 – $67,500.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 11/30/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to help meet your needs now and in the future. Depending on your eligibility, options for full-time employees include: medical/prescription drug coverage (with a Health Savings Account feature), dental and vision options; employee and spouse/child life insurance; short and long-term disability protection; 401(k) with PNC match, pension and stock purchase plans; dependent care reimbursement account; back-up child/elder care; adoption, surrogacy, and doula reimbursement; educational assistance, including select programs fully paid; a robust wellness program with financial incentives. \n\nIn addition, PNC generally provides the following paid time off, depending on your eligibility: maternity and/or parental leave; up to 11 paid holidays each year; 9 occasional absence days each year, unless otherwise required by law; between 15 to 25 vacation days each year, depending on career level; and years of service. \n To learn more about these and other programs, including benefits for full time and part-time employees, visit  pncthrive.com .\n\n Disability Accommodations Statement \n\n If an accommodation is required to participate in the application process, please contact us via email at AccommodationRequest@pnc.com . Please include “accommodation request” in the subject line title and be sure to include your name, the job ID, and your preferred method of contact in the body of the email. Emails not related to ac",
-  "age_days": 0,
-  "closed_on": "2026-12-12",
-  "closed_why": "removed from company careers site"
  },
  {
   "id": "fd8788336b9695cb",

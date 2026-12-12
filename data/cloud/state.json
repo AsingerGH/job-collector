@@ -793,20 +793,19 @@
    ],
    "flags": [
     "absent-from-company-site",
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-12"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-11-24",
-   "status": "stale",
+   "last_seen": "2026-12-12",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4467962748",
-   "date_posted": "2026-11-21",
-   "age_days": 3,
-   "closed_on": "2026-12-02",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-12",
+   "age_days": 0
   },
   "ce097cdb834f79aa": {
    "id": "ce097cdb834f79aa",
@@ -958,19 +957,19 @@
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-12"
+   ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-11-24",
-   "status": "stale",
+   "last_seen": "2026-12-12",
+   "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4456347921",
-   "date_posted": "2026-11-21",
-   "age_days": 3,
-   "closed_on": "2026-12-02",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-12",
+   "age_days": 0
   },
   "5a50629295352745": {
    "id": "5a50629295352745",
@@ -2347,7 +2346,7 @@
     "indeed"
    ],
    "flags": [],
-   "location": "Chicago, IL, USA",
+   "location": "Chicago, IL",
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-12",
@@ -3403,7 +3402,7 @@
    "flags": [
     "old-posting (54d)"
    ],
-   "location": "Chicago, IL, USA",
+   "location": "Chicago, IL",
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-12",
@@ -3435,7 +3434,7 @@
     "asks-2yrs",
     "old-posting (344d)"
    ],
-   "location": "Chicago, IL, USA",
+   "location": "Chicago, IL",
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-12",
@@ -3468,7 +3467,7 @@
     "old-posting (152d)",
     "quant-heavy?"
    ],
-   "location": "Chicago, IL, USA",
+   "location": "Chicago",
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-12",
@@ -5997,28 +5996,25 @@
    "title": "PricingDirect Evaluator - High Yield Fixed Income - Analyst",
    "first_seen": "2026-11-23",
    "urls": {
-    "indeed": "https://JPMorganChase.contacthr.com/154063285"
+    "linkedin": "https://www.linkedin.com/jobs/view/4485300396"
    },
    "sources": [
-    "indeed"
+    "linkedin"
    ],
    "flags": [
-    "absent-from-company-site"
+    "absent-from-company-site",
+    "reappeared 2026-12-12"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-11-24",
-   "status": "stale",
+   "last_seen": "2026-12-12",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
-   "primary_url": "https://JPMorganChase.contacthr.com/154063285",
-   "date_posted": "2026-10-30",
-   "salary": "90,250-120,000 yearly",
-   "description": "**JOB DESCRIPTION**  \n  \n  \n\nAre you ready to make an impact in the fast-moving world of fixed income? Join a team where you can deepen your market expertise, strengthen your quantitative and technology skills, and contribute to pricing solutions used by clients across global markets. You'll have opportunities to work with market data, advanced analytics, and innovative technology while collaborating with experienced professionals and building skills that can support your long-term career growth.\n\nAs an Analyst or Associate in our High Yield Fixed Income team, you will join a revenue-generating team that delivers independent pricing and analytics for over 3 million fixed income and derivative instruments, using real-time market intelligence from buy-side and sell-side market participants. This role offers a balanced mix of market monitoring, real-time pricing, model research, and software development.\n\n**Job responsibilities**\n\n* Generate daily valuations across multiple market closes, including market data collection and analysis, price generation, quality control, and responses to client queries\n* Monitor markets and produce real-time pricing updates as needed\n* Develop and maintain statistical and machine learning models to improve pricing and quality control processes\n* Build and enhance pricing methodologies, models, and supporting infrastructure to increase valuation accuracy and speed\n* Partner with trading desks, market participants, and research teams to strengthen market knowledge and instrument-level pricing understanding\n* Deliver first-class service by addressing client questions and concerns via email, calls, and in-person discussions\n* Identify and develop new areas of product growth by exploring and testing new ideas independently\n\n**Required qualifications, capabilities, and skills**\n\n* Solid understanding of fixed income products and data science fundamentals\n* Strong quantitative skills with clear, logical problem-solving ability; strong software development skills in Python and Excel VBA, with the ability to learn new technologies quickly\n* Ability to collect and analyze large volumes of market information and incorporate insights into valuation frameworks and pricing models\n* Working knowledge of machine learning, statistical, and artificial intelligence techniques\n* Ability to perform in a fast-paced environment with real-time market pressures while maintaining accuracy and discipline\n* Strong client focus and ability to manage day-to-day stakeholder interactions effectively\n* Bachelor's degree or higher, ideally in Financial Engineering, Quantitative Finance, Statistics, or Economics\n\n**Preferred qualifications, capabilities, and skills**\n\n* Prior valuation experience in fixed income products (high yield, loans, or other credit products) and/or derivatives\n* Experience working with large financial datasets in Python; familiarity with SQL and/or Tableau/data visualization tools is a plus\n* Familiarity with large language models and AI tools (e.g., Copilot)\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",
-   "age_days": 25,
-   "closed_on": "2026-12-02",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4485300396",
+   "date_posted": "2026-12-12",
+   "age_days": 0
   },
   "799eb50c73c7531c": {
    "id": "799eb50c73c7531c",
@@ -6142,13 +6138,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4484118018",
    "date_posted": "2026-12-10",
-   "age_days": 1
+   "age_days": 2
   },
   "25b3895080698114": {
    "id": "25b3895080698114",
@@ -7253,13 +7249,13 @@
    "location": "New York City Metropolitan Area",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4484125473",
    "date_posted": "2026-10-28",
-   "age_days": 44
+   "age_days": 45
   },
   "de6d4f45e89eef59": {
    "id": "de6d4f45e89eef59",
@@ -7431,26 +7427,24 @@
    "title": "Fixed Income Electronic Trading- Programmer Analyst",
    "first_seen": "2026-11-23",
    "urls": {
-    "indeed": "https://careers.societegenerale.com/en/job-offers/fixed-income-electronic-trading-programmer-analyst-26000D8N-en"
+    "linkedin": "https://www.linkedin.com/jobs/view/4485253849"
    },
    "sources": [
-    "indeed"
+    "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-12"
+   ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-11-24",
-   "status": "stale",
+   "last_seen": "2026-12-12",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
-   "primary_url": "https://careers.societegenerale.com/en/job-offers/fixed-income-electronic-trading-programmer-analyst-26000D8N-en",
-   "date_posted": "2026-10-30",
-   "salary": "76,000-160,000 yearly",
-   "description": "**Responsibilities**\n--------------------\n\nThe position is for a C#/.NET developer to join the Fixed Income electronic trading team. This team develops and maintains software solutions, supporting price streaming, RFQ workflows, Order Management Systems (OMS), and straight-through processing of electronic trades. Our applications interface with multiple external electronic trading platforms and exchanges, including Bloomberg, Tradeweb, BrokerTec, among others.\n\nThe role focuses on the development of our strategic trading tool, enabling dealer-to-client and inter-dealer trading across the Fixed Income market. Responsibilities encompass both client-side and server-side development. The candidate will be actively involved throughout the full software development lifecycle, including specification definition, coding, testing, documentation, deployment, and ongoing support.\n\nThe successful candidate is expected to adhere to Agile methodologies, continuous delivery practices, and change management processes to ensure high-quality and timely software delivery.\n\nPrimary tasks include, but are not limited to:\n\n* Design, develop, and enhance Fixed Income electronic trading platforms supporting desks such as: US Linear Rates, US Treasuries, LATAM, FX.\n* Deliver client side and server side .NET/C# components for real time trading and pricing applications.\n* Collaborate closely with traders, sales, and product stakeholders to translate business requirements into clear technical specifications.\n* Partner with senior developers and architects to propose, review, and implement scalable technical designs.\n* Estimate development effort, manage priorities, and ensure timely and high quality delivery of assigned initiatives.\n* Develop robust, well tested, maintainable code aligned with internal engineering standards.\n* Actively follow CI/CD pipelines, release orchestration, and change management processes.\n* Provide 2nd and 3rd level production support, including incident analysis and resolution in a trading time sensitive context.\n* Coordinate and participate in software release rollouts and post implementation validation.\n* Communicate clear status updates, risks, and dependencies to management and stakeholders.\n* Collaborate effectively with infrastructure, networking, middleware, and other development teams.\n\n**Profile required**\n--------------------\n\nEducation\n\n* Bachelor’s or master’s degree in computer science, Engineering, or a related field\n* Degree or coursework in Finance is a strong advantage\n\nTechnical Skills (Required)\n\n* Strong foundation in object-oriented design and programming principles\n* Advanced proficiency in C# and .NET\n* Solid understanding of design patterns, including MVVM\n* Hands on experience with Git based source control\n* Working knowledge of Agile / Scrum methodologies\n* Experience with Dependency Injection and Entity Framework\n* Familiarity with CI/CD pipelines and tools such as TeamCity and Jenkins\n* Experience with multithreaded or concurrent systems\n\nTechnical Skills (Preferred / Plus)\n\n* Knowledge of Fixed Income products and market structure\n* Prior exposure to Electronic Trading platforms and workflows\n\nThe candidate will be supervised by senior developers but after the training period, success will depend on how autonomously the candidate can work. All design decisions will need to be reviewed by a senior developer prior to implementation.\n\n**Business insight**\n--------------------\n\nSociete Generale is committed to offering an inclusive recruitment experience to all candidates. If you require any reasonable accommodations during the recruitment process, please do not hesitate to let our Recruiters know.\n\n**OUR CULTURE:**  \nAt Societe Generale, we live by our 4 core values of commitment, responsibility, team spirit and innovation. We are engaged and demonstrate consideration for others. We act ethically and with courage. We focus our talent and energy on collective success. We experiment and propose new ideas. This way, we maximize our ability to serve client needs and anticipate market changes. Societe Generale is committed to strengthening bonds with colleagues, communities, and the world in which we live, because relationships are at the heart of how we operate. For more information about our Culture and Conduct initiatives, please visit this link (https://americas.societegenerale.com/en/careers/get-know-culture/)\n\n**DIVERSITY, INCLUSION & BELONGING (“DIB”):**  \nOur DIB Mission: Recruit, develop, retain and advance a talented workforce that is united in our efforts to leverage our talent and further develop an inclusive environment that will enhance our competitive position and deliver innovative solutions to our clients. It seeks to foster an environment where employee differences are valued and where all employees feel engaged, supported, respected, and informed. For more information about our DIB initiatives, please visit this link: https://americas.societegenerale.com/en/careers/get-know-diversity/\n\n**COMPENSATION:**  \nBase salary range does not include overtime pay, bonus and/or other benefits, where applicable. Actual base salary offer will vary based on skills and experience. The role is eligible for an annual discretionary bonus and includes a competitive benefits package including 401(k) plan with company match, medical/dental/vision, and other benefits for fertility, wellness, student loans and commuters.\n\n**Diversity and Inclusion**\n---------------------------\n\nSociete Generale is an equal opportunity employer, and we are proud to make diversity a strength for our company. We are committed to recognizing and promoting the talents and achievements of our employees and staff, regardless of race, religion, color, national origin, sex, disability, age, gender, sexual orientation, and any other characteristic or status protected under applicable law.",
-   "age_days": 25,
-   "closed_on": "2026-12-02",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4485253849",
+   "date_posted": "2026-12-11",
+   "age_days": 1
   },
   "0a6662b8e2ecc55f": {
    "id": "0a6662b8e2ecc55f",
@@ -11772,28 +11766,25 @@
    "title": "Fixed Income Division - Municipal Securities - Municipal Capital Markets / Municipal Lending - Associate (New York)",
    "first_seen": "2026-11-24",
    "urls": {
-    "indeed": "https://morganstanley.eightfold.ai/careers/job?domain=morganstanley.com&pid=549801069907"
+    "linkedin": "https://www.linkedin.com/jobs/view/4484535834"
    },
    "sources": [
-    "indeed"
+    "linkedin"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-12"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-11-24",
-   "status": "stale",
+   "last_seen": "2026-12-12",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
-   "primary_url": "https://morganstanley.eightfold.ai/careers/job?domain=morganstanley.com&pid=549801069907",
-   "date_posted": "2026-10-29",
-   "salary": "150,000-200,000 yearly",
-   "description": "Morgan Stanley is a leading global financial services firm providing a wide range of investment banking, securities, investment management and wealth management services. The Firm's employees serve clients worldwide including corporations, governments, and individuals from more than 1,200 offices in 43 countries.\n\n  \n  \n\nAs a market leader, the talent and passion of our people is critical to our success. Together, we share a common set of values rooted in integrity, excellence, and strong team ethic. Morgan Stanley can provide a superior foundation for building a professional career - a place for people to learn, to achieve and grow. A philosophy that balances personal lifestyles, perspectives and needs is an important part of our culture.\n\n  \n  \n\n**Department Profile**\n\nThe Fixed Income Division is comprised of Interest Rate and Currency Products, Credit Products and Distribution. Professionals in the Division assess and actively manage risk, trade securities, and structure as well as execute innovative transactions in the fast-paced and constantly changing global markets. Morgan Stanley aligns its municipal investment banking, underwriting, sales, trading, lending, and M&A advisory in one integrated organizational group under the umbrella of the Municipal Securities Division.\n\n  \n  \n\n**Background on the Team**\n\nWithin Municipal Securities, the Municipal Capital Markets / Municipal Lending team is made up of experienced municipal market professionals focused on delivering financing solutions, capital markets expertise and transaction execution services to municipal and not-for-profit clients. The Municipal Capital Markets team focuses on public-market financing solutions, municipal tender transactions, new product development and investor analytics and marketing, while the Municipal Lending team focuses on direct lending, direct purchases, bridge financing and ongoing portfolio management.\n\n  \n  \n\nWithin this multi-faceted group, the Associate will support municipal capital markets activities, including municipal tender transactions, new municipal product development, investor analytics and investor marketing for public-market municipal transactions. The role will focus on analyzing financing structures, evaluating market conditions, and supporting transaction pricing and execution. The Associate will also support municipal lending activities, including direct lending, direct purchases, bridge loans, credit analysis, deal execution and ongoing portfolio monitoring.\n\n  \n\nQualified Associate candidates will benefit from broad exposure to the municipal market through underwriting, structuring, lending and transaction execution activities. Qualified candidates will work with Public Finance investment bankers, internal credit and risk functions, municipal and not-for-profit borrowers, investors, sales, trading and other capital markets professionals.\n\n  \n  \n\n**Primary Responsibilities**\n\nMunicipal Capital Markets\n\n* Support the structuring, marketing and execution of municipal capital markets transactions, including tender offers and other liability management solutions.\n* Assist in the development and evaluation of new municipal financing products and innovative transaction structures.\n* Conduct investor analytics, including analysis of investor demand, market trends, pricing dynamics and transaction performance.\n* Develop investor marketing materials and support investor outreach for public-market municipal transactions.\n* Collaborate with Public Finance bankers, sales, trading and other internal stakeholders to develop financing solutions and support transaction execution.\n\nMunicipal Lending\n\n* Support the origination, structuring and execution of municipal lending transactions, including direct loans, direct purchases and bridge financing.\n* Perform financial and credit analysis, including cash flow modeling, debt capacity analysis and evaluation of borrower creditworthiness.\n* Calculate and analyze transaction economics, including loan pricing, expected returns, profitability and sensitivity to funding costs and credit assumptions.\n* Prepare transaction materials and support due diligence, internal credit approvals, documentation and closing processes.\n* Monitor the municipal lending portfolio, including borrower financial performance, covenant compliance and ongoing credit developments.\n* Coordinate with Public Finance bankers, credit, risk, legal and other internal stakeholders throughout the lending transaction lifecycle.\n  \n\n  \n\n**Qualifications**\n\n* Undergraduate degree\n* Developed understanding of the municipal market\n* Experience in municipal public finance, debt capital markets, municipal lending, credit analysis or another applicable structured finance/fixed income role\n* Strong analytical and quantitative skills with advanced proficiency in Microsoft Excel and PowerPoint\n* Experience with programming languages such as Python or VBA are a plus\n* Excellent communication and presentation skills – written and verbal\n* Curious, inquisitive, collaborative, attention to detail, analytical, self-starting, team-oriented\n* Eager to use new technologies and data-driven approaches to enhance municipal capital markets, lending execution and portfolio monitoring processes\n* Ability to perform in a fast-paced, dynamic environment and simultaneously manage multiple high priority projects\n  \n\n**WHAT YOU CAN EXPECT FROM MORGAN STANLEY:**\n\nAt Morgan Stanley, we raise, manage and allocate capital for our clients – helping them reach their goals. We do it in a way that’s differentiated – and we’ve done that for 90 years. Our values - putting clients first, doing the right thing, leading with exceptional ideas, committing to diversity and inclusion, and giving back - aren’t just beliefs, they guide the decisions we make every day to do what's best for our clients, communities and more than 80,000 employees in 1,200 offices across 42 countries. At Morgan Stanley, you’ll find an opportunity to work a",
-   "age_days": 26,
-   "closed_on": "2026-12-02",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4484535834",
+   "date_posted": "2026-12-12",
+   "age_days": 0
   },
   "42020b3f2b65974b": {
    "id": "42020b3f2b65974b",
@@ -16185,13 +16176,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4491876137",
    "date_posted": "2026-12-10",
-   "age_days": 0
+   "age_days": 2
   },
   "30d0db49b32174ed": {
    "id": "30d0db49b32174ed",
@@ -19991,7 +19982,7 @@
     "indeed"
    ],
    "flags": [],
-   "location": "New York, NY, USA",
+   "location": "New York, NY",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-12",
@@ -20002,7 +19993,7 @@
    "ats_req_id": "564",
    "ats_first_seen": "2026-11-27",
    "date_posted": "2026-11-27",
-   "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, private funds and capital markets advisory, and valuations and fairness opinions. The global enterprise is comprised of a tightly integrated team of more than 1,400 professionals in more than 30 offices in 14 countries, offering an unobstructed perspective on the global private capital markets, backed by superb execution and a deep commitment to client success. With extensive industry knowledge and relationships, timely market intelligence and strategic insights, we forge deep, productive client relationships that endure for decades. Connect with us to learn more at www.lincolninternational.com.\n\nAt Lincoln International, we know that the success of our global organization is a direct outcome of the strength of our people. We encourage diversity of thought and create talent density by attracting, retaining and engaging high performers from all demographics, backgrounds and perspectives. We value diversity, equity and inclusion as a catalyst to foster innovation and creative problem solving, access the best candidates and adapt to a highly dynamic, competitive environment. We know that employing a diverse team and valuing the unique perspectives of our people allows us to better understand and serve the needs of our clients.\n\nLincoln International is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We encourage you to read more about our commitment to diversity and Environmental, Social & Governance (ESG) efforts.\n\n**Lincoln International follows a hybrid work structure with an emphasis on in office collaboration.**  \n  \n**Our employees work in our offices Monday through Thursday each week, with the option to work remotely or from the office on Fridays.**\n\n**Duties & Responsibilities:**\n\nLincoln International's growing Capital Advisory Group is seeking to hire an Analyst with a focus on restructuring and distressed situations. This role involves interacting closely with the firm's senior bankers and clients' senior executives. Our Analysts are heavily involved in every aspect of a restructuring engagement and ultimately, master the ability to execute a deal from start-to-finish. The Analyst serves as the analytical anchor for his/her deal team and is responsible for preparing, completing and ensuring the accuracy of all financial modeling and analysis. The Analyst is expected to interpret the results of his/her financial analysis, pose questions and draw conclusions.\n\nKey Responsibilities:\n\n* Performing financial analyses, complex financial modeling and valuations\n* Preparing marketing materials for sale and debt placement components of CAG assignments\n* Identifying potential lenders / acquirers / investors / lenders\n* Ensuring the accuracy and quality of all presentation materials\n* Supporting the due diligence process with potential investors and existing stakeholders\n\n**Qualifications:**\n\n* At least 1-3 years' experience in restructuring or leveraged finance\n* Assertive, self-motivated and desire to succeed in a fast-paced, entrepreneurial environment;\n* Excellent finance, accounting and financial modeling and good business acumen;\n* Strong verbal and written communication skills;\n* Degree in finance and/or accounting desirable, or have successfully completed significant coursework in these or related areas.\n\n**Additional Information:**\n\nLincoln International is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status.\n\nThe salary for this role is $110,000 to $130,000. This is the lowest to highest salary we in good faith believe we would pay for this role at the time of this posting. We may ultimately pay more or less than the posted range, and the range may be modified in the future. **This range is only applicable for jobs to be performed in New York City**. An employee's pay position within the salary range will be based on several factors including, but not limited to, relevant education, qualifications, certifications, experience, skills, seniority, geographic location, performance, shift, travel requirements, revenue-based metrics, and business or organizational needs.\n\nThis job is also eligible for bonus pay.\n\nWe offer a comprehensive package of benefits to eligible employees.\n\nYou can apply for this role through LinkedIn or Lincoln's Company Page, or through Lincoln's Internal Jobs Board if you are a current employee.\n\nNote: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, or any other form of compensation that are allocable to a particular employee remains in the Company's sole discretion unless and until paid and may be modified at the Company's sole discretion, consistent with the law.\n\nClick here to view Lincoln International's Candidate Privacy Notices.\n\nLincoln International is a trade name for Lincoln International, Inc. and its subsidiaries and affiliates, which include the following licensed entities: (i) Lincoln International LLC and MarshBerry Capital, LLC (United States), SEC-registered broker-dealers and a members of FINRA (www.finra.org) and SIPC (www.sipc.org) (investment banking services) and (ii) Lincoln International LLP (FRN 474606) and IMAS Corporate Finance LLP (FRN 553889) (United Kingdom), authorized and regulated by the U.K. Financial Conduct Authority. No entity affiliated with Lincoln International, LP provides banking or",
+   "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, private funds and capital markets advisory, and valuations and fairness opinions. The global enterprise is comprised of a tightly integrated team of more than 1,400 professionals in more than 30 offices in 14 countries, offering an unobstructed perspective on the global private capital markets, backed by superb execution and a deep commitment to client success. With extensive industry knowledge and relationships, timely market intelligence and strategic insights, we forge deep, productive client relationships that endure for decades. Connect with us to learn more at www.lincolninternational.com . \n\n At Lincoln International, we know that the success of our global organization is a direct outcome of the strength of our people. We encourage diversity of thought and create talent density by attracting, retaining and engaging high performers from all demographics, backgrounds and perspectives. We value diversity, equity and inclusion as a catalyst to foster innovation and creative problem solving, access the best candidates and adapt to a highly dynamic, competitive environment. We know that employing a diverse team and valuing the unique perspectives of our people allows us to better understand and serve the needs of our clients.\n\n Lincoln International is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We encourage you to read more about our commitment to diversity and Environmental, Social & Governance (ESG) efforts .\n\n Lincoln International follows a hybrid work structure with an emphasis on in office collaboration.\n\nOur employees work in our offices Monday through Thursday each week, with the option to work remotely or from the office on Fridays. \n\n Duties & Responsibilities: \n\n Lincoln International’s growing Capital Advisory Group is seeking to hire an Analyst with a focus on restructuring and distressed situations. This role involves interacting closely with the firm’s senior bankers and clients’ senior executives. Our Analysts are heavily involved in every aspect of a restructuring engagement and ultimately, master the ability to execute a deal from start-to-finish. The Analyst serves as the analytical anchor for his/her deal team and is responsible for preparing, completing and ensuring the accuracy of all financial modeling and analysis. The Analyst is expected to interpret the results of his/her financial analysis, pose questions and draw conclusions.\n\n Key Responsibilities: \n\n Performing financial analyses, complex financial modeling and valuations\n\n Preparing marketing materials for sale and debt placement components of CAG assignments\n\n Identifying potential lenders / acquirers / investors / lenders\n\n Ensuring the accuracy and quality of all presentation materials\n\n Supporting the due diligence process with potential investors and existing stakeholders\n\n Qualifications: \n\n At least 1-3 years’ experience in restructuring or leveraged finance \n\n Assertive, self-motivated and desire to succeed in a fast-paced, entrepreneurial environment;\n\n Excellent finance, accounting and financial modeling and good business acumen;\n\n Strong verbal and written communication skills;\n\n Degree in finance and/or accounting desirable, or have successfully completed significant coursework in these or related areas.\n\n Additional Information: \n\n Lincoln International is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status.\n\n The salary for this role is $110,000 to $130,000.  This is the lowest to highest salary we in good faith believe we would pay for this role at the time of this posting.  We may ultimately pay more or less than the posted range, and the range may be modified in the future.   This range is only applicable for jobs to be performed in New York City .  An employee’s pay position within the salary range will be based on several factors including, but not limited to, relevant education, qualifications, certifications, experience, skills, seniority, geographic location, performance, shift, travel requirements, revenue-based metrics, and business or organizational needs.  \n\n This job is also eligible for bonus pay.\n\n We offer a comprehensive package of benefits to eligible employees.\n\n You can apply for this role through LinkedIn or Lincoln’s Company Page, or through Lincoln’s Internal Jobs Board if you are a current employee.\n\n Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, or any other form of compensation that are allocable to a particular employee remains in the Company's sole discretion unless and until paid and may be modified at the Company’s sole discretion, consistent with the law.\n Click here to view Lincoln International's Candidate Privacy Notices.\n\n Lincoln International is a trade name for Lincoln International, Inc. and its subsidiaries and affiliates, which include the following licensed entities: (i) Lincoln International LLC and MarshBerry Capital, LLC (United States), SEC-registered broker-dealers and a members of FINRA (www.finra.org) and SIPC (www.sipc.org) (investment banking services) and (ii) Lincoln International LLP (FRN 474606) and IMAS Corporate Finance LLP (FRN 553889) (United Kingdom), authorized and regulated by the U.K. Financial Conduct Authority. No entity affiliated with Lincoln International, LP provides banking ",
    "min_years": 1,
    "age_days": 15,
    "salary": "110,000-130,000 yearly"
@@ -20023,7 +20014,7 @@
    "flags": [
     "associate-title"
    ],
-   "location": "Chicago, IL, USA",
+   "location": "Chicago, IL",
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-12",
@@ -20034,7 +20025,7 @@
    "ats_req_id": "561",
    "ats_first_seen": "2026-11-27",
    "date_posted": "2026-11-27",
-   "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, private funds and capital markets advisory, and valuations and fairness opinions. The global enterprise is comprised of a tightly integrated team of more than 1,400 professionals in more than 30 offices in 14 countries, offering an unobstructed perspective on the global private capital markets, backed by superb execution and a deep commitment to client success. With extensive industry knowledge and relationships, timely market intelligence and strategic insights, we forge deep, productive client relationships that endure for decades. Connect with us to learn more at www.lincolninternational.com.\n\nAt Lincoln International, we know that the success of our global organization is a direct outcome of the strength of our people. We encourage diversity of thought and create talent density by attracting, retaining and engaging high performers from all demographics, backgrounds and perspectives. We value diversity, equity and inclusion as a catalyst to foster innovation and creative problem solving, access the best candidates and adapt to a highly dynamic, competitive environment. We know that employing a diverse team and valuing the unique perspectives of our people allows us to better understand and serve the needs of our clients.\n\nLincoln International is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We encourage you to read more about our commitment to diversity and Environmental, Social & Governance (ESG) efforts.\n\n**Lincoln International follows a hybrid work structure with an emphasis on in office collaboration.**  \n  \n**Our employees work in our offices Monday through Thursday each week, with the option to work remotely or from the office on Fridays.**\n\n**Duties & Responsibilities:**\n\nLincoln International's Capital Advisory Group is seeking to hire an Associate that has strong cognitive, technical and financial modeling skills, as well as good interpersonal abilities and a commitment to excellence. Associates at Lincoln International interact closely with senior bankers in the firm and with senior executives of the firm's clients and lending relationships. An Associate at Lincoln International holds a demanding position, as the individual must be able to work on processing multiple transactions at any one time while also supporting new business development efforts.\n\nKey Responsibilities include:\n\n* Responsibilities at Lincoln International are often less rigid and more entrepreneurial than at other firms, and key Associate responsibilities on transactions include:\n* Performing financial analyses and building complex financial models in support of platform acquisitions, mergers and recapitalization transactions, among other capital events\n* Identifying and contacting potential lenders/investors regarding a financing\n* Leading the preparation of confidential information memoranda and management presentations\n* Hosting visits of potential lenders/investors at client facilities\n* Supporting senior bankers in negotiations\n* Assisting during the due diligence and closing process\n\nKey responsibilities also include preparation of materials and active participation in new business origination and contributing to the internal strengthening of our firm, including a commitment to Analyst personnel development and the general growth of the firm.\n\n**Qualifications:**\n\n* Fluent in accounting and finance and strong business acumen\n* Strong verbal and written communication skills\n* Assertive, self-motivated and desire to succeed in a fast-paced, entrepreneurial environment\n* Prior banking, capital raising, lending or investment banking experience is required\n\n**Additional Information**\n\nLincoln International is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status.\n\nThe salary range for this role is $175,000 to $225,000. This is the lowest to highest salary we in good faith believe we would pay for this role at the time of this posting. We may ultimately pay more or less than the posted range, and the range may be modified in the future. **This range is only applicable for jobs to be performed in the state of Illinois**. An employee's pay position within the salary range will be based on several factors including, but not limited to, relevant education, qualifications, certifications, experience, skills, seniority, geographic location, performance, shift, travel requirements, revenue-based metrics, and business or organizational needs.\n\nThis job is also eligible for bonus pay.\n\nWe offer a comprehensive package of benefits to eligible employees.\n\nYou can apply for this role through LinkedIn or Lincoln's Company Page, or through Lincoln's Internal Jobs Board if you are a current employee.\n\nNote: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, or any other form of compensation that are allocable to a particular employee remains in the Company's sole discretion unless and until paid and may be modified at the Company's sole discretion, consistent with the law.\n\nClick here to view Lincoln International's Candidate Privacy Notices.\n\nLincoln International is a trade name for Lincoln International, Inc. and its subsidiaries and affiliates, which include the following licensed entities: (i) Lincoln International LLC and MarshBerry Capital, LLC (United States), SEC-registered b",
+   "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, private funds and capital markets advisory, and valuations and fairness opinions. The global enterprise is comprised of a tightly integrated team of more than 1,400 professionals in more than 30 offices in 14 countries, offering an unobstructed perspective on the global private capital markets, backed by superb execution and a deep commitment to client success. With extensive industry knowledge and relationships, timely market intelligence and strategic insights, we forge deep, productive client relationships that endure for decades. Connect with us to learn more at www.lincolninternational.com . \n\n At Lincoln International, we know that the success of our global organization is a direct outcome of the strength of our people. We encourage diversity of thought and create talent density by attracting, retaining and engaging high performers from all demographics, backgrounds and perspectives. We value diversity, equity and inclusion as a catalyst to foster innovation and creative problem solving, access the best candidates and adapt to a highly dynamic, competitive environment. We know that employing a diverse team and valuing the unique perspectives of our people allows us to better understand and serve the needs of our clients.\n\n Lincoln International is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We encourage you to read more about our commitment to diversity and Environmental, Social & Governance (ESG) efforts .\n\n Lincoln International follows a hybrid work structure with an emphasis on in office collaboration.\n\nOur employees work in our offices Monday through Thursday each week, with the option to work remotely or from the office on Fridays. \n\n Duties & Responsibilities: \n\n Lincoln International's Capital Advisory Group is seeking to hire an Associate that has strong cognitive, technical and financial modeling skills, as well as good interpersonal abilities and a commitment to excellence. Associates at Lincoln International interact closely with senior bankers in the firm and with senior executives of the firm’s clients and lending relationships. An Associate at Lincoln International holds a demanding position, as the individual must be able to work on processing multiple transactions at any one time while also supporting new business development efforts. \n\n Key Responsibilities include: \n\n Responsibilities at Lincoln International are often less rigid and more entrepreneurial than at other firms, and key Associate responsibilities on transactions include: \n\n Performing financial analyses and building complex financial models in support of platform acquisitions, mergers and recapitalization transactions, among other capital events\n\n Identifying and contacting potential lenders/investors regarding a financing\n\n Leading the preparation of confidential information memoranda and management presentations\n\n Hosting visits of potential lenders/investors at client facilities\n\n Supporting senior bankers in negotiations\n\n Assisting during the due diligence and closing process\n\n Key responsibilities also include preparation of materials and active participation in new business origination and contributing to the internal strengthening of our firm, including a commitment to Analyst personnel development and the general growth of the firm. \n\n Qualifications: \n\n Fluent in accounting and finance and strong business acumen \n\n Strong verbal and written communication skills\n\n Assertive, self-motivated and desire to succeed in a fast-paced, entrepreneurial environment\n\n Prior banking, capital raising, lending or investment banking experience is required\n\n Additional Information \n\n Lincoln International is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status. \n\n The salary range for this role is $175,000 to $225,000.  This is the lowest to highest salary we in good faith believe we would pay for this role at the time of this posting.  We may ultimately pay more or less than the posted range, and the range may be modified in the future. This range is only applicable for jobs to be performed in the state of Illinois . An employee’s pay position within the salary range will be based on several factors including, but not limited to, relevant education, qualifications, certifications, experience, skills, seniority, geographic location, performance, shift, travel requirements, revenue-based metrics, and business or organizational needs.  \n\n This job is also eligible for bonus pay.\n\n We offer a comprehensive package of benefits to eligible employees.\n\n You can apply for this role through LinkedIn or Lincoln’s Company Page, or through Lincoln’s Internal Jobs Board if you are a current employee.\n\n Note: No amount of pay is considered to be wages or compensation until such amount is earned, vested, and determinable. The amount and availability of any bonus, commission, or any other form of compensation that are allocable to a particular employee remains in the Company's sole discretion unless and until paid and may be modified at the Company’s sole discretion, consistent with the law.\n Click here to view Lincoln International's Candidate Privacy Notices.\n\n Lincoln International is a trade name for Lincoln International, Inc. and its subsidiaries and affiliates, which include the following licensed entities: (i) Lincoln International LLC and MarshBerry Capital, LLC (United States), SEC-register",
    "age_days": 15,
    "salary": "175,000-225,000 yearly"
   },
@@ -20736,7 +20727,7 @@
    "flags": [
     "old-posting (158d)"
    ],
-   "location": "Chicago, IL, USA",
+   "location": "Chicago",
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-12",
@@ -23302,15 +23293,17 @@
    "title": "Quantitative Analyst – Quant Analyst Program",
    "first_seen": "2026-12-01",
    "urls": {
-    "eightfold": "https://mlp.eightfold.ai/careers/job/755959471860"
+    "eightfold": "https://mlp.eightfold.ai/careers/job/755959471860",
+    "linkedin": "https://www.linkedin.com/jobs/view/4485119708"
    },
    "sources": [
-    "eightfold"
+    "eightfold",
+    "linkedin"
    ],
    "flags": [
     "old-posting (54d)"
    ],
-   "location": "New York, New York, United States of America",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-12",
@@ -24291,7 +24284,7 @@
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-08",
-   "status": "live",
+   "status": "closed",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260025077EXTERNALENUS/Analyst-Corporate-Banking-Treasury-Payment-Solutions",
@@ -24300,7 +24293,9 @@
    "date_posted": "2026-09-13",
    "description": "Application Deadline: \n\n09/30/2026 \n\n Address:\n320 S Canal Street \n\n Job Family Group:\nCapital Mrkts Sales & Service \n\n Please note the base salary for this role is $80,000 USD. \n\n The Analyst is a key member of the Treasury & Payment Solutions (TPS) team and provides sales, implementation, portfolio management, analytical, and client support to Treasury & Payment Solutions Vice Presidents and Directors. The role supports assigned client portfolios by coordinating client requests, onboarding and implementation activities, pricing and billing support, Salesforce documentation, Client Business Reviews, and portfolio administration.\n The Analyst works closely with Sales Officers, Corporate and Investment Banking partners, product teams, implementation partners, documentation teams, and client service colleagues. Success in the role requires strong organization, attention to detail, proactive communication, sound judgment, and the ability to manage a high volume of work with competing priorities in a fast-paced client environment.\n Sales Officer & Client Support\n Act as a day-to-day support partner to assigned Sales Officers and provide responsive support for client and internal partner requests.\n Gather and organize information required to advance opportunities through the sales process, including client requirements, product information, implementation details, and supporting documentation.\n Prepare pre-call planning materials, client and prospect research, pitchbooks, RFP responses, Client Business Reviews (CBRs), and post-meeting follow-up materials.\n Support client communications regarding product information, pricing, onboarding requirements, implementation status, and service requests, with guidance from the Sales Officer as appropriate.\n Coordinate internal resources and partners to support sales, onboarding, implementation, and portfolio activities.\n Provide clear status updates and proactively identify open actions, dependencies, timing risks, and items requiring escalation.\n Implementation & Onboarding Support\n Coordinate onboarding activities, including AML/KYC requirements, account opening, documentation collection, implementation requests, and service setup.\n Prepare and submit implementation and account-opening requests using established systems, procedures, and available job aids.\n Track implementation milestones and follow up with clients and internal partners on outstanding requirements.\n Coordinate with Solution Delivery Consultants, documentation teams, product partners, and client service teams as appropriate.\n Validate that required client, product, billing, and documentation information is complete before submission.\n Escalate delays, risks, client concerns, or unresolved dependencies when additional support is required.\n Pricing, Billing & Deposit Support\n Support preparation of pricing proposals, repricing requests, Deposit Pricing Models (DPM), Pricing Exception Tool (PET) requests, and waiver requests.\n Gather required financial information and prepare clear supporting rationale for pricing and approval requests, with guidance as appropriate.\n Assist with preliminary billing reviews, pricing validation, service setup review, and waiver-renewal tracking.\n Help confirm that approved pricing, rates, services, and waivers are accurately reflected in client setup and billing.\n Support accurate documentation and setup practices that reduce operational risk and rework.\n Portfolio Management & Salesforce Discipline\n Maintain accurate and timely Salesforce opportunities, call activity, notes, pipeline updates, and portfolio records.\n Participate in portfolio review and pipeline discussions with Sales Officers and coverage partners.\n Track client opportunities, implementation status, pricing renewals, waiver expirations, service changes, and account-maintenance requests.\n Support preparation of portfolio reports, client trend analysis, and opportunity identification using available financial and transaction information.\n Maintain current and complete client documentation in applicable systems and files.\n Use available internal systems, prior examples, procedures, and job aids to research and validate information before submission or escalation.\n Communication, Ownership & Execution\n Take ownership of assigned work and maintain visibility from intake through completion.\n Identify next steps, dependencies, risks, and required follow-up activities with guidance appropriate to experience level.\n Manage multiple priorities and competing deadlines while maintaining accuracy and service quality.\n Communicate proactively when a deadline, client request, or implementation activity is at risk.\n Ask timely, well-framed questions and apply prior coaching and available resources to new assignments.\n Collaborate effectively across teams and contribute to a culture of accountability, continuous learning, and client focus.\n Risk, Controls & Client Experience\n Identify and escalate potential operational, compliance, documentation, implementation, or client-service risks.\n Complete assigned work in accordance with applicable policies, procedures, standards, and controls.\n Support timely completion of AML/KYC, account-opening, implementation, and documentation requirements.\n Maintain the accuracy and completeness of work products and self-review deliverables before submission.\n Contribute to a consistent and professional client experience across communications and deliverables.\n Education\n Bachelor's degree or equivalent combination of education and relevant experience.\n CTP designation, progress toward CTP, or other treasury-related certification is an asset.\n Experience\n 1–3 years of experience in treasury management, cash management, banking, implementation support, client service, sales support, operations, risk, analytics, or a related financial-services environment.\n Experience supporting corporate, commercial, institutional, or financial-services clients is preferred.\n Experience coordi",
    "min_years": 1,
-   "age_days": 86
+   "age_days": 86,
+   "closed_on": "2026-12-12",
+   "closed_why": "removed from company careers site"
   },
   "8a6fac2a3ff73f3c": {
    "id": "8a6fac2a3ff73f3c",
@@ -29795,7 +29790,7 @@
     "linkedin"
    ],
    "flags": [],
-   "location": "New York, NY, USA",
+   "location": "New York, New York",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-12",
@@ -29806,7 +29801,7 @@
    "ats_req_id": "26044191",
    "ats_first_seen": "2026-12-09",
    "date_posted": "2026-12-08",
-   "description": "**Job Description:**\n\nAt Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delivering for our clients, teammates, communities and shareholders every day.\n  \n  \nBeing a Great Place to Work and providing a culture of caring is core to how we drive Responsible Growth. We are intentional about fostering an inclusive workplace where every teammate has the opportunity to succeed, build a career and contribute to our shared success. This includes attracting and developing exceptional talent, recognizing and rewarding performance, and supporting our teammates’ physical, emotional, and financial wellness through affordable, competitive and flexible benefits.\n  \n  \nWe value the unique perspectives individuals bring from all backgrounds and career paths - whether shaped by military service, community college education, or a wide range of work and life experiences. These journeys foster resilience, leadership and innovation, strengthening our workforce and positively impact the communities we serve.\n  \n  \nBank of America is committed to an in-office culture that supports collaboration, engagement, and career development. Our approach includes clear in-office expectations, while providing an appropriate level of flexibility based on role-specific responsibilities and business needs.\n  \n  \nAt Bank of America, you can build a successful career with opportunities to learn, grow, and make an impact. Join us!\n\n  \n  \n\n**Job Description:**\n  \nThis job is responsible for providing advanced end-to-end operational support for securities, loans, exchange traded derivatives and over the counter derivatives across multiple lines of business, and cross-business functional support through the lifecycle of a trade. Key responsibilities include ensuring trading and operational activities are completed accurately and before deadlines, researching and resolving complex issues, and simplifying client interactions. Job expectations include being customer oriented and data driven, while focusing on continuous improvement.\n\n  \n\n**LOB Job Description**:\n\nThe Global Fixed Income Operations team is responsible for performing end to end trade control for the US Mortgage Trading Desk, with a focus on Derivatives, and related hedge products. Trade Control responsibilities include, but are not limited to, working with trading and sales to resolve discrepancies and ensuring proper flow into the system of record; facilitating monthly life cycle credit events and scheduled trade compressions; Perform reconciliation of trade positions and tasks associated with end-of-day controls. In addition, the role requires all trade issues to be monitored, escalated as necessary, and resolved in a timely and efficient manner. As a result, the role is an escalation point for the various Operations Teams, and external clients on transaction related issues. Cross training with team members supporting other products will be required for coverage purposes.\n\n  \n  \n\n**Responsibilities:**\n\n* The desired candidate will be responsible to supervise Daily, Weekly, Monthly trade support controls listed in the Single Process Inventory (SPI), constantly facing off to challenging and time sensitive requests from the Front-Line Units. Additionally receive requests from Internal/External Auditors, Regulators, Other Risk/P&L Stake Holders, and Other Operations teams.\n* Primarily responsible for supervision of governance and controls across various regulatory requirements for Global Market Operations applicable in the region (Ex – Govt Securities Dealer (GSD), TRACE, Qualified Financial Controls (QFC), Volcker 2.0 to name a few)\n* Work in a fast-paced environment with direct communications with Seniors in Global Markets Trading Desk and Sales where Timeliness, Completeness and Accuracy in execution is of paramount importance.\n* The desired candidate will face off to Front-line Units (FLU) managers for any trade booking (Linear & Non-Linear), variation in risk, trade flow, trade settlement and trade documentation related issues.\n* Work with Front Line Units in reviewing and signing off New Products Readiness reviews for Trading from an Operations standpoint. Incorrect booking or trading of Non-Approved Products could result in Incorrect risk/PL/Collateral implications.\n* As a regional lead, coordinates efforts across teams to facilitate Trade Compressions, Book Moves and Mergers and Other Risk Optimization events to enhance Balance Sheet Utilization when requested by FLU. The team actively is engaged on Industry Events such as benchmark rate changes, settlement date changes and other Industry events.\n* Guiding and managing professional across NY and India is crucial for the long-term stability and health of the team. The candidate will be responsible to determine workload, assess skills (both present and in need of development) and set goals that are meaningful and achievable for associates to contribute to the team. It is crucial to balance current and desired skill sets to maximize engagement and long-term productivity.\n* Participate in Daily US Treasury Auctions Participation for both House and Customer Bids. The candidate ensures all bids from House and Customer are effectively and timely communicated to the Fed during the auction window.\n* Coordinates efforts across teams to facilitate Trade Compressions, Book Moves and Mergers and Other Risk Optimization events to enhance Balance Sheet Utilization when requested by FLU. The team actively is engaged on Industry Events such as benchmark rate changes, settlement date changes and other Industry events.\n* Working with Technology teams to constantly review current trade flows deficiencies, review existing controls and work with Front Line Units and Tech to enhance controls and develop new tools/controls, where found appropriate.\n* Build a Risk culture within the teams where teams constantly review",
+   "description": "Job Description: \n\n At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delivering for our clients, teammates, communities and shareholders every day.\n\nBeing a Great Place to Work and providing a culture of caring is core to how we drive Responsible Growth. We are intentional about fostering an inclusive workplace where every teammate has the opportunity to succeed, build a career and contribute to our shared success. This includes attracting and developing exceptional talent, recognizing and rewarding performance, and supporting our teammates’ physical, emotional, and financial wellness through affordable, competitive and flexible benefits.\n\nWe value the unique perspectives individuals bring from all backgrounds and career paths - whether shaped by military service, community college education, or a wide range of work and life experiences. These journeys foster resilience, leadership and innovation, strengthening our workforce and positively impact the communities we serve.\n\nBank of America is committed to an in-office culture that supports collaboration, engagement, and career development. Our approach includes clear in-office expectations, while providing an appropriate level of flexibility based on role-specific responsibilities and business needs.\n\nAt Bank of America, you can build a successful career with opportunities to learn, grow, and make an impact. Join us! \n\n Job Description: \nThis job is responsible for providing advanced end-to-end operational support for securities, loans, exchange traded derivatives and over the counter derivatives across multiple lines of business, and cross-business functional support through the lifecycle of a trade. Key responsibilities include ensuring trading and operational activities are completed accurately and before deadlines, researching and resolving complex issues, and simplifying client interactions. Job expectations include being customer oriented and data driven, while focusing on continuous improvement. \n\n LOB Job Description : \n The Global Fixed Income Operations team is responsible for performing end to end trade control for the US Mortgage Trading Desk, with a focus on Derivatives, and related hedge products. Trade Control responsibilities include, but are not limited to,  working with trading and sales to resolve discrepancies and ensuring proper flow into the system of record; facilitating monthly life cycle credit events and scheduled trade compressions; Perform reconciliation of trade positions and tasks associated with end-of-day controls. In addition, the role requires all trade issues to be monitored, escalated as necessary, and resolved in a timely and efficient manner. As a result, the role is an escalation point for the various Operations Teams, and external clients on transaction related issues. Cross training with team members supporting other products will be required for coverage purposes. \n\n Responsibilities: \n The desired candidate will be responsible to supervise Daily, Weekly, Monthly trade support controls listed in the Single Process Inventory (SPI), constantly facing off to challenging and time sensitive requests from the Front-Line Units. Additionally receive requests from Internal/External Auditors, Regulators, Other Risk/P&L Stake Holders, and Other Operations teams. \n Primarily responsible for supervision of governance and controls across various regulatory requirements for Global Market Operations applicable in the region (Ex – Govt Securities Dealer (GSD), TRACE, Qualified Financial Controls (QFC), Volcker 2.0 to name a few) \n Work in a fast-paced environment with direct communications with Seniors in Global Markets Trading Desk and Sales where Timeliness, Completeness and Accuracy in execution is of paramount importance. \n The desired candidate will face off to Front-line Units (FLU) managers for any trade booking (Linear & Non-Linear), variation in risk, trade flow, trade settlement and trade documentation related issues. \n Work with Front Line Units in reviewing and signing off New Products Readiness reviews for Trading from an Operations standpoint. Incorrect booking or trading of Non-Approved Products could result in Incorrect risk/PL/Collateral implications. \n As a regional lead, coordinates efforts across teams to facilitate Trade Compressions, Book Moves and Mergers and Other Risk Optimization events to enhance Balance Sheet Utilization when requested by FLU. The team actively is engaged on Industry Events such as benchmark rate changes, settlement date changes and other Industry events. \n Guiding and managing professional across NY and India is crucial for the long-term stability and health of the team.  The candidate will be responsible to determine workload, assess skills (both present and in need of development) and set goals that are meaningful and achievable for associates to contribute to the team.  It is crucial to balance current and desired skill sets to maximize engagement and long-term productivity. \n Participate in Daily US Treasury Auctions Participation for both House and Customer Bids. The candidate ensures all bids from House and Customer are effectively and timely communicated to the Fed during the auction window. \n Coordinates efforts across teams to facilitate Trade Compressions, Book Moves and Mergers and Other Risk Optimization events to enhance Balance Sheet Utilization when requested by FLU. The team actively is engaged on Industry Events such as benchmark rate changes, settlement date changes and other Industry events. \n Working with Technology teams to constantly review current trade flows deficiencies, review existing controls and work with Front Line Units and Tech to enhance controls and develop new tools/controls, where found appropriate. \n Build a Risk culture within the teams where teams constantly review trade flow, control gaps/deficiencies, esca",
    "min_years": 1,
    "salary": "75,000-125,200 yearly",
    "age_days": 4
@@ -31403,13 +31398,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4417736817",
    "date_posted": "2026-12-10",
-   "age_days": 1
+   "age_days": 2
   },
   "70defabb5f8dc4e5": {
    "id": "70defabb5f8dc4e5",
@@ -31428,13 +31423,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4500838611",
    "date_posted": "2026-12-10",
-   "age_days": 1
+   "age_days": 2
   },
   "a169f7abf6ce303d": {
    "id": "a169f7abf6ce303d",
@@ -31476,13 +31471,13 @@
    "location": "New York City Metropolitan Area",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4500897093",
    "date_posted": "2026-12-10",
-   "age_days": 0
+   "age_days": 2
   },
   "0593e29270e1d173": {
    "id": "0593e29270e1d173",
@@ -31499,13 +31494,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4453381940",
    "date_posted": "2026-12-10",
-   "age_days": 0
+   "age_days": 2
   },
   "a31c56c351ddd4fa": {
    "id": "a31c56c351ddd4fa",
@@ -31616,13 +31611,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4501033785",
    "date_posted": "2026-12-10",
-   "age_days": 1
+   "age_days": 2
   },
   "6bd6f5ee793ab0d9": {
    "id": "6bd6f5ee793ab0d9",
@@ -32195,23 +32190,22 @@
     "sitemap"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-12"
    ],
    "location": "New York, New York",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
-   "status": "closed",
+   "last_seen": "2026-12-12",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://careers.pnc.com/global/en/job/R242898/Regional-Client-Experience-Associate",
    "ats_req_id": "R242898",
-   "ats_first_seen": "2026-12-11",
-   "date_posted": "2026-12-11",
+   "ats_first_seen": "2026-12-12",
+   "date_posted": "2026-12-12",
    "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a(n) Regional Client Experience Associate within PNC's Retail Branking organization, you will be based in Penn Plaza supporting multiple branches within the region. \n\n Delivers a unique customer experience aimed at improving customer financial wellbeing and creating loyalty while increasing share of wallet. Processes a variety of customer interactions. Educates customers on alternatives available for their financial interactions. Identifies banking opportunities during the customer interaction and refers as appropriate.\n Identifies opportunities through meaningful conversations with customers, making appropriate referrals to branch staff.\n Performs lobby engagement activities to connect with customers and position PNC products to meet their needs. Educates customers on options for managing financial transactions by leveraging technology, tools and resources.\n Applies product and procedural knowledge to solve customer's problems.\n Adheres to all policies and procedures, demonstrating sound judgment within established limits. Ensures teller and branch daily operations and maintenance transactions are completed in an efficient and accurate manner.\n Supports proactive sales conversations through internal and outbound interactions with a defined sales process including, service to sales, teller interactions, and effective lobby engagement, ultimately elevating client loyalty.\n Supports customer loyalty and helps to grow customer share of wallet through a differentiated customer experience. Applies basic product and procedural knowledge to help identify, mitigate and resolve customer problems effectively to drive customer loyalty.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nAccountability, Banking, Branch Banking, Client Loyalty, Customer Experience (CX), Customer Service, Identifying Opportunities, Leveraging Technology, Proactive Sales \n\n Competencies \nAccuracy and Attention to Detail, Banking Products, Digital Awareness, Effective Communications, Fraud Detection and Prevention, Managing Multiple Priorities, Matrix Management, Problem Solving, Understanding Customer Needs \n\n Work Experience \nRoles at this level typically do not require a university / college degree, high school diploma or GED, however may require related experience or product knowledge to accomplish primary duties. Typically \n\n Education \nNo Degree \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nNo Required License(s) \n\n Language Assessments \n\nNo Required or Preferred Language Assessments  \n\n Pay Transparency \n\nBase Salary: $40,500.00 – $67,500.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 11/30/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to help meet your needs now and in the future. Depending on your eligibility, options for full-time employees include: medical/prescription drug coverage (with a Health Savings Account feature), dental and vision options; employee and spouse/child life insurance; short and long-term disability protection; 401(k) with PNC match, pension and stock purchase plans; dependent care reimbursement account; back-up child/elder care; adoption, surrogacy, and doula reimbursement; educational assistance, including select programs fully paid; a robust wellness program with financial incentives. \n\nIn addition, PNC generally provides the following paid time off, depending on your eligibility: maternity and/or parental leave; up to 11 paid holidays each year; 9 occasional absence days each year, unless otherwise required by law; between 15 to 25 vacation days each year, depending on career level; and years of service. \n To learn more about these and other programs, including benefits for full time and part-time employees, visit  pncthrive.com .\n\n Disability Accommodations Statement \n\n If an accommodation is required to participate in the application process, please contact us via email at AccommodationRequest@pnc.com . Please include “accommodation request” in the subject line title and be sure to include your name, the job ID, and your preferred method of contact in the body of the email. Emails not related to ac",
-   "age_days": 0,
-   "closed_on": "2026-12-12",
-   "closed_why": "removed from company careers site"
+   "age_days": 0
   },
   "fd8788336b9695cb": {
    "id": "fd8788336b9695cb",
@@ -32410,7 +32404,7 @@
    "first_seen": "2026-12-11",
    "urls": {
     "indeed": "https://JPMorganChase.contacthr.com/154503220",
-    "linkedin": "https://www.linkedin.com/jobs/view/4501399040"
+    "linkedin": "https://www.linkedin.com/jobs/view/4501740574"
    },
    "sources": [
     "indeed",
@@ -32471,13 +32465,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4500175681",
    "date_posted": "2026-12-11",
-   "age_days": 0
+   "age_days": 1
   },
   "057068cd47454217": {
    "id": "057068cd47454217",
@@ -32496,13 +32490,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4476917992",
    "date_posted": "2026-12-11",
-   "age_days": 0
+   "age_days": 1
   },
   "e322df7f127b748e": {
    "id": "e322df7f127b748e",
@@ -32519,13 +32513,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4492740467",
    "date_posted": "2026-12-11",
-   "age_days": 0
+   "age_days": 1
   },
   "8807b4085f740310": {
    "id": "8807b4085f740310",
@@ -32542,13 +32536,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4492534294",
    "date_posted": "2026-12-11",
-   "age_days": 0
+   "age_days": 1
   },
   "9fb563c61721e929": {
    "id": "9fb563c61721e929",
@@ -32567,13 +32561,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4482585940",
    "date_posted": "2026-12-10",
-   "age_days": 1
+   "age_days": 2
   },
   "b36c2543c106b340": {
    "id": "b36c2543c106b340",
@@ -32618,13 +32612,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4501044121",
    "date_posted": "2026-12-10",
-   "age_days": 1
+   "age_days": 2
   },
   "c7b57f8e65b688b7": {
    "id": "c7b57f8e65b688b7",
@@ -32856,9 +32850,152 @@
    "salary": "90,000-105,000 yearly",
    "description": "Kelley Drye & Warren LLP, a powerhouse firm with the heart of a boutique, is seeking a Conflicts Analyst in our New York, NY or Houston, TX office. In consultation with and under the supervision and direction of the Firm’s Conflicts Counsel, the Conflicts Analyst is primarily responsible for the timely and accurate review and processing of New Business Intake (“NBI”) forms and the production of conflicts of interest reports relating to various types of conflicts check requests. Additionally, the Conflicts Analyst will be required to, on a routine basis, maintain and update, as is necessary, the Firm’s conflicts database. The Conflicts Analyst also will follow up and address with the responsible billing partners, requesting attorneys and/or their assistants any issues concerning preliminary conflicts checks, NBI submissions and all other miscellaneous conflict check requests. The Conflicts Analyst also will assist in following up with attorneys and/or their assistants to clear any flagged conflicts search results hits.\n\n**Responsibilities:**\n\n* Generate conflicts search reports with respect to new client submissions, new matters for existing clients, preliminary conflicts checks, pro bono matters, non-billable files, reopening of closed file requests, global client name changes, prospective lateral candidates/new professional hires and all other miscellaneous submissions/conflicts check requests necessitating searches.\n* Conduct initial corporate research on New Client submissions and, under certain circumstances, the adverse parties corresponding to and listed on a particular conflicts check request or NBI matter using multiple online sources and various corporate research tools (primarily Capital IQ and Dun & Bradstreet).\n* Conduct, when necessary, additional corporate research/family tree affiliations searches (using the same resources described above).\n* Carefully, accurately and in a timely manner, review and process, upon receipt, all new NBI submissions for new and existing clients (including generating conflicts reports, conducting any required corporate research on the listed parties to the submission, resolving any noted data entry errors/omissions in the NBI forms, attaching any corresponding documentation such as corporate research, financial reports, waivers, engagement letters, outside counsel guidelines, attorney responses, etc.), and assemble NBI packets for final review and clearance by the Conflicts Counsel.\n* Assist with clearance of flagged potential conflicts for prospective matters, new file submissions and potential new professional hires.\n* Summarize, upon request, any issues or potentially problematic hits based on generated conflicts search report results.\n* Research, upon request, various print and online resources so as to help identify and resolve potential conflicts.\n* Document, track and keep a record of all assigned and subsequently cleared/approved conflicts clearance projects/matters.\n* Assist the Conflicts Attorneys and/or Firm Counsel, on an as requested basis, in the drafting of screening memoranda (and, if necessary, the subsequent implementation and maintenance of ethical walls), engagement letters and/or waivers.\n* Create, track and document all existing and new special conflicts watch-list notices.\n* Track and document the receipt of all executed engagement letters and advance waivers.\n* In addition to maintaining and updating the Firm’s conflicts database/conflicts management system, assist in the further development and maintenance of an internal electronic repository containing important and confidential client file information as well as information on all corresponding parties to the subject client files/engagements.\n* Work closely with the Firm’s Records and Accounting/Billing Departments to ensure that the conflicts database matches the records and accounting databases.\n* Perform other miscellaneous tasks as may be assigned.\n\n**Qualifications/Requirements:**\n\n* Bachelor’s Degree and 3+ years of related conflicts research and/or risk management experience, preferably gained with a law firm; law school graduates are welcome to apply.\n* Working knowledge of the ABA Model Rules of Professional Conduct is highly preferred, but not required. A working understanding of corporate parent/subsidiary relationships and the implication(s) of corporate affiliations with respect to conflicts analysis.\n* Willingness to learn various ethics and conflicts-related rules and principles is required. Experience with Intapp is required. Experience with automated/electronic conflicts of interest management/checking systems (and running and filtering conflicts searches under same) is preferred.\n* Experience with conducting corporate family tree research via Internet and print sources as well as through various online company research outlets/tools. Experience with researching and gathering corporate affiliation/parent-subsidiary information through public filings such as annual reports and proxy statements.\n* Ability to synthesize and report on a large flow of information and document and keep accurate and up-to-date records in an electronic format.\n* Strong interpersonal and oral communication skills as well as the ability to interact with and form good working relationships with employees at all levels of the Firm while operating in a remote capacity.\n* Effective email communication with the Firm’s Conflicts Attorneys on a sophisticated and substantive level with respect to the review and analysis of conflict reports.\n* Strong computer, research, analytical, and proofreading skills.\n* Willingness to use and develop sound professional judgement with respect to the clearance of conflicts and opening of matters.\n* Strong organizational and time management skills and exceptional attention to detail.\n* Ability to work expeditiously under pressure, meet tight deadlines and be consistently client focused.\n* An understanding and appreciation of the various business-relate",
    "age_days": 0
+  },
+  "9991842e93d3e847": {
+   "id": "9991842e93d3e847",
+   "company": "M.S. Walker, Inc.",
+   "title": "MS Walker Brands Regional Sales Specialist (Metro New York)",
+   "first_seen": "2026-12-12",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4501571100"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-12",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4501571100",
+   "date_posted": "2026-12-12",
+   "age_days": 0
+  },
+  "69284a28c459cff8": {
+   "id": "69284a28c459cff8",
+   "company": "GTS",
+   "title": "Quantitative Trader, ETF Team - Fixed Income",
+   "first_seen": "2026-12-12",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4438445881"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-12",
+   "status": "live",
+   "tier": 2,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4438445881",
+   "date_posted": "2026-12-12",
+   "age_days": 0
+  },
+  "0648d9c946e85df6": {
+   "id": "0648d9c946e85df6",
+   "company": "The United Green",
+   "title": "Cannabis Sales Opportunities - NYC",
+   "first_seen": "2026-12-12",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4500165327"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-12",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4500165327",
+   "date_posted": "2026-12-11",
+   "age_days": 1
+  },
+  "52aa3f161d94604f": {
+   "id": "52aa3f161d94604f",
+   "company": "Daiwa Capital Markets America Inc.",
+   "title": "Front Office Equity Support Specialist",
+   "first_seen": "2026-12-12",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4492801232"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-12",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4492801232",
+   "date_posted": "2026-12-11",
+   "age_days": 1
+  },
+  "49c4c5235e06ea0a": {
+   "id": "49c4c5235e06ea0a",
+   "company": "J.P. Morgan",
+   "title": "Treasury Liquidity and Interest Rate Associate",
+   "first_seen": "2026-12-12",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4492430063"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "absent-from-company-site",
+    "associate-title"
+   ],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-12",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4492430063",
+   "date_posted": "2026-12-11",
+   "age_days": 1
+  },
+  "f40d92f334be22f9": {
+   "id": "f40d92f334be22f9",
+   "company": "New York City Department of Transportation",
+   "title": "BOB-Grant Analyst",
+   "first_seen": "2026-12-12",
+   "urls": {
+    "indeed": "https://cityjobs.nyc.gov/job/bob-grant-analyst-in-nyc-all-boros-jid-50234"
+   },
+   "sources": [
+    "indeed"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-12",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://cityjobs.nyc.gov/job/bob-grant-analyst-in-nyc-all-boros-jid-50234",
+   "date_posted": "2026-12-12",
+   "salary": "52,791-79,882 yearly",
+   "description": "**BOB-Grant Analyst**\n=====================\n\n* DEPARTMENT OF TRANSPORTATION\n\nPosted on\n\n12/08/2026\n\n* Full-time\n\nLocation\n\nNYC-ALL BOROS\n\n* Exam may be required\n\nDepartment\n\nBureau of Bridges Exec Hdqtr\n\nSalary range: $52,791.00 – $79,882.00\n\nSave\n\n**Job Description**\n-------------------\n\nNOTE: MARCH 3, 2027 BEGINS THE ANTICIPATED FILING PERIOD FOR THE RESEARCH ASSISTANT OPEN COMPETITIVE EXAM #7062. THOSE NOT SERVING PERMANENTLY IN THE TITLE, ARE ENCOURAGED TO FILE. PROOF OF FILING WILL BE REQUIRED\n  \n  \nThe New York City Department of Transportation, Division of Bridges is responsible for managing the full life cycle of over 800 bridges and tunnels and over 600 retaining walls, ensuring safety of the public and ensuring mobility for all users. Team members may work on major project designs, oversee construction, oversee maintenance activities, perform engineering reviews and quality assurance tasks on some of the most iconic and complex projects in the City.\n  \nThe New York City Department of Transportation, Division of Bridges is responsible for managing the full life cycle of over 800 bridges and tunnels and over 600 retaining walls, ensuring safety of the public and ensuring mobility for all users. Team members may work on major project designs, oversee construction, oversee maintenance activities, perform engineering reviews and quality assurance tasks on some of the most iconic and complex projects in the City.\n  \n  \nThe Assistant Commissioner of Finance and Performance Management unit is seeking an experienced Grant Analyst. The analyst will perform professional financial analytical work of moderate difficulty, examine eligibility requirements related to the different grant funding sources utilized by agency for its various projects and Division of Bridges initiatives for which reimbursement claims are to be processed. The grant funding comes from the Federal Highway Administration (FHWA), Federal Emergency Relief, and several funding from the New York State Department of Transportation. The candidate will work as a Grant Analyst performing the following duties:\n  \n  \nAssist in reviewing and analyzing grant funded Personnel Services (PS) and Other than Personnel Services (OTPS) costs related to claims reimbursement requests.\n  \nAssisting management with interpreting and addressing issues related to the Federal and State Single Audit requirements, including other governmental audits.\n  \nPerforming daily and monthly tracking of various cost allocation reports, activities, or other adjustments to ensure that all expenses incurred are accounted for and claimed accurately in accordance with state and federal reimbursement regulations.\n  \nEstablishing and maintaining proper project/reimbursement claims recordkeeping for internal and external references.\n  \nLiaison with DOT project managers in various divisions, other agencies and NYSDOT to ensure compliance with rules and regulations associated with the different funding sources to avoid ineligible expenditures.\n  \nConducting analysis and running reports related to FMS and other citywide, state or federal applications.\n  \nPrepare journal entries scripts to adjust and reconcile expenditures and revenue for each budget code.\n  \nParticipate in Fiscal year – End Closing exercises with the Comptroller’s Office\n  \nAct as liaison with Federal and State oversight on funding issues and coordination.\n  \nPerforming related tasks assigned by management.\n  \n  \n55 WATER ST, MANHATTAN, 10041\n  \n8:00AM - 4:00PM\n  \n  \nAll resumes are to be submitted electronically. All applicants please go to https://cityjobs.nyc.gov and search for Job ID# 812238 . No phone calls, faxes or personal inquiries permitted. Only those applicants under consideration will be contacted. Appointments are subject to OMB approval. For more information about DOT, visit us at: www.nyc.gov/dot.\n  \n  \nThe City of New York is an inclusive equal opportunity employer committed to recruiting and retaining a diverse workforce and providing a work environment that is free from discrimination and harassment based upon any legally protected status or protected characteristic, including but not limited to an individual's sex, race, color, ethnicity, national origin, age, religion, disability, sexual orientation, veteran status, gender identity, or pregnancy. As a current or prospective employee of the City of New York, you may be eligible for federal loan forgiveness programs and state repayment assistance programs. Please review the notice to see if you may be eligible for programs and how to apply online at nyc.gov/studentloans or nyc.gov/dcas.  \n  \n  \n  \nOther reasons you should work for us: Benefits: City employees are entitled to unmatched benefits such as: a premium-free health insurance plan that saves employees over $10K annually, per a 2024 assessment. additional health, fitness, and financial benefits may be available based on the positions associated union/benefit fund. a public sector defined benefit pension plan with steady monthly payments in retirement. College savings plan Commuter Benefits (Pre-Tax) a tax-deferred savings program and access to robust Wellness Programs that offer resources and opportunities you can enjoy as a City employee Work From Home Policy: Depending on your position, you may be able to work up to two days during the week from home. 35-hour base work week. Job Security - you could enjoy more job security compared to private sector employment and be able to contribute to making NYCs 4 East River Bridges Brooklyn, Manhattan, Williamsburg and Queensboro and other bridge infrastructures safer for pedestrians and motorists.\n  \n  \nRESEARCH ASSISTANT - 60910\n\n  \n  \n\n**Minimum Qualifications**\n--------------------------\n\n  \n  \n\n1. A baccalaureate degree from an accredited college and six months of satisfactory full-time experience in research which involves gathering, organizing and analyzing data, and report writing; or\n  \n2. An associate degree from an accredite",
+   "age_days": 0
   }
  },
- "last_run": "2026-12-12T11:15:45.429711+00:00",
+ "last_run": "2026-12-12T23:18:02.002946+00:00",
  "programs": {
   "Goldman Sachs - New Analyst Program (Americas)": {
    "company": "Goldman Sachs",
@@ -32908,10 +33045,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "bb862bc8c520",
+   "hash": "0734bb765b91",
    "changed": true,
    "status_changed": false,
-   "chars": 7031,
+   "chars": 7026,
    "ok": true,
    "snippet": ""
   },
