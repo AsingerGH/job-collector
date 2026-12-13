@@ -267,31 +267,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "4d0743470cb196ad",
-  "company": "CVC Marathon",
-  "title": "Fixed Income Global Trade Support",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4432838110"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-25",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4432838110",
-  "date_posted": "2026-11-22",
-  "age_days": 3,
-  "closed_on": "2026-12-03",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "fbe1a19663b480fa",
   "company": "New York Life",
   "title": "2027 New York Life Investment Management - Investment Research & Analysis Internship",
@@ -341,31 +316,6 @@
   "date_posted": "2026-11-21",
   "age_days": 2,
   "closed_on": "2026-12-01",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "eb2730587fa73c71",
-  "company": "Peak6",
-  "title": "Trader (Convertible Bonds)",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4451832726"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4451832726",
-  "date_posted": "2026-11-21",
-  "age_days": 3,
-  "closed_on": "2026-12-02",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -536,58 +486,6 @@
   "date_posted": "2026-11-23",
   "age_days": 9,
   "closed_on": "2026-12-10",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "61fe2dc33c27056c",
-  "company": "Jefferies",
-  "title": "Equity Research Associate - US Chemicals",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4441288493"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-25",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4441288493",
-  "date_posted": "2026-11-22",
-  "age_days": 3,
-  "closed_on": "2026-12-03",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "8996e91272f2d87e",
-  "company": "Pasona N A, Inc.",
-  "title": "Equity Research Analyst",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4477872613"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-25",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4477872613",
-  "date_posted": "2026-11-22",
-  "age_days": 3,
-  "closed_on": "2026-12-03",
   "closed_why": "not seen on any board for 7+ days"
  },
  {

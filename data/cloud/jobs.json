@@ -457,13 +457,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": 2,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4438445881",
   "date_posted": "2026-12-12",
-  "age_days": 0,
+  "age_days": 1,
   "description": ""
  },
  {
@@ -579,13 +579,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4492801232",
   "date_posted": "2026-12-11",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -950,10 +950,12 @@
   "title": "Equity Research Associate – Life Science Tools & Labs",
   "first_seen": "2026-12-11",
   "urls": {
-   "indeed": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Equity-Research-Associate---Life-Science-Tools---Labs_R-100828"
+   "indeed": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/New-York-NY/Equity-Research-Associate---Life-Science-Tools---Labs_R-100828",
+   "linkedin": "https://www.linkedin.com/jobs/view/4499513372"
   },
   "sources": [
-   "indeed"
+   "indeed",
+   "linkedin"
   ],
   "flags": [
    "associate-title"
@@ -986,13 +988,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4501500433",
   "date_posted": "2026-12-11",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -1086,7 +1088,7 @@
   "first_seen": "2026-12-11",
   "urls": {
    "indeed": "https://JPMorganChase.contacthr.com/154503220",
-   "linkedin": "https://www.linkedin.com/jobs/view/4501740574"
+   "linkedin": "https://www.linkedin.com/jobs/view/4501910094"
   },
   "sources": [
    "indeed",
@@ -1124,13 +1126,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4501383810",
   "date_posted": "2026-12-11",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -3736,20 +3738,20 @@
   "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
   "first_seen": "2026-12-09",
   "urls": {
-   "greenhouse": "https://stripe.com/jobs/search?gh_jid=8412977"
+   "greenhouse": "https://stripe.com/jobs/search?gh_jid=8412983"
   },
   "sources": [
    "greenhouse"
   ],
   "flags": [],
-  "location": "NYC, SF",
+  "location": "SF, NYC",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-13",
   "status": "live",
   "tier": 2,
   "on_watchlist": true,
-  "primary_url": "https://stripe.com/jobs/search?gh_jid=8412977",
+  "primary_url": "https://stripe.com/jobs/search?gh_jid=8412983",
   "ats_req_id": "See Opening ID",
   "ats_first_seen": "2026-12-09",
   "date_posted": "2026-11-24",
@@ -7118,7 +7120,7 @@
   "flags": [
    "old-posting (55d)"
   ],
-  "location": "New York, New York, United States of America",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-13",
@@ -7313,6 +7315,32 @@
   "ats_first_seen": "2026-11-29",
   "date_posted": "2026-11-10",
   "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\n TL;DR: This is a 12-week summer 2027 internship on the Tech Sourcing team in Coinbase's Source to Pay (S2P) group, covering software, SaaS, AI, and cloud spend. You'll run analysis projects that turn vendor and renewal data into clear recommendations, and support live sourcing work.\n\n The Source to Pay (S2P) team manages Coinbase's full third-party lifecycle, including strategic sourcing, third-party risk management, procurement-to-pay, and travel and expense. We serve as the primary point of contact for vendors across every category, partnering with cross-functional teams to keep processes clear, efficient, and compliant. Tech Sourcing manages non-human-powered spend: software, SaaS contracts, AI, and cloud. This is a hands-on internship where you'll contribute to real operational work that helps Coinbase scale safely and sustainably.\n\n What You'll Do \n\n Lead a SaaS optimization review: find overlapping tools, spend, renewal dates, and usage, then recommend consolidation or right-sizing.\n\n Build renewal readiness briefs for selected upcoming renewals, covering owners, notice deadlines, spend, usage, and open questions.\n\n Research vendor pricing: compare pricing models, usage units, commitments, and overage exposure across several usage scenarios.\n\n Support live sourcing work, including vendor research, quote comparisons, meeting notes, and follow-ups.\n\n Work with the BPO team to find process delays and test practical fixes.\n\n Support RFP and RFQ development and proposal evaluation, and keep desktop procedures and internal documentation accurate.\n\n Required Skills & Experience \n\n Currently pursuing a degree in finance, business, legal studies, or a related analytical field\n\n Strong attention to detail with the ability to maintain accuracy in a fast-paced environment\n\n Demonstrated ability to prioritize tasks, manage time effectively, and deliver on commitments\n\n Analytical mindset with the ability to dissect problems, analyze data, and make data-driven recommendations\n\n Genuine interest in Coinbase's mission and the future of digital assets\n\n Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality\n\n Pay Transparency Notice:  Depending on your work location, the target hourly rate for this position can range as detailed below.\n\n Hourly Rate:\n $40 — $40 USD \n\n Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\n Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. \n\n US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. \n\n Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen r",
+  "age_days": 33
+ },
+ {
+  "id": "4d6a49da1e107ba8",
+  "company": "Stripe",
+  "title": "Large User Sales Managers, Platform Partnerships",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "greenhouse": "https://stripe.com/jobs/search?gh_jid=8368638"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [],
+  "location": "New York, NY; Chicago, IL or San Francisco, CA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-13",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://stripe.com/jobs/search?gh_jid=8368638",
+  "ats_req_id": "See Opening ID",
+  "ats_first_seen": "2026-11-29",
+  "date_posted": "2026-11-10",
+  "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Platform Sales team is a highly consultative, enterprise sales team that is responsible for some of Stripe’s largest and fastest growing partners. Stripe helps software platforms offer more value to their customers by embedding Stripe’s powerful payments technology into their solution. As a Platform Sales Manager, you will play a critical role on our go-to-market leadership bench-- leading a team of AEs to make payments-as-a-service a competitive advantage for high-growth organizations.\n\n What you’ll do \n\n Drive sales growth through successful leadership, organizational planning, customer service and outstanding execution \n\n Oversee the expansion of Stripe’s footprint with global saas platforms\n\n Make hiring decisions, honing our ideal candidate profile and onboarding strategy\n\n Create structure and focus for GTM ideas and product sales campaigns that the product team is exploring. Drive execution and measurement. Analyze results and make recommendations for action in a timely manner.\n\n Define key sales support mechanisms, processes, and programs to meet the rapid growth of the business and achieve revenue attainment and market development objectives\n\n Build a world-class organization and write the playbook for the era of monetizing payments on platform\n\n Responsibilities \n\n Lead a team of sophisticated Existing Business, Platform AEs focused on expanding our global footprint with enterprise SaaS platforms\n\n Drive deal strategy and partner across the business to ensure healthy pipeline, funnel conversion, win rate, and margin preservation across the portfolio\n\n Effectively work cross-functionally across the organization to shape Stripe's product roadmap and drive best practices on selling and forecasting\n\n Engage with the largest strategic opportunities, leading executive relationships \n\n Being accountable for delivering revenue growth\n\n Who you are \n\n We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. \n\n Minimum requirements \n\n 12+ years of relevant enterprise sales experience\n\n 3+ years of people management experience\n\n Ability to hire, coach, and motivate a high-performance sales team\n\n Ability to articulate complex, technical concepts and translate them into business-relevant terms\n\n Demonstrated quantitative and analytical skills\n\n Preferred qualifications   \n\n Thrives in fast-paced settings with a high-level of autonomy and can create clarity and structure \n\n A knack for working well with a wide range of stakeholders, both internally and externally\n\n Experience scoping and managing strategic projects with input from cross-functional teams\n\n Prior experience in financial services, the payments industry, or with the card networks",
   "age_days": 33
  },
  {
@@ -7564,34 +7592,6 @@
   "date_posted": "2026-09-24",
   "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n\n About the team \n\n Stripe has a growing focus on our Renewals business and opportunity to drive growth. Our team provides strategic & operational partnership to those specialized sellers, cross-functional product partners, and leadership. Partnership is provided across three pillars:\n\n Strategy and planning\n\n Operations\n\n Analytics and insights\n\n Within the GTM Strategy & Operations organization, our team, the renewals team of our GTM Post Sales Strategy & Operations is focused on driving business changes across business operations, insights, process, and tooling. We facilitate incremental Stripe productivity improvements to help our specialized sellers deliver key revenue results for their remit and drive Stripe Revenue.  We are a global team with resources in the Americas, Europe and Asia Pacific. \n\n What you’ll do \n\n Our team is still very nascent, with the majority of our near term focus on building business foundations, which necessarily entails a focus on operational projects (process design, business cadences, systems work). This analyst is a critical person to the foundations and scale of the Renewals business. Their role includes: measuring and providing insights on performance, forecasting, and process improvement. \n\n Responsibilities :\n\n Set annual and quarterly SOKRs and track performance.\n\n Build actionable reports and insights for leadership reporting forums.\n\n Prepare for QBRs and other leadership meetings.\n\n Examine operational or financial data to uncover trends and guide decision-making.\n\n System and operational workflow management analysis and investigation.\n\n Improve business processes through data driven decisions.\n\n Who you are \n\n We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\n Minimum requirements \n\n 5+ years of operations experience in a software solutions or technology company.\n\n 3+ years working with a GTM or Sales organization.\n\n Strong comfort with LLM and AI tooling (e.g. Cursor, Claude Code or Open AI)\n\n Data Analytics (Google Sheets/Excel data manipulation, SQL).\n\n Business and operational SLA reporting.\n\n Communicate clearly, proactively, and concisely.\n\n Self-starter and comfortable dealing with ambiguity.\n\n Preferred qualifications :\n\n Tableau or SFDC report development experience.\n\n Experience as a User and Report developer",
   "age_days": 80
- },
- {
-  "id": "4d6a49da1e107ba8",
-  "company": "Stripe",
-  "title": "Large User Sales Managers, Platform Partnerships",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "greenhouse": "https://stripe.com/jobs/search?gh_jid=8209647"
-  },
-  "sources": [
-   "greenhouse"
-  ],
-  "flags": [
-   "old-posting (86d)"
-  ],
-  "location": "New York, NY; Chicago, IL or San Francisco, CA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-13",
-  "status": "live",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://stripe.com/jobs/search?gh_jid=8209647",
-  "ats_req_id": "See Opening ID",
-  "ats_first_seen": "2026-11-29",
-  "date_posted": "2026-09-18",
-  "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Platform Sales team is a highly consultative, enterprise sales team that is responsible for some of Stripe’s largest and fastest growing partners. Stripe helps software platforms offer more value to their customers by embedding Stripe’s powerful payments technology into their solution. As a Platform Sales Manager, you will play a critical role on our go-to-market leadership bench-- leading a team of AEs to make payments-as-a-service a competitive advantage for high-growth organizations.\n\n What you’ll do \n\n Drive sales growth through successful leadership, organizational planning, customer service and outstanding execution \n\n Oversee the expansion of Stripe’s footprint with global saas platforms\n\n Make hiring decisions, honing our ideal candidate profile and onboarding strategy\n\n Create structure and focus for GTM ideas and product sales campaigns that the product team is exploring. Drive execution and measurement. Analyze results and make recommendations for action in a timely manner.\n\n Define key sales support mechanisms, processes, and programs to meet the rapid growth of the business and achieve revenue attainment and market development objectives\n\n Build a world-class organization and write the playbook for the era of monetizing payments on platform\n\n Responsibilities \n\n Lead a team of sophisticated Existing Business, Platform AEs focused on expanding our global footprint with enterprise SaaS platforms\n\n Drive deal strategy and partner across the business to ensure healthy pipeline, funnel conversion, win rate, and margin preservation across the portfolio\n\n Effectively work cross-functionally across the organization to shape Stripe's product roadmap and drive best practices on selling and forecasting\n\n Engage with the largest strategic opportunities, leading executive relationships \n\n Being accountable for delivering revenue growth\n\n Who you are \n\n We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. \n\n Minimum requirements \n\n 12+ years of relevant enterprise sales experience\n\n 3+ years of people management experience\n\n Ability to hire, coach, and motivate a high-performance sales team\n\n Ability to articulate complex, technical concepts and translate them into business-relevant terms\n\n Demonstrated quantitative and analytical skills\n\n Preferred qualifications   \n\n Thrives in fast-paced settings with a high-level of autonomy and can create clarity and structure \n\n A knack for working well with a wide range of stakeholders, both internally and externally\n\n Experience scoping and managing strategic projects with input from cross-functional teams\n\n Prior experience in financial services, the payments industry, or with the card networks",
-  "age_days": 86
  },
  {
   "id": "d38534b381c365ee",
@@ -8114,7 +8114,7 @@
   "title": "Business and Process Analyst (New or Recent Graduate Opportunity) Immediate Start Date",
   "first_seen": "2026-11-27",
   "urls": {
-   "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260031167EXTERNALENUS/Business-and-Process-Analyst-New-or-Recent-Graduate-Opportunity-Immediate-Start-Date"
+   "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260032809EXTERNALENUS/Business-and-Process-Analyst-New-or-Recent-Graduate-Opportunity-Immediate-Start-Date"
   },
   "sources": [
    "sitemap"
@@ -8129,12 +8129,12 @@
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
-  "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260031167EXTERNALENUS/Business-and-Process-Analyst-New-or-Recent-Graduate-Opportunity-Immediate-Start-Date",
-  "ats_req_id": "R260031167",
+  "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260032809EXTERNALENUS/Business-and-Process-Analyst-New-or-Recent-Graduate-Opportunity-Immediate-Start-Date",
+  "ats_req_id": "R260032809",
   "ats_first_seen": "2026-12-10",
-  "date_posted": "2026-12-12",
+  "date_posted": "2026-12-10",
   "description": "Application Deadline: \n\n12/17/2026 \n\n Address:\n320 S Canal Street \n\n Job Family Group:\nData Analytics & Reporting \n\n Additional Role Information and Requirements\n\n Technical Skills Required \n ·       Technical writing (required)\n ·       Data analysis and reporting (required)\n ·       Compliance and controls knowledge (required)\n ·       Audit and Exam knowledge (strongly preferred)\n ·       Identity and Access Management knowledge (preferred)\n ·       Regulatory reporting knowledge (strongly preferred)\n\n Flexibility for occasional evening, weekend, or holiday work to support production readiness, migrations, or examinations. \n\n Ideal Candidate Qualifications \n Associate's or Bachelor's degree in Finance, Business, Data/Computer Science, or a related discipline, or equivalent experience.\n Previous work experience, including internship roles and/or project work, with compliance and controls, attestations, monitoring and testing, data issue management, audits and exams, regulatory reporting operations, detailed requirements writing, or financial services operations preferred.\n\n Applications and Systems Experience Required \n Microsoft Excel, SharePoint, PowerPoint, Visio, Outlook, and Word (required)\n Microsoft Power BI, Power Apps, and Power Automate (required)\n\n Role Mandate and Responsibilities \n Responsible for carrying out daily, monthly, quarterly, and annual attestation process including related maintenance and monitoring, controls testing, documentation updates, attestation meeting creation, etc.\n Assist with internal and external audit requests, including gathering and providing supporting evidence.\n Support annual Monitoring & Testing activities, including participating in walkthroughs and providing evidence for business controls.\n Support data issue management and reporting by updating issue tracking logs and dashboards.\n Assist with annual training activities including participant gathering, facilitating training updates, launching training, and tracking through completion.\n Create, maintain, and or update Business Controls job aids and procedures\n ·Assist with team SharePoint site updates, maintenance, and access monitoring activities.\n Assist with preparation of executive management reporting materials including dashboards and committee meeting materials.\n Assist with business control automation activities including writing detailed requirements documents and application testing.\n Provide support for additional ad hoc projects as needed.\n\n Supports the execution of accurate and efficient reporting solutions for risk, regulatory and management information to internal and external stakeholders including regulatory bodies. Supports an efficient and effective risk management function which uses common information sources and practices, reduces ongoing costs, increases service level performance and minimizes risk.\n Designs, develops, and implements reporting solutions to meet management and regulatory reporting requirements.\n Provides advice and guidance to assigned business/group on implementation of analytical and reporting solutions.\n Executes work to deliver timely, accurate, and efficient service for scheduled reporting production processes.\n Supports the maintenance, monitoring, and measurement of key risk indicators to internal & external stakeholders.\n Analyses data and information to provide risk-related insights and recommendations for the assigned portfolio e.g. capital at risk modeling, risk/return assessments, etc.\n Supports the interpretation of internal and external policies and regulatory requirements relevant to the analytics and reporting mandate e.g. regulatory reporting.\n Works with various data owners to discover and select available data sources from internal sources and external vendors (e.g. lending system, payment system, external credit rating system) to fulfill analytical needs.\n Ensures strong governance and effective controls across risk reporting activities and information in accordance with",
-  "age_days": 1,
+  "age_days": 3,
   "min_years": 1
  },
  {
@@ -8272,7 +8272,7 @@
   "flags": [
    "old-posting (88d)"
   ],
-  "location": "New York",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-13",
@@ -10150,16 +10150,18 @@
   "title": "Analst/Associate: Equity Research - Aerospace and Defense Electronics",
   "first_seen": "2026-11-24",
   "urls": {
-   "sitemap": "https://careers.bankofamerica.com/en-us/job-detail/26036922/analst-associate-equity-research-aerospace-and-defense-electronics-new-york-new-york-united-states"
+   "sitemap": "https://careers.bankofamerica.com/en-us/job-detail/26036922/analst-associate-equity-research-aerospace-and-defense-electronics-new-york-new-york-united-states",
+   "linkedin": "https://www.linkedin.com/jobs/view/4476939499"
   },
   "sources": [
-   "sitemap"
+   "sitemap",
+   "linkedin"
   ],
   "flags": [
    "associate-title",
    "old-posting (67d)"
   ],
-  "location": "New York, New York",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-13",
@@ -10838,6 +10840,111 @@
   "description": "Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City, New York, NY, United States of America | Baird Careers \n\n Skip to main content \n\n Back to jobs \n\n Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City\n\n We partner with institutional investors globally, providing equity and macroeconomic research, sales, trading, corporate access and institutional conferences expertise and capabilities to support our clients’ investment processes and objectives.\n\n New York , NY \n\n |\n\n Equity Sales & Trading \n\n |\n\n R20261061 \n\n |\n\n On-Site \n\n Apply Now \n\n Are you looking to gain real world experience in a thriving, global financial services firm with an award-winning culture? Consider a shadow week experience and start building your career at Baird.\n The Sales & Trading Shadow Week is designed to occur one week before the candidate’s full time summer internship begins. \n Shadow Week Location, Availability and Hours: \n The Shadow Week will occur onsite in our New York City office. \n Students must be available to work full time for the duration of the one-week unpaid experience.\n Shadow Week Dates: Monday, May 17th - Friday, May 21st, 2027\n As a Sales & Trading Shadow Week Participant, you will: \n Have the opportunity to shadow experienced sales associates and traders in a structured team environment\n Be exposed to a broad array of research products which are marketed to the investment management, mutual fund, pension fund and hedge fund community\n Become educated on the function of U.S. equity markets, along with the intricacies of Baird’s sales teams and trading systems, including exposure to Baird’s sales trading and principal trading desk\n What we look for: \n Candidates must be enrolled in an undergraduate or graduate degree in Business or a related field, with interest in equity capital markets\n Have solid analytical and sales skills as well as strong interpersonal capabilities and work ethic\n What makes this opportunity great: \n Fast paced environment that will enable you to grow as a professional\n Unique culture that values diverse backgrounds and perspectives while emphasizing teamwork and a strong sense of partnership\n Direct access to Equity Capital Market leaders gives students insight into the markets and Sell-Side business\n #LI-DNI \n\n Related Jobs\n\n Institutional Equities Sales & Trading Shadow Week (August 2027) - Milwaukee \n\n Save \n\n Saved \n\n Milwaukee, WI \n\n Investment Banking Vice President, Healthcare \n\n Save \n\n Saved \n\n New York, NY \n\n Senior Compliance Officer - Institutional Fixed Income \n\n Save \n\n Saved \n\n Milwaukee, WI \n\n More About Our Firm\n\n Honored to be a Best Place to Work\n\n More than 20 consecutive years of recognition as a great workplace makes Baird a destination of choice for extraordinary people from across our industry.\n\n The Baird Way\n\n What we call The Baird Way is the foundation of core beliefs we share, the promise we make to each other and the inspiration for our mission.\n\n Our Multicultural Community Conference \n\n This conference unites colleagues from all corners of our firm to honor and celebrate the contributions of our ethnically diverse associates.\n\n Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City\n\n Open sharing options \n\n Save \n\n Saved \n\n Apply Now \n\n Commitment to Inclusion & Diversity\n\n Striving to be a best place to work for all. \n\n Baird is committed to inclusion & diversity for our clients, our associates and the communities where we live and work. This commitment stems from our culture of integrity, genuine concern for others and respect for the individual. We view inclusion & diversity as an ongoing journey – one of shared responsibility, continuous improvement and a focus on progress. We invite you to join us as we work together to foster an environment where diversity unites rather than divides us. \n\n Learn More\n\n Discover the Baird Difference\n\n We put people first, creating a workplace where everyone can thriv"
  },
  {
+  "id": "4d0743470cb196ad",
+  "company": "CVC Marathon",
+  "title": "Fixed Income Global Trade Support",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4432838110"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-13"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-13",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4432838110",
+  "date_posted": "2026-12-13",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "eb2730587fa73c71",
+  "company": "Peak6",
+  "title": "Trader (Convertible Bonds)",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4451832726"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-13"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-13",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4451832726",
+  "date_posted": "2026-12-13",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "61fe2dc33c27056c",
+  "company": "Jefferies",
+  "title": "Equity Research Associate - US Chemicals",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4441288493"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-13"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-13",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4441288493",
+  "date_posted": "2026-12-13",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "8996e91272f2d87e",
+  "company": "Pasona N A, Inc.",
+  "title": "Equity Research Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4477872613"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-13"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-13",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4477872613",
+  "date_posted": "2026-12-13",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "dc0f5f9cc1a42ccf",
   "company": "J.P. Morgan",
   "title": "Systematic Derivatives - Associate",
@@ -10856,13 +10963,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4467962748",
   "date_posted": "2026-12-12",
-  "age_days": 0,
+  "age_days": 1,
   "description": ""
  },
  {
@@ -10909,13 +11016,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4485300396",
   "date_posted": "2026-12-12",
-  "age_days": 0,
+  "age_days": 1,
   "description": ""
  },
  {
@@ -10962,13 +11069,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4485262152",
   "date_posted": "2026-12-11",
-  "age_days": 0,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -10989,13 +11096,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4484521728",
   "date_posted": "2026-12-11",
-  "age_days": 0,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -11015,13 +11122,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4485253849",
   "date_posted": "2026-12-11",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -11937,17 +12044,19 @@
   "sources": [
    "linkedin"
   ],
-  "flags": [],
+  "flags": [
+   "old-posting (46d)"
+  ],
   "location": "New York City Metropolitan Area",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4484125473",
   "date_posted": "2026-10-28",
-  "age_days": 45,
+  "age_days": 46,
   "description": ""
  },
  {
