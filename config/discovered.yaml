@@ -15,6 +15,10 @@
   tenant: baird
   dc: wd1
   site: Careers
+- name: Brex
+  ats: greenhouse
+  token: brex
+  auto: true
 - name: Capital One
   ats: workday
   tenant: capitalone
@@ -46,6 +50,10 @@
 - name: FalconX
   ats: greenhouse
   token: falconx
+- name: FanDuel
+  ats: greenhouse
+  token: fanduel
+  auto: true
 - name: Galaxy
   ats: greenhouse
   token: galaxy
@@ -76,6 +84,10 @@
 - name: Lincoln International
   ats: greenhouse
   token: lincolninternational
+  auto: true
+- name: Lincoln Property Company
+  ats: greenhouse
+  token: lincoln
   auto: true
 - name: Mizuho
   ats: workday
