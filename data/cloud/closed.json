@@ -213,33 +213,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "38ca3e2a97ee63cd",
-  "company": "Scotiabank",
-  "title": "Associate, Commodity/FX Derivatives Quant - New York, NY",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4440623468"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-26",
-  "status": "stale",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4440623468",
-  "date_posted": "2026-11-23",
-  "age_days": 3,
-  "closed_on": "2026-12-04",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "58f6de4d6fc024c7",
   "company": "BBVA",
   "title": "Repo Trading Associate",
@@ -511,85 +484,6 @@
   "date_posted": "2026-11-21",
   "age_days": 3,
   "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "8f003e82137e9f6d",
-  "company": "BlackRock",
-  "title": "2027 Quantitative Masters Internship Program - Investments - Portfolio Management - New York",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4468689542"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "internship-not-summer"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "internship",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4468689542",
-  "date_posted": "2026-11-21",
-  "age_days": 3,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "ec0ef666ccff5400",
-  "company": "BlackRock",
-  "title": "2027 Quantitative Masters Internship Program - Investments - Global Capital Markets - New York",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4468676782"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "internship-not-summer"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "internship",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4468676782",
-  "date_posted": "2026-11-21",
-  "age_days": 3,
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "22fd4d6a9a4829be",
-  "company": "VRC (Valuation Research Corporation)",
-  "title": "Analyst, Portfolio Valuation",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4492859224"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-23",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4492859224",
-  "date_posted": "2026-11-20",
-  "age_days": 3,
-  "closed_on": "2026-12-01",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -1161,6 +1055,38 @@
   "age_days": 1,
   "closed_on": "2026-12-01",
   "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "2a0b2126abb13d8f",
+  "company": "Capstone Investment Advisors",
+  "title": "Summer 2027 - Execution Tech Internship ",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4476851031",
+   "greenhouse": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8882130002"
+  },
+  "sources": [
+   "linkedin",
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (66d)"
+  ],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-14",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8882130002",
+  "date_posted": "2026-10-09",
+  "age_days": 66,
+  "ats_req_id": "303",
+  "ats_first_seen": "2026-11-23",
+  "description": "We see the world differently at Capstone Investment Advisors. You will, too.   \n\n Capstone is a global, alternative investment management firm operating across a broad range of derivatives-based strategies with a deep understanding of volatility. With approximately $14.6 billion of AUM and 315 employees (as of September 1, 2026, Capstone was formed in 2007 and is headquartered in New York with offices in London, Amsterdam, Tokyo, California, Stamford, Boston, and Milan.    \n\n At Capstone, we constantly aim to expand our view of how WE SEE THE WORLD DIFFERENTLY® in order to create opportunity. Our commitment to provoking the evolution of asset management provides us with a perpetual hunger for knowledge that we believe drives the improvement of our particular approach to investment. We seek to harness the complexities of global derivatives markets with disciplined strategic insight, an experienced, accomplished team and advanced technology to create sustainable value. We’ve created a particular approach to investment that we believe drives continuous improvement and opportunities for our clients, team and industry.   \n\n Overview:   \n\n Capstone’s 2027 Summer Tech Execution Internship is a ten-week program designed to provide interns with practical exposure to the firm’s Tech Execution team and broader working environment. Interns will support the team’s day-to-day activities while completing a defined project designed to provide a meaningful learning experience and address a relevant business need.\n\n We are seeking intellectually curious, analytical, and motivated candidates with a demonstrated interest in financial markets and investment management. During the program, interns may gain exposure to low-latency order management systems, third-party electronic trading platforms, systematic trading, pre- and post-trade analytics, automated delta hedging, etc.\n\n Our future colleague has these skills: \n\n Computer Science, Maths, Physics, Engineering, or similar scientific degree\n\n Java, Python, DB/SQL\n\n Familiarity with linux development environments\n\n Basic knowledge of finance and securities markets\n\n Strong learning agility, intellectual curiosity, and the ability to contribute effectively in a collaborative, team-oriented environment. \n\n A professional, accountable approach to work and an ability to collaborate in a manner consistent with the firm’s culture and values.   \n\n Do you possess these Bonus Skills:   \n\n Prior internship, academic, or professional experience within financial services, investment management, or a related field is preferred. \n\n Intellectual curiosity, the openness to share ideas, humility, the highest ethical standards and a desire to excel are a few of the traits that it takes to thrive and be your best self at Capstone. \n\n To thrive at Capstone, a keen curiosity about technology and artificial intelligence is essential, as we continually drive innovation and enhance our strategic capabilities.    \n\n Benefits and Compensation Information:    \n\n Our team is our most important asset and investment. We value and respect our colleagues and their well-being inside and outside the workplace and our culture reflects this.    \n\n The applicable hourly range for this role is $29.00 - $40.00/hr USD. The hourly pay offered will be determined on factors such as experience, skills, training, location, certifications, education, and any applicable minimum wage requirements. Decisions will be determined on a case-by-case basis.    \n\n Equal Opportunity Employer:    \n\n Capstone is committed to creating an inclusive environment where we welcome people of different backgrounds. Capstone considers applications for employment without regard to all applicable protected characteristics, including race, color, religion, ethnicity, national origin, gender, sexual orientation, gender identity or expression, age, parental status, veteran status, or disability status.   \n\n To learn even more about being part of the team, visit us online:  Careers - Capstone (capstoneco.com)   \n\n Don’t forget to follow us on LinkedIn",
+  "closed_on": "2026-12-14",
+  "closed_why": "removed from company job system"
  },
  {
   "id": "b33f9d47b4bece21",
@@ -2061,6 +1987,36 @@
   "description": "Jump Trading Group is committed to world class research. We empower exceptional talents in Mathematics, Physics, and Computer Science to seek scientific boundaries, push through them, and apply cutting edge research to global financial markets. Our culture is unique. Constant innovation requires fearlessness, creativity, intellectual honesty, and a relentless competitive streak. We believe in winning together and unlocking unique individual talent by incenting collaboration and mutual respect. At Jump, research outcomes drive more than superior risk adjusted returns. We design, develop, and deploy technologies that change our world, fund start-ups across industries, and partner with leading global research organizations and universities to solve problems.\n\n Our trading teams are each comprised of a dynamic group of traders, quantitative researchers, and engineers who work together to examine the global markets, seeking to understand the complexities of various traded products and exchanges. They leverage their impeccable statistical analysis and data mining skills, using the results of their research to make forecasts and develop profitable predictive trading models.\n\n About the Role: \n\n The quant trading internship is an intensive 10-week program focused on enhancing your trading aptitude and understanding of financial markets, as well as helping you experience what it’s like to be a full-time quant trader at Jump.\n\n At Jump, our people contribute to trading teams in the following roles, or a blend of all three: quant trader, quant researcher, and quant developer. During our internship you will get training in all of these areas, with a focus in trading and financial markets. Topics include trading strategies and intuition, market mechanics, statistics, and our research process for signal generation.\n\n You will have the opportunity to work with our trading teams on meaningful projects with real impact while receiving daily 1:1 mentorship from experienced quant traders, researchers, and developers. You will also participate in mock trading sessions, poker training, and other modules designed to improve probabilistic thinking, risk-taking, and trader mindset.\n\n Other duties as assigned or needed.\n\n Who Should Apply? \n\n We are seeking the sharpest analytical minds from top undergraduate and graduate programs. \n\n Ideal candidates will have:\n\n Outstanding skills in probabilistic thinking and mathematical reasoning\n\n Competitive spirit and uncommon drive to learn and improve\n\n Programming experience\n\n Appetite for risk-taking\n\n Demonstrated interest in financial markets\n\n Reliable and predictable availability required.\n\n INTERNATIONAL STUDENTS are encouraged to apply.\n\n The estimated base salary for this role is $300,000 per year.",
   "age_days": 152,
   "closed_on": "2026-12-07",
+  "closed_why": "removed from company job system"
+ },
+ {
+  "id": "960dd1467588aaf0",
+  "company": "Old Mission Capital",
+  "title": "Junior Quantitative Trader (Asian Market Hours)   ",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "ashby": "https://jobs.ashbyhq.com/old-mission-capital/35d81ba6-a441-4362-8bd7-ecf750c5b00d"
+  },
+  "sources": [
+   "ashby"
+  ],
+  "flags": [
+   "old-posting (270d)"
+  ],
+  "location": "Chicago, IL",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-14",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.ashbyhq.com/old-mission-capital/35d81ba6-a441-4362-8bd7-ecf750c5b00d",
+  "ats_req_id": "35d81ba6-a441-4362-8bd7-ecf750c5b00d",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-03-19",
+  "description": "Old Mission is a global proprietary trading firm that leverages state-of-the-art technology and research to identify and execute profitable trading strategies across multiple asset classes around the world. Our offices in Chicago, New York, and London are all composed of naturally-curious individuals who thrive in a team environment and constantly strive for improvement.\n\n\n\nAbout The Position\n\nOld Mission Capital, a quantitative proprietary trading firm, is currently recruiting a Junior Quantitative Trader (Asian Market hours) to join our Chicago office. Our traders work in teams to seek out and profitably trade mispriced securities. The junior trader needs to be driven and have a passion for understanding how things work. The job responsibilities will include disciplined decision making, risk management, derivative pricing, and researching new opportunities for profitable businesses. Passion for trading is critical! Besides meeting the qualifications the most successful candidates will have a strong desire to understand how things work. You should have a deep interest in the financial markets and want to join a collaborative team. We value each other’s ideas and have the mindset to continuously improve and build towards the future.\n\n\n\nResponsibilities \n\n - Monitor systems and manage all trading activity between Sunday – Thursday from 4:00 pm – 3:00 am CST.\n\n - Oversee and manage the trade execution and risk of complex trading portfolios across the firm.\n\n - Implement trading strategies that leverage technology to efficiently execute trades at minimum transactional costs.\n\n - Research potential trading opportunities.\n\nRequired Skills \n\n - A degree in a quantitative field such as computer science, engineering, or one of the hard sciences.\n\n - Proficiency with at least one of the following languages: Python, C++, JAVA, VBA, R, Matlab or Ruby\n\n - 2+ years of relevant trading experience.\n\n - Experienced with automated trading systems.\n\n - Proven trustworthiness and performance under the highest ethical standards.\n\n - Great attention to detail.\n\n - Ability to solve problems in a high-pressure environment.\n\n - Superior written and verbal communication skills.\n\n - Must be self-motivated, dependable, responsible and results driven.\n\n - Maintain integrity at all times.\n\n - A desire to work Asian market hours. Work hours will include US holidays if the international markets are open.\n\n - A strong work ethic and ability to adapt quickly in a fast-paced environment.\n\nBenefits and Perks\n\n - Fully paid Medical, Dental, Vision, Disability, and Life Insurance\n\n - Fully stocked kitchen; free breakfast and lunch every day on-site\n\n - Tuition Reimbursement Program\n\n - 401(k) with employer match\n\n - Paid Vacation, Sick, and Parental leaves\n\n - Commuter and Flexible Spending Programs\n\nBase Salary Range \n\n$125,000 - $150,000 - Salaries are based on numerous factors such as skills, experience, and education. Our compensation package also includes a discretionary bonus and a comprehensive benefits program for full-time employees. For more information, reach out to your recruiter. \n\n\n\nOld Mission is not accepting unsolicited resumes from any staffing/search firms. All resumes submitted by staffing/search firms to any employee at Old Mission via-email, the Internet or directly without a valid signed search agreement will be deemed the sole property of Old Mission, and no fee will be paid in the event the candidate is hired by Old Mission.",
+  "age_days": 270,
+  "closed_on": "2026-12-14",
   "closed_why": "removed from company job system"
  },
  {
@@ -14820,38 +14776,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "f86c18e3ab0f0244",
-  "company": "State Street",
-  "title": "Implementation Specialist - IBOR / Post Trade / Swift - Officer -- Charles River Development",
-  "first_seen": "2026-11-27",
-  "urls": {
-   "sitemap": "https://careers.statestreet.com/global/en/job/STSTGLOBALR794304EXTERNALENGLOBAL/Implementation-Specialist-IBOR-Post-Trade-Swift-Officer-Charles-River-Development"
-  },
-  "sources": [
-   "sitemap"
-  ],
-  "flags": [
-   "asks-2yrs",
-   "reappeared 2026-12-03"
-  ],
-  "location": "New York, New York",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-03",
-  "status": "closed",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR794304EXTERNALENGLOBAL/Implementation-Specialist-IBOR-Post-Trade-Swift-Officer-Charles-River-Development",
-  "ats_req_id": "R-794304",
-  "ats_first_seen": "2026-12-03",
-  "date_posted": "2026-12-01",
-  "description": "Work location for this role can be:  Burlington / Boston MA, Stamford CT \n\n Candidates should possess strong knowledge with two of the three below or all - Post Trade, Swift, and IBOR. \n\n What we are looking for \n Consultants serve as subject matter experts in the implementation and upgrade of the Charles River Investment Management Solution (CRIMS). Their contributions include defining client requirements, configuring and tuning the solution to the client’s business and technical needs, training clients, testing workflows and resolving issues before taking the client live. Consultants are expected to demonstrate basic understanding of the entire CRIMS offering and as well as basic proficiency in Investment Solutions or Technology. The ideal candidate will have at least 2 – 3+ years of hands-on experience gained in the financial industry working for a consultancy or software vendor.\n\n Why this job is important to us \n The team you will be joining is a part of Charles River Development (or CRD), that became a part of State Street in 2018. CRD helps create enterprise investment management software solutions for large institutions in the areas of institutional investment, wealth management and hedge funds. Together we have created the first open front-to-back platform - State Street Alpha, that was launched in 2019. Join us if delivering next generation infrastructure, using emerging technologies like AI and Blockchain sounds like a challenge you are up for.\n\n What you will be responsible for \n • Serve as subject-matter expert within CRIMS implementation and upgrade projects. Analyze and evaluate requirements while providing product expertise and guidance throughout the project. Ensure the solution meets the client’s business needs and that the client is prepared to assume ownership and operate the solution after go-live.\n • Assist other members of the Professional Services team and pro-actively develop and share best practices.\n • Educate clients on the functionality provided by CRIMS. Advise on best practices regarding the implementation and operation of Charles River solutions and services.\n • Monitor and evaluate client requirements to identify potential enhancements to Charles River solutions and services. Document and communicate product improvements as part of client-specific implementation projects or in response to trends in the marketplace.\n • Contribute to software quality by clearly communicating defects to Technical Support and Product Management. Support the defect resolution process by providing clear descriptions of defects and validating the resulting fixes. Identify errors and mistakes in documentation and suggest corrections and improvements.\n\n What we value \n • Experience supporting or implementing investment management solutions within a bank, hedge fund, asset manager or wealth management firm. Experience with order management and compliance solutions is especially valuable.\n •   Post trade experience with middle-office workflows, security life cycle events, corporate action processing, daily position reconciliation. \n • Experience with post-trade workflows, trade confirmation via matching platforms, such as, CTM, TradeNeXus, etc. would be a plus. \n • Looking for candidates with Business Systems Analyst experience/skillset. \n • Proficiency with SQL is a must. \n • Knowledge of multi-tier technical architectures, messaging systems, and relational database structures is a plus.\n • A strong record of customer service. Consultants must understand customer needs and build effective relationships.\n • Team player who shares knowledge and experience openly. Takes initiative to keep other team members informed by contributing to “Best Practices” library. Mentor less-experienced colleagues while leveraging the expertise of more-experienced colleagues.\n • Must be customer driven, be able to work within a team environment, and be focused on providing a high quality of service to the customer.\n • Strong time management skills including the ability to manage multiple projects in parallel.\n • Strong problem-solving skills. Analytical thinker who can decompose complex issues into components and perform root cause analysis.\n\n Education & Preferred Qualifications \n • Four (4) year degree in a business or technical field such as Finance, Mathematical Finance, Economics, Engineering, or Computer Science. An advanced degree or industry certification such as the CFA is a strong plus.\n • 2-3+ years experience\n\n Additional Requirements \n The ability to travel to client sites throughout the United States and Canada as well as the ability to work effectively when remote from clients. Travel of 15 – 25%.\n\n Salary Range: \n$75,000 - $123,750 Annual \n The range quoted above applies to the role in the primary location specified. If the candidate would ultimately work outside of the primary location above, the applicable range could differ. \n\n Employees are eligible to participate in State Street’s comprehensive benefits program, which includes: our retirement savings plan (401K) with company match; insurance coverage including basic life, medical, dental, vision, long-term disability, and other optional additional coverages; paid-time off including vacation, sick leave, short term disability, and family care responsibilities; access to our Employee Assistance Program; incentive compensation including eligibility for annual performance-based awards (excluding certain sales roles subject to sales incentive plans); and, eligibility for certain tax advantaged savings plans. \n For a full overview, visit https://hrportal.ehr.com/statestreet/Home . \n\n About State Street \n\n Across the globe, institutional investors rely on us to help them manage risk, respond to challenges, and drive performance and profitability. We keep our clients at the heart of everything we do, and smart, engaged employees are essential to our continued success.\n\n We are committed to fostering an environment where every employee feels ",
-  "min_years": 2,
-  "age_days": 2,
-  "closed_on": "2026-12-08",
-  "closed_why": "removed from company careers site"
- },
- {
   "id": "cb6bb40699c92c0c",
   "company": "Ares Management",
   "title": "Associate, Credit, US Direct Lending",
@@ -15227,6 +15151,36 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "3a5246c05cb3b3b9",
+  "company": "Coinbase",
+  "title": "Acceleration Programs Intern",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "greenhouse": "https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (97d)"
+  ],
+  "location": "Hybrid - New York, NY",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-14",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.coinbase.com/careers/positions/8175363?gh_jid=8175363",
+  "ats_req_id": "P78056",
+  "ats_first_seen": "2026-11-29",
+  "date_posted": "2026-09-08",
+  "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\n This is a 12-week internship during summer 2027. \n\n You'll join the Acceleration Programs team within the Talent Density pillar of our People Team, which works to cultivate a culture that attracts, recognizes, and accelerates top talent. As an intern, you'll align with one or more critical projects that support our number one operating priority: top talent in every seat. You'll flex program design, project management, and analytical skills while contributing to work that unlocks employees' ability to have a major impact at Coinbase.\n\n What you'll do: \n\n Support program design by actively contributing to brainstorms, working sessions, and development of project plans, timelines, and deliverables\n\n Partner with Talent Density team members and cross-functional People Team partners to execute program logistics end-to-end\n\n Gather and analyze feedback from various sources to assess program effectiveness and contribute actionable recommendations for future iterations\n\n Build and maintain documentation for new and existing processes to ensure scalability and clear communication across stakeholders\n\n Required Skills and Experience: \n\n Demonstrated experience managing a project from initial concept to completion, including setting timelines and tracking deliverables\n\n Analytical and problem-solving capability with a data-driven approach to decision-making\n\n Organizational skills sufficient to balance multiple priorities and meet deadlines in a remote environment without close oversight\n\n Clear written and verbal communication with the ability to collaborate effectively across teams\n\n Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\n Position ID: P78056 \n\n #LI-Hybrid \n\n Pay Transparency Notice:  Depending on your work location, the target hourly rate for this position can range as detailed below.\n\n Hourly Rate:\n $40 — $40 USD \n\n Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\n Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. \n\n US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. \n\n Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial . \n\n Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+  "age_days": 97,
+  "closed_on": "2026-12-14",
+  "closed_why": "removed from company job system"
+ },
+ {
   "id": "cddb8a2d254ab95b",
   "company": "Coinbase",
   "title": "Credit Risk Intern",
@@ -15254,6 +15208,36 @@
   "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions\n\n This is a 12-week internship during summer 2027.\n\n Join the Credit Risk team within the Financial & Operational Risk subteam of Finance. You'll support the underwriting, monitoring, and analysis of counterparty and asset-level credit risk across Coinbase's global institutional client base. Working alongside risk professionals and product teams, you'll gain hands-on experience evaluating complex exposures in digital asset lending and trading, and your work will directly inform credit decisions and risk reporting for leadership.\n\n What you'll do: \n\n Underwrite institutional counterparties, including hedge funds, asset managers, corporates, market makers, and banking and payment providers, recommending internal credit ratings and risk-based limits with written substantiation.\n\n Monitor trading and bank partner exposures on an ongoing basis, conducting periodic portfolio reviews and flagging concentration risks or emerging trends to leadership.\n\n Analyze asset volatility and liquidity risks on a per-asset and portfolio basis to support lending and trading product decisions.\n\n Collaborate with product, sales, operations, and legal teams to resolve client or product challenges and deliver risk-informed solutions.\n\n Research industry trends, regulatory developments, and crypto market dynamics to contribute to the team's thought leadership and continuous improvement.\n\n Required Skills and Experience: \n\n Currently pursuing a bachelor's or master's degree in finance, economics, mathematics, or a related quantitative discipline with an expected graduation date of December 2027 or later.\n\n Demonstrated interest in financial and capital markets, with coursework or projects involving credit analysis, financial statement interpretation, or portfolio risk concepts.\n\n Proficiency in Excel or Google Sheets for quantitative analysis, including modeling, scenario analysis, or data summarization.\n\n Familiarity with the crypto economy or digital assets, or a demonstrated ability to rapidly learn new financial product domains.\n\n Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality\n\n Position ID: P78077\n\n #LI-Hybrid\n\n Pay Transparency Notice:  Depending on your work location, the target hourly rate for this position can range as detailed below.\n\n Hourly Rate:\n $40 — $40 USD \n\n Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\n Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. \n\n US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. \n\n Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial . \n\n Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
   "age_days": 86,
   "closed_on": "2026-12-04",
+  "closed_why": "removed from company job system"
+ },
+ {
+  "id": "51c729e41a4a7b38",
+  "company": "Coinbase",
+  "title": "Employee and Workplace Experience Intern",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "greenhouse": "https://www.coinbase.com/careers/positions/8175429?gh_jid=8175429"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (97d)"
+  ],
+  "location": "Hybrid - New York, NY",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-14",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.coinbase.com/careers/positions/8175429?gh_jid=8175429",
+  "ats_req_id": "P78049",
+  "ats_first_seen": "2026-11-29",
+  "date_posted": "2026-09-08",
+  "description": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pushed past your perceived limits and do the best work of your career. If you’re ready to build the future of finance with a championship team who refuse to settle for “good enough,” you belong here. Coinbase is a remote-first, but not remote-only company. Expect to get together quarterly for in-person working sessions.\n\n This is a 12-week internship during summer 2027.\n\n You'll join the Employee & Workplace Experience (EWX) team within People Success, the team responsible for creating and enhancing the places and programs that define Coinbase culture. As an EWX Intern, you'll own an initiative that improves and/or informs how we design, measure, and scale employee experiences across remote and in-person environments.\n\n What you'll do: \n\n Program analytics & measurement : Build or improve dashboards that track program effectiveness, engagement, and ROI across EWX initiatives. Surface insights that help the team make faster, better decisions.\n\n AI-assisted operations : Identify manual, repetitive workflows and design AI-powered solutions to automate or streamline them. This could include intake automation, reporting pipelines, or intelligent routing.\n\n Program design & iteration : Analyze participation data, employee feedback, and outcome signals to recommend improvements to existing programs or design new ones.\n\n Operational systems improvement : Work with internal platforms to improve data quality, user experience, or reporting capability.\n\n Change management & communication : Support change management strategies and stakeholder communications to ensure smooth adoption of new processes and initiatives.\n\n Required Skills and Experience: \n\n Currently pursuing or recently completed a degree in Data Science, Business Analytics, Operations Management, Industrial/Organizational Psychology, or a related field with demonstrated coursework or projects in process improvement\n\n Proficiency in Google Workspace with working familiarity with at least one project management or process mapping tool (e.g., Asana, Jira, Lucidchart)\n\n Demonstrated ability to collect, analyze, and present data to inform operational decisions (e.g., through coursework, prior internships, or personal projects)\n\n Hands-on experience using generative AI tools (e.g., ChatGPT, Claude, Gemini) to draft content, automate workflows, or prototype solutions\n\n Utilizes generative AI responsibly, maintaining human oversight to deliver business-ready outputs and drive measurable improvements in workflow efficiency, cost, and quality.\n\n Position ID: P78049 \n\n #LI-Hybrid\n\n Pay Transparency Notice:  Depending on your work location, the target hourly rate for this position can range as detailed below.\n\n Hourly Rate:\n $40 — $40 USD \n\n Application Limit: Candidates may submit a maximum of 3 applications within a 6-month period.\n\n Equal Opportunity Employer: Coinbase is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or genetic information. Applicants with criminal histories will be considered consistent with applicable federal, state, and local laws. \n\n US Applicants: View Employee Rights , Know Your Rights , and E-Verify Notice of Participation. \n\n Accommodations: If you are an individual with a disability who needs a reasonable accommodation, email us your request and contact info at accommodations[at]coinbase.com. Need screen reading technology? Click here to download a free compatible screen reader and view the tutorial . \n\n Data Privacy & Arbitration: By submitting your application, you agree to our Candidate Privacy Notice . US applicants: By submitting your application, you agree to Arbitration of Disputes .",
+  "age_days": 97,
+  "closed_on": "2026-12-14",
   "closed_why": "removed from company job system"
  },
  {
@@ -20516,6 +20500,36 @@
   "closed_why": "removed from company careers site"
  },
  {
+  "id": "a0db96c55e0624c1",
+  "company": "Capital One",
+  "title": "Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028",
+  "first_seen": "2026-12-07",
+  "urls": {
+   "sitemap": "https://www.capitalonecareers.com/job/new-york/investment-banking-summer-internship-analyst-capital-markets-derivatives-summer-2028/31238/104303465072",
+   "indeed": "https://www.capitalonecareers.com/job/-/-/1732/104303465072"
+  },
+  "sources": [
+   "sitemap",
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-14",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.capitalonecareers.com/job/new-york/investment-banking-summer-internship-analyst-capital-markets-derivatives-summer-2028/31238/104303465072",
+  "ats_req_id": "R1006748",
+  "ats_first_seen": "2026-12-07",
+  "date_posted": "2026-12-07",
+  "description": "Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028 \n\n Key Details: \n This is a full-time paid internship program spanning ten weeks from June - August 2028. \n This role is designated as a hybrid position. You are expected to adhere to Capital One’s hybrid policy regarding required on-site presence at your designated office location \n Summer Analysts will be evaluated for a full-time position within the broader Capital Markets team, with potential start dates in the year following the completion of the internship.  \n\n Basic Qualifications : \n Currently pursuing a Bachelor’s degree or higher with an expectation that you will complete your most recent full-time degree program by July 2029 or earlier  For example: If you are graduating with a Bachelor’s degree in May 2027 and are also currently enrolled in a full-time Master’s degree program with an expected graduation date of May 2029, then your most recent full-time degree program is your Master’s degree \n\n Must be continuing in the same course of study of your most recent full-time degree program following completion of the internship \n\n Preferred Qualifications : \n Major in Finance, Accounting, Business, Economics, or Mathematics \n Excellent interpersonal and written communication skills \n Strong quantitative, analytical, problem solving and conceptual skills \n Knowledge of general accounting and finance principles \n Passion for the financial markets and the economy  \n Strong Microsoft Excel and PowerPoint skills \n Ability to work in a fast-paced, collaborative and dynamic environment \n\n At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e.g. H1B, F-1 OPT, F-1 STEM OPT, F-1 CPT, J-1, TN, E-3, and O-1, or any other forms of work authorization that require immigration support from an employer). \n\n Investment Banking Summer Internship - Summer 2028 \n\n At Capital One, we are a Top 10 Bank in the United States, with the strength and stability to meet the needs of any business. Our Commercial Banking group services a $70+ billion loan portfolio and more than 6,100 clients.  We span several lines of business to deliver strategic client solutions by driving digital innovations that transform businesses and industries. \n\n Our Capital Markets team is growing at a fast pace and includes a broad array of products and services, including but not limited to: Debt & Equity Capital Markets, Structured Products, Loan Syndications, Derivatives, and Mergers & Acquisitions which include two Investment Banking platforms; TripleTree focused on healthcare and KippsDeSanto, Co. focused on aerospace & defense.  \n\n What is the Investment Banking Summer Program at Capital One? \n\n Over your 10 weeks with us, you’ll have the opportunity to work directly on a variety of strategic advisory and financing-related transactions and assignments. The curated Investment Banking Summer Analyst Program provides potential placement into a full-time role with one of the following Capital Markets lines of business: Derivatives, Financing, M&A, KippsDeSanto or TripleTree. No matter the team, you’ll gain insight into the best investment banking practices, participate in a wide variety of networking opportunities, mentorship from senior leaders, and exposure to executives across the firm. The Summer Internship Analyst  role is designed to prepare undergraduates for a career in investment banking through a variety of on-the-job training, detailed market analysis, financial modeling exercises, and the preparation of client engagement materials. \n\n Before you begin your internship, you will be placed on a team based on your prior experience, industry knowledge and investment banking interests.  You will have the chance to make lasting impressions through collaboration with your team and colleagues on client deliverables and strategic initiatives. In addition to your day-to-day responsibilities on your assigned team, you’ll also have the opportunity to collaborate with others and present in front of senior leadership.  \n\n Whether your team’s role is providing a detailed presentation on acquisition targets or structuring a product to meet a client’s financing needs, you will develop valuable on-the-job skills and experience as an Investment Banking Summer Analyst and will provide direct impact on Capital One and its constituents. \n\n Capital One’s Commercial Bank Capital Market’s team is committed to being an industry leader, driving game-changing initiatives through innovation and collaboration. We’re looking for summer analysts who want to be part of this fast-paced, strategically-growing business that is changing the way companies manage their complex financial needs.  \n\n Roles and Responsibilities: \n Develop an in depth understanding of Investment Banking products and services \n Organize and create client marketing presentations, memoranda, and deliverables \n Conduct industry and market research and analysis \n Assist in the preparation of financial models and business valuations \n\n The minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing to pay at the time of this posting. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. \n\nNew York, NY: $110,000 - $110,000 for Investment Banking Summer Analyst \n\n Candidates hired to work in other locations will be subject to the pay range associated with that location, and the actual annualized salary amount offered to any candidate at the time of hire will be reflected solely in the candidate’s offer letter. \n\n Capital One offers a comprehensive, competitive, and inclusive set of health, financial and other benefits that support your total well-being. ",
+  "age_days": 7,
+  "closed_on": "2026-12-14",
+  "closed_why": "removed from company careers site"
+ },
+ {
   "id": "18a1749ff04ac00c",
   "company": "Lincoln International",
   "title": "2027 Summer Analyst Intern, Asset-backed Finance ",
@@ -20688,6 +20702,38 @@
   "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a Client Experience Associate within PNC's Retail Banking organization, you will be based in Chicago, IL. \n\n Delivers a unique customer experience aimed at improving customer financial wellbeing and creating loyalty while increasing share of wallet. Processes a variety of customer interactions. Educates customers on alternatives available for their financial interactions. Identifies banking opportunities during the customer interaction and refers as appropriate.\n Identifies opportunities through meaningful conversations with customers, making appropriate referrals to branch staff.\n Performs lobby engagement activities to connect with customers and position PNC products to meet their needs. Educates customers on options for managing financial transactions by leveraging technology, tools and resources.\n Applies product and procedural knowledge to solve customer's problems.\n Adheres to all policies and procedures, demonstrating sound judgment within established limits. Ensures teller and branch daily operations and maintenance transactions are completed in an efficient and accurate manner.\n Supports proactive sales conversations through internal and outbound interactions with a defined sales process including, service to sales, teller interactions, and effective lobby engagement, ultimately elevating client loyalty.\n Supports customer loyalty and helps to grow customer share of wallet through a differentiated customer experience. Applies basic product and procedural knowledge to help identify, mitigate and resolve customer problems effectively to drive customer loyalty.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nAccountability, Banking, Branch Banking, Client Loyalty, Customer Experience (CX), Customer Service, Identifying Opportunities, Leveraging Technology, Proactive Sales \n\n Competencies \nAccuracy and Attention to Detail, Banking Products, Digital Awareness, Effective Communications, Fraud Detection and Prevention, Managing Multiple Priorities, Matrix Management, Problem Solving, Understanding Customer Needs \n\n Work Experience \nRoles at this level typically do not require a university / college degree, high school diploma or GED, however may require related experience or product knowledge to accomplish primary duties. Typically \n\n Education \nNo Degree \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nNo Required License(s) \n\n Language Assessments \n\nNo Required or Preferred Language Assessments  \n\n Pay Transparency \n\nBase Salary: $40,500.00 – $67,500.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 12/09/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to help meet your needs now and in the future. Depending on your eligibility, options for full-time employees include: medical/prescription drug coverage (with a Health Savings Account feature), dental and vision options; employee and spouse/child life insurance; short and long-term disability protection; 401(k) with PNC match, pension and stock purchase plans; dependent care reimbursement account; back-up child/elder care; adoption, surrogacy, and doula reimbursement; educational assistance, including select programs fully paid; a robust wellness program with financial incentives. \n\nIn addition, PNC generally provides the following paid time off, depending on your eligibility: maternity and/or parental leave; up to 11 paid holidays each year; 9 occasional absence days each year, unless otherwise required by law; between 15 to 25 vacation days each year, depending on career level; and years of service. \n To learn more about these and other programs, including benefits for full time and part-time employees, visit  pncthrive.com .\n\n Disability Accommodations Statement \n\n If an accommodation is required to participate in the application process, please contact us via email at AccommodationRequest@pnc.com . Please include “accommodation request” in the subject line title and be sure to include your name, the job ID, and your preferred method of contact in the body of the email. Emails not related to accommodation requests will not receive responses.  Applicant",
   "age_days": 0,
   "closed_on": "2026-12-12",
+  "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "9e040034b5b724f6",
+  "company": "PNC",
+  "title": "Economics Associate",
+  "first_seen": "2026-12-13",
+  "urls": {
+   "sitemap": "https://careers.pnc.com/global/en/job/R244093/Economics-Associate"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "asks-2yrs",
+   "associate-title"
+  ],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-14",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://careers.pnc.com/global/en/job/R244093/Economics-Associate",
+  "ats_req_id": "R244093",
+  "ats_first_seen": "2026-12-13",
+  "date_posted": "2026-12-14",
+  "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As an Economics Associate within PNC's Chief Investment Office organization, you will be based in New York City, NY.\n\n Supports economic, financial, industry, consumer, and market analysis to inform business activities and decision-making.\n Assists with research using internal and external data, established statistical methods, forecasting techniques, and economic models.\n Prepares findings through reports, presentations, dashboards, forecasts, and other analytical outputs.\n Works with business partners to monitor economic trends, risks, and opportunities and supports stakeholder requests through data analysis and reporting.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nAnalytical Thinking, Communication, Competitive Advantages, Corporate Finance, Decision Making, Financial Decision Making \n\n Competencies \nAccuracy and Attention to Detail, Data Gathering and Analysis, Data Gathering and Reporting, Economics, Effective Communications, Financial Analysis, Investment Risk Economics and Finance, Market Risk, Statistics and Actuarial Modeling \n\n Work Experience \nRoles at this level typically require a university / college degree, with 2+ years of relevant professional experience. In lieu of a degree, a comparable combination of education, job specific certification(s), and experience (including military service) may be considered. \n\n Education \nBachelors \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nNo Required License(s) \n\n Language Assessments \n\nNo Required or Preferred Language Assessments  \n\n Pay Transparency \n\nBase Salary: $90,000.00 – $150,000.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 12/11/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to help meet your needs now and in the future. Depending on your eligibility, options for full-time employees include: medical/prescription drug coverage (with a Health Savings Account feature), dental and vision options; employee and spouse/child life insurance; short and long-term disability protection; 401(k) with PNC match, pension and stock purchase plans; dependent care reimbursement account; back-up child/elder care; adoption, surrogacy, and doula reimbursement; educational assistance, including select programs fully paid; a robust wellness program with financial incentives. \n\nIn addition, PNC generally provides the following paid time off, depending on your eligibility: maternity and/or parental leave; up to 11 paid holidays each year; 9 occasional absence days each year, unless otherwise required by law; between 15 to 25 vacation days each year, depending on career level; and years of service. \n To learn more about these and other programs, including benefits for full time and part-time employees, visit  pncthrive.com .\n\n Disability Accommodations Statement \n\n If an accommodation is required to participate in the application process, please contact us via email at AccommodationRequest@pnc.com . Please include “accommodation request” in the subject line title and be sure to include your name, the job ID, and your preferred method of contact in the body of the email. Emails not related to accommodation requests will not receive responses.  Applicants may also call 877-968-7762 and say \"Workday\" for accommodation assistance. All information provided will be kept confidential and will be used only to the extent required to provide needed reasonable accommodations. \n\n At PNC we foster an inclusive and accessible workplace.  We provide reasonable accommodations to employment applicants and qualified individuals with a disability who need an accommodation to perform the essential functions of their positions. \n\n Equal Employment Opportunity (EEO) \n\n PNC provides equal employment opportunity to qualified persons regardless of race, color, sex, religion, national origin, age, sexual orientation, gender identity, disability, veteran status, or other categories protected by law. \n\n This position is subject to the requirements of Section 19 of the Federal Deposit Insurance Act (FDIA) and, for any registered role, the Secure and Fair Enforcement for Mortgage Licensing",
+  "min_years": 2,
+  "age_days": 0,
+  "closed_on": "2026-12-14",
   "closed_why": "removed from company careers site"
  }
 ]
