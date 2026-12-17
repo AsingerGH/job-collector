@@ -1,24 +1,24 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-17T10:51:39.042839+00:00",
- "minutes": 9.2,
- "raw": 5259,
- "kept": 404,
- "live": 503,
- "new_today": 9,
+ "run_at": "2026-12-17T22:48:54.722992+00:00",
+ "minutes": 10.5,
+ "raw": 5094,
+ "kept": 388,
+ "live": 512,
+ "new_today": 20,
  "filter_reasons": {
-  "function": 1159,
-  "ok": 404,
-  "internship-wrong-year": 47,
-  "seniority": 311,
-  "experience": 75,
-  "location": 3263
+  "function": 1148,
+  "ok": 388,
+  "internship-wrong-year": 41,
+  "seniority": 318,
+  "experience": 73,
+  "location": 3126
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 556,
+   "rows": 566,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
@@ -31,9 +31,12 @@
    "skipped": 48
   }
  },
- "ats_ok": 63,
+ "ats_ok": 60,
  "ats_failed": {
-  "J.P. Morgan": "GET https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: Expecting value: line 1 column 1 (char 0)"
+  "J.P. Morgan": "GET https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: Expecting value: line 1 column 1 (char 0)",
+  "Stifel": "504 Server Error: Gateway Time-out for url: https://careers-stifel.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+  "Susquehanna (SIG)": "504 Server Error: Gateway Time-out for url: https://careers-sig.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+  "Intercontinental Exchange": "504 Server Error: Gateway Time-out for url: https://careers-ice.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
  },
  "coverage": {
   "Goldman Sachs": {
@@ -72,7 +75,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2972,
+   "open_roles_read": 2970,
    "error": "",
    "live_in_pool": 17
   },
@@ -96,7 +99,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 833,
+   "open_roles_read": 930,
    "error": "",
    "live_in_pool": 0
   },
@@ -104,7 +107,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 500,
+   "open_roles_read": 499,
    "error": "",
    "live_in_pool": 6
   },
@@ -184,7 +187,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 583,
+   "open_roles_read": 575,
    "error": "",
    "live_in_pool": 0
   },
@@ -240,7 +243,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 947,
+   "open_roles_read": 971,
    "error": "",
    "live_in_pool": 2
   },
@@ -256,7 +259,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 409,
+   "open_roles_read": 422,
    "error": "",
    "live_in_pool": 1
   },
@@ -288,7 +291,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1105,
+   "open_roles_read": 1079,
    "error": "",
    "live_in_pool": 2
   },
@@ -312,7 +315,7 @@
    "tier": 2,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 98,
+   "open_roles_read": 100,
    "error": "",
    "live_in_pool": 2
   },
@@ -328,15 +331,15 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1042,
+   "open_roles_read": 1144,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "PNC": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2083,
+   "open_roles_read": 1925,
    "error": "",
    "live_in_pool": 2
   },
@@ -344,7 +347,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1289,
+   "open_roles_read": 1308,
    "error": "",
    "live_in_pool": 3
   },
@@ -360,7 +363,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1945,
+   "open_roles_read": 1914,
    "error": "",
    "live_in_pool": 0
   },
@@ -423,16 +426,16 @@
   "Stifel": {
    "tier": 2,
    "method": "icims",
-   "ok": true,
-   "open_roles_read": 154,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "504 Server Error: Gateway Time-out for url: https://careers-stifel.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
    "live_in_pool": 11
   },
   "Baird": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 120,
+   "open_roles_read": 115,
    "error": "",
    "live_in_pool": 1
   },
@@ -440,7 +443,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 57,
+   "open_roles_read": 58,
    "error": "",
    "live_in_pool": 2
   },
@@ -512,7 +515,7 @@
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 152,
+   "open_roles_read": 148,
    "error": "",
    "live_in_pool": 2
   },
@@ -799,18 +802,18 @@
   "Intercontinental Exchange": {
    "tier": 2,
    "method": "icims",
-   "ok": true,
-   "open_roles_read": 115,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "504 Server Error: Gateway Time-out for url: https://careers-ice.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
    "live_in_pool": 4
   },
   "Cboe Global Markets": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 93,
+   "open_roles_read": 91,
    "error": "",
-   "live_in_pool": 5
+   "live_in_pool": 4
   },
   "CME Group": {
    "tier": 2,
@@ -856,23 +859,23 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 217,
+   "open_roles_read": 215,
    "error": "",
    "live_in_pool": 4
   },
   "Susquehanna (SIG)": {
    "tier": 1,
    "method": "icims",
-   "ok": true,
-   "open_roles_read": 114,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "504 Server Error: Gateway Time-out for url: https://careers-sig.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
    "live_in_pool": 1
   },
   "Optiver": {
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 132,
+   "open_roles_read": 133,
    "error": "",
    "live_in_pool": 8
   },
@@ -880,7 +883,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 137,
+   "open_roles_read": 136,
    "error": "",
    "live_in_pool": 9
   },
@@ -888,7 +891,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 143,
+   "open_roles_read": 142,
    "error": "",
    "live_in_pool": 4
   },
@@ -944,7 +947,7 @@
    "tier": 2,
    "method": "lever",
    "ok": true,
-   "open_roles_read": 8,
+   "open_roles_read": 9,
    "error": "",
    "live_in_pool": 1
   },
@@ -968,7 +971,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 40,
+   "open_roles_read": 41,
    "error": "",
    "live_in_pool": 2
   },
@@ -1032,7 +1035,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 17,
+   "open_roles_read": 15,
    "error": "",
    "live_in_pool": 1
   },
@@ -1064,7 +1067,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 169,
+   "open_roles_read": 168,
    "error": "",
    "live_in_pool": 2
   },
@@ -1080,7 +1083,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 62,
+   "open_roles_read": 65,
    "error": "",
    "live_in_pool": 3
   },
@@ -1352,7 +1355,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 218,
+   "open_roles_read": 214,
    "error": "",
    "live_in_pool": 2
   },
@@ -1376,7 +1379,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 225,
+   "open_roles_read": 223,
    "error": "",
    "live_in_pool": 5
   },
@@ -1408,7 +1411,7 @@
    "tier": 2,
    "method": "lever",
    "ok": true,
-   "open_roles_read": 105,
+   "open_roles_read": 106,
    "error": "",
    "live_in_pool": 10
   },
@@ -1432,9 +1435,9 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 737,
+   "open_roles_read": 743,
    "error": "",
-   "live_in_pool": 26
+   "live_in_pool": 27
   },
   "Wealthsimple": {
    "tier": 2,
@@ -1495,10 +1498,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "f022e1ff1feb",
+   "hash": "8f477d49700b",
    "changed": true,
    "status_changed": false,
-   "chars": 7026,
+   "chars": 7075,
    "ok": true,
    "snippet": ""
   },
@@ -1532,8 +1535,9 @@
    "changed": false,
    "status_changed": false,
    "chars": 514,
-   "ok": true,
-   "snippet": ""
+   "ok": false,
+   "snippet": "",
+   "error": "HTTPSConnectionPool(host='careers.sig.com', port=443): Max retries exceeded with url: /campus (Caused by ConnectTimeoutError(<HTTPSConnection(host='ca"
   }
  }
 }
