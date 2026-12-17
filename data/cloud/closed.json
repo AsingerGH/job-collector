@@ -1998,37 +1998,6 @@
   "closed_why": "removed from company job system"
  },
  {
-  "id": "1bc2bc2e9c8eeab6",
-  "company": "Old Mission Capital",
-  "title": "Fundamental Research Analyst (Asian Market Hours)",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "ashby": "https://jobs.ashbyhq.com/old-mission-capital/611bdbd1-6512-4c58-a65e-382b9dc32773"
-  },
-  "sources": [
-   "ashby"
-  ],
-  "flags": [
-   "old-posting (147d)"
-  ],
-  "location": "Chicago, IL",
-  "loc_bucket": "Chicago",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "closed",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://jobs.ashbyhq.com/old-mission-capital/611bdbd1-6512-4c58-a65e-382b9dc32773",
-  "ats_req_id": "611bdbd1-6512-4c58-a65e-382b9dc32773",
-  "ats_first_seen": "2026-11-23",
-  "date_posted": "2026-06-30",
-  "description": "Old Mission is a global proprietary trading firm that leverages state-of-the-art technology and research to identify and execute profitable trading strategies across multiple asset classes around the world. Our offices in Chicago, New York, and London are all composed of naturally-curious individuals who thrive in a team environment and constantly strive for improvement.\n\n\n\nAbout the Position\n\nOld Mission is a quantitative proprietary trading firm that is currently recruiting a Fundamental Research Analyst to support our International Trading desk between 5:00 pm CT - 4:00 am CT in our Chicago Headquarters. As a Fundamental Research Analyst, you will be responsible for conducting research and monitoring news around the globe with the goal of discovering new investment opportunities. You’ll work closely with the desk leads to produce reports that will have an impact on our trading strategies.  Staying current and sharing information with our traders will make you a valuable member of our team.   News junkies are encouraged to apply and help our firm make real-time trading decisions.  \n\n\n\nResponsibilities\n\n - Identify and analyze news/events/information that will have an impact on our trading group(s) and report pertinent information.\n\n - Support traders by being the sole point of contact for conducting research and following all global macro events that could impact the price of certain securities.\n\n - Collaborate and work directly with small trading groups on analyzing data for patterns as well as developing new ideas/tools.\n\nRequired Skills\n\n - A Bachelor’s degree in a quantitative field.\n\n - 1+  years of relevant work experience in a Research Analyst Role.\n\n - A demonstrable passion for the financial markets as well as for problem solving and pattern recognition.\n\n - Exceptional communication, both written and verbal, with the ability to handle multiple tasks in a time-sensitive, fast-paced, collaborative, and collegial environment.\n\n - A strong quantitative, analytical and research-oriented skill set.\n\n - Familiarity with Bloomberg and/or Reuters.\n\n - Programming skills in Python will get you bonus points! \n\nBenefits and Perks\n\n - Fully paid Medical, Dental, Vision, Disability, and Life Insurance\n\n - Fully stocked kitchen; free breakfast and lunch every day on-site\n\n - Tuition Reimbursement Program\n\n - 401(k) with employer match\n\n - Paid Vacation, Sick, and Parental leaves\n\n - Commuter and Flexible Spending Programs\n\nBase Salary Range\n\n$150,000 - $200,000 - Salaries are based on numerous factors such as skills, experience, and education. Our compensation package also includes a discretionary bonus and a comprehensive benefits program for full-time employees. For more information, reach out to your recruiter. \n\n\n\nOld Mission is not accepting unsolicited resumes from any staffing/search firms. All resumes submitted by staffing/search firms to any employee at Old Mission via-email, the Internet or directly without a valid signed search agreement will be deemed the sole property of Old Mission, and no fee will be paid in the event the candidate is hired by Old Mission.",
-  "min_years": 1,
-  "age_days": 147,
-  "closed_on": "2026-11-25",
-  "closed_why": "removed from company job system"
- },
- {
   "id": "bbe5853ba9e302c9",
   "company": "Old Mission Capital",
   "title": "Quantitative Trader – 2027 Graduate Program (February Start)",
@@ -4792,6 +4761,33 @@
   "date_posted": "2026-10-28",
   "age_days": 27,
   "closed_on": "2026-12-02",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "78f926cdf17467f2",
+  "company": "Cyperus Group LLC",
+  "title": "Equity Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4499006605"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-03"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4496939008",
+  "date_posted": "2026-12-02",
+  "age_days": 7,
+  "closed_on": "2026-12-17",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -10234,6 +10230,37 @@
   "closed_why": "removed from company careers site"
  },
  {
+  "id": "f854f0808d884ded",
+  "company": "Citi",
+  "title": "Dedicated Lending Associate SAFE Act - B10 - NEW YORK",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "sitemap": "https://jobs.citi.com/job/new-york/dedicated-lending-associate-safe-act-b10-new-york/287/102161045744"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-16",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.citi.com/job/new-york/dedicated-lending-associate-safe-act-b10-new-york/287/102161045744",
+  "ats_req_id": "26984530",
+  "ats_first_seen": "2026-11-24",
+  "date_posted": "2026-11-11",
+  "description": "The Dedicated Lending SAFE Act is an entry level position responsible for contributing to the formulation and implementation of long and short-term strategic plans and objective is to increase market share/penetration and maximize opportunities for growth throughout the marketplace. The Dedicated Lending SAFE Act assists in providing product specialists with qualified referrals for cross-sell.  Employees in this role also assist in closing deals across products and coordinate underwriting/credit practices.  \n\n Responsibilities: \n Deliver mortgage lending services to clients in consultation with assigned Home Lending Officer(s) in all aspects of the loan application process to include:  collecting borrower information, consulting a borrower on mortgage options; quoting rates/terms from the system, and addressing follow-ups on the application/mortgage processing\n Gather information from clients and other third party sources such as title companies and real estate agents, and apply judgement based on practice and precedence to determine needed items to submit files to underwriting for approval\n Monitor application pipeline to ensure key dates (consent, lock, lock expiration, anticipated closing dates) are met and communicate with clients on requirements and timelines.\n Manage the marketing process for the Home Lending Officer supported, which includes marketing material management and follow-up on prospective customer leads as needed, working open houses, realtor agent events and training events\n Partner with Operations teams to ensure the seamless transfer of the loan application in order to provide documents to the processors and acquire any additional information needed by the processors and/or underwriters\n Manage customer inquiries as well as build and maintain relationships with client book of work \n Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behavior, conduct and business practices, and escalating, managing and reporting control issues with transparency.\n\n Qualifications: \n 1-3 years of relevant experience in Mortgage/Loan Origination\n Banking experience preferred\n Consistently demonstrates clear and concise written and verbal communication\n This position requires the employee to register as a mortgage loan originator with the Nationwide Mortgage Licensing System and Registry (\"Registry\") and obtain a unique identifier from the Registry before engaging in mortgage loan originator activities, to maintain and renew that registration on an annual basis, to update registration information with the Registry on a timely basis, and to provide that unique identifier to consumers as required by applicable SAFE Act regulations and Citi policies and procedures.\n\n Education: \n Bachelor’s/University degree or High School diploma/equivalent with at least 2 years of relevant Loan Origination experience\n\n Competencies \n Expert knowledge of general lending products and services and pricing alternatives in the industry.\n Ability to comprehend and explain financial calculations and pricing alternatives.\n Strong communication skills with customers about the proper documents and information needed to obtain a particular loan\n Knowledge of the laws and regulations that govern consumer lending, including fair lending, privacy, and RESPA\n Self-starters who can work independently or work with existing partnerships with a proven track record\n Ability to work as part of a team to grow the assigned branch/branches or community organization.\n ------------------------------------------------------ \n Job Family Group: \nConsumer Sales ------------------------------------------------------ \n Job Family: \nConsumer Sales Support ------------------------------------------------------ \n Time Type: \nFull time ------------------------------------------------------ \n Primary Location: \nNew York New York United States ------------------------------------------------------ \n Primary Location Full Time Salary Range: \n$72,000.00 - $105,000.00 \nIn addition to salary, Citi’s offerings may also include, for eligible employees, discretionary and formulaic incentive and retention awards. Citi offers competitive employee benefits, including: medical, dental & vision coverage; 401(k); life, accident, and disability insurance; and wellness programs. Citi also offers paid time off packages, including planned time off (vacation), unplanned time off (sick leave), and paid holidays. For additional information regarding Citi employee benefits, please visit citibenefits.com. Available offerings may vary by jurisdiction, job level, and date of hire.\n ------------------------------------------------------ \n Most Relevant Skills \nPlease see the requirements listed above. ------------------------------------------------------\n Other Relevant Skills \nFor complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------\n Anticipated Posting Close Date: \nAug 18, 2026 ------------------------------------------------------\n Automated Processing and AI \n\n We use automated processing, including artificial intelligence, for our legitimate business interests (or our reasonable and appropriate business purposes) to identify and align the candidate's skills and abilities with a specific job opening. Additionally, if you so choose, or consent, we can match your skills and abilities to other suitable roles at Citi.\n\n Importantly, all our hiring processes and decisions, including determining your suitability for a role, are conducted, checked, and decided by individuals. Our automated processing and AI do not involve relying on automatic or autonomous decision-making. Please refer to any Jurisdictional Considerations, with specific pr",
+  "min_years": 1,
+  "age_days": 35,
+  "closed_on": "2026-12-17",
+  "closed_why": "removed from company careers site"
+ },
+ {
   "id": "760dd220e4436774",
   "company": "Citi",
   "title": "Fixed Income Structurer",
@@ -14780,6 +14807,38 @@
   "age_days": 0,
   "closed_on": "2026-12-04",
   "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "f86c18e3ab0f0244",
+  "company": "State Street",
+  "title": "Implementation Specialist - IBOR / Post Trade / Swift - Officer -- Charles River Development",
+  "first_seen": "2026-11-27",
+  "urls": {
+   "sitemap": "https://careers.statestreet.com/global/en/job/STSTGLOBALR794304EXTERNALENGLOBAL/Implementation-Specialist-IBOR-Post-Trade-Swift-Officer-Charles-River-Development"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "asks-2yrs",
+   "reappeared 2026-12-16"
+  ],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-16",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR794304EXTERNALENGLOBAL/Implementation-Specialist-IBOR-Post-Trade-Swift-Officer-Charles-River-Development",
+  "ats_req_id": "R-794304",
+  "ats_first_seen": "2026-12-16",
+  "date_posted": "2026-12-08",
+  "description": "Work location for this role can be:  Burlington / Boston MA, Stamford CT \n\n Candidates should possess strong knowledge with two of the three below or all - Post Trade, Swift, and IBOR. \n\n What we are looking for \n Consultants serve as subject matter experts in the implementation and upgrade of the Charles River Investment Management Solution (CRIMS). Their contributions include defining client requirements, configuring and tuning the solution to the client’s business and technical needs, training clients, testing workflows and resolving issues before taking the client live. Consultants are expected to demonstrate basic understanding of the entire CRIMS offering and as well as basic proficiency in Investment Solutions or Technology. The ideal candidate will have at least 2 – 3+ years of hands-on experience gained in the financial industry working for a consultancy or software vendor.\n\n Why this job is important to us \n The team you will be joining is a part of Charles River Development (or CRD), that became a part of State Street in 2018. CRD helps create enterprise investment management software solutions for large institutions in the areas of institutional investment, wealth management and hedge funds. Together we have created the first open front-to-back platform - State Street Alpha, that was launched in 2019. Join us if delivering next generation infrastructure, using emerging technologies like AI and Blockchain sounds like a challenge you are up for.\n\n What you will be responsible for \n • Serve as subject-matter expert within CRIMS implementation and upgrade projects. Analyze and evaluate requirements while providing product expertise and guidance throughout the project. Ensure the solution meets the client’s business needs and that the client is prepared to assume ownership and operate the solution after go-live.\n • Assist other members of the Professional Services team and pro-actively develop and share best practices.\n • Educate clients on the functionality provided by CRIMS. Advise on best practices regarding the implementation and operation of Charles River solutions and services.\n • Monitor and evaluate client requirements to identify potential enhancements to Charles River solutions and services. Document and communicate product improvements as part of client-specific implementation projects or in response to trends in the marketplace.\n • Contribute to software quality by clearly communicating defects to Technical Support and Product Management. Support the defect resolution process by providing clear descriptions of defects and validating the resulting fixes. Identify errors and mistakes in documentation and suggest corrections and improvements.\n\n What we value \n • Experience supporting or implementing investment management solutions within a bank, hedge fund, asset manager or wealth management firm. Experience with order management and compliance solutions is especially valuable.\n •   Post trade experience with middle-office workflows, security life cycle events, corporate action processing, daily position reconciliation. \n • Experience with post-trade workflows, trade confirmation via matching platforms, such as, CTM, TradeNeXus, etc. would be a plus. \n • Looking for candidates with Business Systems Analyst experience/skillset. \n • Proficiency with SQL is a must. \n • Knowledge of multi-tier technical architectures, messaging systems, and relational database structures is a plus.\n • A strong record of customer service. Consultants must understand customer needs and build effective relationships.\n • Team player who shares knowledge and experience openly. Takes initiative to keep other team members informed by contributing to “Best Practices” library. Mentor less-experienced colleagues while leveraging the expertise of more-experienced colleagues.\n • Must be customer driven, be able to work within a team environment, and be focused on providing a high quality of service to the customer.\n • Strong time management skills including the ability to manage multiple projects in parallel.\n • Strong problem-solving skills. Analytical thinker who can decompose complex issues into components and perform root cause analysis.\n\n Education & Preferred Qualifications \n • Four (4) year degree in a business or technical field such as Finance, Mathematical Finance, Economics, Engineering, or Computer Science. An advanced degree or industry certification such as the CFA is a strong plus.\n • 2-3+ years experience\n\n Additional Requirements \n The ability to travel to client sites throughout the United States and Canada as well as the ability to work effectively when remote from clients. Travel of 15 – 25%.\n\n Salary Range: \n$75,000 - $123,750 Annual \n The range quoted above applies to the role in the primary location specified. If the candidate would ultimately work outside of the primary location above, the applicable range could differ. \n\n Employees are eligible to participate in State Street’s comprehensive benefits program, which includes: our retirement savings plan (401K) with company match; insurance coverage including basic life, medical, dental, vision, long-term disability, and other optional additional coverages; paid-time off including vacation, sick leave, short term disability, and family care responsibilities; access to our Employee Assistance Program; incentive compensation including eligibility for annual performance-based awards (excluding certain sales roles subject to sales incentive plans); and, eligibility for certain tax advantaged savings plans. \n For a full overview, visit https://hrportal.ehr.com/statestreet/Home . \n\n About State Street \n\n Across the globe, institutional investors rely on us to help them manage risk, respond to challenges, and drive performance and profitability. We keep our clients at the heart of everything we do, and smart, engaged employees are essential to our continued success.\n\n We are committed to fostering an environment where every employee feels ",
+  "min_years": 2,
+  "age_days": 8,
+  "closed_on": "2026-12-17",
+  "closed_why": "removed from company careers site"
  },
  {
   "id": "cb6bb40699c92c0c",
@@ -21136,6 +21195,35 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "a2bf9b49ceca5158",
+  "company": "Blackstone",
+  "title": "Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate",
+  "first_seen": "2026-12-06",
+  "urls": {
+   "indeed": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Careers/job/New-York/Blackstone-Multi-Asset-Investing--BXMA----AI---Quantitative-Analytics--Associate_46625",
+  "date_posted": "2026-12-06",
+  "salary": "138,000-185,000 yearly",
+  "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at www.blackstone.com. Follow @blackstone on LinkedIn, X (Twitter), and Instagram.\n\n**Blackstone Multi-Asset Investing (BXMA) - AI & Quantitative Analytics, Associate**\n\n**BXMA**\n\nBlackstone Multi-Asset Investing (BXMA) manages $114 billion across a diversified set of businesses. We strive to generate attractive risk-adjusted returns for our clients across market cycles. Our strategies include Absolute Return, Multi-Strategy, Total Portfolio Management, and Public Real Assets.\n\n**Position**\n\nAssociate\n\n**Role Overview**  \nBXMA designs commingled and customized investment solutions to help institutional investors achieve strong, risk-adjusted performance across asset classes and strategies.\n\nOur AI & Quantitative Analytics team sits at the intersection of our investment, operational, and technology functions. We partner with investment, portfolio management, risk, operations, legal, and technology teams to:\n\n* Design scalable analytical solutions that support teams across the business, facilitate adoption of ML/LLM based workflows, and help define our broader AI and data strategy.\n* Partner with our in-house technology teams to help define the development roadmaps for internal and 3rd Party services, ensuring that our business and technological development are operating in tandem.\n* Onboard and govern high‑value data (structured and unstructured), alongside our Data Management team.\n* Develop a deep understanding of our business across all Investment and operational functions, allowing for solutions tailored to each team to be built.\n* Knowledge-share across the business via mentorship, training, and live demos to ensure best practices proliferate across teams as new solutions are developed.\n* Maintain a comprehensive understanding of the evolving AI market landscape, enterprise level 3rd party application, and monitor LLM model development.\n\n**Key Responsibilities**\n\n* Translate open‑ended questions into analytical workstreams; utilizing LLMs, Python, SQL, and more to automate and enhance our analytical capabilities.\n* Work alongside our technology team to design scalable data pipelines, including transformations and data enrichment, for use in ML/LLM workflows.\n* Document business requirements and produce user‑centric process maps and solution designs that effectively communicate technical requirements to both senior stakeholders and technology teams.\n* Engage with our internal users across the business, monitoring project delivery and adoption of new tools.\n* Assist with the onboarding of new 3rd Party data vendors, helping users to extract the most value from new applications on our platform.\n* Contribute to cross‑training and knowledge sharing (Python/SQL/Copilot/etc.) to elevate capabilities across the firm.\n* Maintain strong domain expertise across the Absolute Return, Total Portfolio Management, and Multi-Strategy Investing business lines, understanding our Investments and how we manage our operational platform.\n* Develop analytics and insights using internal/external data to produce internal reporting and help drive strategic decision making.\n\n**Qualifications**\n\nBlackstone seeks individuals who are highly motivated, intellectually curious, and have a track record of excellence. The ideal candidate will bring:\n\n* 3+ years of relevant analytical experience (preferably within investment banking, asset management, alternatives, etc.).\n* Undergraduate and/or postgraduate degree in STEM, Finance, or Computer Science.\n* Experience utilizing LLMs and AI tools in an enterprise context (e.g. Microsoft Copilot).\n* Strong quantitative and coding skills (Python / R / SQL etc.).\n* Advanced Excel skills, any experience with VBA/Power Query is a plus.\n* Familiarity with data engineering, data analytics, and business intelligence tools (e.g. Tableau / Snowflake / AWS / Sigma) would be advantageous.\n* Working knowledge on fund economics, direct trading investments, and investor reporting across public and private markets (preferred).\n* Strong analytical skills and a problem-solving mindset.\n* Entrepreneurial spirit with a collaborative, team-oriented approach.\n* Exceptional verbal, written, and visual communication skills, with meticulous attention to detail.\n* Sound judgment, confidence, and independence in managing ad hoc projects\n\nThe duties and responsibilities described here are not exhaustive and additional assignments, duties, or responsibilities may be required of this position. Assignments, duties, and responsibilities may be changed at any time, with or without notice, by Blackstone in its sole discretion.\n\n**Expected annual base salary range:**\n\n$138,000 - $185,000\n\nActual base salary within that range will be determined by several components including but not limited to the individual's experience, skills, qualifications and job location. For roles located outside of the US, please disregard the posted salary bands as these roles will follow a separate compensation process based on local market comparables.  \n  \nAdditional compensation and benefits offered in connection with the role consist of comprehensive health benefits, including but not limited to medical, dental, vision, and FSA benefits; paid time off; life insurance; 401(k) plan; and discretionary bonuses. Certain employees may also be eligible for equity and other incentive compensation at Blackstone’s sole discretion.\n\nBlackstone is committed to providing equal employment opportunities to all employees and applicants for employment without regard to race, color, creed, re",
+  "age_days": 3,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "31fbd7db21783cb6",
   "company": "Barclays",
   "title": "Securitized Products Origination – Structurer",
@@ -21548,6 +21636,174 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "eabb3901de849352",
+  "company": "Populous",
+  "title": "Analyst, Real Estate Strategy",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "indeed": "https://populous.com/careers?gnk=job&gni=8a78859ea2397f1201a252880c725be6&gns=Indeed+Free"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "asks-2yrs"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://populous.com/careers?gnk=job&gni=8a78859ea2397f1201a252880c725be6&gns=Indeed+Free",
+  "date_posted": "2026-12-08",
+  "salary": "84,000-100,000 yearly",
+  "description": "**Analyst, Real Estate Strategy**\n\n***Location: New York, NY***\n\n  \n\n**Who We Are:**\n\nWe design places where people love to be together.\n\nPopulous is a global design firm that began with a singular focus: to draw people together around the things they love, through experiences that capture all the senses, amplifying the atmosphere of excitement and pure joy shared in human moments.\n\nWe’ve designed and delivered some of the world's most memorable civic, sports and entertainment buildings, from iconic stadia to ground-breaking live music venues. Populous is where architects and designers of all kinds create moments bigger than ourselves. We offer the best of both worlds: the resources and impact of the design giants and the tightly knit atmosphere and growth opportunities of smaller firms.\n\n  \n\n**What We Offer:**\n\nProfessional & Personal Development Programs + Summer Hours + Hybrid Schedule + Paid Architect Licensure & Certifications Exams + Wedding Pay + Charitable Match Program + Market Leading Wellness Health and Welfare Benefits.\n\n  \n\n**Populous’ New York Office**\n\nThe New York office opened in early 2016. The office is now located in the famed Starrett-Lehigh Building, on 26th Street in between 11th Avenue and the West Side Highway. The office focuses on a wide range of project types and services including sports and entertainment venues, theatre and performing arts, aviation, convention centers, hospitality, mixed-use projects, and interior design. It is an office founded on critical thinking and an ability to leverage digital technologies in the service of exceptional design. Populous’ New York office is a dynamic and growing group with a wide range of skills and experience.\n\n  \n\n**The Role:**\n\nWe are looking for an ***Analyst, Real Estate Strategy with 2+ years of experience*** to join our New York team to support Populous’ Real Estate Strategy service line, a new team launched earlier this year to provide strategic consulting to clients pursuing sports-anchored, mixed-use districts and other large-scale real estate initiatives in the Americas region.\n\nReporting to the Head of Real Estate Strategy | Americas, the Analyst, Real Estate Strategy will support project teams in project analysis, research and deliverable production in support of the real estate advisory services we provide to internal teams and clients.\n\nThe Real Estate Strategy team expands Populous’ capabilities and breadth of client service, identifying revenue-producing opportunities and the enhancement of fan and visitor experience surrounding their venues through real estate investment, guiding clients in conceptualizing and advancing broader district development.\n\n  \n\n**What Your Day Could Consist Of:**\n\n* Supporting project teams in advising clients – including sports franchises, municipalities, developers, and institutions – on real estate strategy, feasibility, and value creation opportunities.\n* Undertaking core analytic work, including demographic and real estate market analyses, quantitative data analysis, public policy research, development vision and program recommendations, and basic financial modeling.\n* Collaborating with interdisciplinary teams in advancing master planning work for mixed-use districts and related projects.\n* Engaging with clients in predevelopment efforts, including meeting preparation and participation, drafting of memos and presentations summarizing project analysis and other supporting efforts.\n* Performing R+D work for the Real Estate Strategy service line around sports and entertainment anchored mixed-use development.\n* Contributing to the integration, refinement and maintenance of core Real Estate Strategy methodologies, templates, and training materials.\n* Supporting the Real Estate Strategy team in business development efforts, including proposal writing, presentations, and industry thought leadership.\n\n**Requirements For Success:**\n\n* Strong analytical and research skills, including ability to perform a range of quantitative data analysis to generate insights and create actionable strategies.\n* Experience with real estate analysis methodologies, including demographic and real estate market analysis, precedent project analysis, and basic financial modelling.\n* Strong communication skills and team-oriented mindset that encourages effective collaboration, including an ability to collaborate with diverse teams and client groups to establish credibility and effectively drive projects forward.\n* Strong organizational skills and ability to track tasks independently.\n* Entrepreneurial mindset with the ability to contribute to the growth of a service line within a larger firm environment.\n* Understanding and willingness to learn real estate development processes, public-private partnerships, entitlement processes, and district-scale planning.\n* Desire to grow ability to think and work at the intersection of urban planning, design, economics, and public policy.\n* Experience working with ChatGPT and comparable AI tools to design and execute project methodologies and work streams.\n\n**Required Qualifications:**\n\n* 2+ years of relevant experience in real estate consulting, development, or advisory roles.\n* Bachelor’s degree (or equivalent) in Real Estate, Finance, Urban Planning, Architecture, or related field.\n* Proven track record of effective collaboration with interdisciplinary project teams and supporting their work through feasibility analyses and pre-development planning.\n\n**Preferred Qualifications:**\n\n* Experience working in sports and entertainment-anchored development.\n* Master’s degree in related field.\n\n**Additional Details:**\n\n* Travel will be required, up to 10%.\n\n**Compensation:**\n\n* The projected salary range for this opportunity is $84,000 - $100,000 annually, and may be more or less depending on skills, experience and education.\n\n  \n\n*Applicants must be legally authorized to work in the United States for Populous without current or future employer sponsorship or immigratio",
+  "min_years": 2,
+  "age_days": 1,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "1fab38cf12ad289a",
+  "company": "J.P. Morgan",
+  "title": "Relationship Banker - Near North Market - West Lakeview, IL",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814905"
+  },
+  "sources": [
+   "oracle"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, United States",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814905",
+  "ats_req_id": "210814905",
+  "ats_first_seen": "2026-12-08",
+  "date_posted": "2026-12-08",
+  "description": "Deliver exceptional client experience as a Relationship Banker, embodying our commitment to hospitality and client care.",
+  "age_days": 1,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "dde93970746b1cd6",
+  "company": "J.P. Morgan",
+  "title": "Associate Relationship Banker -  Near North Market - Chicago, IL",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814908"
+  },
+  "sources": [
+   "oracle"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Chicago, IL, United States",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814908",
+  "ats_req_id": "210814908",
+  "ats_first_seen": "2026-12-08",
+  "date_posted": "2026-12-08",
+  "description": "Deliver exceptional client experience as an Associate Relationship Banker, embodying our commitment to hospitality and client care.",
+  "age_days": 1,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "33dec6bbdcb90fa3",
+  "company": "Maxim Group LLC",
+  "title": "Industrials Equity Research Associate",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4500074087"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York City Metropolitan Area",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4500074087",
+  "date_posted": "2026-12-08",
+  "age_days": 1,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "c3c80c1b1d9a51c7",
+  "company": "Nasdaq",
+  "title": "Index Research Specialist",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4498685050"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4498685050",
+  "date_posted": "2026-12-08",
+  "age_days": 1,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "b47bcad851c1ec0f",
+  "company": "J.P. Morgan",
+  "title": "US Equity Research - Metals & Mining - Associate",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4466319041"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site",
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4466319041",
+  "date_posted": "2026-12-08",
+  "age_days": 1,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "dbb8e1324ae52863",
   "company": "Cyperus Group LLC",
   "title": "Research Analyst",
@@ -21755,6 +22011,117 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "e9e3d49bc0849a20",
+  "company": "Appypie LLP",
+  "title": "Help Desk Analyst",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "indeed": "nan"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "nan",
+  "date_posted": "2026-12-08",
+  "salary": "30-33 hourly",
+  "description": "**Assignment Details**\n\n* **Position:** Helpdesk Analyst Tier1\n* **Location:** Albany, NY or Manhattan, NY\n* **Duration:** 1+ year , open ended\n* **Schedule:** Full-time, Monday through Friday\n* **Work Arrangement:** Hybrid – approximately 95% remote and 5% onsite, depending on operational requirements\n* **Start Date:** ASAP, upon successful completion of pre-employment requirements\n\n**Hybrid Work Arrangement and Onsite Locations**\n\nThis position is primarily remote, with occasional onsite support anticipated approximately once per month or as operational needs dictate. Candidates must reside within reasonable commuting distance of one of the following locations:\n\n**Albany, NY – Administrative Office**  \n500 Patroon Creek Blvd  \nAlbany, NY 12206\n\n**Manhattan, NY**  \n25 Beaver Street  \nNew York, NY 10004\n\nThe assigned onsite location will generally be determined by the employee's geographic location. Additional onsite support or travel to other client locations may occasionally be required during software deployments, technology rollouts, or other operational initiatives.\n\nRoutine commuting expenses to the assigned onsite location are not reimbursable.\n\n**Position Overview**\n\nThe Tier 1 Helpdesk Analyst will serve as the initial point of contact for end users requiring technical assistance. Responsibilities include responding to support requests, troubleshooting technical issues, supporting audio and video conferencing technologies, and assisting with the deployment of new and updated software applications.\n\nThe successful candidate must be comfortable supporting users within a professional judicial environment where confidentiality, responsiveness, accuracy, and adherence to established procedures are essential.\n\nThis individual will be expected to develop an understanding of court terminology, specialized workflows, organizational culture, and the broader operational environment in which court personnel and system users operate.\n\n**Key Responsibilities**\n\n* Serve as the first point of contact for technical support requests received through telephone, email, chat, and service desk platforms.\n* Provide professional, timely, and customer-focused technical assistance to end users.\n* Diagnose and resolve common hardware, software, user account, application, and network connectivity issues.\n* Strive for first-contact resolution whenever possible, escalating more complex technical issues to Level 2 support with detailed troubleshooting documentation.\n* Troubleshoot audio and video equipment, including displays, microphones, speakers, cameras, and conference room systems.\n* Support Microsoft Teams, Zoom, and similar video conferencing platforms, including meeting connectivity, screen sharing, recording, and audio/video configurations.\n* Assist with the deployment and rollout of new and updated software applications to end-user devices.\n* Perform pre-deployment checks, assist users during software rollout activities, and track unsuccessful installations through resolution.\n* Perform password resets, multifactor authentication troubleshooting, and user access requests in accordance with established security procedures.\n* Create, prioritize, update, track, and close service desk tickets while maintaining accurate and detailed documentation.\n* Provide regular status updates to end users regarding outstanding technical issues.\n* Prepare daily reports documenting support calls, ticket activity, issue categories, resolution status, and user feedback.\n* Verify user identities before performing account-related changes and adhere to established information security protocols.\n* Promptly identify and report suspected phishing attempts, security incidents, and potential data confidentiality concerns.\n* Develop and maintain technical documentation, troubleshooting guides, and knowledge base articles.\n* Develop familiarity with court-specific applications, terminology, business processes, and operational workflows.\n* Maintain a high level of professionalism when interacting with court personnel, administrative staff, and other authorized system users.\n* Participate in occasional onsite support activities, technology deployments, and special projects as required.\n\n**Required Qualifications and Skills**\n\n* Two to three years of professional experience in a helpdesk, service desk, desktop support, or technical support environment.\n* Experience providing live telephone-based technical support to end users.\n* Hands-on experience troubleshooting audio and video equipment, including displays, microphones, speakers, and cameras.\n* Experience supporting Microsoft Teams, Zoom, or similar video conferencing platforms.\n* Experience supporting software installations, application deployments, and technology rollouts.\n* Working knowledge of Windows and macOS operating systems.\n* Working knowledge of Microsoft 365 applications and services.\n* Basic understanding of networking concepts, including Wi-Fi, VPN connectivity, and DNS.\n* Experience using IT service management or helpdesk ticketing systems.\n* Strong troubleshooting, analytical, and problem-solving abilities.\n* Excellent verbal and written communication skills.\n* Strong customer service skills with a patient, professional, and approachable demeanor.\n* Ability to remain calm, organized, and responsive in a fast-paced support environment.\n* Understanding of basic cybersecurity practices, identity verification, phishing awareness, and confidential information handling.\n* Ability to work independently and maintain productivity in a predominantly remote work environment.\n* Ability to learn specialized applications, organizational terminology, and business workflows.\n* Must reside within reasonable commuting distance of Albany or Manhattan, NY, and be available for occasional onsite support.\n\n**Preferred Qualifications**\n\n* Experience with software deployment and endpoint management tools such as Microsoft Intune, Microsoft SCCM, or Jamf.\n* Experience with IT service mana",
+  "age_days": 1,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "2f3362a8e669ea26",
+  "company": "Progyny",
+  "title": "Carrier Revenue Analyst",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "indeed": "https://progyny.wd5.myworkdayjobs.com/en-US/progyny/job/New-York-New-York/Carrier-Revenue-Analyst_JR101177"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://progyny.wd5.myworkdayjobs.com/en-US/progyny/job/New-York-New-York/Carrier-Revenue-Analyst_JR101177",
+  "date_posted": "2026-12-08",
+  "salary": "65,000-75,000 yearly",
+  "description": "Thank you for considering Progyny!\n\nThe Carrier Revenue Analyst reviews and resolves assigned medical and pharmacy claim denials. The role research denial reasons, takes approved corrective action, follows up with carriers and internal partners, and verifies payment or approved disposition. The position is fully dedicated to denial resolution within an assigned client and carrier portfolio.\n\n**What you'll do...**\n\n* Review assigned denied and partially denied claims and related unresolved balances. Prioritize oldest eligible inventory, appeal and filing deadlines, financial exposure, and client or member impact; address newer denials before they age unnecessarily.\n* Obtain EOBs, denial codes, carrier claim IDs, remittance details, and relevant claim history. Review related claim lines when available to understand bundling, payments, and the actual denial reason; request missing evidence.\n* Categorize the denial accurately, distinguish carrier processing issues from internal billing, posting, or data issues, and document the responsible party and required action.\n* Research and resolve assigned denials across categories using approved procedures. Coordinate corrections with authorized teams and submit supported appeals or reprocessing requests within assigned authority. Responsibility is defined by case complexity, training, and authority rather than by a restricted list of denial buckets.\n* Document research, supporting evidence, and the unresolved question in the Question Log when technical guidance is needed. Use Analyst III subject matter expertise for complex or unfamiliar scenarios and refer recurring patterns to Analyst II or management. Apply the guidance and continue case follow-up unless ownership is explicitly reassigned.\n* Identify financial exceptions encountered during denial review and refer them, with supporting records, to the designated operational owner or management under approved procedures.\n* Maintain complete, actionable master tracker notes, including evidence, actions, last carrier outreach date, response or reference number, next follow-up date, owner, and status. Submit required Monday board tickets within one week of identifying the finding; submit Salesforce cases according to the applicable case-type requirements and timelines. Record case and ticket references and supporting documentation.\n* Follow up with carriers, vendors, and internal partners within established service levels. Escalate stalled responses, untouched inventory, and missed commitments through management.\n* Confirm corrected claims were received and reprocessed; reconcile the final EOB, payment, and remaining balance before closing the denial. Document approved disposition when payment is not expected.\n* Apply approved guidance, training, and peer audit feedback to improve denial accuracy. Correct identified documentation or workflow errors, maintain evidence of resolution, and provide assigned denial-queue coverage across CRO teams.\n\n**About you....**\n-----------------\n\n* Bachelor’s degree or equivalent relevant experience; at least 1 year in a healthcare setting performing claims-related work, such as denial follow-up, medical billing, claim submission, payment posting, or accounts receivable follow-up.\n* Ability to research claim issues, interpret billing or payment information, document follow-up accurately, and learn departmental denial resolution procedures.\n* Working Microsoft Excel proficiency, including sorting, filtering, basic formulas, and claim tracking; strong organization, attention to detail, and clear verbal and written communication.\n* Familiarity with commercial payer processes, EOBs, electronic remittance advice, payer portals, clearinghouses, and healthcare EDI is a plus.\n* Excel pivot tables and lookups, CPT/HCPCS knowledge, Salesforce, and medical or pharmacy claims experience are preferred.\n* SQL knowledge is a plus.\n\n**Please note:** This is not a digital nomad or remote international position; candidates must be based in the United States. Progyny is unable to provide visa sponsorship for this position. Candidates must be authorized to work in United States without the need for sponsorship, now or in the future.\n\n**About Progyny:**\n\nProgyny (Nasdaq: PGNY) is a global leader in women’s health and family building solutions, trusted by the nation’s leading employers, health plans and benefit purchasers. We envision a world where everyone can realize dreams of family and ideal health. Our outcomes prove that comprehensive, inclusive and intentionally designed solutions simultaneously benefit employers, patients and physicians.\n\nOur benefits solution empowers patients with concierge support, coaching, education, and digital tools; provides access to a premier network of fertility and women's health specialists who use the latest science and technologies; drives optimal clinical outcomes; and reduces healthcare costs.\n\nOur mission is to empower healthier, supported journeys through transformative fertility, family building and women’s health benefits.\n\nHeadquartered in New York City, Progyny has been recognized for its leadership and growth as a TIME100 Most Influential Company, CNBC Disruptor 50, Modern Healthcare's Best Places to Work in Healthcare, Forbes' Best Employers, Financial Times Fastest Growing Companies, Inc. 5000, Inc. Power Partners, and Crain's Fast 50 for NYC. For more information, visit www.progyny.com.\n\n**Our perks:**\n\n* Family friendly benefits: Paid family and parental leave, preconception, fertility and family building benefits (including egg freezing, IVF, and adoption support), family and pet care fund, and Parents’ Employee Affiliation Group\n* Menopause and midlife care\n* Health, dental, vision and life insurance options for employees and family\n* Free in-person, virtual and text-based mental health and wellness support\n* Paid time off, including vacation, sick leave, personal days and summer flex time\n* Company equity\n* Bonus program\n* 401(k) plan",
+  "age_days": 1,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "d333c6ed3dee436c",
+  "company": "J.P. Morgan",
+  "title": "Asset Analyst",
+  "first_seen": "2026-12-09",
+  "urls": {
+   "indeed": "https://JPMorganChase.contacthr.com/154472271"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "absent-from-company-site"
+  ],
+  "location": "Brooklyn, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://JPMorganChase.contacthr.com/154472271",
+  "date_posted": "2026-12-09",
+  "salary": "68,200-90,000 yearly",
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nMake a meaningful impact on how clients' assets are serviced across the Americas. In this role, you'll build expertise in corporate actions while working with colleagues across the business to deliver accurate, timely outcomes. You'll have opportunities to strengthen processes, develop your skills and grow your career in a collaborative environment.\n\n**Job Summary**\n\nAs an Asset Services Analyst on the Corporate Actions team, you'll help process corporate action events and support the servicing of client assets across the Americas. You'll manage instructions, controls and inquiries with care, meeting market deadlines and client requirements. You'll work with colleagues across teams to resolve operational issues, manage risk and improve how we work. We'll support you as you build your knowledge and contribute to a high-quality client experience.\n\n**Job Responsibilities**\n\n* Process corporate action events for clients across the Americas, following market deadlines and client requirements.\n* Review and process client instructions and entitlements accurately.\n* Complete required controls and checks to support accurate, timely processing.\n* Respond to inquiries from client-facing teams and internal partners.\n* Monitor shared mailboxes and internal inquiry channels, directing or resolving requests as appropriate.\n* Partner with colleagues across teams to investigate and resolve operational issues.\n* Identify opportunities to improve procedures, reduce risk and increase efficiency.\n* Document process updates and follow established procedures.\n\n**Required Qualifications, Capabilities, and Skills**\n\n* Degree or equivalent relevant education.\n* Proficiency with Microsoft Office applications.\n* Demonstrated analytical and problem-solving skills.\n* Ability to adapt to changing priorities and learn and apply new processes.\n* Clear written and verbal communication skills.\n* Strong attention to detail and ability to manage time-sensitive work.\n* Ability to collaborate effectively with colleagues across teams.\n\n**Preferred Qualifications, Capabilities, and Skills**\n\n* Experience in financial services, custody or asset servicing.\n* Experience supporting corporate actions or related operational processes.\n* Experience using artificial intelligence analytics, workflow automation or other intelligent process tools to improve efficiency, reduce manual work or increase accuracy.\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",
+  "age_days": 0,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "78140254d3a51409",
+  "company": "First Citizens Bank",
+  "title": "2027 Summer Intern - Capital Markets (New York, NY)",
+  "first_seen": "2026-12-09",
+  "urls": {
+   "indeed": "https://jobs.firstcitizens.com/jobs/35995/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://jobs.firstcitizens.com/jobs/35995/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+  "date_posted": "2026-12-09",
+  "salary": "22-34 hourly",
+  "description": "Overview:\n\nFirst Citizens Bank offers an exciting summer internship program that provides development opportunities and hands-on work experience while creating a talent pipeline for the Bank. Our interns will apply classroom knowledge in a corporate environment while making a positive impact across the organization and the communities we serve.\n\nFCB’s Capital Markets group works alongside FCB’s Commercial Finance, Middle Market Banking, and Innovation Bank divisions to provide financing solutions for its clients. FCB Capital Markets is hiring a 2027 Summer Analyst to support the Commercial Finance and Middle Market Banking businesses.\n\nFCB’s Capital Markets team is responsible for structuring, pricing, and distributing all lead financings originated by FCB’s various lending business units.\n\n**Internship Dates:** 5/24/27 - 7/30/27\n\nResponsibilities & Qualifications:\n\nSummer Analysts in the Capital Markets group are responsible for supporting the Capital Markets team in several elements of deal execution:\n\n* Construct comparable company trading, M&A, and debt analyses to assist in the pricing and structuring of transactions\n* Prepare transaction materials (teasers, lender presentations, confidential information memoranda, etc.) to support the syndication of FCB-led financings\n* Actively participate in the investor outreach and diligence processes\n\nCapital Markets Summer Analysts are also responsible for assisting the group with various market-related tasks:\n\n* Prepare and distribute FCB’s Leveraged Loan Market Update\n* Maintain debt comparables for FCB’s various business units\n* Prepare market update presentations for pitches, conferences, and internal meetings\n\nSummer Analysts will further their development and expand their network through professional development sessions, information sessions, networking events, and community service events offered through the program.\n\nHave a dedicated manager and program manager to help you navigate the bank and the internship program.\n\n**Required Qualifications:**\n\n* High School Diploma OR GED and 1 year of experience\n* Currently enrolled at an accredited collegiate institution (during the time of the summer program)\n* Ability to work 40 hours per week during the duration of the program\n\n**Preferred Qualifications:**\n\n* 3.0 GPA or higher\n* Rising Senior (May 2028 Grad)\n* Strong desire to learn and grow\n* Possess a positive attitude, naturally curious and enjoys collaborating with others\n* Strong verbal and written communication skills\n* Critical thinking skills\n* Ability to multitask\n* Ability to adapt and adjust priorities based on business needs\n* Ability to take direction and absorb information quickly\n\nAdditional Information:\n\nIf hired in NY, the base pay for this position is generally between $22.44 and $34.32. Actual starting base pay will be determined based on skills, experience, location, and other non-discriminatory factors permitted by law. For some roles, total compensation may also include variable incentives, bonuses, benefits, and/or other awards as outlined in the offer of employment.\n\nBenefits are an integral part of total rewards and First Citizens Bank is committed to providing a competitive, thoughtfully designed and quality benefits program to meet the needs of our associates. More information can be found at https://jobs.firstcitizens.com/benefits.\n\n#EJC\n\n#LI-DNI",
+  "min_years": 1,
+  "age_days": 0,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "71baf114703386c6",
   "company": "Truist Securities",
   "title": "Commercial Real Estate Banker I",
@@ -21783,34 +22150,58 @@
   "closed_why": "removed from company careers site"
  },
  {
-  "id": "ef93022f997add75",
-  "company": "Barclays",
-  "title": "Associate, Project Finance",
-  "first_seen": "2026-12-10",
+  "id": "6acf138969480606",
+  "company": "TD Securities",
+  "title": "Equity Research Associate - Power & Energy Equipment and Services",
+  "first_seen": "2026-12-09",
   "urls": {
-   "sitemap": "https://search.jobs.barclays/job/new-york/associate-project-finance/13015/104319021520"
+   "linkedin": "https://www.linkedin.com/jobs/view/4467425813"
   },
   "sources": [
-   "sitemap"
+   "linkedin"
   ],
   "flags": [
    "associate-title"
   ],
-  "location": "New York, New York",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-15",
-  "status": "closed",
+  "last_seen": "2026-12-09",
+  "status": "stale",
   "tier": 1,
   "on_watchlist": true,
-  "primary_url": "https://search.jobs.barclays/job/new-york/associate-project-finance/13015/104319021520",
-  "ats_req_id": "JR-0000141934",
-  "ats_first_seen": "2026-12-10",
+  "primary_url": "https://www.linkedin.com/jobs/view/4467425813",
   "date_posted": "2026-12-09",
-  "description": "Join us as an Associate, Project Finance in Investment Banking, an established franchise in growth mode, focused on delivering innovative financing solutions across the infrastructure and energy ecosystem. The team structures multi-layered non- and limited-recourse financing transactions, supporting clients throughout the transaction lifecycle from origination and credit assessment through to execution and closing, whilst collaborating with colleagues on refinancing opportunities and strategic financing solutions. \n You will support a diverse portfolio of infrastructure and energy transactions, working closely with senior team members, clients, advisors, financial institutions, credit colleagues, and internal stakeholders. You will contribute to the evaluation of project risks, financial analysis, transaction structuring, and execution activities within a dynamic front-office environment. \n This role will provide exposure to a broad range of live transactions, offering opportunities to develop ability across financial modelling, credit, transaction structuring, due diligence, approval processes, and deal execution. You will work alongside an experienced and highly collaborative team while building a foundation in infrastructure, energy, and sustainable finance markets. \n\n To be successful as an Associate, Project Finance, you should have: \n Relevant experience within Project Finance, Energy Finance, Infrastructure Finance, Infrastructure Advisory, Leveraged Finance, or a related financing environment with exposure to cash flow-based lending transactions \n Ample financial modelling, analytical, and quantitative skills \n Experience supporting the assessment, structuring, and execution of financing transactions \n Good understanding of project finance approaches and non-recourse financing structures \n Knowledge of project risks, construction risks, risk allocation frameworks, financing mitigants, and due diligence processes \n\n Some other highly value skills may include: \n Renewable energy and power financing experience, particularly across solar, wind, battery storage and related projects \n LNG and infrastructure financing experience, including pipelines and other large-scale infrastructure assets \n Ample presentation and communication skills, with the ability to work effectively with senior bankers, clients, legal teams and other internal stakeholders \n Relevant FINRA licenses, such as Series 7, 63 and 79, or willingness and eligibility to obtain them, subject to applicable requirements \n Ability to handle multiple workstreams and competing priorities whilst delivering high-quality outputs \n\n You may be assessed on the key critical skills relevant for success in role, such as risk and controls, change and transformation, business acumen, strategic thinking, digital and technology, as well as job-specific technical skills.  \n\n This role is located in New York, NY. \n\n This role is regulated by FINRA. \n\n Minimum Salary: 175.000 USD \n Maximum Salary: 225.000 USD \n\n The minimum and maximum salary/rate information above include only base salary or base hourly rate. It does not include any other type of compensation or benefits that may be available. \n Purpose of the role \n To raise capital and manage the financial risk of clients, including financial advisory services, identification and origination of market opportunities, research, economic analysis.  \n\n Accountabilities \n Development and maintenance of strong relationships with corporate, financial and institutional clients to understand their financing needs and objectives.  .\n Development and maintenance of complex financial models to assess the value of assets, companies, or securities and identify the most appropriate structuring of capital raising initiatives, including equity financing via an initial public offerings, investment grade debt underwriting, leveraged financing solutions for non-investment grade clients, or derivative hedging solutions.  .\n Collaboration with Coverage, M&A, Syndicate, Global Markets, and cross functional teams to ensure successful origination, company due diligence, and execution of various capital market transactions.  .\n Identification, assessment, and management of risks associated with capital markets transactions and development of risk mitigation strategies in alignment with regulatory requirements.  .\n Research, financial data analysis and continued development of market insights and investment recommendations.  .\n\n Assistant Vice President Expectations \n To advise and influence decision making, contribute to policy development and take responsibility for operational effectiveness. Collaborate closely with other functions/ business divisions.\n Lead a team performing complex tasks, using well developed professional knowledge and skills to deliver on work that impacts the whole business function. Set objectives and coach employees in pursuit of those objectives, appraisal of performance relative to objectives and determination of reward outcomes\n If the position has leadership responsibilities, People Leaders are expected to demonstrate a clear set of leadership behaviours to create an environment for colleagues to thrive and deliver to a consistently excellent standard. The four LEAD behaviours are: L – Listen and be authentic, E – Energise and inspire, A – Align across the enterprise, D – Develop others.\n OR for an individual contributor, they will lead collaborative assignments and guide team members through structured assignments, identify the need for the inclusion of other areas of specialisation to complete assignments. They will identify new directions for assignments and/ or projects, identifying a combination of cross functional methodologies or practices to meet required outcomes.\n Consult on complex issues; providing advice to People Leaders to support the resolution of escalated issues.\n Identify ways to mitigate risk and developing new policies/procedures in support of the control and gover",
-  "age_days": 6,
-  "closed_on": "2026-12-15",
-  "closed_why": "removed from company careers site"
+  "age_days": 0,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "f15dfa18d2107811",
+  "company": "Morgan Stanley",
+  "title": "Quantitative Risk & Portfolio Analytics - Associate",
+  "first_seen": "2026-12-09",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4491194847"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-09",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4491194847",
+  "date_posted": "2026-12-09",
+  "age_days": 0,
+  "closed_on": "2026-12-17",
+  "closed_why": "not seen on any board for 7+ days"
  },
  {
   "id": "ce65b48ce23ded54",
