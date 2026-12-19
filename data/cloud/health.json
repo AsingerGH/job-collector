@@ -1,40 +1,39 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-19T10:40:25.105025+00:00",
- "minutes": 22.9,
- "raw": 6332,
- "kept": 727,
- "live": 550,
- "new_today": 47,
+ "run_at": "2026-12-19T22:46:50.133867+00:00",
+ "minutes": 18.1,
+ "raw": 6045,
+ "kept": 583,
+ "live": 574,
+ "new_today": 60,
  "filter_reasons": {
-  "function": 1601,
-  "seniority": 438,
-  "ok": 727,
-  "internship-wrong-year": 91,
-  "experience": 66,
-  "location": 3409
+  "function": 1428,
+  "seniority": 396,
+  "ok": 583,
+  "internship-wrong-year": 80,
+  "experience": 65,
+  "location": 3493
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 525,
+   "rows": 477,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 34,
-   "errors": 17,
-   "rows": 1019,
+   "ok": 21,
+   "errors": 12,
+   "rows": 630,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 0
+   "skipped": 18
   }
  },
- "ats_ok": 60,
+ "ats_ok": 61,
  "ats_failed": {
   "Stifel": "504 Server Error: Gateway Time-out for url: https://careers-stifel.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
-  "Lazard": "GET https://icbpjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: HTTP 503 for https://icbpjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
   "Intercontinental Exchange": "504 Server Error: Gateway Time-out for url: https://careers-ice.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
   "Susquehanna (SIG)": "504 Server Error: Gateway Time-out for url: https://careers-sig.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
  },
@@ -53,13 +52,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 11
+   "live_in_pool": 12
   },
   "J.P. Morgan": {
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 402,
+   "open_roles_read": 404,
    "error": "",
    "live_in_pool": 32
   },
@@ -75,7 +74,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2994,
+   "open_roles_read": 2976,
    "error": "",
    "live_in_pool": 16
   },
@@ -85,7 +84,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "BNY": {
    "tier": 2,
@@ -99,9 +98,9 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 921,
+   "open_roles_read": 918,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Barclays": {
    "tier": 1,
@@ -117,7 +116,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 5
+   "live_in_pool": 8
   },
   "UBS": {
    "tier": 1,
@@ -173,7 +172,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "BBVA": {
    "tier": 2,
@@ -243,7 +242,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 908,
+   "open_roles_read": 980,
    "error": "",
    "live_in_pool": 3
   },
@@ -259,7 +258,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 431,
+   "open_roles_read": 427,
    "error": "",
    "live_in_pool": 2
   },
@@ -291,7 +290,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1069,
+   "open_roles_read": 1055,
    "error": "",
    "live_in_pool": 2
   },
@@ -339,7 +338,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2058,
+   "open_roles_read": 2127,
    "error": "",
    "live_in_pool": 1
   },
@@ -363,7 +362,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1919,
+   "open_roles_read": 1896,
    "error": "",
    "live_in_pool": 0
   },
@@ -514,9 +513,9 @@
   "Lazard": {
    "tier": 1,
    "method": "oracle",
-   "ok": false,
-   "open_roles_read": null,
-   "error": "GET https://icbpjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: HTTP 503 for h",
+   "ok": true,
+   "open_roles_read": 146,
+   "error": "",
    "live_in_pool": 2
   },
   "Moelis & Company": {
@@ -805,7 +804,7 @@
    "ok": false,
    "open_roles_read": null,
    "error": "504 Server Error: Gateway Time-out for url: https://careers-ice.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
-   "live_in_pool": 4
+   "live_in_pool": 5
   },
   "Cboe Global Markets": {
    "tier": 2,
@@ -1067,7 +1066,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 165,
+   "open_roles_read": 166,
    "error": "",
    "live_in_pool": 2
   },
@@ -1277,7 +1276,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "Blackstone": {
    "tier": 2,
@@ -1355,7 +1354,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 219,
+   "open_roles_read": 218,
    "error": "",
    "live_in_pool": 2
   },
@@ -1499,7 +1498,7 @@
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
    "hash": "fa4ad6d709e1",
-   "changed": true,
+   "changed": false,
    "status_changed": false,
    "chars": 7090,
    "ok": true,

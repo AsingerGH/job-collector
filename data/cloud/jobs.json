@@ -279,18 +279,152 @@
   "description": ""
  },
  {
+  "id": "8de0f57e6d4393f5",
+  "company": "State Street",
+  "title": "Sales and Service Client Services, Officer",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "sitemap": "https://careers.statestreet.com/global/en/job/STSTGLOBALR802342EXTERNALENGLOBAL/Sales-and-Service-Client-Services-Officer"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://careers.statestreet.com/global/en/job/STSTGLOBALR802342EXTERNALENGLOBAL/Sales-and-Service-Client-Services-Officer",
+  "ats_req_id": "R-802342",
+  "ats_first_seen": "2026-12-19",
+  "date_posted": "2026-12-19",
+  "description": "Who we are looking for \n\n Onsite Client Service Officer opportunity available for New York City Retirement .   The position will be located in New York City in the client’s offices. The ideal candidate will have strong communication skills, a consultative mindset, a proven client facing-track record, and a well-rounded understanding of our IIS business and the corresponding products and services supported.  This role will be immersed in the client’s office and culture, where the successful candidate will be required to interface with the front, middle, and back office constituents and have a strong sense of urgency and responsiveness to client needs.  The candidate will be on the front line in delivering our Enhanced Asset Owner Services (EAOS) value proposition which includes day-to-day client service, coordination all deliverables with the client and State Street counterparts, governance oversight, to name just a few of the expected responsibilities.  \n\n Why this role is important to us \n You will be joining the Institutional Services function that allows us to deliver a comprehensive, holistic approach to each client relationship — for asset managers and asset owners, insurance companies, and official institutions globally. It means our client-facing functions work together to bring the very best solutions and services the firm has to offer — across all of our locations, products, and capabilities.\n\n Join us if making your mark on the long-lasting client relationships we build is a challenge you are up for.\n\n What you will be responsible for \n As an Officer you will\n ·        Serve as Primary contact on client relationship\n ·        Respond to client inquiries and requests\n ·        Coordinate meetings\n ·        Communicate important updates, service changes, and outstanding issues\n ·        Ensure client expectations align with contractual service obligations.\n ·        Daily operational oversight\n ·        Accounting openings and Maintenance\n ·        Issue management\n ·        Project Coordination\n ·        Perform other duties as required\n\n What we value \n These skills will help you succeed in this role\n ·        Strong leadership skills - the candidate must be very comfortable with taking on responsibility and accountability.\n ·        Strong communication skills - there is a significant amount of interaction with clients, senior management and other key stakeholders.\n Strong technical, critical thinking and creative thinking skills – the range of daily issues as well as the need to come up with creative solutions to client requests requires an adaptable and creative approach.\n Education & Preferred Qualifications \n ·        Bachelors Degree\n\n Additional requirements \n\n Are you the right candidate? Yes! \n We truly believe in the power that comes from the diverse backgrounds and experiences our employees bring with them. Although each vacancy details what we are looking for, we don’t necessarily need you to fulfil all of them when applying. If you like change and innovation, seek to see the bigger picture, make data driven decisions and are a good team player, you could be a great fit.\n\n About State Street \n What we do. State Street is one of the largest custodian banks, asset managers and asset intelligence companies in the world. From technology to product innovation, we’re making our mark on the financial services industry. For more than two centuries, we’ve been helping our clients safeguard and steward the investments of millions of people. We provide investment servicing, data & analytics, investment research & trading and investment management to institutional clients.\n Work, Live and Grow. We make all efforts to create a great work environment. Our benefits packages are competitive and comprehensive. Details vary by location, but you may expect generous medical care, insurance and savings plans, among other perks. You’ll have access to Flexible Work Programs to help you match your needs. And our wealth of develo",
+  "age_days": 0
+ },
+ {
+  "id": "a97741410b44e8fc",
+  "company": "Morgan Stanley",
+  "title": "Equity Research – Associate, Fintech & Payments (New York)",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4415093528"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4415093528",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "c25474daf31aaed8",
+  "company": "Prospect Rock Partners",
+  "title": "Investment Banking Analyst 3, Industrials M&A (Elite Boutique)",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4503390313"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4503390313",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "f21c0ea692758e5e",
+  "company": "Coda Search│Staffing",
+  "title": "Capital Structure Advisory/Private Equity",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4504385139"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York City Metropolitan Area",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4504385139",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "cb658f401eeac238",
+  "company": "S&P Global",
+  "title": "Rating Analyst, US Public Finance – Utilities, Chicago, IL or Denver, CO",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "indeed": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Chicago-IL/Rating-Analyst--US-Public-Finance---Utilities--Chicago--IL-or-Denver--CO_332864-1"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "asks-2yrs"
+  ],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Chicago-IL/Rating-Analyst--US-Public-Finance---Utilities--Chicago--IL-or-Denver--CO_332864-1",
+  "date_posted": "2026-12-19",
+  "salary": "63,000-90,000 yearly",
+  "description": "**About the Role:**\n===================\n\n**Grade Level (for internal use):**\n\n09\n\n**The Team**\n\nCredit Ratings is an integral part of S&P Global's Global Ratings Services, bringing together a diverse group of more than 1,400 analysts across key financial centers worldwide. The Public Finance practice delivers credit opinions on public-sector issuers — including states and provinces, local governments, public agencies, not-for-profit entities, and infrastructure-related municipal issuers — translating economic trends, revenue stability, governance, and long-term liabilities into transparent views that help communities finance essential services. The Utilities team covers a portfolio of approximately 1,900 water, wastewater, solid waste, public power, and cooperative electric credits across the United States.\n\n  \n  \n\n**Responsibilities and Impact**\n\nImpact\n\nThis role offers an excellent opportunity to build a career in credit analysis within one of the largest public finance teams in the United States. As Rating Analyst, the role contributes directly to credit opinions on a broad portfolio of public utility credits — the ratings that help communities access capital to fund water systems, power infrastructure, and other essential services. Working alongside experienced analysts, the Rating Analyst develops credit expertise, applies modern analytical tools, and plays a meaningful role in delivering the high-quality, timely analysis that issuers and investors rely on.\n\nResponsibilities\n\nTeam Contribution & Capability Building\n\n* Develop credit judgment through feedback, coaching, and standard methodologies, reinforcing consistent ways of working that strengthen the quality and reliability of team outputs.\n* Support AI-enabled team productivity by sharing reusable prompts, templates, and automations that accelerate delivery while protecting analytical quality.\n* Support the onboarding and development of more junior colleagues through guidance on quality standards and effective use of approved tools.\n\nCore Analytical & Delivery\n\n* Own delivery for assigned credits with clear status updates, strong prioritization, and early escalation of risks to ensure decision-ready outputs.\n* Maintain ongoing surveillance for supported credits, synthesizing developments into insights that inform analytical discussions and committee materials.\n* Build and maintain analytical packs using standard templates, applying automation to reduce rework while retaining human ownership of conclusions.\n* Use approved generative AI tools to support research, comparison, and drafting; collect, reconcile, and validate data, identifying anomalies and gaps early.\n\nStakeholder & Market Engagement\n\n* Support rating committees by preparing well-evidenced materials and responding to follow-up questions with transparency on sources and assumptions.\n* Translate data, analysis, and research into clear, decision-ready narratives for clients and senior stakeholders, adapting messaging to the audience.\n\nRisk Management and Operating\n\n* Apply confidentiality, documentation, and governance requirements consistently, ensuring human accountability for all final analysis and committee content.\n* Support testing of automation and agentic AI tools identified through process improvement initiatives.\n  \n\n  \n\n**Compensation/Benefits Information (US Candidates)**\n\nS&P Global states that the anticipated base salary range for this position is $63,000 to $90,000 USD. Final base salary for this role will be based on the individual's geographic location, as well as experience level, skill set, training, licenses and certifications. In addition to base compensation, this role is eligible for an annual incentive plan. This role is eligible to receive additional S&P Global benefits. For more information on the benefits we provide to our employees, please click here .\n\n  \n  \n\n**What We're Looking For**\n\nRequired Skills and Experience:\n\n* An S&P Global employee at this level would typically have 2",
+  "min_years": 2,
+  "age_days": 0
+ },
+ {
   "id": "8fda078e10d96ff1",
   "company": "J.P. Morgan",
   "title": "Time Series Analytics - Market Risk - Analyst",
   "first_seen": "2026-12-19",
   "urls": {
-   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076"
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076",
+   "indeed": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24333884&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210817076%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DTime%2520Series%2520Analytics%2520-%2520Market%2520Risk%2520-%2520Analyst%26utm_term%3D210817076%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210817076&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk",
+   "linkedin": "https://www.linkedin.com/jobs/view/4504362501"
   },
   "sources": [
-   "oracle"
+   "oracle",
+   "indeed",
+   "linkedin"
   ],
-  "flags": [],
-  "location": "Jersey City, NJ, United States",
+  "flags": [
+   "quant-heavy?"
+  ],
+  "location": "Jersey City, NJ, USA",
   "loc_bucket": "NJ-Hudson",
   "track": "fulltime",
   "last_seen": "2026-12-19",
@@ -301,8 +435,10 @@
   "ats_req_id": "210817076",
   "ats_first_seen": "2026-12-19",
   "date_posted": "2026-12-18",
-  "description": "We seek a Time Series Analytics Analyst/Associate to promote scalable market-data analytics, automations, and AI-enabled risk solutions",
-  "age_days": 1
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nAs a Market Risk Time Series Analytics Analyst in Risk Management and Compliance at JPMorgan Chase, you are specifically responsible for the development and implementation of the analytics and the infrastructure used for VaR (Value at Risk) time series. You are at the center of keeping JPMorgan Chase strong and resilient. You help the firm grow its business in a responsible way by anticipating new and emerging risks, and using your expert judgement to solve real-world challenges that impact our company, customers, and communities.\n\nOur culture in Risk Management and Compliance is all about thinking outside the box, challenging the status quo, and striving to be best-in-class. As an Market Risk Time Series Analytics Analyst you are specifically responsible for the development and implementation of the analytics and the infrastructure used for VaR (Value at Risk) time series. The team develops methodologies and analytics for assessing and grading the quality of the market data time series and for remediating data quality issues.\n\nJob Responsibilities\n\n* Develop and enhance a robust analytics framework and infrastructure for market data time series and Average Daily Trading Volume data for financial instruments across multiple asset classes;\n* Research and develop next-generation outlier and variance detection methodologies;\n* Build outlier detection and missing data imputation tools, employing statistical tests, and analyze their performance;\n* Industrialize and automate the Average Daily Trading Volume production process;\n* Design and develop a scalable framework that can easily onboard new data source while adapting to evolving analytics needs;\n* Create, maintain and enhance APIs and statistical tools used for time series data management and visualization;\n* Develop and implement front-end analytics and applications to deliver end-to-end market data solutions;\n* Analyze large, unstructured datasets and perform statistical tests to assess data quality and tool performance.\n* Design, develop, and optimize prompts for AI/LLM systems to retrieve and process relevant market data.\n* Implement LLM analytics via MCP tool integrations, guardrails, and evaluation/monitoring for reliable outputs.\n* Collaborate and liaise with Market Risk Coverage, Credit Risk, Product Specialists, and Technology partners.\n\nRequired Qualifications, Capabilities, and Skills\n\n* Bachelor's or Master's degree in Statistics, Computer Science, Engineering, Quantitative Finance or related quantitative field.\n* Expertise in Python, OOP knowledge is a must, plus experience with Numpy and Pandas.\n* Ability to perform code optimization, debugging, and reverse engineering.\n* Experience analyzing large and unstructured datasets, handling distributed computing for large data processing.\n* Knowledge of financial instruments and risk management principles (VaR, historical simulation, Monte Carlo, greeks).\n* Strong analytical skills and problem solving skills with a keen attention to detail and take ownership for delivery.\n* Ability to think critically and adapt to rapidly changing requirements.\n* Excellent verbal/written communication skills and proficiency in technical documentation.\n* Enthusiasm for knowledge sharing and ability to collaborate effectively with cross-functional and global teams.\n\nPreferred Qualifications, Capabilities, and Skills\n\n* 0–4 years of relevant full-time experience within investment banking, hedge funds, asset management, or a related buy-side/sell-side financial institution.\n* Familiarity with financial products (e.g., equities, fixed income, FX, commodities).\n* Knowledge of front-end technologies (React, JavaScript, HTML) and integration with large data sets is a plus.\n* Experience with prompt engineering for AI/LLM models and agentic workflow\n* Proficient in Microsoft Excel, using advanced formulas, pivot tables, etc.\n* Qualifications like CFA/FRM are an added advantage.\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one",
+  "age_days": 1,
+  "salary": "100,000-120,000 yearly",
+  "min_years": 0
  },
  {
   "id": "952ec40935837433",
@@ -649,6 +785,128 @@
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4504176499",
+  "date_posted": "2026-12-18",
+  "age_days": 1,
+  "description": ""
+ },
+ {
+  "id": "9d12a5cd3881d647",
+  "company": "S&P Global",
+  "title": "Fixed Income Pricing Associate",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4502910730"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4502910730",
+  "date_posted": "2026-12-18",
+  "age_days": 1,
+  "description": ""
+ },
+ {
+  "id": "f350dc15beff0c9d",
+  "company": "Hermès",
+  "title": "Sales Specialist - Main Floor, Maison Madison",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4503305554"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4503305554",
+  "date_posted": "2026-12-18",
+  "age_days": 1,
+  "description": ""
+ },
+ {
+  "id": "76c4aa5b1ab56dc4",
+  "company": "T3 Global",
+  "title": "Derivatives Trader",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4452485955"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4452485955",
+  "date_posted": "2026-12-18",
+  "age_days": 1,
+  "description": ""
+ },
+ {
+  "id": "cc184c3045ce88a1",
+  "company": "Grow America (formerly NDC)",
+  "title": "Credit Analyst",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4503766663"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4503766663",
+  "date_posted": "2026-12-18",
+  "age_days": 1,
+  "description": ""
+ },
+ {
+  "id": "8e683677f068e932",
+  "company": "Deutsche Bank",
+  "title": "Credit Risk Officer - Wealth Management - Analyst",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4503915171"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4503915171",
   "date_posted": "2026-12-18",
   "age_days": 1,
   "description": ""
@@ -1002,6 +1260,85 @@
   "description": ""
  },
  {
+  "id": "9e27a2e4855bd8bf",
+  "company": "Selby Jennings",
+  "title": "Private Credit Associate, Credit Solutions",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4503747530"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "recruiter-or-gig-posting"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4503747530",
+  "date_posted": "2026-12-17",
+  "age_days": 2,
+  "description": ""
+ },
+ {
+  "id": "513921e1470a5f8b",
+  "company": "Dynamics Executive Search",
+  "title": "Credit Structuring Associate",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4503716930"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York City Metropolitan Area",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4503716930",
+  "date_posted": "2026-12-17",
+  "age_days": 2,
+  "description": ""
+ },
+ {
+  "id": "5550eb5e1a724d7b",
+  "company": "Wells Fargo",
+  "title": "Corporate Banking Associate – Relationship Management – Energy & Power",
+  "first_seen": "2026-12-19",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4503432281"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4503432281",
+  "date_posted": "2026-12-17",
+  "age_days": 2,
+  "description": ""
+ },
+ {
   "id": "e703c9aa8f1a3821",
   "company": "Green Key Resources",
   "title": "CLO Trading Assistant",
@@ -1345,10 +1682,12 @@
   "title": "Associate, Derivative Clearing Sales",
   "first_seen": "2026-12-18",
   "urls": {
-   "indeed": "https://portal.careers.hsbc.com/careers/job/563774612827455"
+   "indeed": "https://portal.careers.hsbc.com/careers/job/563774612827455",
+   "linkedin": "https://www.linkedin.com/jobs/view/4504154243"
   },
   "sources": [
-   "indeed"
+   "indeed",
+   "linkedin"
   ],
   "flags": [
    "associate-title"
@@ -1399,7 +1738,7 @@
   "first_seen": "2026-12-18",
   "urls": {
    "sitemap": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000195614EXTERNALENCA/Analyst-Associate-Bank-Loan-Finance-Desk",
-   "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195614&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195614%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3099a29b-fa7c-11f1-8618-75fa5ece79a5%26rx_job%3DR-0000195614%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T100405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+   "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195614&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195614%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3099a29b-fa7c-11f1-8618-75fa5ece79a5%26rx_job%3DR-0000195614%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261219T220406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
    "linkedin": "https://www.linkedin.com/jobs/view/4502051793"
   },
   "sources": [
@@ -2441,16 +2780,18 @@
   "title": "Client Services Analyst - Japanese Corporate Banking",
   "first_seen": "2026-12-16",
   "urls": {
-   "indeed": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/New-York-NY/Client-Services-Senior-Analyst---Japanese-Corporate-Banking_10081255-WD"
+   "indeed": "https://mufgub.wd3.myworkdayjobs.com/en-US/MUFG-Careers/job/New-York-NY/Client-Services-Senior-Analyst---Japanese-Corporate-Banking_10081255-WD",
+   "linkedin": "https://www.linkedin.com/jobs/view/4502765368"
   },
   "sources": [
-   "indeed"
+   "indeed",
+   "linkedin"
   ],
   "flags": [],
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "status": "live",
   "tier": 2,
   "on_watchlist": true,
@@ -2458,7 +2799,7 @@
   "date_posted": "2026-12-16",
   "salary": "66,000-85,000 yearly",
   "description": "**Make your mark with impactful and meaningful work.**\n\nDiscover your opportunity with Mitsubishi UFJ Financial Group (MUFG), one of the world’s leading financial groups. With operations in over 50 countries, we combine global presence with over 360 years of Japanese heritage.\n\nGuided by the MUFG Way, we are committed to empowering a brighter future, creating a space where you can make meaningful contributions and thrive.\n\nOur commitment to Impact, Growth, and Wellbeing is at the heart of the employee experience. Here, your perspective is valued. Your growth is supported. Your potential is empowered.\n\nJoin MUFG – your brighter future starts here.\n\nThe selected colleague will work at an MUFG office or client sites four days per week and work remotely one day. A member of our recruitment team will provide more details.\n\n**Job Summary:**\n\nThe Japanese Corporate Banking (JCB) Client Services Analyst’s primary responsibility is to assist JCB corporate banking clients in responding their inquiries and requests, determining appropriate pricing of loans and deposits based on the market condition at the time of request and relationship status and instructing middle and back office to book transactions once the rates are agreed upon.\n\n  \n\nAs a JCB Client Services Analyst, you will contribute to the growth of JCB and maximize overall client satisfaction. It is also your responsibility to proactively reach out to the clients in case of irregular activities at their account to resolve any discrepancies as well as funding shortage in order to protect the client fund by acting as the first line of defense protecting the bank’s capital, liquidity, and reputation.\n\n  \n\nJCB Client Services Analyst performs the essential function within the Client Services Department (CSD) of Japanese Corporate Banking (JCB), offering a wide range of services such as loans, deposit, investment, cash management and foreign exchange (FX), and play a critical role to differentiate MUFG’s JCB itself from US local competitors.\n\n**Primary Responsibilities include:**\n\n**Perform critical Interaction with JCB clients (80%):**\n\n* Monitor maturing loans, deposits and foreign exchange (FX) transactions, proactively reaching out to the clients to ensure the client’s funding, saving and forex needs are properly addressed each day\n* Determine the rate applicable to the clients based on the relationship status and credit approval conditions and seek funding rates from Global Market Division\n* Instructs the back office operations to proceed with booking the transactions once the terms and conditions of the products are agreed upon ensuring those meeting approved conditions confirming sufficient credit capacity,\n* Close foreign exchange deals (buying and selling) with all major currencies for spot dates and also set forward option contracts\n* Arrange standby domestic/money market for various terms and conditions ensuring the rate quoted meeting all internal guidelines\n* Improving/maintaining client satisfaction by respond in a timely manner to various client inquiries and requests;\n* Deepen awareness and limit the potential for fraud. Investigate any suspicious activities and wire transfers, contacting clients to ensure all funding and fund transfers are properly authorized by registered representatives.\n* Monitor NSF(non-sufficient fund) data throughout the day and contact the client and relationship manager to address the NSF not to lead to overdraft\n* Monitor WIP account to ensure every entry should be accounted for to have correct GL data\nMeet with the client to brief on the services CSD provides and support the relationship manager to market JCB’s full service and dedicated client service resources  \n\n  \n\n**Inter-department coordination to address the client request and inquiries and contribute to department management through participation into trainings, projects and maintaining comprehensive data(20%):**\n\n* Maintain full understanding of the Bank's internal policies and p",
-  "age_days": 2
+  "age_days": 3
  },
  {
   "id": "ade1eccd4855a2db",
@@ -2763,7 +3104,7 @@
    "linkedin"
   ],
   "flags": [],
-  "location": "New York, NY, USA",
+  "location": "New York, NY",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-19",
@@ -7753,7 +8094,7 @@
   "location": "New York, United States",
   "loc_bucket": "NYC",
   "track": "internship",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
@@ -7762,7 +8103,7 @@
   "ats_first_seen": "2026-12-04",
   "date_posted": "2026-12-04",
   "description": "Spend your summer at Lazard governing large-scale financial data and turning it into business insight, from concept and design through deployment, performance analysis, and continuous iteration. You'll automate data office processes, build metrics reporting, and strengthen data controls like quality, lineage, and access management, working directly with data owners, bankers, portfolio managers, and senior leaders.",
-  "age_days": 14
+  "age_days": 15
  },
  {
   "id": "a1ea641afdbdf50a",
@@ -8192,6 +8533,32 @@
   "ats_first_seen": "2026-12-01",
   "date_posted": "2026-10-19",
   "age_days": 59,
+  "description": ""
+ },
+ {
+  "id": "e43d43d9e9ec2ff2",
+  "company": "Hermès",
+  "title": "Sales Specialist, Meatpacking",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4487374168"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4487374168",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
   "description": ""
  },
  {
@@ -9083,6 +9450,58 @@
   "age_days": 439
  },
  {
+  "id": "ecf41e8bbc2a53e8",
+  "company": "Intercontinental Exchange",
+  "title": "Analyst, Listings, Capital Markets & ETFs",
+  "first_seen": "2026-11-28",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4480124150"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4480124150",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "7f34b758c331e4e5",
+  "company": "Deutsche Bank",
+  "title": "Junior Desk Strategist – Agency CMO & MBS Desk",
+  "first_seen": "2026-11-28",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4462774128"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4462774128",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "60eae50cfa36e791",
   "company": "Morgan Stanley",
   "title": "Equity Research – Analyst/Associate, Airlines & Freight Transportation (New York)",
@@ -9105,6 +9524,33 @@
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4478816357",
+  "date_posted": "2026-12-18",
+  "age_days": 1,
+  "description": ""
+ },
+ {
+  "id": "cb6bb40699c92c0c",
+  "company": "Ares Management",
+  "title": "Associate, Credit, US Direct Lending",
+  "first_seen": "2026-11-27",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4459990355"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4459990355",
   "date_posted": "2026-12-18",
   "age_days": 1,
   "description": ""
@@ -9388,6 +9834,32 @@
   "description": ""
  },
  {
+  "id": "58a04e9a230db3a1",
+  "company": "Social Capital Resources",
+  "title": "Credit Administration Analyst",
+  "first_seen": "2026-11-26",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4502986595"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4502986595",
+  "date_posted": "2026-12-18",
+  "age_days": 1,
+  "description": ""
+ },
+ {
   "id": "d0366133191da3d6",
   "company": "Peak6",
   "title": "Delta One Trader",
@@ -9605,6 +10077,32 @@
   "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n At its core, Stripe is a treasury company, and the Treasury Finance team (TFIN) is key to building the Global Payments and Treasury Network (GPTN).  Within TFIN, the FX team collaborates closely with product, engineering, sales, and finance teams to manage Stripe’s Corporate and User related FX risk. This includes creating pricing models to keep pace with product expansion and developing hedging strategies to mitigate the risks to Stripe’s profitability.\n\n What you’ll do \n\n Stripe supports global commerce across 135+ currencies including digital assets.As a result, Stripe needs to build and maintain platform systems capable of pricing, estimating and hedging the resulting  FX exposures. Grounded in an understanding of FX market conventions and dynamics, you will partner with Engineering, Data Science, Product, and Finance to maintain operational rigor today while shaping long-term pricing and hedging strategies.\n\n Responsibilities \n\n Monitor FX risks, execute trades , reconcile position, and attribute costs\n\n Build automated risk monitors, alerting tools, and analytical models using SQL and quantitative coding to enable observability and minimize operational toil\n\n Collaborate with Product and Engineering to guide the design and scaling of core FX infrastructure, trade execution flows, and liquidity provider integrations\n\n Develop risk-based FX pricing methodologies across products and currency pairs, factoring in volatility, transaction costs, netting efficiency, and embedded optionality like rate guarantees.\n\n Design hedging strategies to mitigate FX risks on financial statements while maintaining robust policies, controls, and operational runbooks\n\n Who you are \n\n We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. \n\n Minimum requirements \n\n 5+ years in FX, market risk, trading, quantitative research, or treasury operations, with working knowledge of FX market structure and instruments\n\n Proficiency in Python and SQL to build analytics and tools, backed by a strong foundation in statistics, time series, and risk measurement\n\n Exceptional attention to detail and a proven ability to turn complex, imperfect datasets into clear insights\n\n Practical experience using AI tools to streamline analysis and automation, paired with a critical eye for model validation and verification\n\n Strong cross-functional collaboration skills, with the ability to turn complex data into clear narratives and escalate issues concisely under time pressure\n\n Bachelor's degree\n\n Preferred qualifications \n\n Degree in Economics, Finance, Statistics, Engineering, Computer Science, Math, or Physics\n\n Experience with automated trading and familiarity with option theory and greeks\n\n Experience building data pipelines and systems working alongside technical teams"
  },
  {
+  "id": "2155274a9375981f",
+  "company": "First Citizens Bank",
+  "title": "Global Treasury & Payments Advisor I",
+  "first_seen": "2026-11-25",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4443300048"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4443300048",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "b834b746146d6369",
   "company": "Deutsche Bank",
   "title": "Listed Derivatives Execution Solutions – Client Facing Product & Solutions Specialist",
@@ -9658,6 +10156,33 @@
   "description": ""
  },
  {
+  "id": "4dc4414789b53bea",
+  "company": "Neuberger",
+  "title": "Private Markets Deal Coordinator, Co-Investments Analyst/Associate",
+  "first_seen": "2026-11-25",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4494961410"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4494961410",
+  "date_posted": "2026-12-17",
+  "age_days": 2,
+  "description": ""
+ },
+ {
   "id": "1813c18de3bd9986",
   "company": "Albert Bow",
   "title": "Fixed Income ETF Quant Trader",
@@ -9705,6 +10230,33 @@
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4478403599",
+  "date_posted": "2026-12-17",
+  "age_days": 2,
+  "description": ""
+ },
+ {
+  "id": "18971f1ffac7d961",
+  "company": "Apollo",
+  "title": "Competitor Intelligence & Market Insights Associate",
+  "first_seen": "2026-11-25",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4494940562"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4494940562",
   "date_posted": "2026-12-17",
   "age_days": 2,
   "description": ""
@@ -10184,7 +10736,7 @@
   "flags": [
    "old-posting (68d)"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-19",
@@ -10243,7 +10795,7 @@
   "flags": [
    "old-posting (261d)"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-19",
@@ -10257,6 +10809,33 @@
   "ats_first_seen": "2026-11-29",
   "description": "About Us:\n Founded 20 years ago and headquartered in Chicago, the DV Group of financial services firms has grown to more than 600 people operating throughout North America, Europe and Asia. Since spinning out of a large brokerage firm in 2016, DV Trading has rapidly scaled as an independent proprietary trading firm utilizing its own capital, trading strategies, and risk management methodologies to provide liquidity to worldwide financial markets and hedging opportunities to commodity producers and users. Now, DV group affiliates include two broker dealers, a cryptocurrency market making firm, and a bourgeoning investment adviser.\n\n Overview: \n\n DV Trading is looking for a proven Relative Value Trader who wants the freedom to run capital, scale ideas quickly, and trade on a high-performance proprietary platform. This is an opportunity for a trader who already knows how to generate alpha in correlated products and wants the infrastructure, capital, and autonomy to grow a strategy without the constraints typical of larger institutions. For the first 3 to 6 months, this role will be based in Chicago to accelerate integration with the team, platform, and trading environment.\n\n Responsibilities: \n\n Run your own relative value trading strategy using DV Trading’s capital\n\n Identify, execute, and scale opportunities across correlated products\n\n Build, refine, and improve models, signals, and execution approaches\n\n Own risk, positioning, and P&L with a high degree of autonomy\n\n Leverage DV Trading’s platform, technology, and support to grow your book\n\n Requirements: \n\n At least 1 year of experience on a professional relative value trading desk\n\n A track record of trading profitable RV strategies in a professional setting\n\n Strong preference for experience using factor models in correlated products\n\n Sharp quantitative instincts, strong market intuition, and disciplined risk management\n\n A self-directed trader who wants real ownership and accountability\n\n Benefits: \n\n Discretionary bonus eligibility\n\n Medical, dental, and vision insurance\n\n HSA, FSA, and Dependent Care options\n\n Employer Paid Group Term Life and AD&D Insurance\n\n Voluntary LTD, Life & AD&D insurance\n\n Flexible vacation policy\n\n Retirement plan with employer match\n\n Paid parental leave\n\n Wellness Programs\n\n  Why DV Trading: \n\n Trade with firm capital\n\n Run your own strategy\n\n Move fast in a performance-driven environment\n\n Access the platform and support needed to scale\n\n Annual compensation range $100-200K base + profit share with meaningful upside \n\n DV is not accepting unsolicited resumes from search firms. Only search firms with valid, written agreements with DV should submit resumes in response to DV’s posted positions. All resumes submitted by search firms to DV via e-mail, the Internet, personal delivery, facsimile, or any other method without a valid written agreement shall be deemed the sole property of DV, and no fee will be paid in the event the candidate is hired by DV. DV is proud to be an equal opportunity employer and committed to creating an inclusive environment for all employees. \n The range below reflects the expected base salary for this position. It represents a good-faith estimate of the base pay we anticipate offering, with actual compensation determined by your experience, education, skills, and performance throughout the interview process. This role is also eligible for a discretionary bonus (at DV Trading's discretion) and DV Trading's benefits package, including the benefits listed above. \n\n Base Salary Range\n $100,000 — $200,000 USD",
   "min_years": 1
+ },
+ {
+  "id": "1f2e8a49a95dd594",
+  "company": "Santander US Capital Markets",
+  "title": "CIB Associate, Market Risk",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4486215818"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4486215818",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
+  "description": ""
  },
  {
   "id": "0539e24cc6201e9e",
@@ -11291,16 +11870,18 @@
   "title": "Citi Commercial Bank - Asset Based Lending Originations Associate",
   "first_seen": "2026-11-24",
   "urls": {
-   "sitemap": "https://jobs.citi.com/job/new-york/citi-commercial-bank-asset-based-lending-originations-associate/287/102161055200"
+   "sitemap": "https://jobs.citi.com/job/new-york/citi-commercial-bank-asset-based-lending-originations-associate/287/102161055200",
+   "linkedin": "https://www.linkedin.com/jobs/view/4486917662"
   },
   "sources": [
-   "sitemap"
+   "sitemap",
+   "linkedin"
   ],
   "flags": [
    "asks-2yrs",
    "associate-title"
   ],
-  "location": "New York, NY; Los Angeles, California",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-19",
@@ -11726,15 +12307,17 @@
   "title": "Cash Management Sales Officer",
   "first_seen": "2026-11-24",
   "urls": {
-   "sitemap": "https://jobs.citi.com/job/new-york/cash-management-sales-officer/287/102161078640"
+   "sitemap": "https://jobs.citi.com/job/new-york/cash-management-sales-officer/287/102161078640",
+   "linkedin": "https://www.linkedin.com/jobs/view/4486920476"
   },
   "sources": [
-   "sitemap"
+   "sitemap",
+   "linkedin"
   ],
   "flags": [
    "old-posting (59d)"
   ],
-  "location": "New York, NY",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-19",
@@ -12199,12 +12782,12 @@
   ],
   "flags": [
    "associate-title",
-   "old-posting (172d)"
+   "old-posting (173d)"
   ],
   "location": "New York, United States",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-18",
+  "last_seen": "2026-12-19",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
@@ -12213,7 +12796,7 @@
   "ats_first_seen": "2026-11-24",
   "date_posted": "2026-06-29",
   "description": "Lazard is one of the world’s preeminent financial advisory and asset management firms. Our people and culture make the difference . While global in presence and reach, ours is a close, collaborative community of just over 3,000 professionals. Lazard is a place of continuous knowledge sharing, skill development and relationship building, where professionals grow and succeed together. Our entrepreneurial culture, flat structure and embrace of individual differences, allow creative ideas, original concepts, and unique perspectives to drive our business forward — and for careers to take flight.   \n Through our financial advisory business, Lazard advises clients around the world on strategic and financial matters including mergers and acquisitions, restructurings, capital structure and capital raising. Our client relationships are built on trust and discretion. As the world’s largest advisory-focused firm, we have exceptional depth of expertise across industry sectors and geographies. We value the rich diversity that comes from blending local perspective with our global network. \n Lazard is a global leader in raising capital, executing secondary transactions, and providing capital solutions for private investment funds. Lazard’s Private Capital Advisory (“PCA”) Group is a global team of more than 110 professionals with a dedicated Secondary Advisory practice alongside a primary fundraising business that advises on capital raising for private equity, private credit and real asset managers. Lazard PCA raises capital from institutional investors, including sovereign wealth funds, public pension funds, corporate pension plans, foundations and endowments, financial institutions, funds of funds, and asset managers.  \n Lazard PCA is seeking to hire an Associate with a minimum of three years of experience for its Primary Private Equity fundraising business. This person will play an important role as a Transaction Management team member alongside senior bankers supporting deal management activities primarily for North American based clients. The position will be based in New York City and require periodic travel. \n We’ll trust you to: \n Assist in evaluating and tracking market developments (deals in market, participating investors, current events)\n\n Support several Transaction Management teams in conducting fund due diligence, preparing marketing materials and being a point of contact with clients, ideally evolving to primary contact\n\n Communicate and strategize with the Private Equity Distribution Team throughout the marketing process to close investor commitments\n\n Work with Analysts to prepare supporting materials required for communication of fundraising information to fund manager clients; communication occurs on a daily and weekly basis and includes coordinating investor roadshows; filtering and relaying investor feedback; completing due diligence requests, and detailing the overall status of the fund-raising.     \n\n You’ll need to have: \n Strong writing skills required for marketing materials\n\n Organized and confident communication style internally and externally; ability to seamlessly manage senior client interaction\n\n Capacity to multi-task and to manage multiple elements of a fund raising \n Private Equity fundraising experience preferred, either as a placement agent, limited partner, or internal investor relations team member \n Does this sound like you?  \n Apply! We’ll get in touch on the next steps. \n What we offer: \n We strive to enhance the total health and well-being of our employees through comprehensive, competitive benefits. Our goal is to offer a highly individualized employee experience that enables you to balance your commitments to career, family, and community. When you work for Lazard, you are working for an organization that cares about your unique talents and passions, and will continue to invest in the development of your career.  \n We expect the base salary range for this role to be approximately $185,000 - $250,0",
-  "age_days": 172
+  "age_days": 173
  },
  {
   "id": "c08d9e69b87fb655",
@@ -12355,7 +12938,7 @@
    "asks-2yrs",
    "old-posting (471d)"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago, Illinois, United States",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-19",
@@ -12470,6 +13053,58 @@
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4488138447",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "7fbc5d290a2b7eeb",
+  "company": "PIMCO",
+  "title": "Trader",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4469448543"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4469448543",
+  "date_posted": "2026-12-19",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "556c113517a16bd7",
+  "company": "Deutsche Bank",
+  "title": "Quantitative Trader",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4488024495"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-19"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-19",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4488024495",
   "date_posted": "2026-12-19",
   "age_days": 0,
   "description": ""
@@ -13511,7 +14146,7 @@
    "linkedin"
   ],
   "flags": [],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago, IL",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-19",
@@ -13655,7 +14290,7 @@
   "flags": [
    "associate-title"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago, Illinois, United States",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-19",
