@@ -1,40 +1,40 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-18T22:50:11.788979+00:00",
- "minutes": 10.4,
- "raw": 5085,
- "kept": 348,
- "live": 495,
- "new_today": 10,
+ "run_at": "2026-12-19T10:40:25.105025+00:00",
+ "minutes": 22.9,
+ "raw": 6332,
+ "kept": 727,
+ "live": 550,
+ "new_today": 47,
  "filter_reasons": {
-  "function": 1122,
-  "seniority": 331,
-  "ok": 348,
-  "internship-wrong-year": 77,
-  "experience": 72,
-  "location": 3135
+  "function": 1601,
+  "seniority": 438,
+  "ok": 727,
+  "internship-wrong-year": 91,
+  "experience": 66,
+  "location": 3409
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 555,
+   "rows": 525,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 0,
-   "errors": 3,
-   "rows": 0,
+   "ok": 34,
+   "errors": 17,
+   "rows": 1019,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 48
+   "skipped": 0
   }
  },
  "ats_ok": 60,
  "ats_failed": {
-  "J.P. Morgan": "GET https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: Expecting value: line 1 column 1 (char 0)",
   "Stifel": "504 Server Error: Gateway Time-out for url: https://careers-stifel.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+  "Lazard": "GET https://icbpjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: HTTP 503 for https://icbpjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
   "Intercontinental Exchange": "504 Server Error: Gateway Time-out for url: https://careers-ice.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
   "Susquehanna (SIG)": "504 Server Error: Gateway Time-out for url: https://careers-sig.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
  },
@@ -45,7 +45,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 7
+   "live_in_pool": 10
   },
   "Morgan Stanley": {
    "tier": 1,
@@ -53,15 +53,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 8
+   "live_in_pool": 11
   },
   "J.P. Morgan": {
    "tier": 1,
    "method": "oracle",
-   "ok": false,
-   "open_roles_read": null,
-   "error": "GET https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: Expecting value: lin",
-   "live_in_pool": 28
+   "ok": true,
+   "open_roles_read": 402,
+   "error": "",
+   "live_in_pool": 32
   },
   "Bank of America": {
    "tier": 1,
@@ -75,7 +75,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2983,
+   "open_roles_read": 2994,
    "error": "",
    "live_in_pool": 16
   },
@@ -99,7 +99,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 841,
+   "open_roles_read": 921,
    "error": "",
    "live_in_pool": 0
   },
@@ -107,7 +107,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 512,
+   "open_roles_read": 500,
    "error": "",
    "live_in_pool": 6
   },
@@ -125,7 +125,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 5
   },
   "BNP Paribas": {
    "tier": 1,
@@ -133,7 +133,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Société Générale": {
    "tier": 1,
@@ -141,7 +141,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 6
+   "live_in_pool": 8
   },
   "Natixis": {
    "tier": 2,
@@ -187,7 +187,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 561,
+   "open_roles_read": 560,
    "error": "",
    "live_in_pool": 0
   },
@@ -205,7 +205,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 2
   },
   "MUFG": {
    "tier": 2,
@@ -221,7 +221,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 5
   },
   "Nomura": {
    "tier": 1,
@@ -229,7 +229,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 4
   },
   "Daiwa Capital Markets": {
    "tier": 2,
@@ -243,7 +243,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 910,
+   "open_roles_read": 908,
    "error": "",
    "live_in_pool": 3
   },
@@ -253,15 +253,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "BMO Capital Markets": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 420,
+   "open_roles_read": 431,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Scotiabank": {
    "tier": 2,
@@ -291,7 +291,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1070,
+   "open_roles_read": 1069,
    "error": "",
    "live_in_pool": 2
   },
@@ -309,13 +309,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 4
   },
   "Citizens JMP": {
    "tier": 2,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 99,
+   "open_roles_read": 96,
    "error": "",
    "live_in_pool": 2
   },
@@ -325,13 +325,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Truist Securities": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1048,
+   "open_roles_read": 941,
    "error": "",
    "live_in_pool": 2
   },
@@ -339,7 +339,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1963,
+   "open_roles_read": 2058,
    "error": "",
    "live_in_pool": 1
   },
@@ -347,7 +347,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1283,
+   "open_roles_read": 1285,
    "error": "",
    "live_in_pool": 4
   },
@@ -389,7 +389,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 2
   },
   "Provident Bank": {
    "tier": 2,
@@ -469,7 +469,7 @@
    "ok": true,
    "open_roles_read": 1,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 2
   },
   "Cantor Fitzgerald": {
    "tier": 1,
@@ -514,9 +514,9 @@
   "Lazard": {
    "tier": 1,
    "method": "oracle",
-   "ok": true,
-   "open_roles_read": 146,
-   "error": "",
+   "ok": false,
+   "open_roles_read": null,
+   "error": "GET https://icbpjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: HTTP 503 for h",
    "live_in_pool": 2
   },
   "Moelis & Company": {
@@ -533,7 +533,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 0
   },
   "Perella Weinberg Partners": {
    "tier": 2,
@@ -557,7 +557,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "Canaccord Genuity": {
    "tier": 2,
@@ -811,9 +811,9 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 93,
+   "open_roles_read": 94,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 5
   },
   "CME Group": {
    "tier": 2,
@@ -869,15 +869,15 @@
    "ok": false,
    "open_roles_read": null,
    "error": "504 Server Error: Gateway Time-out for url: https://careers-sig.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
-   "live_in_pool": 1
+   "live_in_pool": 4
   },
   "Optiver": {
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 133,
+   "open_roles_read": 131,
    "error": "",
-   "live_in_pool": 7
+   "live_in_pool": 8
   },
   "IMC Trading": {
    "tier": 2,
@@ -941,7 +941,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "Belvedere Trading": {
    "tier": 2,
@@ -965,7 +965,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Flow Traders": {
    "tier": 2,
@@ -1035,7 +1035,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 15,
+   "open_roles_read": 16,
    "error": "",
    "live_in_pool": 1
   },
@@ -1189,7 +1189,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 2
   },
   "AllianceBernstein": {
    "tier": 2,
@@ -1253,7 +1253,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Lord Abbett": {
    "tier": 2,
@@ -1363,7 +1363,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 278,
+   "open_roles_read": 283,
    "error": "",
    "live_in_pool": 9
   },
@@ -1395,7 +1395,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 104,
+   "open_roles_read": 105,
    "error": "",
    "live_in_pool": 6
   },
@@ -1435,7 +1435,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 743,
+   "open_roles_read": 741,
    "error": "",
    "live_in_pool": 27
   },
@@ -1498,10 +1498,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "1a4685a8d9d2",
+   "hash": "fa4ad6d709e1",
    "changed": true,
    "status_changed": false,
-   "chars": 6930,
+   "chars": 7090,
    "ok": true,
    "snippet": ""
   },
