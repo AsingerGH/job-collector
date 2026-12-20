@@ -1,41 +1,41 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-20T10:40:52.662040+00:00",
- "minutes": 10.4,
- "raw": 5612,
- "kept": 343,
- "live": 540,
- "new_today": 23,
+ "run_at": "2026-12-20T22:59:05.819318+00:00",
+ "minutes": 14.9,
+ "raw": 5921,
+ "kept": 485,
+ "live": 556,
+ "new_today": 28,
  "filter_reasons": {
-  "function": 1201,
-  "seniority": 324,
-  "ok": 343,
-  "internship-wrong-year": 68,
-  "location": 3610,
-  "experience": 66
+  "seniority": 343,
+  "ok": 485,
+  "function": 1334,
+  "internship-wrong-year": 70,
+  "experience": 65,
+  "location": 3624
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 428,
+   "rows": 356,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 0,
-   "errors": 3,
-   "rows": 0,
+   "ok": 13,
+   "errors": 9,
+   "rows": 390,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 48
+   "skipped": 29
   }
  },
  "ats_ok": 67,
  "ats_failed": {
-  "Stifel": "504 Server Error: Gateway Time-out for url: https://careers-stifel.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
-  "Intercontinental Exchange": "504 Server Error: Gateway Time-out for url: https://careers-ice.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
-  "Susquehanna (SIG)": "504 Server Error: Gateway Time-out for url: https://careers-sig.icims.com/jobs/search?ss=1&in_iframe=1&pr=0"
+  "Stifel": "HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-stifel.icims.com', port=443): Failed to resolve 'careers-stifel.icims.com' ([Errno -2] Name or service not k",
+  "Intercontinental Exchange": "HTTPSConnectionPool(host='careers-ice.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-ice.icims.com', port=443): Failed to resolve 'careers-ice.icims.com' ([Errno -2] Name or service not known)\"))",
+  "Susquehanna (SIG)": "HTTPSConnectionPool(host='careers-sig.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-sig.icims.com', port=443): Failed to resolve 'careers-sig.icims.com' ([Errno -2] Name or service not known)\"))"
  },
  "coverage": {
   "Goldman Sachs": {
@@ -52,15 +52,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 11
+   "live_in_pool": 13
   },
   "J.P. Morgan": {
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 404,
+   "open_roles_read": 401,
    "error": "",
-   "live_in_pool": 31
+   "live_in_pool": 33
   },
   "Bank of America": {
    "tier": 1,
@@ -74,7 +74,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2967,
+   "open_roles_read": 2965,
    "error": "",
    "live_in_pool": 16
   },
@@ -98,7 +98,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 911,
+   "open_roles_read": 906,
    "error": "",
    "live_in_pool": 1
   },
@@ -106,7 +106,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 488,
+   "open_roles_read": 487,
    "error": "",
    "live_in_pool": 6
   },
@@ -204,7 +204,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 4
   },
   "MUFG": {
    "tier": 2,
@@ -242,9 +242,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 971,
+   "open_roles_read": 898,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 4
   },
   "TD Securities": {
    "tier": 1,
@@ -252,13 +252,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "BMO Capital Markets": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 424,
+   "open_roles_read": 423,
    "error": "",
    "live_in_pool": 2
   },
@@ -290,7 +290,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1054,
+   "open_roles_read": 1037,
    "error": "",
    "live_in_pool": 2
   },
@@ -330,7 +330,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1026,
+   "open_roles_read": 945,
    "error": "",
    "live_in_pool": 2
   },
@@ -338,7 +338,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1965,
+   "open_roles_read": 1933,
    "error": "",
    "live_in_pool": 1
   },
@@ -346,7 +346,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1218,
+   "open_roles_read": 1216,
    "error": "",
    "live_in_pool": 4
   },
@@ -362,7 +362,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1894,
+   "open_roles_read": 1893,
    "error": "",
    "live_in_pool": 0
   },
@@ -427,7 +427,7 @@
    "method": "icims",
    "ok": false,
    "open_roles_read": null,
-   "error": "504 Server Error: Gateway Time-out for url: https://careers-stifel.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+   "error": "HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_ifra",
    "live_in_pool": 11
   },
   "Baird": {
@@ -740,7 +740,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "BGC Group": {
    "tier": 2,
@@ -803,7 +803,7 @@
    "method": "icims",
    "ok": false,
    "open_roles_read": null,
-   "error": "504 Server Error: Gateway Time-out for url: https://careers-ice.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+   "error": "HTTPSConnectionPool(host='careers-ice.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=",
    "live_in_pool": 5
   },
   "Cboe Global Markets": {
@@ -867,7 +867,7 @@
    "method": "icims",
    "ok": false,
    "open_roles_read": null,
-   "error": "504 Server Error: Gateway Time-out for url: https://careers-sig.icims.com/jobs/search?ss=1&in_iframe=1&pr=0",
+   "error": "HTTPSConnectionPool(host='careers-sig.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=",
    "live_in_pool": 4
   },
   "Optiver": {
@@ -1378,7 +1378,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 283,
+   "open_roles_read": 278,
    "error": "",
    "live_in_pool": 9
   },
@@ -1458,7 +1458,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 741,
+   "open_roles_read": 740,
    "error": "",
    "live_in_pool": 27
   },

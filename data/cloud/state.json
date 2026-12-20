@@ -6836,13 +6836,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4488138447",
    "date_posted": "2026-12-19",
-   "age_days": 0
+   "age_days": 1
   },
   "76fcb391838034ac": {
    "id": "76fcb391838034ac",
@@ -6963,13 +6963,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4469448543",
    "date_posted": "2026-12-19",
-   "age_days": 0
+   "age_days": 1
   },
   "66048aee4742513c": {
    "id": "66048aee4742513c",
@@ -7373,31 +7373,26 @@
    "title": "Quantitative Trading & Research - EM Rates - Associate",
    "first_seen": "2026-11-23",
    "urls": {
-    "indeed": "https://JPMorganChase.contacthr.com/154175151",
     "linkedin": "https://www.linkedin.com/jobs/view/4488706601"
    },
    "sources": [
-    "indeed",
     "linkedin"
    ],
    "flags": [
     "absent-from-company-site",
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-20"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-01",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
-   "primary_url": "https://JPMorganChase.contacthr.com/154175151",
-   "date_posted": "2026-11-07",
-   "salary": "150,000-200,000 yearly",
-   "description": "**JOB DESCRIPTION**  \n  \n  \n\n**Team Overview**\n-----------------\n\nThe EM Rates Quantitative Trading team in New York is a dynamic team responsible for coordinating with the larger team to determine the desk's profitability. This team covers a wide range of responsibilities, including designing, trading, and execution strategies across **EM Rates products** — Bonds, Interest Rate Swaps (IRS), FX Swaps, and Repo on Government Bonds.\n\n**Job Summary**\n---------------\n\nAs an Analyst or Associate within Quantitative Trading & Research (QTR) EM Rates Quantitative Trading team, you will work as part of the QTR front-office team on the trading floor in Sao Paulo or New York. Given the dynamic nature of the environment, this role is tailored for an individual who is responsible, independent, and able to work in smooth coordination with the larger team to determine the desk's profitability. You will get a chance to cover a wide range of responsibilities, including designing trading and execution strategies for EM Rates products (Bonds, IRS, FX Swaps, and Repo Government Bonds); researching micro-patterns and trends; building, maintaining, and upgrading applications and tools; and supporting day-to-day operations.\n\n**Job Responsibilities**\n------------------------\n\n* Create, modify, and implement algorithmic orders to execute EM Rates products—Bonds, IRS, FX Swaps, and Repo Government Bonds—for clients and internal manual traders.\n* Work closely with Technology to develop scalable, low-latency infrastructure that meets business needs.\n* Leverage internal and non-public sources of liquidity to optimize electronic price discovery and hedging across EM Rates instruments.\n* Review, monitor, and track daily P&L from electronic market-making activity.\n* Contribute to the design and enhancement of electronic market-making trading systems across Bonds, IRS, FX Swaps, and Repo Government Bonds.\n* Perform statistical analysis of algorithmic order execution for internal use and to drive iterative improvements.\n* Understand and consistently follow the firm's approach and policies for managing risk in the EM Rates business, as well as applicable legal and regulatory requirements.\n\n**Required Qualifications, Capabilities, and Skills**\n-----------------------------------------------------\n\n* Demonstrate a strong interest in market microstructure and quantitative trading, with particular relevance to EM Rates products (Bonds, IRS, FX Swaps, and Repo Government Bonds).\n* Strong design and programming skills are essential, with a primary focus on object-oriented programming languages (**C++**, **Java**, **C#**, etc.) and **Python**.\n* Apply agile development practices within a front-office trading environment and exhibit excellent verbal and written communication skills, as the position involves frequent interaction with different teams across the firm, including many non-technical users.\n* Think strategically and creatively when faced with problems and opportunities, eagerly seeking new ways of doing things and understanding the benefits of leveraging the firm's scale.\n* Understanding of different types of risk and the ability to discuss in detail ways of managing those risks within EM Rates markets is required.\n* Ability to communicate concepts and ideas, both verbally and via documentation, and defend their validity while tailoring messages to different audiences.\n\n**Preferred Qualifications, Capabilities, and Skills**\n\n* A degree in Engineering, Mathematics, Physics, Computer Science, or an equivalent discipline\n* Direct experience with agile software methodologies.\n* Experience in macro markets, particularly EM Rates products such as Bonds, IRS, FX Swaps, and Repo on Government Bonds.\n* General trading concepts and terminology, is strongly preferred, as is experience working with electronic venues relevant to these products.\n* Demonstrated proficiency with AI-assisted coding tools (e.g., Copilot-style code generation and completion assistants)\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation",
-   "age_days": 24,
-   "closed_on": "2026-12-09",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4488706601",
+   "date_posted": "2026-12-20",
+   "age_days": 0
   },
   "87227b6496328b2e": {
    "id": "87227b6496328b2e",
@@ -8254,13 +8249,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4488024495",
    "date_posted": "2026-12-19",
-   "age_days": 0
+   "age_days": 1
   },
   "cf8cf37bde3f5175": {
    "id": "cf8cf37bde3f5175",
@@ -8371,13 +8366,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4484105599",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "7425f5b5eb8557fd": {
    "id": "7425f5b5eb8557fd",
@@ -11566,13 +11561,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4486215818",
    "date_posted": "2026-12-19",
-   "age_days": 0
+   "age_days": 1
   },
   "5a61b961c212785f": {
    "id": "5a61b961c212785f",
@@ -11738,13 +11733,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4484115180",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "d3e5028b016d9163": {
    "id": "d3e5028b016d9163",
@@ -11764,13 +11759,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4484535834",
    "date_posted": "2026-12-12",
-   "age_days": 7
+   "age_days": 8
   },
   "42020b3f2b65974b": {
    "id": "42020b3f2b65974b",
@@ -13910,7 +13905,7 @@
     "associate-title",
     "old-posting (46d)"
    ],
-   "location": "New York, New York",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-20",
@@ -17951,19 +17946,19 @@
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-20"
+   ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-10",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": 2,
    "on_watchlist": true,
-   "primary_url": "https://www.linkedin.com/jobs/view/4480680919",
-   "date_posted": "2026-11-25",
-   "age_days": 15,
-   "closed_on": "2026-12-18",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4480678991",
+   "date_posted": "2026-12-20",
+   "age_days": 0
   },
   "b834b746146d6369": {
    "id": "b834b746146d6369",
@@ -19187,13 +19182,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4467395633",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "5370dc723e3b5eee": {
    "id": "5370dc723e3b5eee",
@@ -19212,13 +19207,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4431543618",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "280385e3aa12cd8a": {
    "id": "280385e3aa12cd8a",
@@ -19348,13 +19343,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4470452707",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "dd41d1f2149d2949": {
    "id": "dd41d1f2149d2949",
@@ -19512,13 +19507,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4442239245",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "cac740a1352e949e": {
    "id": "cac740a1352e949e",
@@ -19562,13 +19557,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4471115441",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "fb90009b39f23971": {
    "id": "fb90009b39f23971",
@@ -19934,13 +19929,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4460493367",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "1fa45584dae76a56": {
    "id": "1fa45584dae76a56",
@@ -20218,13 +20213,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4480124150",
    "date_posted": "2026-12-19",
-   "age_days": 0
+   "age_days": 1
   },
   "82c55760febeeb05": {
    "id": "82c55760febeeb05",
@@ -20297,13 +20292,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4478816357",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "7f34b758c331e4e5": {
    "id": "7f34b758c331e4e5",
@@ -20322,13 +20317,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4462774128",
    "date_posted": "2026-12-19",
-   "age_days": 0
+   "age_days": 1
   },
   "6fcee4aa6a34626e": {
    "id": "6fcee4aa6a34626e",
@@ -21295,27 +21290,27 @@
    "title": "Account Executive, Velocity Platforms (Hunter)",
    "first_seen": "2026-11-29",
    "urls": {
-    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8267839"
+    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8304836"
    },
    "sources": [
     "greenhouse"
    ],
    "flags": [
-    "old-posting (62d)"
+    "old-posting (61d)"
    ],
-   "location": "Chicago, IL; New York, NY; San Francisco, CA",
+   "location": "New York, NY",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-20",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
-   "primary_url": "https://stripe.com/jobs/search?gh_jid=8267839",
+   "primary_url": "https://stripe.com/jobs/search?gh_jid=8304836",
    "ats_req_id": "See Opening ID",
    "ats_first_seen": "2026-11-29",
-   "date_posted": "2026-10-19",
+   "date_posted": "2026-10-20",
    "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Platform Sales team works with B2B Software Platforms to help them facilitate payments for their customers using our Stripe Connect product. Software Platforms, also known as B2B Indirect, are software platform businesses who serve other businesses. Platforms already using Stripe include Shopify, Lightspeed and Mindbody.\n\n As a key member to the Stripe Platforms team, you will manage and elevate relationships with a named account list while identifying new growth opportunities and ways Stripe can exceed expectations.\n\n What you’ll do \n\n As an Account Executive (New Business), you will create partnerships between Stripe and the most innovative and fastest-growing software platforms in the world by helping them to understand how Stripe’s online commerce infrastructure can make payments a competitive advantage for their businesses.\n\n Responsibilities \n\n Directly manage and nurture a named account list and develop account plans for winning and expanding business with upper middle market and enterprise companies\n\n Build and maintain key relationships with C-level executives, while orchestrating touchpoints with Stripe executives\n\n Contribute to shaping our platform partnership strategy and building repeatable processes and scaled engagement models\n\n Develop and execute outbound strategies to create and nurture opportunities\n\n Own the full sales cycle from lead to close for Startup, SMB and mid-market platforms\n\n Coordinate and support the implementation for sold platforms and ramp for their usage of Stripe products\n\n Lead and contribute to team projects to develop and refine our sales process\n\n Engage with Product and Engineering teams to help provide product feedback\n\n Who you are \n\n You are an adept salesperson and relationship manager capable of engaging in business-level and technical conversations at multiple levels of the organization, including the CTO, COO, and CFO. You have experience working with Startup, SMB and Mid-Market companies. You have an in-depth understanding of the buyer journey and can lead a complex, multi-party sale in a highly consultative manner. You are used to building value in competitive situations and enjoy working on products that require deep product understanding, combined with technical knowledge. You are naturally analytical and enjoy digging into business models and helping customers quantify their investment decisions. You get excited about prospecting, and are capable of independently leading a sales cycle from start to finish. Finally, you enjoy building – you like to actively participate in the development of our sales process, the articulation of our value proposition, and the creation of key tools and assets.\n\n If you’re motivated, smart, persistent, and a great teammate, we want to hear from you!\n\n Minimum requirements \n\n 2+ years of sales or prospecting experience, preferably at a technology company, with a track record of top performance\n\n Ability to understand complex technical ecosystems and build great relationships with technical customers\n\n Analytical ability to manage complex sales cycles, directly selling a technology product or service, preferably at an API-first company, with a record of top performance\n\n Experience managing projects with input from cross-functional teams, including managing user deployments and ramp timelines\n\n A knack for working well with a wide range of stakeholders, both internally and externally\n\n Ability and motivation to operate in a highly ambiguous and fast-paced environment\n\n Superior verbal and written communication skills\n\n Proven ability to close deals, manage a full sales cycle and meet or exceed sales targets\n\n Payments experience is preferred",
-   "age_days": 62
+   "age_days": 61
   },
   "14eadd947b89a1f4": {
    "id": "14eadd947b89a1f4",
@@ -21379,12 +21374,14 @@
    "title": "Large User Sales Managers, Platform Partnerships",
    "first_seen": "2026-11-29",
    "urls": {
-    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8368638"
+    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8209647"
    },
    "sources": [
     "greenhouse"
    ],
-   "flags": [],
+   "flags": [
+    "old-posting (93d)"
+   ],
    "location": "New York, NY; Chicago, IL or San Francisco, CA",
    "loc_bucket": "NYC",
    "track": "fulltime",
@@ -21392,12 +21389,12 @@
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
-   "primary_url": "https://stripe.com/jobs/search?gh_jid=8368638",
+   "primary_url": "https://stripe.com/jobs/search?gh_jid=8209647",
    "ats_req_id": "See Opening ID",
    "ats_first_seen": "2026-11-29",
-   "date_posted": "2026-11-10",
+   "date_posted": "2026-09-18",
    "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Platform Sales team is a highly consultative, enterprise sales team that is responsible for some of Stripe’s largest and fastest growing partners. Stripe helps software platforms offer more value to their customers by embedding Stripe’s powerful payments technology into their solution. As a Platform Sales Manager, you will play a critical role on our go-to-market leadership bench-- leading a team of AEs to make payments-as-a-service a competitive advantage for high-growth organizations.\n\n What you’ll do \n\n Drive sales growth through successful leadership, organizational planning, customer service and outstanding execution \n\n Oversee the expansion of Stripe’s footprint with global saas platforms\n\n Make hiring decisions, honing our ideal candidate profile and onboarding strategy\n\n Create structure and focus for GTM ideas and product sales campaigns that the product team is exploring. Drive execution and measurement. Analyze results and make recommendations for action in a timely manner.\n\n Define key sales support mechanisms, processes, and programs to meet the rapid growth of the business and achieve revenue attainment and market development objectives\n\n Build a world-class organization and write the playbook for the era of monetizing payments on platform\n\n Responsibilities \n\n Lead a team of sophisticated Existing Business, Platform AEs focused on expanding our global footprint with enterprise SaaS platforms\n\n Drive deal strategy and partner across the business to ensure healthy pipeline, funnel conversion, win rate, and margin preservation across the portfolio\n\n Effectively work cross-functionally across the organization to shape Stripe's product roadmap and drive best practices on selling and forecasting\n\n Engage with the largest strategic opportunities, leading executive relationships \n\n Being accountable for delivering revenue growth\n\n Who you are \n\n We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. \n\n Minimum requirements \n\n 12+ years of relevant enterprise sales experience\n\n 3+ years of people management experience\n\n Ability to hire, coach, and motivate a high-performance sales team\n\n Ability to articulate complex, technical concepts and translate them into business-relevant terms\n\n Demonstrated quantitative and analytical skills\n\n Preferred qualifications   \n\n Thrives in fast-paced settings with a high-level of autonomy and can create clarity and structure \n\n A knack for working well with a wide range of stakeholders, both internally and externally\n\n Experience scoping and managing strategic projects with input from cross-functional teams\n\n Prior experience in financial services, the payments industry, or with the card networks",
-   "age_days": 40
+   "age_days": 93
   },
   "58757f11f9715d4b": {
    "id": "58757f11f9715d4b",
@@ -21498,20 +21495,19 @@
    ],
    "flags": [
     "absent-from-company-site",
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-20"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-01",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4399805699",
-   "date_posted": "2026-11-29",
-   "age_days": 2,
-   "closed_on": "2026-12-09",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-20",
+   "age_days": 0
   },
   "4179a4a3883cc40f": {
    "id": "4179a4a3883cc40f",
@@ -21525,20 +21521,19 @@
     "linkedin"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-20"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-01",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4448214080",
-   "date_posted": "2026-11-28",
-   "age_days": 3,
-   "closed_on": "2026-12-09",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-20",
+   "age_days": 0
   },
   "4812ea2bd5158fdf": {
    "id": "4812ea2bd5158fdf",
@@ -21551,19 +21546,19 @@
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-20"
+   ],
    "location": "Jersey City, NJ, USA",
    "loc_bucket": "NJ-Hudson",
    "track": "fulltime",
-   "last_seen": "2026-11-30",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4452691365",
-   "date_posted": "2026-11-28",
-   "age_days": 2,
-   "closed_on": "2026-12-08",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-20",
+   "age_days": 0
   },
   "183aa7acbac5c513": {
    "id": "183aa7acbac5c513",
@@ -21582,13 +21577,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4488083198",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "9140d542de4685bb": {
    "id": "9140d542de4685bb",
@@ -21601,19 +21596,19 @@
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-20"
+   ],
    "location": "Brooklyn, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-11-29",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4479175606",
-   "date_posted": "2026-11-27",
-   "age_days": 2,
-   "closed_on": "2026-12-07",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-19",
+   "age_days": 1
   },
   "3aa3219df498a003": {
    "id": "3aa3219df498a003",
@@ -21626,19 +21621,19 @@
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-20"
+   ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-01",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4487315723",
-   "date_posted": "2026-11-28",
-   "age_days": 3,
-   "closed_on": "2026-12-09",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-20",
+   "age_days": 0
   },
   "8d9b6ae0e628c6d3": {
    "id": "8d9b6ae0e628c6d3",
@@ -21652,20 +21647,19 @@
     "linkedin"
    ],
    "flags": [
-    "absent-from-company-site"
+    "absent-from-company-site",
+    "reappeared 2026-12-20"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-11-30",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4462726330",
-   "date_posted": "2026-11-28",
-   "age_days": 2,
-   "closed_on": "2026-12-08",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-20",
+   "age_days": 0
   },
   "4fd38cda3762a426": {
    "id": "4fd38cda3762a426",
@@ -21696,32 +21690,28 @@
   },
   "72e3a1b8fc010851": {
    "id": "72e3a1b8fc010851",
-   "company": "StepStone Group LP",
+   "company": "StepStone Group",
    "title": "2027 Private Equity Analyst",
    "first_seen": "2026-11-29",
    "urls": {
-    "indeed": "https://grnh.se/6e8drlmh1us"
+    "linkedin": "https://www.linkedin.com/jobs/view/4452708938"
    },
    "sources": [
-    "indeed"
+    "linkedin"
    ],
    "flags": [
-    "reappeared 2026-12-09"
+    "reappeared 2026-12-20"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-12",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
-   "primary_url": "https://grnh.se/6e8drlmh1us",
-   "date_posted": "2026-12-09",
-   "salary": "112,500-112,500 yearly",
-   "description": "We are global private markets specialists delivering tailored investment solutions, advisory services, and impactful, data driven insights to the world's investors. Leveraging the power of our platform and our peerless intelligence across sectors, strategies, and geographies, we help identify the advantages and the answers our clients need to succeed.\n\n**Application deadline: Rolling basis**\n\n**Note:** **This role is part of StepStone's First STEP Program, our entry level early careers program designed for graduating undergraduate students. The anticipated start date for this position is August 2027.**\n\n**Position overview:**\n\nThe Private Equity Analyst will engage broadly in various areas of the private equity industry, including manager and fund diligence for StepStone's advisory practice, as well as diligence responsibilities for StepStone's asset management business lines (i.e., co-investment and secondaries practices).\n\n**Essential job functions:**\n\n* Work in a team environment with other investment team members to source, screen, and conduct due diligence on selected private equity fund managers, co-investments, and secondaries\n\n* Perform quantitative and qualitative research and financial modeling/analysis on companies and assets across industries and geographies\n\n* Interact with fund managers/portfolio company management teams to conduct in-depth portfolio and asset-level underwriting and analysis\n\n* Analyze PPMs, financial statements, and investment returns\n\n* Conduct reference calls as a part of manager and asset due diligence\n\n* Perform market research using publicly available information and proprietary databases to identify, quantify and analyze macroeconomic trends across a variety of industry sectors\n\n* Prepare due diligence materials and Investment Committee memos\n\n* Present recommendations to the investment team and the Firm's Investment Committee\n\n* Monitor the performance of the Firm's existing investments\n\n**Education and/or work experience requirements:**\n\n* Must be able to work legally in the U.S. without requiring visa sponsorship now or in the future\n\n* Undergraduate student graduating anywhere from December 2026 through June 2027\n\n* GPA of 3.5 or higher\n\n**Required knowledge, skills, and abilities:**\n\n* Excellent quantitative skills, including financial modeling, analytical and valuation skills for purpose of evaluating investment opportunities\n\n* Strong sense of risk/reward trade-offs, and an ability to display sound investment judgement\n\n* Self-starter, with strong ability to think creatively and conduct research to find solutions\n\n* Ability to communicate and present ideas effectively, both verbally and in writing\n\n* Capable of multi-tasking with strong attention to detail\n\n* Promote and demonstrate a positive, team-oriented attitude, with desire to work on various projects\n\n* High proficiency in Microsoft Word, Power Point and Excel\n* Fluent (written and spoken) English\n\n**Application deadline: Rolling basis**\n\n**Salary:** $112,500 annually\n\n**The salary is an estimate of pay for this position. Actual pay may vary depending on job-related factors that can include location, education, skill, and experience. The salary does not include any benefits or other forms of possible compensation that may be available to employees.**\n\n  \n\n#LI-Hybrid\n\n*At StepStone, we believe that our people are our most important asset and crucial to our success. We are an Equal Opportunity Employer that strives to create an environment that empowers our employees and allows them to be heard, regardless of title or tenure. Our organizational community features multiple Employment Resource Groups as well as mentorship programs to enhance the employee experience for all.*\n\n*As an Equal Opportunity Employer, StepStone does not discriminate on the basis of race, creed, color, religion, sex, national origin, citizenship status, age, disability, marital status, sexual orientation, gender identity, gender expression, genetic information or any other characteristic protected by law.*\n\n*Candidates must be at least 18 years old to apply.*\n\nDeveloping People at StepStone",
-   "age_days": 3,
-   "closed_on": "2026-12-20",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4452708938",
+   "date_posted": "2026-12-20",
+   "age_days": 0
   },
   "c6f609b5b53dfcec": {
    "id": "c6f609b5b53dfcec",
@@ -21862,20 +21852,19 @@
     "linkedin"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-20"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-01",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4480546817",
-   "date_posted": "2026-11-29",
-   "age_days": 2,
-   "closed_on": "2026-12-09",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-20",
+   "age_days": 0
   },
   "9abc5a55a75faa22": {
    "id": "9abc5a55a75faa22",
@@ -22262,19 +22251,19 @@
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-20"
+   ],
    "location": "Hoboken, NJ, USA",
    "loc_bucket": "NJ-Hudson",
    "track": "fulltime",
-   "last_seen": "2026-11-30",
-   "status": "stale",
+   "last_seen": "2026-12-20",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4452682619",
-   "date_posted": "2026-11-28",
-   "age_days": 2,
-   "closed_on": "2026-12-08",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-19",
+   "age_days": 1
   },
   "e43d43d9e9ec2ff2": {
    "id": "e43d43d9e9ec2ff2",
@@ -24386,13 +24375,15 @@
    "title": "Capital Markets Specialist I, Early Career",
    "first_seen": "2026-12-03",
    "urls": {
-    "greenhouse": "https://job-boards.greenhouse.io/affirm/jobs/8205833003"
+    "greenhouse": "https://job-boards.greenhouse.io/affirm/jobs/8205833003",
+    "linkedin": "https://www.linkedin.com/jobs/view/4495358843"
    },
    "sources": [
-    "greenhouse"
+    "greenhouse",
+    "linkedin"
    ],
    "flags": [],
-   "location": "New York, New York, United States",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-20",
@@ -33301,13 +33292,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4501571100",
    "date_posted": "2026-12-12",
-   "age_days": 2
+   "age_days": 8
   },
   "69284a28c459cff8": {
    "id": "69284a28c459cff8",
@@ -34885,13 +34876,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4502765834",
    "date_posted": "2026-12-15",
-   "age_days": 4
+   "age_days": 5
   },
   "33f075764d7d4d73": {
    "id": "33f075764d7d4d73",
@@ -36576,7 +36567,7 @@
    "first_seen": "2026-12-18",
    "urls": {
     "sitemap": "https://jobs.rbc.com/ca/en/job/RBCAA0088R0000195614EXTERNALENCA/Analyst-Associate-Bank-Loan-Finance-Desk",
-    "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195614&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195614%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3099a29b-fa7c-11f1-8618-75fa5ece79a5%26rx_job%3DR-0000195614%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T100406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+    "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195614&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195614%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3099a29b-fa7c-11f1-8618-75fa5ece79a5%26rx_job%3DR-0000195614%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261220T220406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
     "linkedin": "https://www.linkedin.com/jobs/view/4502051793"
    },
    "sources": [
@@ -36691,13 +36682,15 @@
    "title": "ETF Product Strategist",
    "first_seen": "2026-12-18",
    "urls": {
-    "sitemap": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260036323EXTERNALENGLOBAL/ETF-Product-Strategist"
+    "sitemap": "https://careers.usbank.com/global/en/job/UBNAGLOBAL20260036323EXTERNALENGLOBAL/ETF-Product-Strategist",
+    "linkedin": "https://www.linkedin.com/jobs/view/4504173347"
    },
    "sources": [
-    "sitemap"
+    "sitemap",
+    "linkedin"
    ],
    "flags": [],
-   "location": "New York, NY",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-20",
@@ -36869,7 +36862,7 @@
     "ashby"
    ],
    "flags": [],
-   "location": "New York; Mexico City; Buenos Aires; Bogota; São Paulo",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-20",
@@ -36901,13 +36894,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4504164201",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "87f4b6ba76752a13": {
    "id": "87f4b6ba76752a13",
@@ -36924,13 +36917,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4502490393",
    "date_posted": "2026-12-17",
-   "age_days": 2
+   "age_days": 3
   },
   "e703c9aa8f1a3821": {
    "id": "e703c9aa8f1a3821",
@@ -36994,7 +36987,7 @@
    "flags": [
     "associate-title"
    ],
-   "location": "New York, NY",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-20",
@@ -37161,13 +37154,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4390632582",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "87b6c33791f6b743": {
    "id": "87b6c33791f6b743",
@@ -37207,13 +37200,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4414922342",
    "date_posted": "2026-12-19",
-   "age_days": 0
+   "age_days": 1
   },
   "1132c9ad51570128": {
    "id": "1132c9ad51570128",
@@ -37299,13 +37292,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4470047135",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "cab10ccf5216fb16": {
    "id": "cab10ccf5216fb16",
@@ -37322,13 +37315,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4502484571",
    "date_posted": "2026-12-17",
-   "age_days": 2
+   "age_days": 3
   },
   "b4586c508c969ae9": {
    "id": "b4586c508c969ae9",
@@ -37370,13 +37363,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4452676647",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "f56857f11c159476": {
    "id": "f56857f11c159476",
@@ -37496,13 +37489,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4384748789",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "d2a9619451df8e10": {
    "id": "d2a9619451df8e10",
@@ -38033,13 +38026,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4502910730",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2
   },
   "a97741410b44e8fc": {
    "id": "a97741410b44e8fc",
@@ -38081,13 +38074,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4503390313",
    "date_posted": "2026-12-19",
-   "age_days": 0
+   "age_days": 1
   },
   "f350dc15beff0c9d": {
    "id": "f350dc15beff0c9d",
@@ -38238,22 +38231,26 @@
    "title": "Credit Risk Officer - Wealth Management - Analyst",
    "first_seen": "2026-12-19",
    "urls": {
-    "linkedin": "https://www.linkedin.com/jobs/view/4503915171"
+    "linkedin": "https://www.linkedin.com/jobs/view/4503915171",
+    "indeed": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/New-York-1-Columbus-Circle/Credit-Risk-Officer---Wealth-Management---Analyst_R0460873-1"
    },
    "sources": [
-    "linkedin"
+    "linkedin",
+    "indeed"
    ],
    "flags": [],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4503915171",
    "date_posted": "2026-12-18",
-   "age_days": 1
+   "age_days": 2,
+   "salary": "70,000-110,500 yearly",
+   "description": "**Job Description:**\n--------------------\n\n**Job Title** Credit Risk Officer - Wealth Management\n\n**Corporate Title** Analyst\n\n**Location** New York\n\n**Overview**\n\nDeutsche Bank's Private Bank business is one of the largest wealth managers worldwide. We offer our clients a broad range of traditional and alternative investment solutions, as well as comprehensive advice on all aspects of Wealth Management.\n\nAs a trusted partner of wealthy professionals and entrepreneurs, family offices and foundations, we create lasting value for clients.\n\nThe Private Bank specializes in developing bespoke solutions for our clients around the world. The Credit Risk Officer is responsible for handling approvals for all Private Bank related loan transactions, retained on balance sheet. You will be expected to support senior Credit Risk Officers to analyze and recommend approvals/declines, or new loan terms for proposed transactions for Private Bank Clients.\n\nAdditional tasks include monitoring counterparty credit limits, maintaining data integrity for all names and transactions in Risk systems, and ensuring compliance with regulations and internal policies and procedures.\n\n**What We Offer You**\n\n* A diverse and inclusive environment that embraces change, innovation, and collaboration.\n* A hybrid working model, allowing for in-office / work from home flexibility, generous vacation, personal and volunteer days\n* Employee Resource Groups support an inclusive workplace for everyone and promote community engagement\n* Competitive compensation packages including health and wellbeing benefits, retirement savings plans, parental leave, and family building benefits\nEducational resources, matching gift and volunteer programs  \n\n**What You’ll Do**\n\n* As an Analyst in the Credit Risk Management team covering the US Wealth Management business, your role will require carrying out independent assessment of the transactions that will include assessment of appropriateness of the loan structure and underlying collateral, securing the loan. Nature of the collateral would cover the following asset classes: marketable securities (equites, bonds, structured notes), commercial real estate, hedge fund units, limited partnership investments, residential real estate, aircraft, yacht, art etc\n* Based on the assessment, assign credit rating and prepare a credit memo with recommendation rationale\n* Diligently monitor the portfolio on an on-going basis and ensure pockets of risk within the portfolio are timely identified - be well aware of global, regional and local market events and their potential impact on the portfolio. Ensure portfolio quality remains satisfactory, and any risk concentrations and risk limits do not exceed defined risk appetite and are compliant with risk policies and regulations\nHelp in preparation of reports and portfolio analysis for auditors, regulators and senior management  \n\n  \n\n**Skills You’ll Need**\n\n* Educational qualification (preferably from Tier 1 college with strong academic record): Bachelor’s or Master’s degree in Engineering, Finance, Economics, Statistics, Science, MBA\n* Very strong Excel skills. Programming knowledge (Python / R / C++) will be an added advantage\n* Prior relevant experience in financial services / real estate industry will be preferable (though not a prerequisite)\n* Possesses analytical skills and an independent decision-maker mindset with ability to support or defend conclusions\nProven ability to leverage AI tools to enhance productivity, optimize workflows to solve business problems, while applying critical judgment to ensure responsible and ethical use of data and AI outputs  \n\n  \n\n**Skills That Will Help You Excel**\n\n* Strong self-motivation to learn and take pride in the quality of work delivered\n* Ability to learn quickly to be an adept user of proprietary software\n* Have an open mind and respect challenging views from stakeholders\nProgramming knowledge will be an added advantage  \n\n  \n\n**Expectations**\n\nIt is the Bank’s expectation that employees hired into this role will work in the New York City office in accordance with the Bank’s hybrid working model.\n\nDeutsche Bank provides reasonable accommodations to candidates and employees with a substantiated need based on disability and/or religion.\n\nThe salary range for this position in New York is $70,000 to $110,500. Actual salaries may be based on a number of factors including, but not limited to, a candidate’s skill set, experience, education, work location and other qualifications. Posted salary ranges do not include incentive compensation or any other type of renumeration.\n\n**Deutsche Bank Benefits**\n\nAt Deutsche Bank, we recognize that our benefit programs have a profound impact on our colleagues. That’s why we are focused on providing benefits and perks that enable our colleagues to live authentically and be their whole selves, at every stage of life. We provide access to physical, emotional, and financial wellness benefits that allow our colleagues to stay financially secure and strike balance between work and home. Click here to learn more!\n\nLearn more about your life at Deutsche Bank through the eyes of our current employees https://careers.db.com/life\n\nThe California Consumer Privacy Act outlines how companies can use personal information. If you are interested in receiving a copy of Deutsche Bank’s California Privacy Notice please email HR.Direct@DB.com .\n\n**#LI-HYBRID**\n\nWe strive for a culture in which we are empowered to excel together every day. This includes acting responsibly, thinking commercially, taking initiative and working collaboratively.\n\nTogether we share and celebrate the successes of our people. Together we are Deutsche Bank Group.\n\nWe welcome applications from all people and promote a positive, fair and inclusive work environment.\n\nQualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disabilit"
   },
   "5550eb5e1a724d7b": {
    "id": "5550eb5e1a724d7b",
@@ -38926,9 +38923,133 @@
    "salary": "70,000-105,000 yearly",
    "description": "Morgan Stanley is a leading global financial services firm providing a wide range of investment banking, securities, investment management and wealth management services. The Firm's employees serve clients worldwide including corporations, governments, and individuals from more than 1,200 offices in 43 countries. As a market leader, the talent and passion of our people is critical to our success. Together, we share a common set of values rooted in integrity, excellence, and strong team ethics. Morgan Stanley can provide a superior foundation for building a professional career - a place for people to learn, to achieve and grow. A philosophy that balances personal lifestyles, perspectives and needs is an important part of our culture.\n\n  \n  \n\nShareworks by Morgan Stanley is fulfilling a vision of becoming the global leader in equity-based (stock) incentive and share purchase savings plan management. We specialize in the delivery of complete web-based services for the full lifecycle of equity-based incentive and savings plans. Through our technically advanced Shareworks™ platform, Shareworks by Morgan Stanley is setting the industry's service standard for the administration and execution of all types of equity-based incentives and savings plans.\n\n  \n  \n\n**DEPARTMENT PROFILE:**\n\nExecutive Financial Services (“EFS”) supports transactions involving restricted or control stock, often involving Rule 144 Affiliates and Corporate Insiders. These transactions include Rule 10b5-1 Trading Plans, sales under Rule 144 or pursuant to prospectus registration, margining, hedging, gifting, money movement or legend removals for restricted stock. EFS conducts due diligence with Issuer counsel prior to the transaction, negotiates and implements 10b5-1 contracts, supports trade execution pursuant to the plan, and facilitates SEC filings, clearing and settlement of restricted trades. An important part of the service provided by EFS includes education and guidance to Financial Advisors (“FAs”), branch management, issuer counsel, corporate clients, Executive and C-Suite level participants, and other key stakeholders on SEC rules, equity plan administration and operational considerations. Our 10b5-1 team is #1 in our industry and seeks to provide affirmative defense solutions for trading plans for top executives and affiliates while delivering trusted, everyday excellence to Morgan Stanley clients.\n\n  \n  \n\n**POSITION SUMMARY:**\n\nThe Executive Services Specialist will be responsible for the adoption, implementation and ongoing management of 10b5-1 trading plans and other restricted stock transactions for new and established Issuers. This role serves as the face of E\\*Trade and Shareworks by Morgan Stanley to Executive and C-Suite level customers and requires daily interaction with executive clients, issuer executive teams, advisors and internal partners. The ideal candidate will bring proven experience supporting senior-level executives, a strong client-service orientation, and the ability to deliver white-glove, concierge-level service while meeting privacy, compliance and audit expectations. The Rule 10b5-1 Specialist is required to be licensed: SIE, Series 7 and Series 63.\n\n  \n  \n\n**RESPONSIBILITIES:**\n\n* Serve as a primary point of contact for executive-level participants, issuer executive teams, Financial Advisors, Executive Relationship Managers, Trade Desk, Specialist Teams and other cross-functional partners on 10b5-1 plans, restricted stock transactions and related equity plan matters.\n* Provide high-quality, responsive support through inbound and outbound calls and email inquiries, including responding to client questions, supporting plan administration, maintaining accurate EFS records, ensuring appropriate documentation of Rule 10b5-1 trading plans, and resolving or escalating complaints and complex service issues as appropriate.\n* Lead 10b5-1 plan implementation discussions with Executive Relationship Managers, Issuers and clients, advising on plan structuring and trade schedules while considering tax, legal, market, optical and operational considerations.\n* Support complex restricted stock and equity transaction activity, including Rule 144 filings, share gifting, money movement, clearing and settlement, option exercises, restricted stock vests, SARs and related administration.\n* Develop and maintain strong working knowledge of SEC rules, including Rule 10b5-1, Rule 144, Rule 10b-18 and Section 16, and provide educational support to FAs, clients and internal partners.\n* Identify opportunities to improve operational efficiency, strengthen service delivery, reduce risk and scale support for executive clients and issuer relationships.\n* Support Issuer and client prospects, speaking engagements and conferences as needed, including presenting Morgan Stanley’s capabilities and demonstrating understanding of plan administration operations.\n\n  \n  \n\n**Required Qualifications / Skills:**  \n\n* Bachelor’s degree required.\n* Current SIE, Series 7 and Series 63 licenses required.\n* MBA, CFA, Certified Equity Professional (CEP) or Equity Compensation Associate (ECA) designation preferred.\n* Proficiency with Microsoft Office Suite, including Excel and PowerPoint, required.\n* Prior experience in Capital Markets, Investment Banking/Origination, Wealth Management, Executive Services or Stock Plan Administration preferred.\n* Demonstrated success supporting clients in a high-touch service environment, including executive and C-Suite level clients.\n* Strong phone, email, presentation, negotiation and written communication skills.\n* Strong analytical, attention-to-detail, problem-solving and prioritization skills, with the ability to triage multiple tasks in a fast-paced, evolving environment.\n* Self-motivated and able to learn independently, exercise sound judgment and work with limited immediate supervision.\n* Positive, professional client-service orientation with enthusiasm for building strong relationships and deliverin",
    "age_days": 0
+  },
+  "bd49966cd0195140": {
+   "id": "bd49966cd0195140",
+   "company": "Oliver James",
+   "title": "Portfolio Strategy & Investment Risk",
+   "first_seen": "2026-12-20",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4502945234"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-20",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4502945234",
+   "date_posted": "2026-12-18",
+   "age_days": 2
+  },
+  "d9bd6b02f890940e": {
+   "id": "d9bd6b02f890940e",
+   "company": "Alvarez & Marsal",
+   "title": "Financial Planning & Analysis (FP&A) Analyst",
+   "first_seen": "2026-12-20",
+   "urls": {
+    "indeed": "https://careers.alvarezandmarsal.com/jobs/18591688"
+   },
+   "sources": [
+    "indeed"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-20",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://careers.alvarezandmarsal.com/jobs/18591688",
+   "date_posted": "2026-12-17",
+   "salary": "70,000-85,000 yearly",
+   "description": "Location: New York, NY, United States\n  \nDate Posted: Dec 17, 2026\n\n**Description**\n\n**About Alvarez & Marsal**\n\nAlvarez & Marsal (A&M) is a global consulting firm with entrepreneurial, action- and results-oriented professionals. We take a hands-on approach to solving our clients' problems and helping them reach their potential. A&M is different by design: we give people ownership and impact from day one, fuel development through real opportunity, and provide direct access to leaders who invest in our growth. Our culture celebrates independent thinkers and doers who positively impact clients and shape our industry. Guided by A&M's core values of Integrity, Quality, Objectivity, Fun, Personal Reward, and Inclusive Diversity, our collaborative, globally minded environment is why our people love working at A&M.\n\n**The Team**\n\nThe FP&A Analyst supports Managers of Financial Analysis, and senior leadership by preparing accurate financial reporting and analysis across multiple business units. This role builds foundational expertise in planning, forecasting, and variance analysis while partnering with Finance and cross-functional stakeholders to support informed decision-making.\n\n**How you will contribute**\n\n**Key Responsibilities**\n\n* Support the monthly financial close and business review processes, including preparing management reports and presentation materials.\n\n* Analyze monthly financial results, identify variances versus budget, forecast, and prior periods, and escalate key findings to senior team members for review and commentary.\n\n* Assist with annual compensation planning and year-end processes through data gathering, analysis, and report preparation.\n\n* Support the annual budgeting process and periodic forecasting cycles by updating models, compiling inputs, and running scenarios under the guidance of senior team members.\n\n* Respond to business unit requests for financial data and analysis, helping translate results into clear, usable information.\n\n* Maintain and help improve financial models, reports, and templates, identifying opportunities to increase accuracy and efficiency.\n\n* Perform data validation and reconciliations to ensure the integrity of reporting.\n\n* The year-end financial close and planning processes may necessitate longer work hours during peak periods.\n\n* Month-end close involves compressed timelines requiring timely and accurate execution.\n\n**Qualifications**\n\n* 1–3 years of experience in Financial Planning & Analysis, corporate finance, accounting, or a related analytical role. Internships and rotational programs will be considered.\n\n* Bachelor's degree in Finance, Accounting, Economics, or a related field required.\n\n* Strong analytical skills, including the ability to work with large data sets, identify trends, and summarize findings clearly.\n\n* Intermediate to advanced proficiency in Excel, including formulas, pivot tables, lookups, financial modeling, and variance analysis.\n\n* Experience with financial systems such as SAP and data analytics tools such as SQL and Power BI is preferred.\n\n* Familiarity with AI tools and prompt engineering to support financial analysis, reporting, and process improvement.\n\n* Strong time management skills, a proactive approach to problem-solving, and the ability to manage multiple priorities.\n\n**Your journey at A&M**\n\nAt A&M, professional growth is tied directly to performance, not tenure. Our people take on meaningful, hands-on work supported by a performance development process that rewards contribution and fosters a culture of meritocracy. Stretch roles, evolving business needs, and firm growth create ongoing opportunities for ownership and building new skills, while direct access to senior leaders provides mentorship and real-time coaching along the way. We also prioritize your wellbeing through comprehensive benefits and resources. Together, these elements create an environment where high-performing professionals can continue to grow and advance from day one.\n\nRegular employees working 30 or more hours per week are also entitled to participate in Alvarez & Marsal Holdings’ fringe benefits consisting of healthcare plans, flexible spending and savings accounts, life, AD&D, and disability coverages at rates determined periodically as well as a 401(k) retirement savings plan. Provided the eligibility requirements are met, employees will also receive an annual discretionary contribution to their 401(k) retirement savings plan from Alvarez & Marsal. Additionally, employees are eligible for paid time off including vacation, personal days, seventy-two (72) hours of sick time (prorated for part time employees), ten federal holidays, one floating holiday, and parental leave. The amount of vacation and personal days available varies based on tenure and role type.\n\nThe salary range is $70,000 - $85,000 annually, dependent on several variables including but not limited to education, experience, skills, and geography. In addition, A&M offers a discretionary bonus program which is based on a number of factors, including individual and firm performance. Please ask your recruiter for details.\n\n#LI-LP1\n\n**Culture & Values**\n--------------------\n\nAt Alvarez & Marsal, our core values of Integrity, Quality, Objectivity, Fun, Personal Reward, and Inclusive Diversity guide everything we do, shaping a culture rooted in entrepreneurship, impact, and integrity. We trust our people to take ownership early, contribute to meaningful challenges, and drive results that matter. We empower growth and champion diverse perspectives. Above all, we value doing the right thing. For those ready to roll up their sleeves, lead with integrity, and be difference makers, this is where it starts.\n\n**Equal Opportunity Employer**\n------------------------------\n\nIt is Alvarez & Marsal’s practice to provide and promote equal opportunity in employment, compensation, and other terms and conditions of employment without discrimination because of race, color, creed, religion, n",
+   "min_years": 1,
+   "age_days": 3
+  },
+  "b4136049c5b503d9": {
+   "id": "b4136049c5b503d9",
+   "company": "TD Securities",
+   "title": "Associate, Global Markets Credit - Commodities",
+   "first_seen": "2026-12-20",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4461283412"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "associate-title"
+   ],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-20",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4461283412",
+   "date_posted": "2026-12-20",
+   "age_days": 0
+  },
+  "7ced9cca1a048297": {
+   "id": "7ced9cca1a048297",
+   "company": "Analytic Recruiting Inc.",
+   "title": "Fixed Income Investment Risk & Analytics Associate",
+   "first_seen": "2026-12-20",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4500275372"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "associate-title"
+   ],
+   "location": "New York City Metropolitan Area",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-20",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4500275372",
+   "date_posted": "2026-12-19",
+   "age_days": 1
+  },
+  "10048f99123b866e": {
+   "id": "10048f99123b866e",
+   "company": "Mizuho",
+   "title": "Investment & Corporate Banking - Equity Capital Markets, Associate",
+   "first_seen": "2026-12-20",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4480547782"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "associate-title"
+   ],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-20",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4480547782",
+   "date_posted": "2026-12-20",
+   "age_days": 0
   }
  },
- "last_run": "2026-12-20T10:40:52.662040+00:00",
+ "last_run": "2026-12-20T22:59:05.819318+00:00",
  "programs": {
   "Goldman Sachs - New Analyst Program (Americas)": {
    "company": "Goldman Sachs",

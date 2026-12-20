@@ -5022,38 +5022,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "60690bf87c7f8dd6",
-  "company": "J.P. Morgan",
-  "title": "Quantitative Trading & Research - EM Rates - Associate",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "indeed": "https://JPMorganChase.contacthr.com/154175151",
-   "linkedin": "https://www.linkedin.com/jobs/view/4488706601"
-  },
-  "sources": [
-   "indeed",
-   "linkedin"
-  ],
-  "flags": [
-   "absent-from-company-site",
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://JPMorganChase.contacthr.com/154175151",
-  "date_posted": "2026-11-07",
-  "salary": "150,000-200,000 yearly",
-  "description": "**JOB DESCRIPTION**  \n  \n  \n\n**Team Overview**\n-----------------\n\nThe EM Rates Quantitative Trading team in New York is a dynamic team responsible for coordinating with the larger team to determine the desk's profitability. This team covers a wide range of responsibilities, including designing, trading, and execution strategies across **EM Rates products** — Bonds, Interest Rate Swaps (IRS), FX Swaps, and Repo on Government Bonds.\n\n**Job Summary**\n---------------\n\nAs an Analyst or Associate within Quantitative Trading & Research (QTR) EM Rates Quantitative Trading team, you will work as part of the QTR front-office team on the trading floor in Sao Paulo or New York. Given the dynamic nature of the environment, this role is tailored for an individual who is responsible, independent, and able to work in smooth coordination with the larger team to determine the desk's profitability. You will get a chance to cover a wide range of responsibilities, including designing trading and execution strategies for EM Rates products (Bonds, IRS, FX Swaps, and Repo Government Bonds); researching micro-patterns and trends; building, maintaining, and upgrading applications and tools; and supporting day-to-day operations.\n\n**Job Responsibilities**\n------------------------\n\n* Create, modify, and implement algorithmic orders to execute EM Rates products—Bonds, IRS, FX Swaps, and Repo Government Bonds—for clients and internal manual traders.\n* Work closely with Technology to develop scalable, low-latency infrastructure that meets business needs.\n* Leverage internal and non-public sources of liquidity to optimize electronic price discovery and hedging across EM Rates instruments.\n* Review, monitor, and track daily P&L from electronic market-making activity.\n* Contribute to the design and enhancement of electronic market-making trading systems across Bonds, IRS, FX Swaps, and Repo Government Bonds.\n* Perform statistical analysis of algorithmic order execution for internal use and to drive iterative improvements.\n* Understand and consistently follow the firm's approach and policies for managing risk in the EM Rates business, as well as applicable legal and regulatory requirements.\n\n**Required Qualifications, Capabilities, and Skills**\n-----------------------------------------------------\n\n* Demonstrate a strong interest in market microstructure and quantitative trading, with particular relevance to EM Rates products (Bonds, IRS, FX Swaps, and Repo Government Bonds).\n* Strong design and programming skills are essential, with a primary focus on object-oriented programming languages (**C++**, **Java**, **C#**, etc.) and **Python**.\n* Apply agile development practices within a front-office trading environment and exhibit excellent verbal and written communication skills, as the position involves frequent interaction with different teams across the firm, including many non-technical users.\n* Think strategically and creatively when faced with problems and opportunities, eagerly seeking new ways of doing things and understanding the benefits of leveraging the firm's scale.\n* Understanding of different types of risk and the ability to discuss in detail ways of managing those risks within EM Rates markets is required.\n* Ability to communicate concepts and ideas, both verbally and via documentation, and defend their validity while tailoring messages to different audiences.\n\n**Preferred Qualifications, Capabilities, and Skills**\n\n* A degree in Engineering, Mathematics, Physics, Computer Science, or an equivalent discipline\n* Direct experience with agile software methodologies.\n* Experience in macro markets, particularly EM Rates products such as Bonds, IRS, FX Swaps, and Repo on Government Bonds.\n* General trading concepts and terminology, is strongly preferred, as is experience working with electronic venues relevant to these products.\n* Demonstrated proficiency with AI-assisted coding tools (e.g., Copilot-style code generation and completion assistants)\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation",
-  "age_days": 24,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "87227b6496328b2e",
   "company": "Restaurant Associates",
   "title": "FOOD SERVICE WORKER (FULL TIME)",
@@ -12829,31 +12797,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "1994fc872f67b6ea",
-  "company": "Liquidnet (TP ICAP)",
-  "title": "Trade Services Analyst",
-  "first_seen": "2026-11-25",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4480678991"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-10",
-  "status": "stale",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4480680919",
-  "date_posted": "2026-11-25",
-  "age_days": 15,
-  "closed_on": "2026-12-18",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "0fcf5381499a8223",
   "company": "Coda Search│Staffing",
   "title": "Structured Products Specialist (CMBS)",
@@ -14613,163 +14556,6 @@
   "closed_why": "removed from company job system"
  },
  {
-  "id": "67a09d44025405f4",
-  "company": "J.P. Morgan",
-  "title": "Systematic Credit Trading - FICC ETF Trader - Associate",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4399805699"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "absent-from-company-site",
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4399805699",
-  "date_posted": "2026-11-29",
-  "age_days": 2,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "4179a4a3883cc40f",
-  "company": "Morgan Stanley",
-  "title": "Institutional Equity Division – Associate, Fund Services - Portfolio Analytics (New York)",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4448214080"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4448214080",
-  "date_posted": "2026-11-28",
-  "age_days": 3,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "4812ea2bd5158fdf",
-  "company": "T3 Global",
-  "title": "Derivatives Trader",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4452691365"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "Jersey City, NJ, USA",
-  "loc_bucket": "NJ-Hudson",
-  "track": "fulltime",
-  "last_seen": "2026-11-30",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4452691365",
-  "date_posted": "2026-11-28",
-  "age_days": 2,
-  "closed_on": "2026-12-08",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "9140d542de4685bb",
-  "company": "Baldor Specialty Foods, Inc.",
-  "title": "Seafood Sales Executive- Pierless Fish",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4479175606"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "Brooklyn, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-29",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4479175606",
-  "date_posted": "2026-11-27",
-  "age_days": 2,
-  "closed_on": "2026-12-07",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "3aa3219df498a003",
-  "company": "Morgan Stanley",
-  "title": "Registered Client Relationship Analyst",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4487315723"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4487315723",
-  "date_posted": "2026-11-28",
-  "age_days": 3,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "8d9b6ae0e628c6d3",
-  "company": "RBC Capital Markets",
-  "title": "Credit Algo Quant",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4462726330"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "absent-from-company-site"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-30",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4462726330",
-  "date_posted": "2026-11-28",
-  "age_days": 2,
-  "closed_on": "2026-12-08",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "4fd38cda3762a426",
   "company": "Jefferies",
   "title": "Equity Research Associate - Aerospace, Defense (A&D) and Airlines",
@@ -14794,35 +14580,6 @@
   "date_posted": "2026-11-27",
   "age_days": 2,
   "closed_on": "2026-12-07",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "72e3a1b8fc010851",
-  "company": "StepStone Group LP",
-  "title": "2027 Private Equity Analyst",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "indeed": "https://grnh.se/6e8drlmh1us"
-  },
-  "sources": [
-   "indeed"
-  ],
-  "flags": [
-   "reappeared 2026-12-09"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-12",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://grnh.se/6e8drlmh1us",
-  "date_posted": "2026-12-09",
-  "salary": "112,500-112,500 yearly",
-  "description": "We are global private markets specialists delivering tailored investment solutions, advisory services, and impactful, data driven insights to the world's investors. Leveraging the power of our platform and our peerless intelligence across sectors, strategies, and geographies, we help identify the advantages and the answers our clients need to succeed.\n\n**Application deadline: Rolling basis**\n\n**Note:** **This role is part of StepStone's First STEP Program, our entry level early careers program designed for graduating undergraduate students. The anticipated start date for this position is August 2027.**\n\n**Position overview:**\n\nThe Private Equity Analyst will engage broadly in various areas of the private equity industry, including manager and fund diligence for StepStone's advisory practice, as well as diligence responsibilities for StepStone's asset management business lines (i.e., co-investment and secondaries practices).\n\n**Essential job functions:**\n\n* Work in a team environment with other investment team members to source, screen, and conduct due diligence on selected private equity fund managers, co-investments, and secondaries\n\n* Perform quantitative and qualitative research and financial modeling/analysis on companies and assets across industries and geographies\n\n* Interact with fund managers/portfolio company management teams to conduct in-depth portfolio and asset-level underwriting and analysis\n\n* Analyze PPMs, financial statements, and investment returns\n\n* Conduct reference calls as a part of manager and asset due diligence\n\n* Perform market research using publicly available information and proprietary databases to identify, quantify and analyze macroeconomic trends across a variety of industry sectors\n\n* Prepare due diligence materials and Investment Committee memos\n\n* Present recommendations to the investment team and the Firm's Investment Committee\n\n* Monitor the performance of the Firm's existing investments\n\n**Education and/or work experience requirements:**\n\n* Must be able to work legally in the U.S. without requiring visa sponsorship now or in the future\n\n* Undergraduate student graduating anywhere from December 2026 through June 2027\n\n* GPA of 3.5 or higher\n\n**Required knowledge, skills, and abilities:**\n\n* Excellent quantitative skills, including financial modeling, analytical and valuation skills for purpose of evaluating investment opportunities\n\n* Strong sense of risk/reward trade-offs, and an ability to display sound investment judgement\n\n* Self-starter, with strong ability to think creatively and conduct research to find solutions\n\n* Ability to communicate and present ideas effectively, both verbally and in writing\n\n* Capable of multi-tasking with strong attention to detail\n\n* Promote and demonstrate a positive, team-oriented attitude, with desire to work on various projects\n\n* High proficiency in Microsoft Word, Power Point and Excel\n* Fluent (written and spoken) English\n\n**Application deadline: Rolling basis**\n\n**Salary:** $112,500 annually\n\n**The salary is an estimate of pay for this position. Actual pay may vary depending on job-related factors that can include location, education, skill, and experience. The salary does not include any benefits or other forms of possible compensation that may be available to employees.**\n\n  \n\n#LI-Hybrid\n\n*At StepStone, we believe that our people are our most important asset and crucial to our success. We are an Equal Opportunity Employer that strives to create an environment that empowers our employees and allows them to be heard, regardless of title or tenure. Our organizational community features multiple Employment Resource Groups as well as mentorship programs to enhance the employee experience for all.*\n\n*As an Equal Opportunity Employer, StepStone does not discriminate on the basis of race, creed, color, religion, sex, national origin, citizenship status, age, disability, marital status, sexual orientation, gender identity, gender expression, genetic information or any other characteristic protected by law.*\n\n*Candidates must be at least 18 years old to apply.*\n\nDeveloping People at StepStone",
-  "age_days": 3,
-  "closed_on": "2026-12-20",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -14950,33 +14707,6 @@
   "date_posted": "2026-12-09",
   "age_days": 3,
   "closed_on": "2026-12-20",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "5445abad5fb4cf33",
-  "company": "Mizuho",
-  "title": "Investment & Corporate Banking - ABS Origination – Associate",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4480546817"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4480546817",
-  "date_posted": "2026-11-29",
-  "age_days": 2,
-  "closed_on": "2026-12-09",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -15350,31 +15080,6 @@
   "primary_url": "https://www.linkedin.com/jobs/view/4429848890",
   "date_posted": "2026-11-29",
   "age_days": 1,
-  "closed_on": "2026-12-08",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "0247864bd1c50ff6",
-  "company": "T3 Global",
-  "title": "Proprietary Trader",
-  "first_seen": "2026-11-30",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4452682619"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "Hoboken, NJ, USA",
-  "loc_bucket": "NJ-Hudson",
-  "track": "fulltime",
-  "last_seen": "2026-11-30",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4452682619",
-  "date_posted": "2026-11-28",
-  "age_days": 2,
   "closed_on": "2026-12-08",
   "closed_why": "not seen on any board for 7+ days"
  },
