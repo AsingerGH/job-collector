@@ -1,34 +1,34 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-20T22:59:05.819318+00:00",
- "minutes": 14.9,
- "raw": 5921,
- "kept": 485,
- "live": 556,
- "new_today": 28,
+ "run_at": "2026-12-21T10:59:08.590155+00:00",
+ "minutes": 10.7,
+ "raw": 5459,
+ "kept": 342,
+ "live": 537,
+ "new_today": 2,
  "filter_reasons": {
-  "seniority": 343,
-  "ok": 485,
-  "function": 1334,
-  "internship-wrong-year": 70,
-  "experience": 65,
-  "location": 3624
+  "function": 1122,
+  "seniority": 297,
+  "ok": 342,
+  "internship-wrong-year": 32,
+  "experience": 61,
+  "location": 3605
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 356,
+   "rows": 239,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 13,
-   "errors": 9,
-   "rows": 390,
+   "ok": 2,
+   "errors": 3,
+   "rows": 60,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 29
+   "skipped": 46
   }
  },
  "ats_ok": 67,
@@ -44,7 +44,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 9
+   "live_in_pool": 8
   },
   "Morgan Stanley": {
    "tier": 1,
@@ -52,15 +52,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 13
+   "live_in_pool": 12
   },
   "J.P. Morgan": {
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 401,
+   "open_roles_read": 397,
    "error": "",
-   "live_in_pool": 33
+   "live_in_pool": 32
   },
   "Bank of America": {
    "tier": 1,
@@ -74,9 +74,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2965,
+   "open_roles_read": 2928,
    "error": "",
-   "live_in_pool": 16
+   "live_in_pool": 15
   },
   "Wells Fargo": {
    "tier": 1,
@@ -98,7 +98,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 906,
+   "open_roles_read": 831,
    "error": "",
    "live_in_pool": 1
   },
@@ -106,7 +106,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 487,
+   "open_roles_read": 472,
    "error": "",
    "live_in_pool": 6
   },
@@ -140,7 +140,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 6
+   "live_in_pool": 2
   },
   "Natixis": {
    "tier": 2,
@@ -180,13 +180,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 2
   },
   "ING": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 560,
+   "open_roles_read": 568,
    "error": "",
    "live_in_pool": 0
   },
@@ -196,7 +196,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Mizuho": {
    "tier": 1,
@@ -228,7 +228,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 3
   },
   "Daiwa Capital Markets": {
    "tier": 2,
@@ -242,7 +242,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 898,
+   "open_roles_read": 873,
    "error": "",
    "live_in_pool": 4
   },
@@ -258,7 +258,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 423,
+   "open_roles_read": 418,
    "error": "",
    "live_in_pool": 2
   },
@@ -290,7 +290,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1037,
+   "open_roles_read": 1068,
    "error": "",
    "live_in_pool": 2
   },
@@ -338,7 +338,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1933,
+   "open_roles_read": 1699,
    "error": "",
    "live_in_pool": 1
   },
@@ -346,9 +346,9 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1216,
+   "open_roles_read": 1213,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 3
   },
   "Fifth Third": {
    "tier": 2,
@@ -362,7 +362,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1893,
+   "open_roles_read": 1894,
    "error": "",
    "live_in_pool": 0
   },
@@ -514,7 +514,7 @@
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 146,
+   "open_roles_read": 144,
    "error": "",
    "live_in_pool": 2
   },
@@ -804,7 +804,7 @@
    "ok": false,
    "open_roles_read": null,
    "error": "HTTPSConnectionPool(host='careers-ice.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=",
-   "live_in_pool": 5
+   "live_in_pool": 4
   },
   "Cboe Global Markets": {
    "tier": 2,
@@ -858,7 +858,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 214,
+   "open_roles_read": 215,
    "error": "",
    "live_in_pool": 4
   },
@@ -874,7 +874,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 131,
+   "open_roles_read": 130,
    "error": "",
    "live_in_pool": 8
   },
@@ -882,7 +882,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 135,
+   "open_roles_read": 136,
    "error": "",
    "live_in_pool": 9
   },
@@ -1066,7 +1066,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 167,
+   "open_roles_read": 165,
    "error": "",
    "live_in_pool": 2
   },
@@ -1362,7 +1362,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 218,
+   "open_roles_read": 217,
    "error": "",
    "live_in_pool": 2
   },
@@ -1386,7 +1386,7 @@
    "tier": 2,
    "method": "lever",
    "ok": true,
-   "open_roles_read": 40,
+   "open_roles_read": 38,
    "error": "",
    "live_in_pool": 1
   },
@@ -1434,9 +1434,9 @@
    "tier": 2,
    "method": "lever",
    "ok": true,
-   "open_roles_read": 107,
+   "open_roles_read": 108,
    "error": "",
-   "live_in_pool": 10
+   "live_in_pool": 11
   },
   "Lincoln International": {
    "tier": 2,
@@ -1458,7 +1458,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 740,
+   "open_roles_read": 735,
    "error": "",
    "live_in_pool": 27
   },
@@ -1545,10 +1545,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "fa4ad6d709e1",
-   "changed": false,
+   "hash": "eb886e612c54",
+   "changed": true,
    "status_changed": false,
-   "chars": 7090,
+   "chars": 7070,
    "ok": true,
    "snippet": ""
   },
