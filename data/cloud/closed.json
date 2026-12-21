@@ -63,6 +63,38 @@
   "closed_why": "removed from company job system"
  },
  {
+  "id": "4c4a4acbc4205190",
+  "company": "DRW",
+  "title": "Quantitative Trading Analyst Intern",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "greenhouse": "https://job-boards.greenhouse.io/drweng/jobs/7668776"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "internship-not-summer",
+   "old-posting (161d)",
+   "quant-heavy?"
+  ],
+  "location": "Chicago, Illinois",
+  "loc_bucket": "Chicago",
+  "track": "internship",
+  "last_seen": "2026-12-21",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://job-boards.greenhouse.io/drweng/jobs/7668776",
+  "ats_req_id": "25362",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-07-13",
+  "description": "Our formula for success is to hire exceptional people, encourage their ideas and reward their results.\n\n As a Quantitative Trading Analyst Intern , you will gain exposure to the dynamic worlds of trading and technology in order to learn what it takes to become a successful and sustainable trader. You will work on a small team to combine the disciplines of technology, research and risk management to identify optimal trading and investment strategies within the regulatory framework through a series of project based assignments. At the conclusion of 10 weeks, you will have the opportunity to present your results to senior leadership at DRW. While your days will have you engrossed with complex quantitative trading projects, your evenings will be spent exploring the city with organized social events to truly discover what it’s like to live and work in Chicago, Greenwich & New York.\n\n How you will make an impact… \n\n Collaborate with senior traders, technologists and quantitative researchers by developing and improving trading strategies by working directly on the trading desk\n\n Identify and research in the development of cutting-edge market research projects using powerful analytic tools\n\n Market research projects vary from macroeconomic data curation and analysis to application of machine learning techniques to market tick data for automated trading\n\n Be given immediate responsibility through assignments like position tracking, calculating risk, and analyzing vital theoretical values\n\n What you bring to the team… \n\n Are pursuing a bachelor’s, master’s or PhD in mathematics, economics, physics, statistics, computer science or any engineering related field and have an expected graduation date between December 2027 and June 2028 \n\n Advanced quantitative, analytical and problem-solving skills and the ability to deploy those skills under time-sensitive situations\n\n Proficient programming in Python\n\n Are self-motivated, enjoy challenges and significant responsibility, and thrive in fast-paced, competitive environments\n\n A passion for the financial markets and a deep curiosity to explore new methodologies\n\n Strong communication skills to advocate your ideas in a clear and concise manner to the group\n\n What to expect during the internship \n\n Meaningful projects: Each project, advised by a trader, promotes a comprehensive learning experience and provides you with real-world work experience.\n\n Community: Throughout the summer, we host a variety of educational, social and team-building activities to explore the city, foster friendships and camaraderie.\n\n Housing: DRW provides fully furnished apartments located close to the office – making your morning commute as easy as possible.\n\n Mentorship: You’ll build a professional relationship with an experienced mentor in your field. Mentors and mentees meet to discuss goals, challenges and professional development and explore the city together at our mentor outings.\n\n Education: As the trading industry continually evolves, both in terms of new products and transaction methods, the future will present us with unique opportunities and challenges. You’ll complete an options course taught by an experienced trader and participate in a technology immersion course to better understand how technology and trading intersect.\n\n DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to operate in markets around the world.  We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading at our own risk. \n\n Headquartered in Chicago with offices throughout the U.S., Canada, Europe, and Asia, we trade a variety of asset classes including Fixed Income, ETFs, Equities, FX, Commodities and Energy across all major global markets. We have also leveraged our expertise and technology to expand into three non-traditional strategies: real estate, venture capital and cryptoassets. \n\n We operate with respect, curiosity and open minds. The people who thrive here share our belief that it’s not just what we do that matters–it's how we do it.  DRW is a place of high expectations, integrity, innovation and a willingness to challenge consensus.   \n\n The annual base salary for this position is $250,000.\n\n For more information about DRW's processing activities and our use of job applicants' data, please view our Privacy Notice at https://drw.com/privacy-notice . \n\n California residents, please review the California Privacy Notice for information about certain legal rights at  https://drw.com/california-privacy-notice . \n\n #LI-DNI",
+  "age_days": 161,
+  "closed_on": "2026-12-21",
+  "closed_why": "removed from company job system"
+ },
+ {
   "id": "bf0a42588a6c820d",
   "company": "Flow Traders",
   "title": "Quantitative Trading Intern Summer 2027",
@@ -1932,37 +1964,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "0187cc5b38e81b9a",
-  "company": "J.P. Morgan",
-  "title": "PricingDirect Evaluator - Securitized Products Group - Analyst",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809457",
-   "indeed": "https://JPMorganChase.contacthr.com/154226307"
-  },
-  "sources": [
-   "oracle",
-   "indeed"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-11-24",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809457",
-  "ats_req_id": "210809457",
-  "ats_first_seen": "2026-11-23",
-  "date_posted": "2026-11-16",
-  "description": "**JOB DESCRIPTION**  \n  \n  \n\nBe part of JPMorgan Chase that continuously grows! Through periods of volatility and uncertainty, market participants are always in need of independent, reliable, and accurate securities valuation services. With offices in New York, London, and Hong Kong, JPMorgan's PricingDirect employees serve our clients globally by providing them evaluated pricing on over two million fixed income securities and derivative instruments every day.\n\nAs an Analyst or Associate in our PricingDirect Securities Valuation SPG team, you will gain access to trading, research, analytics, and technology resources of JPMorgan Chase. You will be given the opportunity to combine your knowledge of financial concepts with your programming skills to manage large volumes of data for developing and maintaining accurate pricing models. You will leverage your product and market knowledge to identify growth areas, lead projects, and deliver results for your team and your clients. If you are results-oriented, intellectually curious, in pursuit of excellence, and enjoy working in a collaborative team environment where your contributions directly impact our business, you are encouraged to apply for this role.\n\n**Job responsibilities**\n\n* Daily generation of securities valuations for multiple market closes, entailing start-to-end ownership responsibilities, including: market data collection and analysis, price generation, quality control, and client interaction\n* Examine and develop new areas of product growth through independent self-guided research, interactions with clients, JPMorgan trading desks, research professionals, and technology teams\n* Continuously improve product and service quality through daily market surveillance, communication with market participants, data and financial analysis, review of process controls, and data quality assurance\n* Perform complex financial assignments, including quantitative and information/data analysis\n* Provide in-depth analysis of portfolios of securities, communicating in detail to colleagues and clients\n* Develop and maintain regular contact with trading desks, research teams, and other market participants\n* Address all client concerns in a timely and professional manner\n\n**Required qualifications, capabilities, and skills**\n\n* Bachelor's degree or higher in Finance, Mathematics, Statistics, Engineering, Economics, or similar\n* Firm understanding of principles of finance, mathematical, and/or statistical modeling\n* Strong qualitative and quantitative analytical skills with the ability to process large amounts of market information\n* Proficiency in Excel with Visual Basic coding experience and/or practical experience working with Python\n* Excellent communication skills to interact with clients, portfolio managers, traders, research, and sales\n* Clear, logical thinker with strong quantitative abilities\n\n**Preferred qualifications, capabilities, and skills**\n\n* Experience with RMBS/ABS/securitized products a strong plus\n* Experience in programming language such as Python, VBA, SQL, and high aptitude for learning new technologies\n* Detailed oriented, creative problem solver with ability to learn quickly, multi-task, and self-manage priorities under rapidly changing and flexible timelines\n* Ability to build effective working relationships and interact comfortably with a wide spectrum of counterparties, including fixed-income research teams, sales personnel, traders, portfolio managers, and technologists\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the ",
-  "age_days": 8,
-  "salary": "90,250-120,000 yearly",
-  "closed_on": "2026-12-02",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "7467478b26c6b4f2",
   "company": "Jane Street",
   "title": "Sales and Trading",
@@ -2142,6 +2143,39 @@
   "description": "Old Mission is a global proprietary trading firm that leverages state-of-the-art technology and research to identify and execute profitable trading strategies across multiple asset classes around the world. Our offices in Chicago, New York, and London are all composed of naturally-curious individuals who thrive in a team environment and constantly strive for improvement.\n\n\n\nAbout the Position\n\nWe’re looking to hire a Floor Trader to join our expanding team on the CBOE (Chicago Board Options Exchange). After completing our comprehensive new-grad training program and working closely with experienced traders, this individual will transition to the trading floor, operating in an open outcry environment as part of a collaborative team using our proprietary pricing strategies. The ideal candidate is competitive, driven, and thrives in a fast-paced, team-oriented setting.\n\n\n\nResponsibilities:\n\n - Responsible for verbally executing trades and building out our floor footprint\n\n - Communicate effectively with our traders upstairs and other floor traders\n\n - Responsible for creating and maintaining relationships with floor brokers\n\nRequired Skills:\n\n - Bachelor’s degree\n\n - Ability to make quick decisions under stressful situations with incomplete information\n\n - Outgoing and easy to get along with\n\n - Strong problem-solving skills, attention to detail, and the ability to multi-task\n\n - Good Risk management skills\n\n - Desire to win and constantly improve\n\n - Superior organizational and communication skills\n\nBenefits and Perks\n\n - Fully paid Medical, Dental, Vision, Disability, and Life Insurance\n\n - Fully stocked kitchen; free breakfast and lunch every day on-site\n\n - Tuition Reimbursement Program\n\n - 401(k) with employer match\n\n - Paid Vacation, Sick, and Parental leaves\n\n - Commuter and Flexible Spending Programs\n\nBase Salary Range \n\n$80,000 - $100,000 - Salaries are based on numerous factors such as skills, experience, and education. Our compensation package also includes a discretionary bonus and a comprehensive benefits program for full-time employees. For more information, reach out to your recruiter. \n\n\n\n \n\nOld Mission Capital is not accepting unsolicited resumes from any staffing/search firms. All resumes submitted by staffing/search firms to any employee at Old Mission Capital via-email, the Internet or directly without a valid signed search agreement will be deemed the sole property of Old Mission Capital, and no fee will be paid in the event the candidate is hired by Old Mission Capital.\n\nOld Mission is not accepting unsolicited resumes from any staffing/search firms. All resumes submitted by staffing/search firms to any employee at Old Mission via-email, the Internet or directly without a valid signed search agreement will be deemed the sole property of Old Mission, and no fee will be paid in the event the candidate is hired by Old Mission.",
   "age_days": 78,
   "closed_on": "2026-12-04",
+  "closed_why": "removed from company job system"
+ },
+ {
+  "id": "11e50f0d33aca515",
+  "company": "FalconX",
+  "title": "Trader",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "greenhouse": "https://job-boards.greenhouse.io/falconx/jobs/4734676005",
+   "linkedin": "https://www.linkedin.com/jobs/view/4468915211"
+  },
+  "sources": [
+   "greenhouse",
+   "linkedin"
+  ],
+  "flags": [
+   "old-posting (90d)"
+  ],
+  "location": "New York City, NY",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-21",
+  "status": "closed",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://job-boards.greenhouse.io/falconx/jobs/4734676005",
+  "ats_req_id": "783",
+  "ats_first_seen": "2026-11-23",
+  "date_posted": "2026-09-22",
+  "description": "Who are we? \n\n FalconX is a pioneering team of operators, investors, and builders committed to revolutionizing institutional access to the crypto markets. Operating at the intersection of traditional finance and  cutting-edge technology, FalconX addresses the industry's foremost challenges: Navigating the digital asset market can be complex and fragmented, with limited products and services that support trading strategies, structures, and liquidity found in conventional financial markets. As a comprehensive solution for all digital asset strategies from start to scale, FalconX operates as the connective tissue empowering clients with seamless navigation through the ever- evolving cryptocurrency landscape.\n\n Impact \n\n We are a leading market-making firm focused on providing liquidity in the rapidly evolving cryptocurrency markets. Utilizing advanced trading and risk systems, we operate across global crypto exchanges, offering deep liquidity and tight spreads in a variety of products. As we continue to grow, we are looking for a talented and driven junior trader to join our New York-based team. \n\n This is a full-time, in-person role covering trading operations from Saturday through Wednesday , and an excellent opportunity to join one of the leading sell-side crypto trading desks in the world. This role would likely transition to a M-F full-time trading position following a successful 18-month term covering Sa-W.\n\n Responsibilities: \n\n Trade and manage positions across various crypto spot and derivatives markets\n\n Coordinate closely with the global trading teams to maintain seamless 24/7 market coverage\n\n Ensure accurate trade capture and quality data flow in our risk systems\n\n Execute and maintain up-to-date position reconciliation with a high degree of accuracy and timeliness\n\n Compile and analyze metrics for trading\n\n Work closely with accounting and operations teams to ensure record accuracy and investigate discrepancies in a timely manner\n\n Qualifications: \n\n Bachelor's degree\n\n 1 - 4 years of experience in trading or trading support experience at a bank, proprietary trading firm, or market-making firm. Crypto experience a plus\n\n Basic understanding of options theory and greek risks\n\n Coding skills (Python, SQL) are desirable but not mandatory\n\n Strong interest in crypto and macroeconomic markets\n\n Personal experience using various blockchain protocols and understanding of crypto liquidity conditions\n\n Excellent written and verbal communication skills\n\n Team-oriented\n\n Compensation \n\n Base pay for this role is expected to be between $106,000 - $167,000 USD for New York City. This expected base pay range is based on information at the time this post was generated. This role will also be eligible for other forms of compensation such as a performance linked bonus, equity, and a competitive benefits package. Actual compensation for a successful candidate will be determined based on a number of factors such as location, skillset, experience, and qualifications.\n\n Notice at Collection and Privacy Policy \n\n Applicants located in California and/or applying to a role based in California, please refer to our Notice at Collection and Privacy Policy here .\n\n Inclusivity Statement \n\n FalconX is committed to building a diverse, inclusive, equitable, and safe workspace for all people. Our roles are intended for people from all walks of life. We encourage all those interested in applying to our organization to submit an application regardless if you are missing some of the listed background requirements, skills, or experiences!\n\n As part of our commitment to inclusivity, FalconX would like to acknowledge that the EEOC survey has limited potential responses that you can select. For legal reasons, FalconX must use this language to align with federal requirements, however, we want to ensure that you are able to provide a response to our own voluntary survey questions about your identity that best aligns with your most true self.\n\n FalconX is an equal opportunity employer and will not discriminate against an applicant or employee based on race, color, religion, national origin, ancestry, ethnicity, sex (including gender, pregnancy, sexual orientation, and gender identity), age, physical or mental disability, veteran or military status, genetic information, citizenship, or any other legally-recognized protected basis under federal, state, or local law. \n\n Applicants with disabilities may be entitled to reasonable accommodation under the Americans with Disabilities Act and other applicable state or local laws. A reasonable accommodation is a change in the way things are normally done which will ensure an equal employment opportunity without imposing undue hardship on FalconX. Please inform FalconX’s People team at recruiting@falconx.io, if you need assistance with participating in the application process.",
+  "min_years": 1,
+  "age_days": 90,
+  "closed_on": "2026-12-21",
   "closed_why": "removed from company job system"
  },
  {
@@ -10311,6 +10345,39 @@
   "min_years": 2,
   "age_days": 39,
   "closed_on": "2026-12-15",
+  "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "55106a152f66ba3b",
+  "company": "Citi",
+  "title": "Registered Client Service Associate Bilingual in Spanish and English",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "sitemap": "https://jobs.citi.com/job/new-york/registered-client-service-associate-bilingual-in-spanish-and-english/287/102473359920"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [
+   "asks-2yrs",
+   "associate-title",
+   "old-posting (56d)"
+  ],
+  "location": "New York, NY",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-21",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.citi.com/job/new-york/registered-client-service-associate-bilingual-in-spanish-and-english/287/102473359920",
+  "ats_req_id": "261005253",
+  "ats_first_seen": "2026-11-24",
+  "date_posted": "2026-10-26",
+  "description": "The Licensed Client Service Associate is a developing professional role which integrates in-depth specialty knowledge with a solid understanding of industry standards and practices; demonstrates good understanding of how the team and area integrate with others in accomplishing the objectives of the subfunction/ job family. Applies analytical thinking and knowledge of data analysis tools and methodologies. Breaks down information in a systematic and communicable manner. Developed communication and diplomacy skills are required in order to exchange potentially complex/sensitive information. Moderate but direct impact through close contact with the businesses' core activities. Quality and timeliness of service provided will affect the effectiveness of own team and other closely related teams.\n\n Responsibilities: \n Deliver wealth management services to clients with guidance from the Banker teams.\n Appropriately assess risk when business decisions are made, demonstrating particular consideration for the firm's reputation and safeguarding Citigroup, its clients and assets, by driving compliance with applicable laws, rules and regulations, adhering to Policy, applying sound ethical judgment regarding personal behavior, conduct and business practices, and escalating, managing and reporting control issues with transparency.\n\n Qualifications: \n 2-5 years relevant experience\n Ability to manage multiple concurrent deadlines with strong organizational and time management skills per the needs of banker teams and clients\n Ability to problem solve and analyze data with demonstration of attention to detail\n Strong verbal and written communication skills\n Client facing experience; strong background and interest in the fields of operations and compliance; previous sales referral experience Knowledge of investments, banking, and credit products\n US: Licenses: Series 7/63 or 7/66 required\n Bilingual in Spanish and English\n\n Education: \n Bachelor's/University degree or equivalent experience\n\n ------------------------------------------------------ \n Job Family Group: \nPrivate Client Coverage ------------------------------------------------------ \n Job Family: \nClient Services ------------------------------------------------------ \n Time Type: \nFull time ------------------------------------------------------ \n Primary Location: \nNew York New York United States ------------------------------------------------------ \n Primary Location Full Time Salary Range: \n$78,320.00 - $109,280.00 \nIn addition to salary, Citi’s offerings may also include, for eligible employees, discretionary and formulaic incentive and retention awards. Citi offers competitive employee benefits, including: medical, dental & vision coverage; 401(k); life, accident, and disability insurance; and wellness programs. Citi also offers paid time off packages, including planned time off (vacation), unplanned time off (sick leave), and paid holidays. For additional information regarding Citi employee benefits, please visit citibenefits.com. Available offerings may vary by jurisdiction, job level, and date of hire.\n ------------------------------------------------------ \n Most Relevant Skills \nPlease see the requirements listed above. ------------------------------------------------------\n Other Relevant Skills \nFor complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------\n Anticipated Posting Close Date: \nNov 02, 2026 ------------------------------------------------------\n Automated Processing and AI \n\n We use automated processing, including artificial intelligence, for our legitimate business interests (or our reasonable and appropriate business purposes) to identify and align the candidate's skills and abilities with a specific job opening. Additionally, if you so choose, or consent, we can match your skills and abilities to other suitable roles at Citi.\n\n Importantly, all our hiring processes and decisions, including determining your suitability for a role, are conducted, checked, and decided by individuals. Our automated processing and AI do not involve relying on automatic or autonomous decision-making. Please refer to any Jurisdictional Considerations, with specific provisions for your country (where relevant) for further details.\n\n Illinois residents – AI Notice and Right \n ------------------------------------------------------\n Citi is an equal opportunity employer, and qualified candidates will receive consideration without regard to their race, color, religion, sex, sexual orientation, gender identity, national origin, disability, status as a protected veteran, or any other characteristic protected by law. \n\n If you are a person with a disability and need a reasonable accommodation to use our search tools and/or apply for a career opportunity review Accessibility at Citi .\n\nView Citi’s EEO Policy Statement and the Know Your Rights poster.",
+  "min_years": 2,
+  "age_days": 56,
+  "closed_on": "2026-12-21",
   "closed_why": "removed from company careers site"
  },
  {
