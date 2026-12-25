@@ -101,15 +101,17 @@
    "title": "Trader",
    "first_seen": "2026-11-23",
    "urls": {
-    "greenhouse": "https://job-boards.greenhouse.io/drweng/jobs/8302917"
+    "greenhouse": "https://job-boards.greenhouse.io/drweng/jobs/8302917",
+    "linkedin": "https://www.linkedin.com/jobs/view/4482063574"
    },
    "sources": [
-    "greenhouse"
+    "greenhouse",
+    "linkedin"
    ],
    "flags": [
     "old-posting (65d)"
    ],
-   "location": "Chicago",
+   "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-25",
@@ -139,7 +141,7 @@
    "flags": [
     "old-posting (154d)"
    ],
-   "location": "chicago",
+   "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-25",
@@ -2482,24 +2484,24 @@
    "title": "Emerging Markets Credit Research Analyst - Aegon AM",
    "first_seen": "2026-11-23",
    "urls": {
-    "linkedin": "https://www.linkedin.com/jobs/view/4481983890"
+    "linkedin": "https://www.linkedin.com/jobs/view/4496642995"
    },
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-25"
+   ],
    "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-11-23",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
-   "primary_url": "https://www.linkedin.com/jobs/view/4481983890",
-   "date_posted": "2026-11-21",
-   "age_days": 2,
-   "closed_on": "2026-12-01",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4496642995",
+   "date_posted": "2026-12-23",
+   "age_days": 2
   },
   "5c508a245a39f92b": {
    "id": "5c508a245a39f92b",
@@ -2561,24 +2563,24 @@
    "title": "Research Analyst II - Aegon AM",
    "first_seen": "2026-11-23",
    "urls": {
-    "linkedin": "https://www.linkedin.com/jobs/view/4480743119"
+    "linkedin": "https://www.linkedin.com/jobs/view/4496666001"
    },
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-25"
+   ],
    "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-11-23",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
-   "primary_url": "https://www.linkedin.com/jobs/view/4480743119",
-   "date_posted": "2026-11-21",
-   "age_days": 2,
-   "closed_on": "2026-12-01",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4496666001",
+   "date_posted": "2026-12-23",
+   "age_days": 2
   },
   "6031362ce6266723": {
    "id": "6031362ce6266723",
@@ -6543,20 +6545,18 @@
    ],
    "flags": [
     "associate-title",
-    "reappeared 2026-12-04"
+    "reappeared 2026-12-25"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-05",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4454482566",
-   "date_posted": "2026-12-03",
-   "age_days": 2,
-   "closed_on": "2026-12-13",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-25",
+   "age_days": 0
   },
   "c1faf4c0efb7fe91": {
    "id": "c1faf4c0efb7fe91",
@@ -6797,7 +6797,7 @@
     "asks-2yrs",
     "old-posting (219d)"
    ],
-   "location": "New York, NY, USA",
+   "location": "New York",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-25",
@@ -15459,27 +15459,27 @@
    "title": "Investigator",
    "first_seen": "2026-11-24",
    "urls": {
-    "sitemap": "https://careers.cboe.com/us/en/job/R-4838/Investigator"
+    "sitemap": "https://careers.cboe.com/us/en/job/R-4837/Investigator"
    },
    "sources": [
     "sitemap"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-25"
+   ],
    "location": "Chicago, Illinois",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-17",
-   "status": "closed",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 2,
    "on_watchlist": true,
-   "primary_url": "https://careers.cboe.com/us/en/job/R-4838/Investigator",
-   "ats_req_id": "R-4838",
-   "ats_first_seen": "2026-11-24",
-   "date_posted": "2026-11-18",
-   "description": "Job Description:\n Building trusted markets — powered by our people. \n\n At Cboe Global Markets, we inspire our people to solve complex challenges together because what we do matters. We provide the financial infrastructure that powers the global economy. As a leading provider of market infrastructure and tradable products, Cboe delivers cutting-edge trading, clearing and investment solutions to market participants around the world.\n\n We’re building inclusive ways to support professional and personal development while strengthening the trust we’ve earned as a global market leader. Our teams are empowered to share ideas, actively pursue them and bring on a challenge. As champions of internal mobility and access to opportunity, we encourage our people to “go for it” and equip our managers with the training to coach their teams to the next level. Our Associate Resource Groups champion diversity, equity and inclusion, giving employees a safe space to network, share ideas and create opportunities.\n\n Sound like the place for you? Join us!\n\n Our Team: \n The Cboe Regulatory Division is responsible for the oversight of the markets for which it has regulatory responsibility and market participants. The Division endeavors to achieve this goal through effective and efficient surveillance, examination, and investigative programs aimed at detecting and disciplining or preventing violative or otherwise inappropriate behavior.\n\n The Division is actively seeking a highly motivated individual to join our options investigations team and perform investigative activities to assist in determinations regarding possible violations of Cboe, Cboe C2, Cboe BZX, and Cboe EDGX Options Exchange (collectively, the “Exchanges”) Rules and other applicable rules and regulations governing Exchange Members and Trading Permit Holders (“TPH”).\n\n Location Overview   \n Cboe HQ is located in the historic Old Post Office district, it’s a landmark that blends classic architecture with modern amenities. The building features expansive spaces with high ceilings and large windows, offering an abundance of natural light and panoramic views of the city skyline and the Chicago River.  \n\n With its prime location in the heart of downtown, the OPO Building provides easy access to major transportation hubs, including Union Station and multiple CTA lines, making it convenient for commuters. The building is home to a variety of amenities, including restaurants, a fitness center, and collaborative workspaces, creating a vibrant and dynamic work environment in one of Chicago's most iconic areas.  \n\n PLEASE NOTE: To support strong partnership and team connection, this role follows a four day in office work model. \n\n What You’ll Do: \n Options Investigators in the Division are responsible for conducting focused investigations of trading activities on the Exchanges to detect possible violations of Exchange Rules, By-Laws, and interpretations and policies, and the SEC rules and regulations thereunder, or other improper activities.\n\n In this role, you can expect to:\n Independently manage investigations from inception to conclusion and completing investigation steps in a timely manner that meet expected guidelines\n Build and maintain a thorough understanding of the Exchanges trading and regulatory environments, as well as the broader securities industry, in areas such as markets, products, relevant rules and regulations, technologies and systems, processes and operational methodologies, and investigative techniques, while contributing to the creation of new investigative processes that address potential regulatory concerns\n Evaluate and analyze matters to identify potential violations as well as the types of evidence, including data and information, necessary to determine whether the activity in question was violative or otherwise improper via thorough research, collection of evidence and fact-finding\n Evaluate and analyze evidence to conclude sufficiency with respect to suspected violations through case law and/or precedent to determine whether non-disciplinary or disciplinary actions are warranted. Recommend appropriate disposition to management for review.\n Prepare investigative reports detailing findings in a clear, cohesive manner supported by factual evidence and analysis. Utilize Division guidelines for style and form; present work that is complete and requires minimal revisions.\n Assist in taking on-the-record testimonies, as required\n Present case information to management and Enforcement committees, including formal disciplinary proceedings\n Professionally interact with internal regulatory staff and external contacts, such as Members, other Self-Regulatory Organizations, and the SEC\n Collaborate and communicate with cross-functional teams, particularly the Options Surveillance and Enforcement team to enhance or create solutions\n Actively participate in team projects, discussions and problem solving\n Actively participate in training/continuing education opportunities and meetings\n\n What You’ll Need: \n Bachelor's Degree\n Two years of Industry experience preferred\n Strong affinity with financial markets\n Highly self-motivated and driven\n Excellent communication and teamwork skills\n Exceptional written, analytical, and research skills\n Strong organizational and planning skills\n Must be proficient in MS-Office suite, including Excel\n Experience in a regulatory, compliance, and/or legal environment is preferred\n\n Benefits and Perks of working for Cboe Global Markets  \n We value the total wellbeing of our people – including health, financial, personal and social wellness. We believe standard benefits like health insurance and fair pay are a given at any organization. Still, you should know we offer: \n Fair and competitive salary and incentive compensation packages with an upside for overachievement  \n Generous paid time off, including vacation, personal days, sick days and annual community service days  \n Health, dental and vision benefits, includin",
-   "age_days": 29,
-   "closed_on": "2026-12-17",
-   "closed_why": "removed from company careers site"
+   "primary_url": "https://careers.cboe.com/us/en/job/R-4837/Investigator",
+   "ats_req_id": "R-4837",
+   "ats_first_seen": "2026-12-25",
+   "date_posted": "2026-12-25",
+   "description": "Job Description:\n Building trusted markets — powered by our people. \n At Cboe Global Markets, we inspire our people to solve complex challenges together because what we do matters. We provide the financial infrastructure that powers the global economy. As a leading provider of market infrastructure and tradable products, Cboe delivers cutting-edge trading, clearing and investment solutions to market participants around the world.\n\n We’re building inclusive ways to support professional and personal development while strengthening the trust we’ve earned as a global market leader. Our teams are empowered to share ideas, actively pursue them and bring on a challenge. As champions of internal mobility and access to opportunity, we encourage our people to “go for it” and equip our managers with the training to coach their teams to the next level. Our Associate Resource Groups champion diversity, equity and inclusion, giving employees a safe space to network, share ideas and create opportunities.\n\n Sound like the place for you? Join us!\n\n Our Team: \n The Cboe Regulatory Division is responsible for the oversight of the markets for which it has regulatory responsibility and market participants. The Division endeavors to achieve this goal through effective and efficient surveillance, examination, and investigative programs aimed at detecting and disciplining or preventing violative or otherwise inappropriate behavior.\n\n The Division is actively seeking a highly motivated individual to join our options investigations team and perform investigative activities to assist in determinations regarding possible violations of Cboe, Cboe C2, Cboe BZX, and Cboe EDGX Options Exchange (collectively, the “Exchanges”) Rules and other applicable rules and regulations governing Exchange Members and Trading Permit Holders (“TPH”).\n\n Location Overview   \n Cboe HQ is located in the historic Old Post Office district, it’s a landmark that blends classic architecture with modern amenities. The building features expansive spaces with high ceilings and large windows, offering an abundance of natural light and panoramic views of the city skyline and the Chicago River.  \n\n With its prime location in the heart of downtown, the OPO Building provides easy access to major transportation hubs, including Union Station and multiple CTA lines, making it convenient for commuters. The building is home to a variety of amenities, including restaurants, a fitness center, and collaborative workspaces, creating a vibrant and dynamic work environment in one of Chicago's most iconic areas.  \n\n PLEASE NOTE: To support strong partnership and team connection, this role follows a four day in office work model. \n\n What You’ll Do: \n Options Investigators in the Division are responsible for conducting focused investigations of trading activities on the Exchanges to detect possible violations of Exchange Rules, By-Laws, and interpretations and policies, and the SEC rules and regulations thereunder, or other improper activities.\n\n In this role, you can expect to:\n Independently manage investigations from inception to conclusion and completing investigation steps in a timely manner that meet expected guidelines\n Build and maintain a thorough understanding of the Exchanges trading and regulatory environments, as well as the broader securities industry, in areas such as markets, products, relevant rules and regulations, technologies and systems, processes and operational methodologies, and investigative techniques, while contributing to the creation of new investigative processes that address potential regulatory concerns\n Evaluate and analyze matters to identify potential violations as well as the types of evidence, including data and information, necessary to determine whether the activity in question was violative or otherwise improper via thorough research, collection of evidence and fact-finding\n Evaluate and analyze evidence to conclude sufficiency with respect to suspected violations through case law and/or precedent to determine whether non-disciplinary or disciplinary actions are warranted. Recommend appropriate disposition to management for review.\n Prepare investigative reports detailing findings in a clear, cohesive manner supported by factual evidence and analysis. Utilize Division guidelines for style and form; present work that is complete and requires minimal revisions.\n Assist in taking on-the-record testimonies, as required\n Present case information to management and Enforcement committees, including formal disciplinary proceedings\n Professionally interact with internal regulatory staff and external contacts, such as Members, other Self-Regulatory Organizations, and the SEC\n Collaborate and communicate with cross-functional teams, particularly the Options Surveillance and Enforcement team to enhance or create solutions\n Actively participate in team projects, discussions and problem solving\n Actively participate in training/continuing education opportunities and meetings\n\n What You’ll Need: \n Bachelor's Degree\n Two years of Industry experience preferred\n Strong affinity with financial markets\n Highly self-motivated and driven\n Excellent communication and teamwork skills\n Exceptional written, analytical, and research skills\n Strong organizational and planning skills\n Must be proficient in MS-Office suite, including Excel\n Experience in a regulatory, compliance, and/or legal environment is preferred\n\n Benefits and Perks of working for Cboe Global Markets  \n We value the total wellbeing of our people – including health, financial, personal and social wellness. We believe standard benefits like health insurance and fair pay are a given at any organization. Still, you should know we offer: \n Fair and competitive salary and incentive compensation packages with an upside for overachievement  \n Generous paid time off, including vacation, personal days, sick days and annual community service days  \n Health, dental and vision benefits, including",
+   "age_days": 0
   },
   "8e51d3b08a71a8d2": {
    "id": "8e51d3b08a71a8d2",
@@ -15684,15 +15684,17 @@
    "title": "2027 Summer Internship Program – Trading, New York",
    "first_seen": "2026-11-24",
    "urls": {
-    "sitemap": "https://careers.brevanhoward.com/gb/en/job/BHABHAGBJR101583EXTERNALENGB/2027-Summer-Internship-Program-Trading-New-York"
+    "sitemap": "https://careers.brevanhoward.com/gb/en/job/BHABHAGBJR101583EXTERNALENGB/2027-Summer-Internship-Program-Trading-New-York",
+    "linkedin": "https://www.linkedin.com/jobs/view/4465642236"
    },
    "sources": [
-    "sitemap"
+    "sitemap",
+    "linkedin"
    ],
    "flags": [
     "quant-heavy?"
    ],
-   "location": "New York, New York",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "internship",
    "last_seen": "2026-12-25",
@@ -17652,24 +17654,24 @@
    "title": "Portfolio Analyst",
    "first_seen": "2026-11-25",
    "urls": {
-    "linkedin": "https://www.linkedin.com/jobs/view/4496659316"
+    "linkedin": "https://www.linkedin.com/jobs/view/4504497658"
    },
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-25"
+   ],
    "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-03",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
-   "primary_url": "https://www.linkedin.com/jobs/view/4494719654",
-   "date_posted": "2026-11-24",
-   "age_days": 9,
-   "closed_on": "2026-12-11",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4504497658",
+   "date_posted": "2026-12-22",
+   "age_days": 3
   },
   "7a1d3f6422030120": {
    "id": "7a1d3f6422030120",
@@ -17796,7 +17798,7 @@
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-25",
-   "status": "live",
+   "status": "closed",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260026347EXTERNALENUS/Equity-Research-Associate-U-S-Financials-Brokers-Asset-Managers-Trust-Banks",
@@ -17804,7 +17806,9 @@
    "ats_first_seen": "2026-12-24",
    "date_posted": "2026-11-30",
    "description": "Application Deadline: \n\n10/30/2026 \n\n Address:\n151 W 42nd Street \n\n Job Family Group:\nCustomer Solutions \n\n BMO Capital Markets is a leading, full-service financial services provider. We offer corporate and investment banking, treasury management, as well as research and advisory services to clients around the world. #bmocapitalmarkets\n\n We are seeking a Senior Equity Research Associate or VP to join our U.S. Financials team. The associate will be an integral member of the team, will work closely with the senior analyst and two other team members to develop and market all equity research products. The role requires strong analytical / critical thinking skills, solid communication skills (with a drive for client interaction) a passion for the stock market, keen attention to detail, and a strong work ethic.\n\n The work environment involves collaboration, co-ordination and a shared knowledge base with the analyst and rest of the team but equally values independence, initiative, idea generation and a sense of ownership for the work.\n\n Ideal Candidate: \n\n Our ideal candidate is fully licensed and has a minimum of three to five plus years of equity research experience in the U.S. Financials space with a strong financial background and a desire to help create, launch and support new research. Strong accounting and finance skills, strong communication skills (both verbal for client interactions as well as written) a passion for the stock market and the ability to work on a fast-paced equity research team are critical.\n\n Responsibilities include, but are not limited to: \n\n Building and maintaining detailed company models (IS/BS/CF)\n Analyzing financial statements and news related to industry coverage\n Analyze company filings (10-K, 10-Q, earnings releases) and company transcripts\n Writing equity research reports and over time, formulating investment theses\n Participation in site visits and management meetings\n Maintaining, sourcing and analyzing industry data\n Communicating investment recommendations to internal and external clients\n Collaborate in developing tools and processes to gather industry and company-related news that can then be disseminated to clients as one-off products or incorporated in the group’s normal research product\n Work to establish industry, regulatory and political relationships to help better predict and/or handicap industry trends or company-related events\n\n Experience/Skills \n\n A combination of writing skills, technical knowledge and skills in equity research, finance or accounting demonstrated through relevant work and educational experience is required. Prior industry experience in the brokerage, asset management and exchange sectors is not required but could be a benefit.  Candidates must have a clear and proven track record of achievement throughout their education and career. Other necessary attributes include:\n\n Exceptional written and verbal communication skills\n Strong organizational skills and comfort managing various/shifting priorities\n Client service mindset and ability to prioritize client needs with accuracy\n The ability to interact professionally with company management teams and clients (analysts and portfolio managers)\n A keen interest in and demonstrated understanding of Equity Research\n A positive attitude, intellectual curiosity, the ability to learn quickly and strong attention to detail\n Superior work ethic, self-motivated and the ability to work both collaboratively as well as independently\n Ability to manage a heavy workload and meet stringent deadlines, often in a time-constrained, high-pressure environment\n Flexibility to work irregular and extended hours\n Solid technology skills with robust knowledge of Excel, Word, PowerPoint, Bloomberg and/or FactSet. Familiarity with Dealogic, Preqin and Morningstar would also be a positive.\n Demonstrated use of AI in the workplace\n CFA Charter or working towards the CFA designation is a plus\n\n Education \n\n Bachelor’s degree is required. A post-secondary degree in a related field of study is a plus. U.S. only.\n\n We thank all applicants for their interest; however, only those selected for an interview will be contacted.\n\n Senior Research Associate Salary Range: \n The salary range for this role is $150,000 up to $180,000 USD (subject to the candidate meeting the specific skills, experience, education, and qualification requirements)\n\n VP, Equity Research Salary Range: \n The salary range for this role is $200,000 up to $250,000 USD (subject to the candidate meeting the specific skills, experience, education, and qualification requirements)\n\n Salary : \n\n Pay Type: \nSalaried \n The above represents BMO Financial Group’s pay range and type.\n\n Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.\n\n BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view more details of our benefits, please visit:  https://jobs.bmo.com/global/en/Total-Rewards \n\n About Us \n\n At BMO we are driven by a shared Purpose: Boldly Grow the Good in business and life. It calls on us to create lasting, positive change for our customers, our communities and our people. By working together, innovating and pushing boundaries, we transform lives and businesses, and power economic growth around the world.\n\n As a member of the BMO team you are valued, respected and heard, and you have more ways to grow and make an impact.  We strive to help you make an impact from da",
-   "age_days": 25
+   "age_days": 25,
+   "closed_on": "2026-12-25",
+   "closed_why": "removed from company careers site"
   },
   "7321cc4efcd7d46b": {
    "id": "7321cc4efcd7d46b",
@@ -20057,7 +20061,7 @@
     "indeed"
    ],
    "flags": [],
-   "location": "New York, NY",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-25",
@@ -20174,21 +20178,19 @@
     "linkedin"
    ],
    "flags": [
-    "absent-from-company-site",
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-25"
    ],
    "location": "Jersey City, NJ, USA",
    "loc_bucket": "NJ-Hudson",
    "track": "fulltime",
-   "last_seen": "2026-12-05",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
-   "primary_url": "https://www.linkedin.com/jobs/view/4480343351",
-   "date_posted": "2026-11-28",
-   "age_days": 7,
-   "closed_on": "2026-12-13",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4498132945",
+   "date_posted": "2026-12-25",
+   "age_days": 0
   },
   "4203891e91a72586": {
    "id": "4203891e91a72586",
@@ -21368,27 +21370,27 @@
    "title": "Account Executive, Velocity Platforms (Hunter)",
    "first_seen": "2026-11-29",
    "urls": {
-    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8267839"
+    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8304836"
    },
    "sources": [
     "greenhouse"
    ],
    "flags": [
-    "old-posting (67d)"
+    "old-posting (66d)"
    ],
-   "location": "Chicago, IL; New York, NY; San Francisco, CA",
+   "location": "New York, NY",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-25",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
-   "primary_url": "https://stripe.com/jobs/search?gh_jid=8267839",
+   "primary_url": "https://stripe.com/jobs/search?gh_jid=8304836",
    "ats_req_id": "See Opening ID",
    "ats_first_seen": "2026-11-29",
-   "date_posted": "2026-10-19",
+   "date_posted": "2026-10-20",
    "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Platform Sales team works with B2B Software Platforms to help them facilitate payments for their customers using our Stripe Connect product. Software Platforms, also known as B2B Indirect, are software platform businesses who serve other businesses. Platforms already using Stripe include Shopify, Lightspeed and Mindbody.\n\n As a key member to the Stripe Platforms team, you will manage and elevate relationships with a named account list while identifying new growth opportunities and ways Stripe can exceed expectations.\n\n What you’ll do \n\n As an Account Executive (New Business), you will create partnerships between Stripe and the most innovative and fastest-growing software platforms in the world by helping them to understand how Stripe’s online commerce infrastructure can make payments a competitive advantage for their businesses.\n\n Responsibilities \n\n Directly manage and nurture a named account list and develop account plans for winning and expanding business with upper middle market and enterprise companies\n\n Build and maintain key relationships with C-level executives, while orchestrating touchpoints with Stripe executives\n\n Contribute to shaping our platform partnership strategy and building repeatable processes and scaled engagement models\n\n Develop and execute outbound strategies to create and nurture opportunities\n\n Own the full sales cycle from lead to close for Startup, SMB and mid-market platforms\n\n Coordinate and support the implementation for sold platforms and ramp for their usage of Stripe products\n\n Lead and contribute to team projects to develop and refine our sales process\n\n Engage with Product and Engineering teams to help provide product feedback\n\n Who you are \n\n You are an adept salesperson and relationship manager capable of engaging in business-level and technical conversations at multiple levels of the organization, including the CTO, COO, and CFO. You have experience working with Startup, SMB and Mid-Market companies. You have an in-depth understanding of the buyer journey and can lead a complex, multi-party sale in a highly consultative manner. You are used to building value in competitive situations and enjoy working on products that require deep product understanding, combined with technical knowledge. You are naturally analytical and enjoy digging into business models and helping customers quantify their investment decisions. You get excited about prospecting, and are capable of independently leading a sales cycle from start to finish. Finally, you enjoy building – you like to actively participate in the development of our sales process, the articulation of our value proposition, and the creation of key tools and assets.\n\n If you’re motivated, smart, persistent, and a great teammate, we want to hear from you!\n\n Minimum requirements \n\n 2+ years of sales or prospecting experience, preferably at a technology company, with a track record of top performance\n\n Ability to understand complex technical ecosystems and build great relationships with technical customers\n\n Analytical ability to manage complex sales cycles, directly selling a technology product or service, preferably at an API-first company, with a record of top performance\n\n Experience managing projects with input from cross-functional teams, including managing user deployments and ramp timelines\n\n A knack for working well with a wide range of stakeholders, both internally and externally\n\n Ability and motivation to operate in a highly ambiguous and fast-paced environment\n\n Superior verbal and written communication skills\n\n Proven ability to close deals, manage a full sales cycle and meet or exceed sales targets\n\n Payments experience is preferred",
-   "age_days": 67
+   "age_days": 66
   },
   "14eadd947b89a1f4": {
    "id": "14eadd947b89a1f4",
@@ -23145,29 +23147,25 @@
    "title": "Asset & Wealth Management Private Equity Co-Investments - Associate",
    "first_seen": "2026-12-01",
    "urls": {
-    "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812442"
+    "linkedin": "https://www.linkedin.com/jobs/view/4498140513"
    },
    "sources": [
-    "oracle"
+    "linkedin"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-25"
    ],
-   "location": "New York, NY, United States",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-02",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
-   "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812442",
-   "ats_req_id": "210812442",
-   "ats_first_seen": "2026-12-01",
-   "date_posted": "2026-12-01",
-   "description": "We are seeking an investment professional to join our Private Investments team, focused on private equity co-investments and related investment opportunities",
-   "age_days": 1,
-   "closed_on": "2026-12-10",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4498140513",
+   "date_posted": "2026-12-25",
+   "age_days": 0
   },
   "80a47a4c1dfb8d73": {
    "id": "80a47a4c1dfb8d73",
@@ -24292,29 +24290,25 @@
    "title": "J.P. Morgan Wealth Management Market Risk Coverage Associate",
    "first_seen": "2026-12-03",
    "urls": {
-    "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813359"
+    "linkedin": "https://www.linkedin.com/jobs/view/4498145443"
    },
    "sources": [
-    "oracle"
+    "linkedin"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-25"
    ],
-   "location": "Chicago, IL, United States",
+   "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-03",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
-   "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813359",
-   "ats_req_id": "210813359",
-   "ats_first_seen": "2026-12-03",
-   "date_posted": "2026-12-02",
-   "description": "Monitor and manage market and credit risk across margin lending, client accounts, and investment products.",
-   "age_days": 1,
-   "closed_on": "2026-12-11",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4498145443",
+   "date_posted": "2026-12-25",
+   "age_days": 0
   },
   "6493a459f950ad83": {
    "id": "6493a459f950ad83",
@@ -25007,20 +25001,19 @@
     "linkedin"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-25"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-03",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4480275487",
-   "date_posted": "2026-12-02",
-   "age_days": 1,
-   "closed_on": "2026-12-11",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-24",
+   "age_days": 1
   },
   "af100bcc868d0d9a": {
    "id": "af100bcc868d0d9a",
@@ -25353,13 +25346,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4470933548",
    "date_posted": "2026-12-23",
-   "age_days": 1
+   "age_days": 2
   },
   "d4e76199c0a35b6a": {
    "id": "d4e76199c0a35b6a",
@@ -25648,30 +25641,25 @@
    "title": "Capital Markets Trading Associate (Chicago based)",
    "first_seen": "2026-12-03",
    "urls": {
-    "indeed": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Capital-Markets-Trading-Associate--Chicago-based-_R-0000034052-1",
     "linkedin": "https://www.linkedin.com/jobs/view/4497810620"
    },
    "sources": [
-    "indeed",
     "linkedin"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-25"
    ],
    "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-04",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 2,
    "on_watchlist": true,
-   "primary_url": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Chicago-IL/Capital-Markets-Trading-Associate--Chicago-based-_R-0000034052-1",
-   "date_posted": "2026-12-02",
-   "salary": "105,000-140,000 yearly",
-   "description": "**Company**\n-----------\n\nFederal Reserve Bank of New YorkWhen you work at the New York Fed, you have the opportunity to make an impact in our communities and across the nation. Our mission-driven, curious, and dedicated colleagues apply their diverse perspectives and unique talents to support the strength of the U.S. economy and stability of the global financial system.\n  \n  \nAt the Bank, we work full-time onsite with our teams. We believe being physically together allows us to draw on our collective strengths, while recognizing that the ability to work flexibly from time to time remains important to achieving our mission.\n\n**Our Unique Work:**\n\nThe Markets Group at the Federal Reserve Bank of New York consists of multiple teams that fulfill a range of responsibilities, from planning and executing open market operations, monitoring, and analyzing financial market developments, to managing foreign customer accounts.\n\n**How You’ll Make an Impact as a Capital Markets Trading Associate:**\n\nAs a Capital Markets Trading Associate you will monitor, analyze and report to policy makers on global financial market developments:\n\n* Track intra-day and longer-term global asset price movements;\n* Interface with market participants to obtain context for asset price movements;\n* Integrate insights from analysis of price action, outreach to market contacts, and coverage of global developments to identify themes relevant to monetary policy and financial stability;\n* Prepare detailed written analysis and present verbal briefings on financial market developments;\n* Assume responsibility over time as a Markets Group specialist with analytical and operational responsibilities across specific markets segments\n\n**Unique Skillset We’re Looking For:**\n\n  \n\n* Knowledge of financial instruments and financial market structure, macroeconomic theory and monetary policy\n* Ability to combine intelligence gathered from multiple sources and with available data to produce well-written summaries and presentations to a wide range of audiences\n* Ability to analyze complex market issues, make sound decisions and respond in time-sensitive situations\n* A successful track-record demonstrating quantitative and advanced analytical skills in the workplace\n* Professional experience working productively in a high-performance team atmosphere and as an independent analyst\n* Prior advanced coursework in economics, finance, public policy or a related field\n* Ability to perform periodic early-morning analytical coverage\n* Ability to adhere to area-specific financial disclosure requirements\n* Experience with Bloomberg, SQL and/or Python is a plus\n* Evidence of a desire to continually learn and improve skillsets\n\n**Other Things to Know:**\n\nSalary Range: $105,000- $140,000 / year\n\n*We believe in transparency at the New York Fed. This salary range reflects a variety of skills and experiences candidates may bring to the job. We pay individuals along this range based on their unique backgrounds. Whether you’re stretching into the job or are a more seasoned candidate, we aim to pay competitively for your contributions*.\n\n*This position requires access to confidential supervisory information (CSI) and/or Federal Open Market Committee (FOMC) information. Access to CSI and FOMC information is limited to U.S. citizens, lawful permanent residents, individuals who meet the definition of “protected individual” under 8 U.S.C. § 1324b(a)(3), and certain other nonimmigrants. All non-U.S. citizens authorized to access CSI and/or FOMC information must sign a declaration of intent to expeditiously become a lawful permanent resident and thereafter a U.S. citizen when eligible.*\n\n**Application Deadline**: December 21, 2026\n\n**Our Touchstone Behaviors—**Communicate Authentically, Collaborate Inclusively, Drive Progress, Develop Others, and Take Ownership—help shape the culture of the Bank. They also provide a shared language for how we work together and achieve success, and they set clear expectations for leading with impact at every stage of your career with us. Learn more.\n\n**Benefits:**\n\nOur organization offers benefits that are the best fit for you at every stage of your career:\n\n* Fully paid Pension plan and 401k with Generous Match\n* Comprehensive Insurance Plans (Medical, Dental and Vision including Flexible Spending Accounts and HSA)\n* Subsidized Public Transportation Program\n* Tuition Assistance Program\n* Onsite Fitness & Wellness Center\n* And more\n\nThe New York Fed expects its employees to perform their duties with honesty, integrity, and impartiality, and without improper preferential treatment of any person. Learn more about our code of conduct and conflicts of interest rules.\n\nThe Federal Reserve Bank of New York is committed to a diverse workforce and to providing equal employment opportunity to all persons without regard to race, color, religion, national origin, sex, sexual orientation, gender identity, age, genetic information, disability, or military service.\n\nWe value accessibility for all candidates and are happy to discuss an accommodation or assistance. Visit our careers page Careers - FEDERAL RESERVE BANK of NEW YORK for more information about requesting an accommodation during the recruiting process.\n\nThis is not necessarily an exhaustive list of all responsibilities, duties, performance standards or requirements, efforts, skills or working conditions associated with the job. While this is intended to be an accurate reflection of the current job, management reserves the right to revise the job or to require that other or different tasks be performed when circumstances change.\n\n**Full Time / Part Time**\n-------------------------\n\nFull time\n\n**Regular / Temporary**\n-----------------------\n\nRegular\n\n**Job Exempt (Yes / No)**\n-------------------------\n\nYes\n\n**Job Category**\n----------------\n\nMarkets Family Group\n\n**Work Shift**\n--------------\n\nFirst (United States of America)\n\n*The Federal Reserve Banks are committed to equal employment oppor",
-   "age_days": 2,
-   "closed_on": "2026-12-12",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4497810620",
+   "date_posted": "2026-12-24",
+   "age_days": 1
   },
   "f589bb813f1dcdb3": {
    "id": "f589bb813f1dcdb3",
@@ -25684,19 +25672,19 @@
    "sources": [
     "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-25"
+   ],
    "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-03",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4368398095",
-   "date_posted": "2026-12-02",
-   "age_days": 1,
-   "closed_on": "2026-12-11",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-24",
+   "age_days": 1
   },
   "059c800d2b0ac173": {
    "id": "059c800d2b0ac173",
@@ -25863,20 +25851,18 @@
     "linkedin"
    ],
    "flags": [
-    "absent-from-company-site"
+    "reappeared 2026-12-25"
    ],
    "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-03",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4471702022",
-   "date_posted": "2026-12-02",
-   "age_days": 1,
-   "closed_on": "2026-12-11",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-23",
+   "age_days": 2
   },
   "08537ce0d343a7e8": {
    "id": "08537ce0d343a7e8",
@@ -26179,20 +26165,18 @@
     "linkedin"
    ],
    "flags": [
-    "absent-from-company-site"
+    "reappeared 2026-12-25"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-03",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4445322502",
-   "date_posted": "2026-12-03",
-   "age_days": 0,
-   "closed_on": "2026-12-11",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-25",
+   "age_days": 0
   },
   "870d43158f870393": {
    "id": "870d43158f870393",
@@ -26379,20 +26363,19 @@
     "linkedin"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-25"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-06",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4441068946",
-   "date_posted": "2026-12-03",
-   "age_days": 3,
-   "closed_on": "2026-12-14",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-25",
+   "age_days": 0
   },
   "387c9a999cea084b": {
    "id": "387c9a999cea084b",
@@ -26457,26 +26440,24 @@
    "title": "Credit Analyst - Rotational (Hybrid, Chicago, IL)",
    "first_seen": "2026-12-04",
    "urls": {
-    "indeed": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e70f0ca0-6efc-4596-a2aa-fdc03a103ed6&ccId=9200148973235_2&jobId=591352&source=IN&lang=en_US"
+    "linkedin": "https://www.linkedin.com/jobs/view/4495710402"
    },
    "sources": [
-    "indeed"
+    "linkedin"
    ],
-   "flags": [],
+   "flags": [
+    "reappeared 2026-12-25"
+   ],
    "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-06",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
-   "primary_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e70f0ca0-6efc-4596-a2aa-fdc03a103ed6&ccId=9200148973235_2&jobId=591352&source=IN&lang=en_US",
-   "date_posted": "2026-12-03",
-   "salary": "68,000-68,000 yearly",
-   "description": "**About Byline Bank**\n\nHeadquartered in Chicago, Byline Bank, a subsidiary of Byline Bancorp, Inc. (NYSE:BY), is a full-service commercial bank serving small- and medium-sized businesses, financial sponsors and consumers. Byline Bank has approximately $9.9 billion in assets and operates over 40 branch locations throughout the Chicago and Milwaukee metropolitan areas. Byline Bank offers a broad range of commercial and community banking products and services, including small-ticket equipment leasing and U.S. Small Business Administration loans. Byline Bank is a member of FDIC and an Equal Housing Lender.\n\nAt Byline Bank, we take pride in being an award-winning workplace. Some of our recent recognitions include:\n\n  \n\n* U.S. News & World Report’s Best Companies to Work for in the Midwest 2024-2025, 2025-2026 and Best Companies to Work for in Finance and Insurance & Overall 2025-2026.\n* Newsweek’s America’s Greatest Midsize Workplaces for Women 2026\n* Best Companies Group’s Best Remote and Hybrid Workplaces in America 2026\n* Chicago Sun Times Chicago’s Best Workplaces 2024, 2025\n* Best Companies Group and Illinois SHRM (Society for Human Resource Management) Best Workplaces in Illinois 2024, 2025, 2026\n\nBy joining our team, you will become part of an organization that values growth, collaboration, and innovation. We strive to create an environment where employees feel supported and are empowered to excel in their roles. If you're looking for a career with a company that puts people first and makes a difference in the communities we serve, Byline Bank is the place for you.\n\nThe 2027 Commercial Banking Rotational Credit Analyst Training Program is designed with a primary objective: to develop the next generation of Commercial Banking Officers and Relationship Managers at Byline. This 24‑month program provides a structured pathway for high‑potential talent to build deep credit expertise, strengthen analytical capabilities, and gain hands‑on experience in client relationship management, and the foundational skills required for success in commercial banking.\n\nThe program begins with five to six weeks of full‑time, instructor‑led classroom training, followed by various rotational assignment options across key lending groups, including Commercial & Industrial, Commercial Real Estate, Sponsor Finance, Business Banking, Treasury Management, and Special Assets. These rotations immerse analysts in real credit work, underwriting, portfolio management, and business development activities alongside Byline’s seasoned bankers and credit professionals.\n\nUpon successful completion of the program, participants will transition into full‑time roles within one of Byline’s commercial lending teams, based on business needs, performance, and individual interests.\n\n**Target Start Date: August 2027**\n\n**Qualifications:**\n\n* Bachelor’s degree (Accounting, Finance, Business or Economics preferred)\n* Targeted minimum GPA of 3.5, considered in context with overall experience and strengths\n* Strong analytical, multi‑tasking, interpersonal, and written/verbal communication skills\n* Ability to work both independently and collaboratively within teams\n* Excellent relationship‑building and client‑interaction skills\n* Demonstrated critical thinking, curiosity, collaboration, and comfort speaking up in group settings; personable and engaging with stakeholders; technical credit skills can be developed through training\n* Demonstrated involvement in extracurricular activities, student organizations, relevant clubs, or prior internship experience that reflects initiative, leadership, and interest in financial or client‑focused work\n* Currently pursuing an undergraduate degree with target graduation from April 2027 to June 2027\n* Travel to various Byline locations across Illinois will be necessary; analysts are expected to provide their own transportation or use public transit to reach Chicago, Libertyville, Itasca, Naperville, Wilmette, or Morton Grove (hybrid/remote options may be available)\n\n**Job Responsibilities:**\n\n* Underwrite credit transactions for various lines of business\n* Spread and analyze financial statements\n* Monitor credit risk within loan portfolio\n* Prepare annual financial reviews and credit memos\n* Accompany lenders on customer and prospect calls to support the bank’s relationship banking culture through on-going customer contact, quality customer service, and product knowledge\n* Provide support to the relationship managers\n\n**PHYSICAL DEMANDS/WORK ENVIRONMENT**:\n\nUsual office environment with frequent sitting, walking, and standing, and occasional climbing, stooping, kneeling, crouching, crawling, and balancing. Frequent use of eye, hand, and finger coordination enabling the use of office equipment. Oral and auditory capacity enabling interpersonal communication as well as communication through automated devices.\n\nAt Byline Bank, we value work-life flexibility and support a hybrid work environment for this position. This role allows for a combination of remote and in-office work, with occasional visits to the office based on business needs. Specific in-office days may vary and will be discussed during the interview process.\n\nByline Bank offers competitive industry rate salary bands with the goal of retaining and growing talented individuals. We regularly review and adjust our compensation structure as needed to ensure equity across teams and levels.\n\nCompensation:$68,000.00 annual salary + Incentive + $3,000.00 sign-on.\n\nPay is based on several factors including but not limited to education, work experience, certifications, etc. In addition to your salary, Byline Bank offers benefits such as, a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). No matter where or when you begin a career with Byline Bank, you’ll find a far-reaching choice of benefits and incentives.\n\n**Additional Information:**  \nBy",
-   "age_days": 3,
-   "closed_on": "2026-12-14",
-   "closed_why": "not seen on any board for 7+ days"
+   "primary_url": "https://www.linkedin.com/jobs/view/4495710402",
+   "date_posted": "2026-12-23",
+   "age_days": 2
   },
   "c09c13dcf0bd6102": {
    "id": "c09c13dcf0bd6102",
@@ -26739,19 +26720,21 @@
    "title": "Securitized Products Group - Market Risk - Associate",
    "first_seen": "2026-12-04",
    "urls": {
-    "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803525"
+    "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803525",
+    "linkedin": "https://www.linkedin.com/jobs/view/4490573534"
    },
    "sources": [
-    "oracle"
+    "oracle",
+    "linkedin"
    ],
    "flags": [
     "associate-title",
     "reappeared 2026-12-22"
    ],
-   "location": "New York, NY, United States",
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
@@ -26760,7 +26743,7 @@
    "ats_first_seen": "2026-12-22",
    "date_posted": "2026-12-21",
    "description": "Market Risk Coverage Assoc-Commercial & Investment Bank, Securitized Products Group (CMBS)",
-   "age_days": 2
+   "age_days": 4
   },
   "c2ddd505313461e8": {
    "id": "c2ddd505313461e8",
@@ -27299,21 +27282,19 @@
     "linkedin"
    ],
    "flags": [
-    "absent-from-company-site",
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-25"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-05",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4465020265",
-   "date_posted": "2026-12-04",
-   "age_days": 1,
-   "closed_on": "2026-12-13",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-25",
+   "age_days": 0
   },
   "56961fcc4eb42e12": {
    "id": "56961fcc4eb42e12",
@@ -27327,20 +27308,19 @@
     "linkedin"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-25"
    ],
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-05",
-   "status": "stale",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4488244082",
-   "date_posted": "2026-12-03",
-   "age_days": 2,
-   "closed_on": "2026-12-13",
-   "closed_why": "not seen on any board for 7+ days"
+   "date_posted": "2026-12-25",
+   "age_days": 0
   },
   "a89670da673ffc49": {
    "id": "a89670da673ffc49",
@@ -29835,20 +29815,20 @@
    "title": "Account Executive Product, Crypto/Stablecoins - Hunter",
    "first_seen": "2026-12-09",
    "urls": {
-    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8412977"
+    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8412983"
    },
    "sources": [
     "greenhouse"
    ],
    "flags": [],
-   "location": "NYC, SF",
+   "location": "SF, NYC",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-25",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
-   "primary_url": "https://stripe.com/jobs/search?gh_jid=8412977",
+   "primary_url": "https://stripe.com/jobs/search?gh_jid=8412983",
    "ats_req_id": "See Opening ID",
    "ats_first_seen": "2026-12-09",
    "date_posted": "2026-11-24",
@@ -30656,13 +30636,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "status": "live",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.linkedin.com/jobs/view/4467425813",
    "date_posted": "2026-12-19",
-   "age_days": 5
+   "age_days": 6
   },
   "f15dfa18d2107811": {
    "id": "f15dfa18d2107811",
@@ -32711,29 +32691,28 @@
    "title": "Client Experience Associate",
    "first_seen": "2026-12-11",
    "urls": {
-    "sitemap": "https://careers.pnc.com/global/en/job/R243850/Client-Experience-Associate"
+    "sitemap": "https://careers.pnc.com/global/en/job/R244881/Client-Experience-Associate"
    },
    "sources": [
     "sitemap"
    ],
    "flags": [
-    "associate-title"
+    "associate-title",
+    "reappeared 2026-12-25"
    ],
    "location": "Chicago, Illinois",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-11",
-   "status": "closed",
+   "last_seen": "2026-12-25",
+   "status": "live",
    "tier": 1,
    "on_watchlist": true,
-   "primary_url": "https://careers.pnc.com/global/en/job/R243850/Client-Experience-Associate",
-   "ats_req_id": "R243850",
-   "ats_first_seen": "2026-12-11",
-   "date_posted": "2026-12-11",
-   "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a Client Experience Associate within PNC's Retail Banking organization, you will be based in Chicago, IL. \n\n Delivers a unique customer experience aimed at improving customer financial wellbeing and creating loyalty while increasing share of wallet. Processes a variety of customer interactions. Educates customers on alternatives available for their financial interactions. Identifies banking opportunities during the customer interaction and refers as appropriate.\n Identifies opportunities through meaningful conversations with customers, making appropriate referrals to branch staff.\n Performs lobby engagement activities to connect with customers and position PNC products to meet their needs. Educates customers on options for managing financial transactions by leveraging technology, tools and resources.\n Applies product and procedural knowledge to solve customer's problems.\n Adheres to all policies and procedures, demonstrating sound judgment within established limits. Ensures teller and branch daily operations and maintenance transactions are completed in an efficient and accurate manner.\n Supports proactive sales conversations through internal and outbound interactions with a defined sales process including, service to sales, teller interactions, and effective lobby engagement, ultimately elevating client loyalty.\n Supports customer loyalty and helps to grow customer share of wallet through a differentiated customer experience. Applies basic product and procedural knowledge to help identify, mitigate and resolve customer problems effectively to drive customer loyalty.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nAccountability, Banking, Branch Banking, Client Loyalty, Customer Experience (CX), Customer Service, Identifying Opportunities, Leveraging Technology, Proactive Sales \n\n Competencies \nAccuracy and Attention to Detail, Banking Products, Digital Awareness, Effective Communications, Fraud Detection and Prevention, Managing Multiple Priorities, Matrix Management, Problem Solving, Understanding Customer Needs \n\n Work Experience \nRoles at this level typically do not require a university / college degree, high school diploma or GED, however may require related experience or product knowledge to accomplish primary duties. Typically \n\n Education \nNo Degree \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nNo Required License(s) \n\n Language Assessments \n\nNo Required or Preferred Language Assessments  \n\n Pay Transparency \n\nBase Salary: $40,500.00 – $67,500.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 12/09/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to help meet your needs now and in the future. Depending on your eligibility, options for full-time employees include: medical/prescription drug coverage (with a Health Savings Account feature), dental and vision options; employee and spouse/child life insurance; short and long-term disability protection; 401(k) with PNC match, pension and stock purchase plans; dependent care reimbursement account; back-up child/elder care; adoption, surrogacy, and doula reimbursement; educational assistance, including select programs fully paid; a robust wellness program with financial incentives. \n\nIn addition, PNC generally provides the following paid time off, depending on your eligibility: maternity and/or parental leave; up to 11 paid holidays each year; 9 occasional absence days each year, unless otherwise required by law; between 15 to 25 vacation days each year, depending on career level; and years of service. \n To learn more about these and other programs, including benefits for full time and part-time employees, visit  pncthrive.com .\n\n Disability Accommodations Statement \n\n If an accommodation is required to participate in the application process, please contact us via email at AccommodationRequest@pnc.com . Please include “accommodation request” in the subject line title and be sure to include your name, the job ID, and your preferred method of contact in the body of the email. Emails not related to accommodation requests will not receive responses.  Applicant",
-   "age_days": 0,
-   "closed_on": "2026-12-12",
-   "closed_why": "removed from company careers site"
+   "primary_url": "https://careers.pnc.com/global/en/job/R244881/Client-Experience-Associate",
+   "ats_req_id": "R244881",
+   "ats_first_seen": "2026-12-25",
+   "date_posted": "2026-12-25",
+   "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a Client Experience Associate within PNC's Retail Banking organization, you will be based in Chicago, IL. \n\n Delivers a unique customer experience aimed at improving customer financial wellbeing and creating loyalty while increasing share of wallet. Processes a variety of customer interactions. Educates customers on alternatives available for their financial interactions. Identifies banking opportunities during the customer interaction and refers as appropriate.\n Identifies opportunities through meaningful conversations with customers, making appropriate referrals to branch staff.\n Performs lobby engagement activities to connect with customers and position PNC products to meet their needs. Educates customers on options for managing financial transactions by leveraging technology, tools and resources.\n Applies product and procedural knowledge to solve customer's problems.\n Adheres to all policies and procedures, demonstrating sound judgment within established limits. Ensures teller and branch daily operations and maintenance transactions are completed in an efficient and accurate manner.\n Supports proactive sales conversations through internal and outbound interactions with a defined sales process including, service to sales, teller interactions, and effective lobby engagement, ultimately elevating client loyalty.\n Supports customer loyalty and helps to grow customer share of wallet through a differentiated customer experience. Applies basic product and procedural knowledge to help identify, mitigate and resolve customer problems effectively to drive customer loyalty.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nAccountability, Banking, Branch Banking, Client Loyalty, Customer Experience (CX), Customer Service, Identifying Opportunities, Leveraging Technology, Proactive Sales \n\n Competencies \nAccuracy and Attention to Detail, Banking Products, Digital Awareness, Effective Communications, Fraud Detection and Prevention, Managing Multiple Priorities, Matrix Management, Problem Solving, Understanding Customer Needs \n\n Work Experience \nRoles at this level typically do not require a university / college degree, high school diploma or GED, however may require related experience or product knowledge to accomplish primary duties. Typically \n\n Education \nNo Degree \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nNo Required License(s) \n\n Language Assessments \n\nNo Required or Preferred Language Assessments  \n\n Pay Transparency \n\nBase Salary: $40,500.00 – $67,500.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 12/22/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to help meet your needs now and in the future. Depending on your eligibility, options for full-time employees include: medical/prescription drug coverage (with a Health Savings Account feature), dental and vision options; employee and spouse/child life insurance; short and long-term disability protection; 401(k) with PNC match, pension and stock purchase plans; dependent care reimbursement account; back-up child/elder care; adoption, surrogacy, and doula reimbursement; educational assistance, including select programs fully paid; a robust wellness program with financial incentives. \n\nIn addition, PNC generally provides the following paid time off, depending on your eligibility: maternity and/or parental leave; up to 11 paid holidays each year; 9 occasional absence days each year, unless otherwise required by law; between 15 to 25 vacation days each year, depending on career level; and years of service. \n To learn more about these and other programs, including benefits for full time and part-time employees, visit  pncthrive.com .\n\n Disability Accommodations Statement \n\n If an accommodation is required to participate in the application process, please contact us via email at AccommodationRequest@pnc.com . Please include “accommodation request” in the subject line title and be sure to include your name, the job ID, and your preferred method of contact in the body of the email. Emails not related to accommodation requests will not receive responses.  Applicant",
+   "age_days": 0
   },
   "6b34a07b0e5e1873": {
    "id": "6b34a07b0e5e1873",
@@ -37956,27 +37935,30 @@
    "title": "Platform Support Associate",
    "first_seen": "2026-12-19",
    "urls": {
-    "indeed": "https://careers.cboe.com/us/en/job/R-4897/Platform-Support-Associate"
+    "indeed": "https://careers.cboe.com/us/en/job/R-4897/Platform-Support-Associate",
+    "sitemap": "https://careers.cboe.com/us/en/job/R-4897/Platform-Support-Associate"
    },
    "sources": [
-    "indeed"
+    "indeed",
+    "sitemap"
    ],
    "flags": [
-    "absent-from-company-site",
     "associate-title"
    ],
-   "location": "Chicago, IL, USA",
+   "location": "Chicago, Illinois",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
    "primary_url": "https://careers.cboe.com/us/en/job/R-4897/Platform-Support-Associate",
-   "date_posted": "2026-12-19",
+   "date_posted": "2026-12-25",
    "salary": "69,700-90,199 yearly",
-   "description": "**Job Description:**\n--------------------\n\n**Building trusted markets — powered by our people**\n\n  \n  \n\nAt Cboe Global Markets, we inspire our people to solve complex challenges together because what we do matters. We provide the financial infrastructure that powers the global economy. As a leading provider of market infrastructure and tradable products, Cboe delivers cutting-edge trading, clearing and investment solutions to market participants around the world.\n\n  \n  \n\nWe're building meaningful ways to support professional and personal development while strengthening the trust we've earned as a global market leader. Our teams are empowered to share ideas, actively pursue them and bring on a challenge. As champions of internal mobility and access to opportunity, we encourage our people to “go for it” and equip our managers with the training to coach their teams to the next level. We strive to provide employees a safe space to network, share ideas and create opportunities.\n\n**Role Overview**\n\nThe Platform Support Associate is an entry-level role served by developing financial technologists with responsibilities that include supporting customers and assisting with production-level operational monitoring across Cboe's Data Vantage market data and analytics platforms (e.g., Hanweck, LiveVol, Silexx, Indices, DataShop). This role may also be called upon to provide supplementary support, under guidance, to the Cboe Titanium trading platform as needed.\n\nThis position operates as a weekday role, supporting core business-day operations and regional coverage needs as part of Cboe's follow-the-sun support model for its Data Vantage and trading platforms — ensuring continuous, high-availability operations across Cboe's data and trading infrastructure. The Platform Support Associate is responsible for providing first-level world-class support while learning to solve problems, performing assigned monitoring tasks, and helping platforms maintain a healthy state — escalating to senior colleagues when they do not. Individuals in this role will support communication with different stakeholders including global and regional banks, buy-side firms, corporates, prime brokers, and vendors, along with internal business and technology teams. A Platform Support Associate will work with close guidance from senior team members, following established procedures and escalation paths, and will have opportunities to build foundational knowledge and gain exposure to the full lifecycle of projects and to contribute to the success of the team and the greater organization.\n\n  \n\n**Your responsibilities will be:**\n\n**Technical Support:** Support the Data Vantage product suite during the coverage window, handling routine customer queries within a defined platform or coverage area. Provide first-level, world-class support — answering routine questions and supporting resolution of standard customer issues related to APIs, data delivery, and platform features/functions to the “Deliver Plus One” standard. Provide timely and professional outbound communications (internal and external) servicing OSC support queues and providing customer phone support.\n\n**System Monitoring & Platform Health:** Perform daily system startup and health checks and periodically review audit logs to verify system changes. Monitor active production, disaster recovery, and certification/test environment systems — ensuring platforms are operating as expected and following established procedures to resolve known issues and escalating all others to senior staff. Monitor database health tools and batch processing pipelines. Assist with providing customers, regulators, and the business with live updates related to system and data issues during the coverage window.\n\n**Trading & Product Support:** Support Data Vantage business teams with data and platform behavior requests. Assist third-party clients with setup, configuration, and troubleshooting. Assist with administrative system configuration changes (end-user entitlements, routing rules, port and session creation). Provide supplementary operational support for the Cboe Titanium trading platform when called upon, as well as other Cboe-related products and trading support applications.\n\n**Platform Change & Testing:** Collaborate with business associates, customers, and software engineers to help define new features and functions. Test changes to systems and platform functionality prior to deployment and work with senior colleagues and the software engineering team to escalate and help resolve systemic issues. Participate in internal and industry-wide weekend testing as needed. Assist with API certification testing and logical port creation and modification of default settings.\n\nLearning & Development: Build foundational knowledge in one or more areas critical to Data Vantage production operations support. Learn from mentors and senior colleagues, and share feedback and learnings with the team. Assist with communications with vendors and operators of facilities supporting critical data and financial infrastructure.\n\n**Incident Response & Troubleshooting:** Perform analytical functions to troubleshoot and explain standard technical and/or data issues, support root cause analysis and impact analysis, and help resolve customer issues related to Cboe's APIs (market data, order entry, web service). Log and escalate incidents to senior staff in line with established procedures. Investigate error logs and data dissemination issues, troubleshoot network issues, and review relevant logs. Utilize Linux file systems to access system files and directories to troubleshoot and resolve issues. Shadow operational on-call support rotations and, as skills develop, participate as needed.\n\n**Data Analysis & Reporting:** Utilize SQL to conduct data mining against databases, a UNIX shell to examine log files, and Cboe proprietary tools to gather and analyze data, assist with daily operational reporting, and service the needs of custom",
-   "age_days": 2
+   "description": "Job Description:\n Building trusted markets — powered by our people \n\n At Cboe Global Markets, we inspire our people to solve complex challenges together because what we do matters. We provide the financial infrastructure that powers the global economy. As a leading provider of market infrastructure and tradable products, Cboe delivers cutting-edge trading, clearing and investment solutions to market participants around the world.\n\n We're building meaningful ways to support professional and personal development while strengthening the trust we've earned as a global market leader. Our teams are empowered to share ideas, actively pursue them and bring on a challenge. As champions of internal mobility and access to opportunity, we encourage our people to “go for it” and equip our managers with the training to coach their teams to the next level. We strive to provide employees a safe space to network, share ideas and create opportunities.\n\n Role Overview \n The Platform Support Associate is an entry-level role served by developing financial technologists with responsibilities that include supporting customers and assisting with production-level operational monitoring across Cboe's Data Vantage market data and analytics platforms (e.g., Hanweck, LiveVol, Silexx, Indices, DataShop). This role may also be called upon to provide supplementary support, under guidance, to the Cboe Titanium trading platform as needed.\n\n This position operates as a weekday role, supporting core business-day operations and regional coverage needs as part of Cboe's follow-the-sun support model for its Data Vantage and trading platforms — ensuring continuous, high-availability operations across Cboe's data and trading infrastructure. The Platform Support Associate is responsible for providing first-level world-class support while learning to solve problems, performing assigned monitoring tasks, and helping platforms maintain a healthy state — escalating to senior colleagues when they do not. Individuals in this role will support communication with different stakeholders including global and regional banks, buy-side firms, corporates, prime brokers, and vendors, along with internal business and technology teams. A Platform Support Associate will work with close guidance from senior team members, following established procedures and escalation paths, and will have opportunities to build foundational knowledge and gain exposure to the full lifecycle of projects and to contribute to the success of the team and the greater organization.\n\n Your responsibilities will be: \n Technical Support: Support the Data Vantage product suite during the coverage window, handling routine customer queries within a defined platform or coverage area. Provide first-level, world-class support — answering routine questions and supporting resolution of standard customer issues related to APIs, data delivery, and platform features/functions to the “Deliver Plus One” standard. Provide timely and professional outbound communications (internal and external) servicing OSC support queues and providing customer phone support.\n\n System Monitoring & Platform Health: Perform daily system startup and health checks and periodically review audit logs to verify system changes. Monitor active production, disaster recovery, and certification/test environment systems — ensuring platforms are operating as expected and following established procedures to resolve known issues and escalating all others to senior staff. Monitor database health tools and batch processing pipelines. Assist with providing customers, regulators, and the business with live updates related to system and data issues during the coverage window.\n\n Trading & Product Support: Support Data Vantage business teams with data and platform behavior requests. Assist third-party clients with setup, configuration, and troubleshooting. Assist with administrative system configuration changes (end-user entitlements, routing rules, port and session creation). Provide supplementary operational support for the Cboe Titanium trading platform when called upon, as well as other Cboe-related products and trading support applications.\n\n Platform Change & Testing: Collaborate with business associates, customers, and software engineers to help define new features and functions. Test changes to systems and platform functionality prior to deployment and work with senior colleagues and the software engineering team to escalate and help resolve systemic issues. Participate in internal and industry-wide weekend testing as needed. Assist with API certification testing and logical port creation and modification of default settings.\n\n Learning & Development: Build foundational knowledge in one or more areas critical to Data Vantage production operations support. Learn from mentors and senior colleagues, and share feedback and learnings with the team. Assist with communications with vendors and operators of facilities supporting critical data and financial infrastructure.\n\n Incident Response & Troubleshooting: Perform analytical functions to troubleshoot and explain standard technical and/or data issues, support root cause analysis and impact analysis, and help resolve customer issues related to Cboe's APIs (market data, order entry, web service). Log and escalate incidents to senior staff in line with established procedures. Investigate error logs and data dissemination issues, troubleshoot network issues, and review relevant logs. Utilize Linux file systems to access system files and directories to troubleshoot and resolve issues. Shadow operational on-call support rotations and, as skills develop, participate as needed.\n\n Data Analysis & Reporting: Utilize SQL to conduct data mining against databases, a UNIX shell to examine log files, and Cboe proprietary tools to gather and analyze data, assist with daily operational reporting, and service the needs of customers and business teams. Apply foundational knowledge of file tran",
+   "age_days": 0,
+   "ats_req_id": "R-4897",
+   "ats_first_seen": "2026-12-25"
   },
   "2f0fb735bddaed5a": {
    "id": "2f0fb735bddaed5a",
@@ -38154,7 +38136,7 @@
    "title": "Linear Rates Quantitative Analyst",
    "first_seen": "2026-12-19",
    "urls": {
-    "linkedin": "https://www.linkedin.com/jobs/view/4501647596"
+    "linkedin": "https://www.linkedin.com/jobs/view/4503892161"
    },
    "sources": [
     "linkedin"
@@ -38163,13 +38145,13 @@
    "location": "Chicago, IL, USA",
    "loc_bucket": "Chicago",
    "track": "fulltime",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-25",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4501647596",
    "date_posted": "2026-12-17",
-   "age_days": 2
+   "age_days": 8
   },
   "8d4978567ed8e10d": {
    "id": "8d4978567ed8e10d",
@@ -39326,7 +39308,7 @@
    "flags": [
     "associate-title"
    ],
-   "location": "New York, NY, USA",
+   "location": "New York, NY",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-25",
@@ -40864,7 +40846,7 @@
    "title": "Foreign Exchange Trader",
    "first_seen": "2026-12-22",
    "urls": {
-    "linkedin": "https://www.linkedin.com/jobs/view/4504608336"
+    "linkedin": "https://www.linkedin.com/jobs/view/4505218244"
    },
    "sources": [
     "linkedin"
@@ -40873,13 +40855,13 @@
    "location": "Jersey City, NJ, USA",
    "loc_bucket": "NJ-Hudson",
    "track": "fulltime",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4504608336",
    "date_posted": "2026-12-22",
-   "age_days": 0
+   "age_days": 3
   },
   "485499b1c8feba7b": {
    "id": "485499b1c8feba7b",
@@ -41069,13 +41051,13 @@
    "location": "New York City Metropolitan Area",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4497333359",
    "date_posted": "2026-12-21",
-   "age_days": 2
+   "age_days": 4
   },
   "55d497c33876d6fe": {
    "id": "55d497c33876d6fe",
@@ -41410,13 +41392,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4496729564",
    "date_posted": "2026-12-23",
-   "age_days": 0
+   "age_days": 2
   },
   "3c13638e4286087d": {
    "id": "3c13638e4286087d",
@@ -41433,13 +41415,13 @@
    "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-25",
    "status": "live",
    "tier": null,
    "on_watchlist": false,
    "primary_url": "https://www.linkedin.com/jobs/view/4496724896",
    "date_posted": "2026-12-23",
-   "age_days": 0
+   "age_days": 2
   },
   "b0de7bab8e592963": {
    "id": "b0de7bab8e592963",
@@ -41527,11 +41509,13 @@
    "first_seen": "2026-12-24",
    "urls": {
     "sitemap": "https://search.jobs.barclays/job/new-york/equity-research-analyst-summer-internship-program-2027-new-york/13015/89060416480",
-    "indeed": "https://search.jobs.barclays/job/new-york/equity-research-analyst-summer-internship-program-2027-new-york/13015/89060416480"
+    "indeed": "https://search.jobs.barclays/job/new-york/equity-research-analyst-summer-internship-program-2027-new-york/13015/89060416480",
+    "linkedin": "https://www.linkedin.com/jobs/view/4503882366"
    },
    "sources": [
     "sitemap",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "flags": [],
    "location": "New York, NY, USA",
@@ -41556,11 +41540,13 @@
    "first_seen": "2026-12-24",
    "urls": {
     "sitemap": "https://www.capitalonecareers.com/job/chicago/underwriting-investment-research-analyst-fig-investment-research-group/1732/104972899424",
-    "indeed": "https://www.capitalonecareers.com/job/-/-/1732/104972899424"
+    "indeed": "https://www.capitalonecareers.com/job/-/-/1732/104972899424",
+    "linkedin": "https://www.linkedin.com/jobs/view/4506191263"
    },
    "sources": [
     "sitemap",
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "flags": [
     "asks-2yrs"
@@ -41707,7 +41693,7 @@
    "title": "Site Analytics Analyst",
    "first_seen": "2026-12-24",
    "urls": {
-    "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=1329&rx_jobId=95899&rx_url=https%3A%2F%2Febwh.fa.us2.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Frequisitions%2Fpreview%2F95899%3Frx_a%3D0%26rx_c%3Dmacys%26rx_ch%3Djobp4p%26rx_group%3D403181%26rx_id%3D2b208a29-fedf-11f1-a9f6-6b91e6265367%26rx_job%3D95899%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T000450Z%26rx_vp%3Dcpc%26source%3DJB-12761%26utm_medium%3Djobboard%26utm_source%3Dindeed"
+    "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=1329&rx_jobId=95899&rx_url=https%3A%2F%2Febwh.fa.us2.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Frequisitions%2Fpreview%2F95899%3Frx_a%3D0%26rx_c%3Dmacys%26rx_ch%3Djobp4p%26rx_group%3D403181%26rx_id%3D2b208a29-fedf-11f1-a9f6-6b91e6265367%26rx_job%3D95899%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T160415Z%26rx_vp%3Dcpc%26source%3DJB-12761%26utm_medium%3Djobboard%26utm_source%3Dindeed"
    },
    "sources": [
     "indeed"
@@ -41757,10 +41743,12 @@
    "title": "Associate, Corporate Banking - Industrials Portfolio Management",
    "first_seen": "2026-12-24",
    "urls": {
-    "indeed": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Associate--Corporate-Banking---Industrials-Portfolio-Management_R-591057-1"
+    "indeed": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/CHARLOTTE-NC/Associate--Corporate-Banking---Industrials-Portfolio-Management_R-591057-1",
+    "linkedin": "https://www.linkedin.com/jobs/view/4504947132"
    },
    "sources": [
-    "indeed"
+    "indeed",
+    "linkedin"
    ],
    "flags": [
     "asks-2yrs",
@@ -41889,9 +41877,462 @@
    "description": "General Summary:\n\n  \n\nThe Cellular Biologist I will work directly with the lab manager and Associate Director in addition to an experienced team of cellular biologists, specialists, and Ph.D. level scientist’s expert in 3D cell cultures, High Content Screening (HCS), and single cell-omics. The single cell service core offers a great environment to learn new technologies and participate actively in providing scientific servicing to the JAX research community and to directly participate in the research process.\n\nThe range of duties includes, but is not limited to: project planning, experimental design, developing methodology, conducting procedures, modifying procedures as needed, data collection and analysis, contributing to publications and reports, and communication and instruction. We are looking for a person that can demonstrate and model effective mental concentration, visual attention and manipulative skills.\n\nThe Cellular Biologist I may assist in training others within or external to their assigned work area. The Cellular biologist I may be required to work flexible shifts that may include evenings, weekends, and/or holidays depending on the demands of the research project and/or laboratory operations.\n\nKey Responsibilities:\n\n* Primary responsibilities are to perform and implement cell cultures for different platforms. Maintain cell cultures associated with the laboratory core’s activities. Work with the Lab Manager to assist on assay development, set up cell cultures, and support automation associated with cell screening. Prepare and manage cell culture for cell culture assay development, cell screening service within the laboratory and with customers to meet individual project needs.\n* Documentation of results; implement protocols from the literature; identify problems, troubleshoot, and analyze variations observed and reported in regular testing protocols; modify, refine, or adapt techniques and procedures; modify and/or adjust quality control measures.\n* Plan and monitor resources needed to operate the cell screening component of the laboratory; maintain inventory control; coordinate space, field, equipment and/or facilities; may monitor expenditures.\n* Lead exchange of research information through demonstration and instruction.\n* May assist in training others within or external to their assigned work area.\n* Other duties as assigned.\n\nKnowledge, Skills, and Abilities:\n\n* Bachelor’s degree in biological sciences or related discipline and 0-2 years of directly related experience in a Laboratory setting.\n* Cell culture skills required, with a 2D and 3D-cell cultures for the 3D HCS screening platform, High Content Screening and single cell-omics.\n* Demonstrated ability in development of research protocols\n* Demonstrated success in coordinating and/or conducting multiple, concurrent assignments or a multi-faceted project\n* Ability to interact with all individuals in a productive, professional, and positive manner to enhance the outcome of the goals of the research program\n* Established understanding of good safety practices and a demonstrated history of safe conduct\n* Self-motivated with the ability to organize time effectively, demonstrated ability to manage details, and demonstrate a pro-active attitude\n* Ability to develop technical documents and presentations\n* Demonstrated team player with professional, positive attitude and willingness to be flexible\n* Ability to work flexible shifts (evening/weekend/holiday)\n* Regular, reliable, and consistent attendance\n* Experience with human clinical sample handling is a plus\n* Experience with laboratory automation is a plus\n\nEducation Required/Preferred: Bachelor's degree\n\nExperience Required: 1 year\n\nExperience Preferred: Two (2) years\n\nPay Range: $20.55 - $34.41, pay is determined by years of experience and internal equity.\n\n**About JAX:**\n\nThe Jackson Laboratory is an independent, nonprofit biomedical research institution with a National Cancer Institute-designated Cancer Center and nearly 3,000 employees in locations across the United States (Maine, Connecticut, California, New York, Florida), Japan and China. Its mission is to discover precise genomic solutions for disease and empower the global biomedical community in the shared quest to improve human health.\n\nFounded in 1929, JAX applies over nine decades of expertise in genetics to increase understanding of human disease, advancing treatments and cures for cancer, neurological and immune disorders, diabetes, aging and heart disease. It models and interprets genomic complexity, integrates basic research with clinical application, educates current and future scientists, and provides critical data, tools and services to the global biomedical community. For more information, please visit www.jax.org.\n\n**EEO Statement:**\n\n*The Jackson Laboratory provides equal employment opportunities to all employees and applicants for employment in all job classifications without regard to race, color, religion, age, mental disability, physical disability, medical condition, gender, sexual orientation, genetic information, ancestry, marital status, national origin, veteran status, and other classifications protected by applicable state and local non-discrimination laws.*",
    "min_years": 1,
    "age_days": 1
+  },
+  "d61cf981f56c8aa7": {
+   "id": "d61cf981f56c8aa7",
+   "company": "PNC",
+   "title": "Treasury Management Officer I",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "sitemap": "https://careers.pnc.com/global/en/job/R244688/Treasury-Management-Officer-I"
+   },
+   "sources": [
+    "sitemap"
+   ],
+   "flags": [],
+   "location": "Chicago, Illinois",
+   "loc_bucket": "Chicago",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://careers.pnc.com/global/en/job/R244688/Treasury-Management-Officer-I",
+   "ats_req_id": "R244688",
+   "ats_first_seen": "2026-12-25",
+   "date_posted": "2026-12-25",
+   "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a Treasury Management Officer I within PNC's Treasury Management Sales organization, you will be based in Chicago IL.\n\n Handles relationship management activities with new and/or existing clients in a book of business to grow sales, revenue and market share with relevant sales goals. Typically works with clients with basic levels of risk and complexity of needs. Generally works with higher degree of supervision.\n With direction, acquires and/or expands and retains client relationships to generate revenue and deepen share of wallet. Handles the origination, financial analysis, negotiation and documentation of non-credit products and services.\n Manages risk/return and drives quality for new and/or existing clients. Actively identifies and mitigates different types of risk, such as regulatory, reputational, and operational risks.\n Focuses on client opportunities by providing ideas and insights based on an understanding of the client's needs and their financial well-being. Focuses on increasing client engagement and loyalty through strategic dialogue and opportunity quantification.\n Builds an effective network of internal and external relationships, such as community and industry relationships, to actively acquire new clients and/or expand existing clients and enhance the client experience. Ensures awareness of the full range of PNC's products and services. Leverages reporting and sales tools to proactively identify and successfully convert sales opportunities. As defined with the business, demonstrates ability to analyze, evaluate and inform on treasury product knowledge, industry benchmarking, and solution positioning.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nBook Of Business, Credit Products, Customer Service, Inventory Management, Management Activities, Negotiation, Relationship Management, Revenue, Sales, Teamwork \n\n Competencies \nBusiness Acumen, Client Relationship Management, Customer Experience Management., Decision Making and Critical Thinking, Effective Communications, Prospecting., Sales Negotiating, Selling., Tech Savvy \n\n Work Experience \nRoles at this level typically require a university / college degree, with 3+ years of relevant / direct industry experience. Certifications are often desired. In lieu of a degree, a comparable combination of education, job specific certification(s), and experience (including military service) may be considered. \n\n Education \nBachelors \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nNo Required License(s) \n\n Language Assessments \n\nNo Required or Preferred Language Assessments  \n\n Pay Transparency \n\nBase Salary: $103,500.00 – $172,500.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 12/23/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to help meet your needs now and in the future. Depending on your eligibility, options for full-time employees include: medical/prescription drug coverage (with a Health Savings Account feature), dental and vision options; employee and spouse/child life insurance; short and long-term disability protection; 401(k) with PNC match, pension and stock purchase plans; dependent care reimbursement account; back-up child/elder care; adoption, surrogacy, and doula reimbursement; educational assistance, including select programs fully paid; a robust wellness program with financial incentives. \n\nIn addition, PNC generally provides the following paid time off, depending on your eligibility: maternity and/or parental leave; up to 11 paid holidays each year; 9 occasional absence days each year, unless otherwise required by law; between 15 to 25 vacation days each year, depending on career level; and years of service. \n To learn more about these and other programs, including benefits for full time and part-time employees, visit  pncthrive.com .\n\n Disability Accommodations Statement \n\n If an accommodation is required to participate in the application process, please contact us via email at AccommodationRequest@pnc.com . Please include “accommodation request” in the subject line title and be sure to include your name, the job ID, and your pref",
+   "age_days": 0
+  },
+  "68164ed0793bfbe4": {
+   "id": "68164ed0793bfbe4",
+   "company": "Moomoo",
+   "title": "Investment Strategist (Advisory) - North America Market",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4472690096"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "Jersey City, NJ, USA",
+   "loc_bucket": "NJ-Hudson",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4472690096",
+   "date_posted": "2026-12-25",
+   "age_days": 0
+  },
+  "565bb4848cf2e48e": {
+   "id": "565bb4848cf2e48e",
+   "company": "J.P. Morgan",
+   "title": "Investment Banking - Financial Institutions Group, Banks - Analyst",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4458700691"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4458700691",
+   "date_posted": "2026-12-25",
+   "age_days": 0
+  },
+  "11e9b7cc74e0b0c4": {
+   "id": "11e9b7cc74e0b0c4",
+   "company": "UBS",
+   "title": "ETD Sales Trader",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4478804559"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4478804559",
+   "date_posted": "2026-12-25",
+   "age_days": 0
+  },
+  "32ef6e6c9121bdcf": {
+   "id": "32ef6e6c9121bdcf",
+   "company": "Coda Search│Staffing",
+   "title": "Private Equity Analyst (Capital Advisory)",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4506370194"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York City Metropolitan Area",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4506370194",
+   "date_posted": "2026-12-25",
+   "age_days": 0
+  },
+  "ece434fd73841661": {
+   "id": "ece434fd73841661",
+   "company": "RBC Capital Markets",
+   "title": "Investment Associate, US Municipal Finance, Community Investments, Renewables",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4473566970"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "absent-from-company-site",
+    "associate-title"
+   ],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4473566970",
+   "date_posted": "2026-12-24",
+   "age_days": 1
+  },
+  "70bb8be060d2b7fb": {
+   "id": "70bb8be060d2b7fb",
+   "company": "Deutsche Bank",
+   "title": "FIG Debt Capital Markets (DCM) Associate",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4487853850"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "associate-title"
+   ],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4487853850",
+   "date_posted": "2026-12-23",
+   "age_days": 2
+  },
+  "4ea280ea0b636937": {
+   "id": "4ea280ea0b636937",
+   "company": "Jefferies",
+   "title": "Market Risk Analytics",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4505434690"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4505434690",
+   "date_posted": "2026-12-22",
+   "age_days": 3
+  },
+  "76d47d47a2052525": {
+   "id": "76d47d47a2052525",
+   "company": "Madison Hunt",
+   "title": "Investment Associate | Mega Fund Energy Transition Private Equity",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4501028993"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "associate-title"
+   ],
+   "location": "New York City Metropolitan Area",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4501028993",
+   "date_posted": "2026-12-23",
+   "age_days": 2
+  },
+  "9c86f8fefcb1812a": {
+   "id": "9c86f8fefcb1812a",
+   "company": "Archer",
+   "title": "Equity Research Analyst Summer Internship Program 2027 New York",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4506329909"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "internship",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4506329909",
+   "date_posted": "2026-12-25",
+   "age_days": 0
+  },
+  "3b4cff967bba9b17": {
+   "id": "3b4cff967bba9b17",
+   "company": "CHEManager International",
+   "title": "Equity Research Analyst Summer Internship Program 2027 New York",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4504996978"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "internship",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4504996978",
+   "date_posted": "2026-12-24",
+   "age_days": 1
+  },
+  "84103bf8450b1103": {
+   "id": "84103bf8450b1103",
+   "company": "DRW",
+   "title": "Quantitative Trader - Futures",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4387848960"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "absent-from-company-site"
+   ],
+   "location": "Chicago, IL, USA",
+   "loc_bucket": "Chicago",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4387848960",
+   "date_posted": "2026-12-25",
+   "age_days": 0
+  },
+  "86125ed97d3e387b": {
+   "id": "86125ed97d3e387b",
+   "company": "Wolverine Trading",
+   "title": "Systematic Options Trader",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4368397030"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "Chicago, IL, USA",
+   "loc_bucket": "Chicago",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": 2,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4368397030",
+   "date_posted": "2026-12-24",
+   "age_days": 1
+  },
+  "704d91a9a713645a": {
+   "id": "704d91a9a713645a",
+   "company": "Houlihan Lokey",
+   "title": "Summer 2028 Financial Analyst (Class of 2029), Portfolio Valuation and Fund Advisory Services - Multiple Locations",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4497207979"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "Chicago, IL, USA",
+   "loc_bucket": "Chicago",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": 2,
+   "on_watchlist": true,
+   "primary_url": "https://www.linkedin.com/jobs/view/4497207979",
+   "date_posted": "2026-12-23",
+   "age_days": 2
+  },
+  "c25ada51f36b07fb": {
+   "id": "c25ada51f36b07fb",
+   "company": "Access Analytix",
+   "title": "Trading Analyst",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4504609172"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "Chicago, IL, USA",
+   "loc_bucket": "Chicago",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4504609172",
+   "date_posted": "2026-12-22",
+   "age_days": 3
+  },
+  "f0f8a65d139b8cab": {
+   "id": "f0f8a65d139b8cab",
+   "company": "Wells Enterprises",
+   "title": "Analyst, Sales Planning & Trade Forecasting",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4504612304"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "Chicago, IL, USA",
+   "loc_bucket": "Chicago",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4504612304",
+   "date_posted": "2026-12-22",
+   "age_days": 3
+  },
+  "726681d234084b7d": {
+   "id": "726681d234084b7d",
+   "company": "EY-Parthenon",
+   "title": "EY-Parthenon - Strategy and Execution - Value Creation - Industrials and Consumer - Associate",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4496904120"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "associate-title"
+   ],
+   "location": "Chicago, IL, USA",
+   "loc_bucket": "Chicago",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4496904120",
+   "date_posted": "2026-12-23",
+   "age_days": 2
+  },
+  "292ee0a19e70f142": {
+   "id": "292ee0a19e70f142",
+   "company": "Lucas James Talent Partners",
+   "title": "Programmatic Trader",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4481162476"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [],
+   "location": "Chicago, IL, USA",
+   "loc_bucket": "Chicago",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4481162476",
+   "date_posted": "2026-12-24",
+   "age_days": 1
+  },
+  "1d9254816dd30afb": {
+   "id": "1d9254816dd30afb",
+   "company": "ABN AMRO Clearing USA LLC",
+   "title": "Associate, Client Credit",
+   "first_seen": "2026-12-25",
+   "urls": {
+    "linkedin": "https://www.linkedin.com/jobs/view/4505983635"
+   },
+   "sources": [
+    "linkedin"
+   ],
+   "flags": [
+    "associate-title"
+   ],
+   "location": "Chicago, IL, USA",
+   "loc_bucket": "Chicago",
+   "track": "fulltime",
+   "last_seen": "2026-12-25",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://www.linkedin.com/jobs/view/4505983635",
+   "date_posted": "2026-12-23",
+   "age_days": 2
   }
  },
- "last_run": "2026-12-25T02:38:23.490397+00:00",
+ "last_run": "2026-12-25T17:14:17.731094+00:00",
  "programs": {
   "Goldman Sachs - New Analyst Program (Americas)": {
    "company": "Goldman Sachs",
@@ -41942,10 +42383,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "5b0b9f83448c",
+   "hash": "332c9b11794e",
    "changed": true,
    "status_changed": false,
-   "chars": 6999,
+   "chars": 7013,
    "ok": true,
    "snippet": ""
   },
