@@ -1,5 +1,31 @@
 [
  {
+  "id": "6e44034e18c73f20",
+  "company": "J.P. Morgan",
+  "title": "Securities Services - Exposure Management - Associate",
+  "first_seen": "2026-12-26",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4483316378"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-26",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4483316378",
+  "date_posted": "2026-12-26",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "776e3f1eb8e4b467",
   "company": "Genpact",
   "title": "Practice Leader, Enterprise Applications",
@@ -113,13 +139,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4478804559",
   "date_posted": "2026-12-25",
-  "age_days": 0,
+  "age_days": 1,
   "description": ""
  },
  {
@@ -324,13 +350,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4473566970",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -636,7 +662,7 @@
   "title": "Site Analytics Analyst",
   "first_seen": "2026-12-24",
   "urls": {
-   "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=1329&rx_jobId=95899&rx_url=https%3A%2F%2Febwh.fa.us2.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Frequisitions%2Fpreview%2F95899%3Frx_a%3D0%26rx_c%3Dmacys%26rx_ch%3Djobp4p%26rx_group%3D403181%26rx_id%3D2b208a29-fedf-11f1-a9f6-6b91e6265367%26rx_job%3D95899%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261226T000448Z%26rx_vp%3Dcpc%26source%3DJB-12761%26utm_medium%3Djobboard%26utm_source%3Dindeed"
+   "indeed": "https://jsv3.recruitics.com/redirect?rx_cid=1329&rx_jobId=95899&rx_url=https%3A%2F%2Febwh.fa.us2.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Frequisitions%2Fpreview%2F95899%3Frx_a%3D0%26rx_c%3Dmacys%26rx_ch%3Djobp4p%26rx_group%3D403181%26rx_id%3D2b208a29-fedf-11f1-a9f6-6b91e6265367%26rx_job%3D95899%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261226T160407Z%26rx_vp%3Dcpc%26source%3DJB-12761%26utm_medium%3Djobboard%26utm_source%3Dindeed"
   },
   "sources": [
    "indeed"
@@ -835,13 +861,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4504921537",
   "date_posted": "2026-12-23",
-  "age_days": 2,
+  "age_days": 3,
   "description": ""
  },
  {
@@ -7588,13 +7614,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4506128229",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -8201,6 +8227,110 @@
   "age_days": 1124
  },
  {
+  "id": "066387181be6c8d4",
+  "company": "Mizuho",
+  "title": "Investment & Corporate Banking - Latin America DCM Analyst",
+  "first_seen": "2026-12-05",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4498811684"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-26"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-26",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4498811684",
+  "date_posted": "2026-12-26",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "df9c33710906060f",
+  "company": "Omnicom Media",
+  "title": "Assistant, Trading and Investment",
+  "first_seen": "2026-12-05",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4481328157"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-26"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-26",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4481328157",
+  "date_posted": "2026-12-26",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "b0f42ada413a0b21",
+  "company": "Société Générale",
+  "title": "EM FX Trader",
+  "first_seen": "2026-12-05",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4474336398"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-26"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-26",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4474336398",
+  "date_posted": "2026-12-26",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "e2ae6f5ad0330c08",
+  "company": "Société Générale",
+  "title": "eFX Trader",
+  "first_seen": "2026-12-05",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4474329689"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-26"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-26",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4474329689",
+  "date_posted": "2026-12-26",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "4b33b4b735ba0d86",
   "company": "J.P. Morgan",
   "title": "Quantitative Trading & Research - Market Microstructure & High-Frequency - Associate",
@@ -8255,6 +8385,32 @@
   "description": ""
  },
  {
+  "id": "a8a19a3e556d195d",
+  "company": "S&P Global",
+  "title": "OTC Derivatives Analyst",
+  "first_seen": "2026-12-04",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4477237768"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-26"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-26",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4477237768",
+  "date_posted": "2026-12-26",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "bd38a5adbfdde110",
   "company": "Raymond James",
   "title": "Fixed Income Trading Associate (Structured Products) - New York",
@@ -8272,13 +8428,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 2,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4441068946",
   "date_posted": "2026-12-25",
-  "age_days": 0,
+  "age_days": 1,
   "description": ""
  },
  {
@@ -8327,7 +8483,7 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
@@ -8336,7 +8492,7 @@
   "ats_first_seen": "2026-12-22",
   "date_posted": "2026-12-21",
   "description": "Market Risk Coverage Assoc-Commercial & Investment Bank, Securitized Products Group (CMBS)",
-  "age_days": 4
+  "age_days": 5
  },
  {
   "id": "e7c89300f38f598c",
@@ -8380,7 +8536,7 @@
    "indeed"
   ],
   "flags": [],
-  "location": "New York, New York",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-26",
@@ -8579,13 +8735,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4496988405",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -8605,13 +8761,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4471575513",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -8632,13 +8788,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4477062334",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -8684,13 +8840,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4496946443",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -8711,13 +8867,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4480275487",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -9110,7 +9266,7 @@
    "sitemap"
   ],
   "flags": [],
-  "location": "New York, New York",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-26",
@@ -9199,13 +9355,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 2,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4506191314",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -9844,13 +10000,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4488083198",
   "date_posted": "2026-12-18",
-  "age_days": 7,
+  "age_days": 8,
   "description": ""
  },
  {
@@ -10659,13 +10815,13 @@
   "location": "Jersey City, NJ, USA",
   "loc_bucket": "NJ-Hudson",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4498132945",
   "date_posted": "2026-12-25",
-  "age_days": 0,
+  "age_days": 1,
   "description": ""
  },
  {
@@ -10919,6 +11075,33 @@
   "date_posted": "2026-11-27",
   "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, private funds and capital markets advisory, and valuations and fairness opinions. The global enterprise is comprised of a tightly integrated team of more than 1,400 professionals in more than 30 offices in 14 countries, offering an unobstructed perspective on the global private capital markets, backed by superb execution and a deep commitment to client success. With extensive industry knowledge and relationships, timely market intelligence and strategic insights, we forge deep, productive client relationships that endure for decades. Connect with us to learn more at www.lincolninternational.com . \n\n At Lincoln International, we know that the success of our global organization is a direct outcome of the strength of our people. We encourage diversity of thought and create talent density by attracting, retaining and engaging high performers from all demographics, backgrounds and perspectives. We value diversity, equity and inclusion as a catalyst to foster innovation and creative problem solving, access the best candidates and adapt to a highly dynamic, competitive environment. We know that employing a diverse team and valuing the unique perspectives of our people allows us to better understand and serve the needs of our clients.\n\n Lincoln International is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We encourage you to read more about our commitment to diversity and Environmental, Social & Governance (ESG) efforts .\n\n Lincoln International follows a hybrid work structure with an emphasis on in office collaboration.\n\nOur employees work in our offices Monday through Thursday each week, with the option to work remotely or from the office on Fridays. \n\n Duties & Responsibilities: \n\n Lincoln International is seeking an Associate to join our rapidly growing Capital Advisory practice in New York. This role entails working closely with the firm’s Managing Directors in building relationships with clients and potential clients. Successful candidates have strong quantitative and interpersonal abilities, want to develop their professional and personal skills and are motivated by the prospect of building a leading middle-market Restructuring practice.  \n\n The Associate position at Lincoln International involves interacting closely with the firm’s senior bankers and clients’ senior executives. Our mid-level bankers are heavily involved in every aspect of a restructuring transaction, including credit and related financial analysis, marketing efforts, pitch preparation, and fulsome deal execution. In addition, bankers are expected to contribute to the development of junior bankers and support new business development efforts. \n\n Lincoln International continuously provides our Associates with opportunities beyond typical roles in order to accelerate professional development and maximize career trajectory. \n\n Key responsibilities include: \n\n Working directly with client senior management teams, board members and stakeholders throughout all phases of distressed transaction advisory and execution \n\n Performing financial analyses, complex financial modeling and valuations\n\n Identifying potential restructuring targets\n\n Performing company, industry, market and competitor research and due diligence\n\n Preparing pitch materials, client deliverables, confidential information memoranda and management presentations\n\n Participating in new business meetings\n\n Supporting senior bankers and managing junior b",
   "age_days": 29
+ },
+ {
+  "id": "80e3b814cf666f7d",
+  "company": "Archer",
+  "title": "Quantitative Trading & Research - Systematic Trading - Associate",
+  "first_seen": "2026-11-26",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4505268867"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-26"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-26",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4505268867",
+  "date_posted": "2026-12-26",
+  "age_days": 0,
+  "description": ""
  },
  {
   "id": "16acb69e246f7610",
@@ -11254,7 +11437,7 @@
   "flags": [
    "old-posting (101d)"
   ],
-  "location": "New York",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-26",
@@ -11285,13 +11468,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4504220514",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -11312,13 +11495,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4406722221",
   "date_posted": "2026-12-24",
-  "age_days": 1,
+  "age_days": 2,
   "description": ""
  },
  {
@@ -11364,13 +11547,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 2,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4480678991",
   "date_posted": "2026-12-20",
-  "age_days": 5,
+  "age_days": 6,
   "description": ""
  },
  {
@@ -12232,7 +12415,7 @@
    "associate-title",
    "quant-heavy?"
   ],
-  "location": "New York, New York",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-26",
@@ -13594,6 +13777,33 @@
   "description": "Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City, New York, NY, United States of America | Baird Careers \n\n Skip to main content \n\n Back to jobs \n\n Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City\n\n We partner with institutional investors globally, providing equity and macroeconomic research, sales, trading, corporate access and institutional conferences expertise and capabilities to support our clients’ investment processes and objectives.\n\n New York , NY \n\n |\n\n Equity Sales & Trading \n\n |\n\n R20261061 \n\n |\n\n On-Site \n\n Apply Now \n\n Are you looking to gain real world experience in a thriving, global financial services firm with an award-winning culture? Consider a shadow week experience and start building your career at Baird.\n The Sales & Trading Shadow Week is designed to occur one week before the candidate’s full time summer internship begins. \n Shadow Week Location, Availability and Hours: \n The Shadow Week will occur onsite in our New York City office. \n Students must be available to work full time for the duration of the one-week unpaid experience.\n Shadow Week Dates: Monday, May 17th - Friday, May 21st, 2027\n As a Sales & Trading Shadow Week Participant, you will: \n Have the opportunity to shadow experienced sales associates and traders in a structured team environment\n Be exposed to a broad array of research products which are marketed to the investment management, mutual fund, pension fund and hedge fund community\n Become educated on the function of U.S. equity markets, along with the intricacies of Baird’s sales teams and trading systems, including exposure to Baird’s sales trading and principal trading desk\n What we look for: \n Candidates must be enrolled in an undergraduate or graduate degree in Business or a related field, with interest in equity capital markets\n Have solid analytical and sales skills as well as strong interpersonal capabilities and work ethic\n What makes this opportunity great: \n Fast paced environment that will enable you to grow as a professional\n Unique culture that values diverse backgrounds and perspectives while emphasizing teamwork and a strong sense of partnership\n Direct access to Equity Capital Market leaders gives students insight into the markets and Sell-Side business\n #LI-DNI \n\n Related Jobs\n\n Institutional Equities Sales & Trading Shadow Week (August 2027) - Milwaukee \n\n Save \n\n Saved \n\n Milwaukee, WI \n\n Investment Banking Vice President, Healthcare \n\n Save \n\n Saved \n\n New York, NY \n\n Senior Compliance Officer - Institutional Fixed Income \n\n Save \n\n Saved \n\n Milwaukee, WI \n\n More About Our Firm\n\n Honored to be a Best Place to Work\n\n More than 20 consecutive years of recognition as a great workplace makes Baird a destination of choice for extraordinary people from across our industry.\n\n The Baird Way\n\n What we call The Baird Way is the foundation of core beliefs we share, the promise we make to each other and the inspiration for our mission.\n\n Our Multicultural Community Conference \n\n This conference unites colleagues from all corners of our firm to honor and celebrate the contributions of our ethnically diverse associates.\n\n Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City\n\n Open sharing options \n\n Save \n\n Saved \n\n Apply Now \n\n Commitment to Inclusion & Diversity\n\n Striving to be a best place to work for all. \n\n Baird is committed to inclusion & diversity for our clients, our associates and the communities where we live and work. This commitment stems from our culture of integrity, genuine concern for others and respect for the individual. We view inclusion & diversity as an ongoing journey – one of shared responsibility, continuous improvement and a focus on progress. We invite you to join us as we work together to foster an environment where diversity unites rather than divides us. \n\n Learn More\n\n Discover the Baird Difference\n\n We put people first, creating a workplace where everyone can thriv"
  },
  {
+  "id": "f02d1bc26921540d",
+  "company": "AllianceBernstein",
+  "title": "Portfolio Implementation Associate",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4490365522"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-26"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-26",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4490365522",
+  "date_posted": "2026-12-26",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "fc47d365dc1186dd",
   "company": "Morgan Stanley",
   "title": "Equity Research – Associate, Softlines/Apparel/Footwear (New York)",
@@ -13611,13 +13821,13 @@
   "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "status": "live",
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4454482566",
   "date_posted": "2026-12-25",
-  "age_days": 0,
+  "age_days": 1,
   "description": ""
  },
  {

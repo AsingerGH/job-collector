@@ -1,34 +1,34 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-26T02:23:38.674403+00:00",
- "minutes": 10.3,
- "raw": 4905,
- "kept": 306,
- "live": 585,
- "new_today": 1,
+ "run_at": "2026-12-26T16:20:28.987792+00:00",
+ "minutes": 12.8,
+ "raw": 5054,
+ "kept": 351,
+ "live": 593,
+ "new_today": 2,
  "filter_reasons": {
-  "function": 1053,
-  "seniority": 250,
-  "ok": 306,
+  "function": 1104,
+  "seniority": 294,
+  "ok": 351,
   "internship-wrong-year": 31,
-  "experience": 64,
-  "location": 3201
+  "experience": 61,
+  "location": 3213
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 215,
+   "rows": 160,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 0,
-   "errors": 3,
-   "rows": 0,
+   "ok": 7,
+   "errors": 7,
+   "rows": 210,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 48
+   "skipped": 37
   }
  },
  "ats_ok": 66,
@@ -61,7 +61,7 @@
    "ok": false,
    "open_roles_read": null,
    "error": "GET https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: Expecting value: lin",
-   "live_in_pool": 36
+   "live_in_pool": 37
   },
   "Bank of America": {
    "tier": 1,
@@ -75,7 +75,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2853,
+   "open_roles_read": 2846,
    "error": "",
    "live_in_pool": 14
   },
@@ -99,7 +99,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 824,
+   "open_roles_read": 823,
    "error": "",
    "live_in_pool": 1
   },
@@ -107,7 +107,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 406,
+   "open_roles_read": 399,
    "error": "",
    "live_in_pool": 5
   },
@@ -141,7 +141,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 5
   },
   "Natixis": {
    "tier": 2,
@@ -205,7 +205,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 6
+   "live_in_pool": 7
   },
   "MUFG": {
    "tier": 2,
@@ -243,7 +243,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 921,
+   "open_roles_read": 915,
    "error": "",
    "live_in_pool": 5
   },
@@ -259,7 +259,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 402,
+   "open_roles_read": 396,
    "error": "",
    "live_in_pool": 2
   },
@@ -315,7 +315,7 @@
    "tier": 2,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 86,
+   "open_roles_read": 82,
    "error": "",
    "live_in_pool": 2
   },
@@ -331,7 +331,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 909,
+   "open_roles_read": 1071,
    "error": "",
    "live_in_pool": 0
   },
@@ -339,7 +339,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1882,
+   "open_roles_read": 1788,
    "error": "",
    "live_in_pool": 3
   },
@@ -347,7 +347,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1187,
+   "open_roles_read": 1178,
    "error": "",
    "live_in_pool": 2
   },
@@ -363,7 +363,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1834,
+   "open_roles_read": 1832,
    "error": "",
    "live_in_pool": 1
   },
@@ -1067,7 +1067,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 165,
+   "open_roles_read": 164,
    "error": "",
    "live_in_pool": 2
   },
@@ -1197,7 +1197,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Neuberger Berman": {
    "tier": 2,
