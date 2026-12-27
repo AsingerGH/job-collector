@@ -13,6 +13,10 @@
   ats: greenhouse
   token: alpaca
   auto: true
+- name: Archer
+  ats: greenhouse
+  token: archer
+  auto: true
 - name: BBVA
   ats: workday
   tenant: bbva
@@ -23,6 +27,10 @@
   tenant: baird
   dc: wd1
   site: Careers
+- name: Betterment
+  ats: greenhouse
+  token: betterment
+  auto: true
 - name: Brex
   ats: greenhouse
   token: brex
@@ -127,6 +135,10 @@
 - name: Pharo Management
   ats: greenhouse
   token: pharomanagement
+- name: Savvy
+  ats: ashby
+  token: savvy
+  auto: true
 - name: Seaport Global
   ats: lever
   token: seaportglobal
@@ -140,6 +152,10 @@
 - name: TPG
   ats: greenhouse
   token: tpgcareers
+  auto: true
+- name: The Trade Desk
+  ats: greenhouse
+  token: thetradedesk
   auto: true
 - name: Tower Research Capital
   ats: greenhouse
@@ -155,9 +171,18 @@
   ats: ashby
   token: wealthsimple
   auto: true
+- name: Wells Fargo
+  ats: workday
+  tenant: wf
+  dc: wd1
+  site: WellsFargoJobs
 - name: William Blair
   ats: greenhouse
   token: williamblair
+- name: WorldQuant
+  ats: greenhouse
+  token: worldquant
+  auto: true
 - name: narrative
   ats: ashby
   token: narrative
