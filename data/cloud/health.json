@@ -1,37 +1,37 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-27T01:38:28.356711+00:00",
- "minutes": 22.2,
- "raw": 5909,
- "kept": 635,
- "live": 534,
- "new_today": 24,
+ "run_at": "2026-12-27T16:57:41.838081+00:00",
+ "minutes": 10.4,
+ "raw": 5051,
+ "kept": 281,
+ "live": 539,
+ "new_today": 29,
  "filter_reasons": {
-  "function": 1558,
-  "seniority": 391,
-  "ok": 635,
+  "function": 1058,
+  "seniority": 257,
+  "ok": 281,
   "internship-wrong-year": 31,
-  "experience": 60,
-  "location": 3234
+  "location": 3361,
+  "experience": 63
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 104,
+   "rows": 75,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 38,
-   "errors": 13,
-   "rows": 1122,
+   "ok": 0,
+   "errors": 3,
+   "rows": 0,
    "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 0
+   "skipped": 48
   }
  },
- "ats_ok": 66,
+ "ats_ok": 71,
  "ats_failed": {
   "J.P. Morgan": "GET https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: Expecting value: line 1 column 1 (char 0)",
   "Stifel": "HTTPSConnectionPool(host='careers-stifel.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HTTPSConnection(host='careers-stifel.icims.com', port=443): Failed to resolve 'careers-stifel.icims.com' ([Errno -2] Name or service not k",
@@ -61,7 +61,7 @@
    "ok": false,
    "open_roles_read": null,
    "error": "GET https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions failed: Expecting value: lin",
-   "live_in_pool": 35
+   "live_in_pool": 36
   },
   "Bank of America": {
    "tier": 1,
@@ -75,7 +75,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2843,
+   "open_roles_read": 2828,
    "error": "",
    "live_in_pool": 14
   },
@@ -99,7 +99,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 898,
+   "open_roles_read": 822,
    "error": "",
    "live_in_pool": 1
   },
@@ -107,7 +107,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 398,
+   "open_roles_read": 384,
    "error": "",
    "live_in_pool": 5
   },
@@ -243,7 +243,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 980,
+   "open_roles_read": 979,
    "error": "",
    "live_in_pool": 4
   },
@@ -259,7 +259,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 396,
+   "open_roles_read": 395,
    "error": "",
    "live_in_pool": 2
   },
@@ -291,7 +291,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1018,
+   "open_roles_read": 1013,
    "error": "",
    "live_in_pool": 1
   },
@@ -331,7 +331,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1071,
+   "open_roles_read": 969,
    "error": "",
    "live_in_pool": 0
   },
@@ -339,7 +339,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1790,
+   "open_roles_read": 1883,
    "error": "",
    "live_in_pool": 3
   },
@@ -347,7 +347,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1178,
+   "open_roles_read": 1163,
    "error": "",
    "live_in_pool": 1
   },
@@ -1375,6 +1375,22 @@
    "error": "",
    "live_in_pool": 0
   },
+  "Archer": {
+   "tier": 2,
+   "method": "greenhouse",
+   "ok": true,
+   "open_roles_read": 1,
+   "error": "",
+   "live_in_pool": 4
+  },
+  "Betterment": {
+   "tier": 2,
+   "method": "greenhouse",
+   "ok": true,
+   "open_roles_read": 14,
+   "error": "",
+   "live_in_pool": 1
+  },
   "Brex": {
    "tier": 2,
    "method": "greenhouse",
@@ -1455,11 +1471,19 @@
    "error": "",
    "live_in_pool": 0
   },
+  "Savvy": {
+   "tier": 2,
+   "method": "ashby",
+   "ok": true,
+   "open_roles_read": 38,
+   "error": "",
+   "live_in_pool": 1
+  },
   "Stripe": {
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 721,
+   "open_roles_read": 722,
    "error": "",
    "live_in_pool": 28
   },
@@ -1470,6 +1494,14 @@
    "open_roles_read": 8,
    "error": "",
    "live_in_pool": 5
+  },
+  "The Trade Desk": {
+   "tier": 2,
+   "method": "greenhouse",
+   "ok": true,
+   "open_roles_read": 159,
+   "error": "",
+   "live_in_pool": 4
   },
   "Vise": {
    "tier": 2,
@@ -1486,6 +1518,14 @@
    "open_roles_read": 26,
    "error": "",
    "live_in_pool": 0
+  },
+  "WorldQuant": {
+   "tier": 2,
+   "method": "greenhouse",
+   "ok": true,
+   "open_roles_read": 80,
+   "error": "",
+   "live_in_pool": 2
   },
   "narrative": {
    "tier": 2,
@@ -1546,10 +1586,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "f03e8030aee5",
+   "hash": "e8a179e4b91b",
    "changed": true,
    "status_changed": false,
-   "chars": 6992,
+   "chars": 6967,
    "ok": true,
    "snippet": ""
   },

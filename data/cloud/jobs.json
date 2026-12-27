@@ -1,5 +1,32 @@
 [
  {
+  "id": "0b5535a63cc1f417",
+  "company": "J.P. Morgan",
+  "title": "Asset Associate II",
+  "first_seen": "2026-12-27",
+  "urls": {
+   "indeed": "https://JPMorganChase.contacthr.com/154620949"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Jersey City, NJ, USA",
+  "loc_bucket": "NJ-Hudson",
+  "track": "fulltime",
+  "last_seen": "2026-12-27",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://JPMorganChase.contacthr.com/154620949",
+  "date_posted": "2026-12-27",
+  "salary": "88,350-128,000 yearly",
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nAre you ready to make an impact in a dynamic, global environment? Join our Markets Asset Services team and help deliver an exceptional asset servicing experience for our clients. You'll deepen your expertise in corporate actions while building strong partnerships across operations, risk, and client-facing teams. Here, your attention to detail and ownership mindset will help protect clients and the firm. If you're energized by problem-solving and continuous improvement, this role is for you.\n\n**Job summary**\n\nAs an **Asset Associate II** in **Securities Operations** within **Markets Asset Services**, you will help manage corporate action events that impact client and firm securities holdings. You will process voluntary corporate actions end-to-end—focusing on time-sensitive, instruction-driven events such as unit splits, warrant exercises, and conversions—ensuring accurate capture, timely communication, and on-time settlement. You will partner with custodians, internal teams, and (where applicable) clients to reduce operational risk and support strong control standards. You will apply sound judgment to resolve breaks, escalate exceptions, and maintain thorough documentation. You will contribute to a team culture that values client focus, continuous improvement, and operational excellence.\n\n**Job responsibilities**\n\n* Monitor, interpret, and process corporate action events with accuracy and timeliness, aligned to market deadlines\n* Review and validate event details received from custodians, agents, and market sources to ensure completeness and accuracy\n* Communicate event details, options, and key deadlines clearly to internal partners and stakeholders\n* Capture, verify, and process voluntary corporate action instructions, ensuring all requirements and timelines are met\n* Coordinate with trading, middle office, and settlements teams to support seamless instruction processing and settlement\n* Reconcile entitlements, elections, and payments; investigate and resolve discrepancies and breaks\n* Maintain complete records, evidencing, and supporting documentation to meet audit, control, and governance needs\n* Identify and drive process improvement opportunities, including automation and efficiency enhancements\n* Adhere to applicable regulatory requirements, internal policies, and operational risk and control standards\n* Escalate issues, exceptions, and time-sensitive risks promptly, proposing solutions where possible\n\n**Required qualifications, capabilities, and skills**\n\n* Demonstrated experience in asset servicing, securities operations, or a related financial services role\n* Strong attention to detail with the ability to interpret and process complex corporate action events\n* Clear, professional written and verbal communication skills\n* Proven ability to manage multiple priorities and meet tight deadlines in a fast-paced environment\n* Strong analytical and problem-solving skills, including experience investigating and resolving discrepancies\n* Proficiency with financial operations systems and tools used for event processing and reconciliation\n* Working knowledge of operational risk concepts, including escalation and exception management\n* Strong collaboration skills and the ability to build effective relationships across functions and geographies\n* High integrity and professionalism when handling sensitive information\n* Bachelor's degree in finance, business, or a related field (or equivalent experience)\n\n**Preferred qualifications, capabilities, and skills**\n\n* Experience supporting or leading process improvement, automation, or workflow optimization initiatives\n* Familiarity with global markets and cross-border corporate action processing considerations\n* Advanced proficiency with data analysis and reconciliation tools (e.g., strong spreadsheet/data skills)\n* Experience in a client service environment, supporting timely and accurate outcomes\n* Knowledge of regulatory and control expectations relevant t",
+  "age_days": 0
+ },
+ {
   "id": "6dfd8d599a190867",
   "company": "Société Générale",
   "title": "Internship - Credit & Structured Finance, Market Risk",
@@ -21,30 +48,6 @@
   "tier": 1,
   "on_watchlist": true,
   "primary_url": "https://www.linkedin.com/jobs/view/4474348176",
-  "date_posted": "2026-12-26",
-  "age_days": 1,
-  "description": ""
- },
- {
-  "id": "8a18643c5ac40554",
-  "company": "The Trade Desk",
-  "title": "Programmatic Trading Specialist",
-  "first_seen": "2026-12-27",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4377292222"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-27",
-  "status": "live",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4377292222",
   "date_posted": "2026-12-26",
   "age_days": 1,
   "description": ""
@@ -592,6 +595,149 @@
   "description": ""
  },
  {
+  "id": "8e909e22a5a4968f",
+  "company": "The Trade Desk",
+  "title": " Applied Scientist II, Deep Learning Forecasting",
+  "first_seen": "2026-12-27",
+  "urls": {
+   "greenhouse": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "quant-heavy?"
+  ],
+  "location": "New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-27",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007",
+  "ats_req_id": "REQ-9747",
+  "ats_first_seen": "2026-12-27",
+  "date_posted": "2026-12-08",
+  "description": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile apps, news, and more.  \n\nAdvertising powers the content people love. By making it more transparent, effective, and responsible, we help support trusted journalism, quality entertainment, and creators worldwide. The world’s brands and agencies rely on us to reach their customers and grow their businesses responsibly. \n\nThe scale of our platform brings unique technical challenges — from processing massive datasets in real time to building systems that operate reliably on a global scale. When you work here, your impact is worldwide. We welcome diverse perspectives, encourage curiosity, and build teams that learn from one another. If you’re driven to solve meaningful challenges, we’d love to meet you.\n\n The Trade Desk is a global technology company with a mission to create a better, more open internet for everyone through principled, intelligent advertising. Handling over 1 trillion queries per day, our platform operates at an unprecedented scale. We have also built something even stronger and more valuable: an award-winning culture based on trust, ownership, empathy, and collaboration. We value the unique experiences and perspectives that each person brings to The Trade Desk, and we are committed to fostering inclusive spaces where everyone can bring their authentic selves to work every day.\n\n About the role\n\n On the Forecasting team, you’ll build models that help advertisers plan ahead. Your work will help them understand what to expect over the next day, week, or month, how much confidence to place in that outlook, and when to revisit a plan as new information arrives.\n\n Applied Scientists on our team work closely with product and engineering throughout the life of a product. You’ll own forecasting problems from the first conversation about a customer decision through model development, deployment, and monitoring.\n\n Work with product partners to define what to predict, how far ahead the forecast needs to look, and what an overestimate or underestimate would cost the customer.\n\n Build statistical baselines and train deep learning models in PyTorch. Investigate when a model can learn patterns across related time series and where sparse histories or changing conditions limit its accuracy.\n\n Backtest models using only information available at the time of each forecast. Evaluate error across forecast horizons and check how often actual outcomes fall within the predicted ranges.\n\n Partner with engineers to put forecasts into production, monitor their accuracy as outcomes arrive, and diagnose when changes in the data warrant a model update.\n\n Who we are looking for\n\n You have a track record of making independent, end-to-end contributions to complex machine learning products. You think beyond the task at hand to understand the decision your work will support.\n\n You have strong data intuition. When a forecast misses, you investigate the underlying data, question your assumptions, and use what you learn to improve the model.\n\n You work with confidence and without ego. You can defend a modeling choice, weigh trade-offs, and change your mind when the evidence warrants it.\n\n You value, seek out, and foster diversity. We are a global team from many diverse backgrounds, with different experiences and perspectives. To complement this team, you will welcome ideas that are different from your own and be skilled at finding and building from common ground.\n\n You have an abundance of intellectual curiosity and are enthusiastic to learn (and teach) new technologies and techniques.\n\n You are comfortable working on an agile, distributed team spanning multiple time zones and continents.\n\n You are able to communicate effectively across both technical and non-te",
+  "age_days": 19
+ },
+ {
+  "id": "84d7a6f3aa769290",
+  "company": "The Trade Desk",
+  "title": "GM, Agency, Omnicom",
+  "first_seen": "2026-12-27",
+  "urls": {
+   "greenhouse": "https://job-boards.greenhouse.io/thetradedesk/jobs/5218578007"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (66d)"
+  ],
+  "location": "New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-27",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5218578007",
+  "ats_req_id": "REQ-9479",
+  "ats_first_seen": "2026-12-27",
+  "date_posted": "2026-10-22",
+  "description": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile apps, news, and more.  \n\nAdvertising powers the content people love. By making it more transparent, effective, and responsible, we help support trusted journalism, quality entertainment, and creators worldwide. The world’s brands and agencies rely on us to reach their customers and grow their businesses responsibly. \n\nThe scale of our platform brings unique technical challenges — from processing massive datasets in real time to building systems that operate reliably on a global scale. When you work here, your impact is worldwide. We welcome diverse perspectives, encourage curiosity, and build teams that learn from one another. If you’re driven to solve meaningful challenges, we’d love to meet you.\n\n What you'll do: \n\n The Trade Desk (TTD) is seeking an accomplished and visionary General Manager/P&L Commercial Leader with deep agency holding company experience, established leadership relationships across Omnicom agencies, strong programmatic advertising knowledge and a proven history of influencing media investment decisions to drive our business at scale. Viewed as a trusted partner by agency leadership, deeply capable of identifying growth opportunities, negotiating commercial agreements, driving platform adoption and increasing revenue. \n\n Who you are: \n\n Experience managing a team of senior level sellers.\n\n A proven track record in sales and marketing in a relevant industry.\n\n Detailed understanding of the agency business is a prerequisite.\n\n Strong ability to build successful business through complex collaboration (internal, agency and client).\n\n Existing relationships with decision makers at major agencies and advertisers.\n\n Experience establishing longstanding, consultative client relationships.\n\n Strong quantitative skills and negotiation ability, able to lead commercial negotiations.\n\n Strong communication skills with an ability to speak with C-level clients.\n\n Proven track record of exceeding revenue expectations.\n\n Owned multi-hundred million dollar partnerships, strategic accounts and global commercial relationships\n\n Deep expertise in DSPs, programmatic buying, CTV, RMNs, data partnerships, identity solutions, measurement, addressability, and AI driven medial optimization\n\n This role follows a hybrid work model, with in-office expectations Tuesday - Thursday in our NYC office. \n\n The Trade Desk does not accept unsolicited resumes from search firm recruiters. Fees will not be paid in the event a candidate submitted by a recruiter without an agreement in place is hired; such resumes will be deemed the sole property of The Trade Desk. The Trade Desk is an equal opportunity employer. All aspects of employment will be based on merit, competence, performance, and business needs. We do not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local law \n In accordance with various US state laws, the range provided is the Trade Desk's reasonable estimate of the base compensation for this role. The actual amount may differ based on non-discriminatory factors such as experience, knowledge, skills, and location.   All employees may be eligible to become The Trade Desk shareholders through eligibility for stock-based compensation grants, which are awarded to employees based on company and individual performance. The Trade Desk also offers other compensation depending on the role such as variable compensation-based incentives and commissions. Plus, expected benefits for this role in",
+  "age_days": 66
+ },
+ {
+  "id": "9fbb194b3a8012f6",
+  "company": "The Trade Desk",
+  "title": "Trading Specialist",
+  "first_seen": "2026-12-27",
+  "urls": {
+   "greenhouse": "https://job-boards.greenhouse.io/thetradedesk/jobs/5266367007"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (73d)"
+  ],
+  "location": "Chicago",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-27",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5266367007",
+  "ats_req_id": "5266367007",
+  "ats_first_seen": "2026-12-27",
+  "date_posted": "2026-10-15",
+  "description": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile apps, news, and more.  \n\nAdvertising powers the content people love. By making it more transparent, effective, and responsible, we help support trusted journalism, quality entertainment, and creators worldwide. The world’s brands and agencies rely on us to reach their customers and grow their businesses responsibly. \n\nThe scale of our platform brings unique technical challenges — from processing massive datasets in real time to building systems that operate reliably on a global scale. When you work here, your impact is worldwide. We welcome diverse perspectives, encourage curiosity, and build teams that learn from one another. If you’re driven to solve meaningful challenges, we’d love to meet you.\n\n What we do   \n\n The Trading Team works with Account Management and Business Development to provide strategic recommendations to retain clients and grow their business. The main responsibilities of a Trading Specialist are to provide detailed performance and pacing recommendations and be a platform expert who can not only teach the nuances to clients but can actively navigate and utilize the platform themselves. Trading Specialists should eventually be viewed as a consultants to clients who are aiming to drive the strongest performance possible.   \n\n What you’ll do:   \n\n Collaborate with both Account Managers and Business Development colleagues to help drive performance and account growth   \n\n Troubleshoot campaign setup and performance issues across multiple channels including Display, Online Video, and Connected TV   \n\n Provide feedback to Product Managers to ideate on platform and product improvements    \n\n Utilize excel and other advanced analytics tools, such as Tableau or Power BI, to analyze large sets of data and create actionable insights   \n\n Be comfortable presenting data and insights to client stakeholders   \n\n Start to build strong relationships with agency and brand direct stakeholders to drive forward business and meet client needs   \n\n Work with agency traders and planners to setup campaigns and provide optimization recommendations to ensure budgets deliver in full as well as hitting client KPIs   \n\n Become a platform expert who can consult and educate clients on new product updates, platform best practices, and industry news   \n\n Who you are:   \n\n 2+ years of consultative, client-facing work within ad tech, digital marketing, finance or other data-heavy, industries.   \n\n Comfortable with client management and day to day communication   \n\n Strong ability to communicate complex topics to agency and brand direct stakeholders   \n\n Effective time management skills with the ability to prioritize client asks as well as long term projects   \n\n Strong quantitative skills using tools such as MS Excel, Vertica and Power BI   \n\n Ability to collaborate across multiple teams and internal stakeholders as well as work independently on daily tasks   \n\n The Trade Desk does not accept unsolicited resumes from search firm recruiters. Fees will not be paid in the event a candidate submitted by a recruiter without an agreement in place is hired; such resumes will be deemed the sole property of The Trade Desk. The Trade Desk is an equal opportunity employer. All aspects of employment will be based on merit, competence, performance, and business needs. We do not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local law. \n\n In accordance with various US state laws, the range provided is th",
+  "age_days": 73
+ },
+ {
+  "id": "5e820fe7519eb0ae",
+  "company": "WorldQuant",
+  "title": "AI Scientist",
+  "first_seen": "2026-12-27",
+  "urls": {
+   "greenhouse": "https://job-boards.greenhouse.io/worldquant/jobs/4687291006"
+  },
+  "sources": [
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (200d)",
+   "quant-heavy?"
+  ],
+  "location": "New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-27",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://job-boards.greenhouse.io/worldquant/jobs/4687291006",
+  "ats_req_id": "4687291006",
+  "ats_first_seen": "2026-12-27",
+  "date_posted": "2026-06-10",
+  "description": "WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.\n\n WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.\n\n Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.\n\n Location: New York, NY or West Palm Beach, FL\n\n The Role: We are seeking an exceptionally talented AI Scientist to join the Artificial Intelligence team at WorldQuant. The successful candidate will:\n\n Conduct research in the Machine Learning field to improve multiple aspects of the investment pipeline\n\n Produce trading or predictive signals using innovative Machine Learning algorithms\n\n Apply the latest in LLM based agentic technology to develop and test innovative trading signals and algorithms\n\n Implement signal compression and combination techniques using Machine Learning tools\n\n Implement state of the art machine learning algorithms\n\n Design deep learning architectures.\n\n Develop model frameworks for investment professionals\n\n Collaborate with portfolio managers and researchers to optimize machine learning algorithms\n\n Communicate optimally with team members, researchers, and portfolio managers\n\n What You’ll Bring: \n\n PhD in a quantitative or highly analytical field (e.g., Computer Science, Physics, Mathematics, Statistics, or a related field)\n\n 2+ years of research or work experience applying Machine Learning in innovative ways to complex problems\n\n Graduated at the top of your respective educational program, with excellent problem-solving abilities, insight, and judgment with a strong attention to detail\n\n Demonstrated ability to program. Strong development skills and proficiency in C++, Python, and PyTorch.\n\n Demonstrated science aptitude via record of creativity and inventions. Ability to run experiments and perform statistical inference.\n\n Experience with software development tools and practices, such as version control (e.g., Git), continuous integration, and testing frameworks\n\n Advanced practitioner-level knowledge of statistical inference, machine learning, software solvers, and/or mathematical optimization\n\n Strong communication skills; ability to express complex concepts in simple terms\n\n Our Benefits: \n\n Core Benefits: Fully paid medical and dental insurance for employees and dependents, flexible spending account, 401k, fully paid parental leave, generous PTO (paid time off) that consists of:\n\n twenty vacation days that are pro-rated based on the employee’s start date, at an accrual of 1.67 days per month,\n\n three personal days, and\n\n ten sick days.\n\n Perks: Employee discounts for gym memberships, wellness activities, healthy snacks, casual dress code\n\n Training: learning and development courses, speakers, team-building off-site\n\n Employee resource groups\n\n Pay Transparency: \n\n WorldQuant is a total compensation organization where you will be eligible for a base salary, discretionary performance bonus, and benefits.\n\n To provide greater transparency to candidates, we share base pay ranges for all US-based job postings regardless of state.  We set standard base pay ranges for all roles based on job function and level, benchmarked against similar stage organizations.  When finalizing an offer, we wil",
+  "age_days": 200
+ },
+ {
+  "id": "8a18643c5ac40554",
+  "company": "The Trade Desk",
+  "title": "Programmatic Trading Specialist",
+  "first_seen": "2026-12-27",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4377292222",
+   "greenhouse": "https://job-boards.greenhouse.io/thetradedesk/jobs/4368970007"
+  },
+  "sources": [
+   "linkedin",
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (958d)"
+  ],
+  "location": "New York",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-27",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://job-boards.greenhouse.io/thetradedesk/jobs/4368970007",
+  "date_posted": "2024-05-13",
+  "age_days": 958,
+  "ats_req_id": "4368970007",
+  "ats_first_seen": "2026-12-27",
+  "description": "The Trade Desk is a global technology company and the world’s leading independent platform for digital advertising, with over 3,000 employees across more than 30 offices. Our technology helps advertisers reach the right audiences across the open internet — from streaming TV and podcasts to mobile apps, news, and more.  \n\nAdvertising powers the content people love. By making it more transparent, effective, and responsible, we help support trusted journalism, quality entertainment, and creators worldwide. The world’s brands and agencies rely on us to reach their customers and grow their businesses responsibly. \n\nThe scale of our platform brings unique technical challenges — from processing massive datasets in real time to building systems that operate reliably on a global scale. When you work here, your impact is worldwide. We welcome diverse perspectives, encourage curiosity, and build teams that learn from one another. If you’re driven to solve meaningful challenges, we’d love to meet you.\n\n What we do    \n\n The Trading Team works with Account Management and Business Development to provide strategic recommendations to retain clients and grow their business. The main responsibilities of a Trading Specialist are to provide detailed performance and pacing recommendations and be a platform expert who can not only teach the nuances to clients but can actively navigate and utilize the platform themselves. Trading Specialists should eventually be viewed as a consultants to clients who are aiming to drive the strongest performance possible.   \n\n What you’ll do:   \n\n Collaborate with both Account Managers and Business Development colleagues to help drive performance and account growth   \n\n Troubleshoot campaign setup and performance issues across multiple channels including Display, Online Video, and Connected TV   \n\n Provide feedback to Product Managers to ideate on platform and product improvements    \n\n Utilize excel and other advanced analytics tools, such as Tableau or Power BI, to analyze large sets of data and create actionable insights   \n\n Be comfortable presenting data and insights to client stakeholders   \n\n Start to build strong relationships with agency and brand direct stakeholders to drive forward business and meet client needs   \n\n Work with agency traders and planners to setup campaigns and provide optimization recommendations to ensure budgets deliver in full as well as hitting client KPIs   \n\n Become a platform expert who can consult and educate clients on new product updates, platform best practices, and industry news   \n\n Who you are:   \n\n 2+ years of consultative, client-facing work within ad tech, digital marketing, finance or other data-heavy, industries.   \n\n Comfortable with client management and day to day communication   \n\n Strong ability to communicate complex topics to agency and brand direct stakeholders   \n\n Effective time management skills with the ability to prioritize client asks as well as long term projects   \n\n Strong quantitative skills using tools such as MS Excel, Vertica and Power BI   \n\n Ability to collaborate across multiple teams and internal stakeholders as well as work independently on daily tasks   \n\n The Trade Desk does not accept unsolicited resumes from search firm recruiters. Fees will not be paid in the event a candidate submitted by a recruiter without an agreement in place is hired; such resumes will be deemed the sole property of The Trade Desk. The Trade Desk is an equal opportunity employer. All aspects of employment will be based on merit, competence, performance, and business needs. We do not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local law. \n\n #LI-JT1 \n In accordance with various US state laws, the range pro"
+ },
+ {
   "id": "6e44034e18c73f20",
   "company": "J.P. Morgan",
   "title": "Securities Services - Exposure Management - Associate",
@@ -664,9 +810,9 @@
   "primary_url": "https://careers.pnc.com/global/en/job/R244688/Treasury-Management-Officer-I",
   "ats_req_id": "R244688",
   "ats_first_seen": "2026-12-25",
-  "date_posted": "2026-12-25",
+  "date_posted": "2026-12-27",
   "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a Treasury Management Officer I within PNC's Treasury Management Sales organization, you will be based in Chicago IL.\n\n Handles relationship management activities with new and/or existing clients in a book of business to grow sales, revenue and market share with relevant sales goals. Typically works with clients with basic levels of risk and complexity of needs. Generally works with higher degree of supervision.\n With direction, acquires and/or expands and retains client relationships to generate revenue and deepen share of wallet. Handles the origination, financial analysis, negotiation and documentation of non-credit products and services.\n Manages risk/return and drives quality for new and/or existing clients. Actively identifies and mitigates different types of risk, such as regulatory, reputational, and operational risks.\n Focuses on client opportunities by providing ideas and insights based on an understanding of the client's needs and their financial well-being. Focuses on increasing client engagement and loyalty through strategic dialogue and opportunity quantification.\n Builds an effective network of internal and external relationships, such as community and industry relationships, to actively acquire new clients and/or expand existing clients and enhance the client experience. Ensures awareness of the full range of PNC's products and services. Leverages reporting and sales tools to proactively identify and successfully convert sales opportunities. As defined with the business, demonstrates ability to analyze, evaluate and inform on treasury product knowledge, industry benchmarking, and solution positioning.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nBook Of Business, Credit Products, Customer Service, Inventory Management, Management Activities, Negotiation, Relationship Management, Revenue, Sales, Teamwork \n\n Competencies \nBusiness Acumen, Client Relationship Management, Customer Experience Management., Decision Making and Critical Thinking, Effective Communications, Prospecting., Sales Negotiating, Selling., Tech Savvy \n\n Work Experience \nRoles at this level typically require a university / college degree, with 3+ years of relevant / direct industry experience. Certifications are often desired. In lieu of a degree, a comparable combination of education, job specific certification(s), and experience (including military service) may be considered. \n\n Education \nBachelors \n\n Certifica",
-  "age_days": 2
+  "age_days": 0
  },
  {
   "id": "68164ed0793bfbe4",
@@ -1314,7 +1460,7 @@
    "linkedin"
   ],
   "flags": [],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "internship",
   "last_seen": "2026-12-27",
@@ -1325,7 +1471,7 @@
   "ats_req_id": "JR-0000083413",
   "ats_first_seen": "2026-12-24",
   "date_posted": "2026-12-23",
-  "description": "Date live: 12/23/2026\n\nBusiness Area: See job description\n\nArea of Expertise: Early Careers\n\nContract: Intern\n\nReference Code: JR-0000083413\n\nSalary / Rate **$ 110,000.00 - $ 110,000.00**\n\n  \n\n**Summer Internship Program Overview**\n  \nJoin us as a summer intern and discover the world of finance and technology. Dive into our culture, engaging in real projects that offer a comprehensive business overview. Select your desired business area for an in-depth introduction, taking on immediate responsibility guided by a mentor and line manager. Forge connections, explore new horizons, and unlock growth opportunities in this 10 week journey. Join us during the summer of your penultimate year of university to build skills, expand knowledge, and embark on an impactful path towards a promising career.\n\n**Why the Equity Research Summer Intern Program?**\n  \nBarclays’ award-winning Equity Research team provides expert knowledge to enable both internal and external clients to make informed investment decisions. Covering over 2,500 companies globally, our Equity Research team offers actionable insights and innovative products, every day. Want in? Join us as a summer analyst.\n  \n  \nAs a summer analyst, you’ll spend the summer with our Equity Research team, gaining valuable experience and having a genuine impact on our business. Under the direction of a senior analyst, you’ll contribute ideas and insights to investment theses and reports. You may:\n  \n\n* analyze industry macro trends and company financials\n* build and maintain financial models and industry databases\n* gather, synthesize and interpret data from publications and other sources\n* assist in writing research reports and notes\n* develop marketing materials for clients, with the opportunity to participate in client meetings\n\n**Research at Barclays**\n  \nResearch is an ideas factory. We dig deep into the underlying factors that affect the world’s financial markets and provide insights that empower our clients to take key strategic and investment decisions. Research is a center of subject-matter expertise on the companies, markets and securities that we cover, delivering real-time intelligence and long-term vision. It’s vital to the performance of our global investment bank.\n\n**Who we're looking for**\n  \nTo be considered for this program, you must be pursuing an undergraduate degree in any discipline and have a target graduation date within one year of the conclusion of this internship.\n  \n  \nIdeally, you'll have a GPA of 3.2 or above and an interest in business and finance. We value resourcefulness, teamwork, enthusiasm and an entrepreneurial spirt, all of which might be showcased through your involvement in extracurricular activities.\n\n**Working in New York**\n  \nYou will be working at our Americas Headquarters at 745 Seventh Avenue. This 32-story office tower is located in Times Square in the heart of Manhattan and features a cafeteria, fitness center and state-of-the-art LED signage on the facade of the building.\n\n**Salary / Rate Minimum: $110,000**  \n**Salary / Rate Maximum: $110,000**\n\n  \n\nThe minimum and maximum salary/rate information above include only base salary or base hourly rate. It does not include any another type of compensation or benefits that may be available.\n\nTo be eligible, applicants must be currently authorized to work in the United States on a full-time basis. You are responsible for completion of all documentation in support of optional practical training (OPT) or curricular practical training (CPT). Barclays does not provide financial assistance or execute any documents (other than verification of employment) in connection with OPT or CPT.\n\nBarclays will not sponsor applicants for work visas or offer any employment-based immigration sponsorship for individuals who are not enrolled in, or do not graduate with, a degree in a field of study that the U.S. Department of Homeland Security and the Department of Education consider to be a science, technology, engineering ",
+  "description": "Summer Internship Program Overview \nJoin us as a summer intern and discover the world of finance and technology. Dive into our culture, engaging in real projects that offer a comprehensive business overview. Select your desired business area for an in-depth introduction, taking on immediate responsibility guided by a mentor and line manager. Forge connections, explore new horizons, and unlock growth opportunities in this 10 week journey. Join us during the summer of your penultimate year of university to build skills, expand knowledge, and embark on an impactful path towards a promising career.\n\n Why the Equity Research Summer Intern Program? \nBarclays’ award-winning Equity Research team provides expert knowledge to enable both internal and external clients to make informed investment decisions. Covering over 2,500 companies globally, our Equity Research team offers actionable insights and innovative products, every day. Want in? Join us as a summer analyst. \n\nAs a summer analyst, you’ll spend the summer with our Equity Research team, gaining valuable experience and having a genuine impact on our business. Under the direction of a senior analyst, you’ll contribute ideas and insights to investment theses and reports. You may:\n• analyze industry macro trends and company financials \n• build and maintain financial models and industry databases \n• gather, synthesize and interpret data from publications and other sources \n• assist in writing research reports and notes  \n• develop marketing materials for clients, with the opportunity to participate in client meetings\n\n Research at Barclays \nResearch is an ideas factory. We dig deep into the underlying factors that affect the world’s financial markets and provide insights that empower our clients to take key strategic and investment decisions. Research is a center of subject-matter expertise on the companies, markets and securities that we cover, delivering real-time intelligence and long-term vision. It’s vital to the performance of our global investment bank.\n\n Who we're looking for \nTo be considered for this program, you must be pursuing an undergraduate degree in any discipline and have a target graduation date within one year of the conclusion of this internship.\n\nIdeally, you'll have a GPA of 3.2 or above and an interest in business and finance. We value resourcefulness, teamwork, enthusiasm and an entrepreneurial spirt, all of which might be showcased through your involvement in extracurricular activities.\n\n Working in New York \nYou will be working at our Americas Headquarters at 745 Seventh Avenue. This 32-story office tower is located in Times Square in the heart of Manhattan and features a cafeteria, fitness center and state-of-the-art LED signage on the facade of the building.\n\n Salary / Rate Minimum: $110,000\nSalary / Rate Maximum: $110,000 \n\nThe minimum and maximum salary/rate information above include only base salary or base hourly rate. It does not include any another type of compensation or benefits that may be available.\n\n To be eligible, applicants must be currently authorized to work in the United States on a full-time basis. You are responsible for completion of all documentation in support of optional practical training (OPT) or curricular practical training (CPT). Barclays does not provide financial assistance or execute any documents (other than verification of employment) in connection with OPT or CPT.\n\n Barclays will not sponsor applicants for work visas or offer any employment-based immigration sponsorship for individuals who are not enrolled in, or do not graduate with, a degree in a field of study that the U.S. Department of Homeland Security and the Department of Education consider to be a science, technology, engineering or mathematics (STEM) field of study for purposes of the 24-month STEM OPT extension. This includes for any internship, post-graduation program, or permanent employment, now or in the future.\n\n It is the policy of Barclays to ensure equa",
   "salary": "110,000-110,000 yearly",
   "age_days": 4
  },
@@ -1347,7 +1493,7 @@
   "flags": [
    "asks-2yrs"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago, Illinois; McLean, Virginia",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-27",
@@ -1358,7 +1504,7 @@
   "ats_req_id": "R1008144",
   "ats_first_seen": "2026-12-24",
   "date_posted": "2026-12-23",
-  "description": "Underwriting Investment Research Analyst - FIG Investment Research Group\n\nThe Financial Institutions Investment Research Group (FIG IRG) is part of the Commercial Underwriting and Portfolio Management function, with the primary function of active assessment of market and portfolio risks and opportunities within FIG sectors to assist in the evaluation of new lending opportunities and portfolio risks. FIG IRG also collaborates closely with LOB and Capital Markets to deliver market research, driving business strategy and informing FIG internal stakeholders, issuers and investors on nonbank financial institution lending (NBFI) market trends and financing options.\n\n  \n\nResponsibilities\n\n  \n\n* Assist with monitoring and analyzing structured finance and private credit trends across FIG lending sectors, including auto lending, unsecured consumer/marketplace lending, equipment, small business, middle market/private credit lending and fund finance.\n* Assist with creating, updating, and enhancing internal slide decks, interactive databases and charts reflecting market conditions and trends.\n* Assist in the preparation of weekly capital market updates across ABS and CLO structured finance markets.\n* Assist in monitoring fundraising, performance and origination trends across private capital managers, including BDCs, Private Equity Funds, Private Debt Funds and Real Estate Funds.\n* Apply advanced data skills to establish performance and deal benchmarks from third-party market data providers, including Bloomberg and Intex, to assist with deal underwriting and active portfolio monitoring of FIG’s clients.\n* Deliver differentiated, data-driven research through synthesis and analysis of multi- information sources in a timely and digestible manner to inform and shape business decisions.\n* Flex interpersonal skills to translate findings into clear, concise and visually compelling reports, surfacing impactful insights that drive FIG’s business strategy and decision making.\n* Effectively integrate primary research, secondary data and marketplace intelligence to tell holistic stories grounded in business context.\n* Define and evolve FIG IRG’s long-term research agenda and identify emergent opportunities.\n\n* Build relationships across functions and businesses to foster collaboration between partner groups.\n* Leverage AI tools to streamline FIG IRG deliverables - such as synthesizing mult-source data, automating feeds, and generating dynamic charts and dashboards-to drive efficiency and timeliness.\n\n*“This role is designated as a hybrid position. You are expected to adhere to Capital One's hybrid policy regarding required on-site presence at your designated office location.”*\n\nBasic Qualifications\n\n  \n\n* Bachelor's Degree or Military Experience\n* At least 2 years of experience in data analysis or trend reporting\n* Experience in utilizing AI tools (such as Gemini, Claude, ChatGPT) to create efficiencies in processes\n\nPreferred Qualifications\n\n  \n\n* Bachelor's Degree in Finance, Data & Business Analytics, Statistics or other relevant fields\n* Experience in structured finance, equity/fixed income research or commercial or investment banking\n* Strong analytical and technology aptitude\n* Ability to communicate verbally in a concise and clear manner with clients, peers and fellow associates\n* Experience working with cross functional teams\n* Proficient in MS Excel, Powerpoint and Google Suite\n\n*“At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e.g. H1B, F-1 OPT, F-1 STEM OPT, F-1 CPT, J-1, TN, E-3, and O-1, or any other forms of work authorization that require immigration support from an employer).”*\n\nThe minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is willing t",
+  "description": "Underwriting Investment Research Analyst - FIG Investment Research Group \n\n The Financial Institutions Investment Research Group (FIG IRG) is part of the Commercial Underwriting and Portfolio Management function, with the primary function of active assessment of market and portfolio risks and opportunities within FIG sectors to assist in the evaluation of new lending opportunities and portfolio risks. FIG IRG also collaborates closely with LOB and Capital Markets to deliver market research, driving business strategy and informing FIG internal stakeholders, issuers and investors on nonbank financial institution lending (NBFI) market trends and financing options.     \n\n Responsibilities \n\n Assist with monitoring and analyzing structured finance and private credit trends across FIG lending sectors, including auto lending, unsecured consumer/marketplace lending, equipment, small business, middle market/private credit lending and fund finance. \n Assist with creating, updating, and enhancing internal slide decks, interactive databases and charts reflecting market conditions and trends.  \n Assist in the preparation of weekly capital market updates across ABS and CLO structured finance markets. \n Assist in monitoring fundraising, performance and origination trends across private capital managers, including BDCs, Private Equity Funds, Private Debt Funds and Real Estate Funds.   \n Apply advanced data skills to establish performance and deal benchmarks from third-party market data providers, including Bloomberg and Intex, to assist with deal underwriting and active portfolio monitoring of FIG’s clients.  \n Deliver differentiated, data-driven research through synthesis and analysis of multi- information sources in a timely and digestible manner to inform and shape business decisions. \n Flex interpersonal skills to translate findings into clear, concise and visually compelling reports, surfacing impactful insights that drive FIG’s business strategy and decision making.  \n Effectively integrate primary research, secondary data and marketplace intelligence to tell holistic stories grounded in business context. \n Define and evolve FIG IRG’s long-term research agenda and identify emergent opportunities. \n Build relationships across functions and businesses to foster collaboration between partner groups. \n Leverage AI tools to streamline FIG IRG deliverables - such as synthesizing mult-source data, automating feeds, and generating dynamic charts and dashboards-to drive efficiency and timeliness. \n\n “This role is designated as a hybrid position. You are expected to adhere to Capital One's hybrid policy regarding required on-site presence at your designated office location.”   \n\n Basic Qualifications \n\n Bachelor's Degree or Military Experience \n At least 2 years of experience in data analysis or trend reporting \n Experience in utilizing AI tools (such as Gemini, Claude, ChatGPT) to create efficiencies in processes \n\n Preferred Qualifications \n\n Bachelor's Degree in Finance, Data & Business Analytics, Statistics or other relevant fields \n Experience in structured finance, equity/fixed income research or commercial or investment banking  \n Strong analytical and technology aptitude  \n Ability to communicate verbally in a concise and clear manner with clients, peers and fellow associates \n Experience working with cross functional teams \n Proficient in MS Excel, Powerpoint and Google Suite \n\n “At this time, Capital One will not sponsor a new applicant for employment authorization, or offer any immigration related support for this position (e.g. H1B, F-1 OPT, F-1 STEM OPT, F-1 CPT, J-1, TN, E-3, and O-1, or any other forms of work authorization that require immigration support from an employer).” \n\n The minimum and maximum full-time annual salaries for this role are listed below, by location. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Capital One is wil",
   "min_years": 2,
   "age_days": 4
  },
@@ -6896,32 +7042,6 @@
   "age_days": 51
  },
  {
-  "id": "8523d5f5c36744f9",
-  "company": "WorldQuant",
-  "title": "Junior Execution Trader",
-  "first_seen": "2026-12-09",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4506128229"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "reappeared 2026-12-24"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-27",
-  "status": "live",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4506128229",
-  "date_posted": "2026-12-24",
-  "age_days": 3,
-  "description": ""
- },
- {
   "id": "6acf138969480606",
   "company": "TD Securities",
   "title": "Equity Research Associate - Power & Energy Equipment and Services",
@@ -7109,6 +7229,38 @@
   "date_posted": "2026-11-24",
   "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Bridge team helps businesses build and scale stablecoin-powered financial products and global money movement through a single API. Our virtual accounts let international consumers and businesses access, store, and spend US dollars, while our payouts infrastructure helps platforms disburse funds globally.\n\n We collaborate across product, compliance, legal, and operations as we develop Stripe Crypto’s go-to-market approach and build a durable sales culture. Our team has built financial infrastructure at Coinbase, Square, Brex, Upstart, DoorDash, and Airbnb, and we’re focused on making stablecoins a practical foundation for global payments.\n\n What you’ll do \n\n As an Account Executive (New Business), you’ll help grow Bridge by turning qualified demand and outbound prospecting into successful customer relationships. You’ll own the commercial journey from first conversation through launch, translating business and technical needs into practical solutions and working with internal partners to deliver strong outcomes. You’ll also use data and field insights to improve how the team sells and how Stripe Crypto scales.\n\n Responsibilities \n\n Close qualified inbound leads and develop outbound opportunities through networking, cold calling, and lead follow-up\n\n Lead discovery conversations to understand prospects’ business needs and identify relevant Bridge solutions\n\n Manage the full sales cycle, from identifying opportunities through negotiation and close, and partner with customers and internal teams to get them live\n\n Build and maintain client relationships that support satisfaction, repeat business, and account growth\n\n Meet or exceed monthly, quarterly, and annual sales targets while providing detailed and accurate sales forecasts\n\n Collaborate with product, risk, operations, and other internal teams to deliver effective solutions for clients\n\n Lead and contribute to team projects that develop and refine the sales process and help shape the Bridge and Stripe sales culture\n\n Who you are \n\n We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\n Minimum requirements \n\n 3-8 years of sales experience managing the full sales cycle for new accounts at a high-growth payments, financial technology, crypto, or technology company\n\n A track record of exceeding sales quotas, closing net-new and upsell opportunities, and managing complex pricing or commercial negotiations\n\n Experience using data to prioritize accounts, build business cases, and track outcomes, including familiarity with customer relationship management tools, Excel, and basic SQL, or demonstrated comfort with comparable data tools and analysis\n\n Ability to understand technical product requirements, explain solutions across multiple technology products, and work with product, risk, and operations teams to deliver customer outcomes\n\n Strong written and verbal communication, negotiation, and relationship-building skills, with the ability to prioritize a high-volume territory and work persistently through ambiguity in a fast-paced environment\n\n Enterprise AEs must be in their current role for a minimum of 24 months at the time of application.   \n\n Product Sales AE’s must be in their current role for a minimum of 24 months at the time of application.\n\n Velocity AEs must be in their cu",
   "age_days": 33
+ },
+ {
+  "id": "8523d5f5c36744f9",
+  "company": "WorldQuant",
+  "title": "Junior Execution Trader",
+  "first_seen": "2026-12-09",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4506128229",
+   "greenhouse": "https://job-boards.greenhouse.io/worldquant/jobs/4705539006"
+  },
+  "sources": [
+   "linkedin",
+   "greenhouse"
+  ],
+  "flags": [
+   "old-posting (135d)",
+   "reappeared 2026-12-24"
+  ],
+  "location": "New York ",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-27",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://job-boards.greenhouse.io/worldquant/jobs/4705539006",
+  "date_posted": "2026-08-14",
+  "age_days": 135,
+  "ats_req_id": "4705539006",
+  "ats_first_seen": "2026-12-27",
+  "description": "WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.\n\n WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.\n\n Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.\n\n The Role: \n\n Monitor execution across equities, FX, Futures and other asset classes, trading in different regions.\n\n Provide first-line support for any issues arising from the automated execution flow.\n\n Conduct project work in areas including adding new liquidity to the execution platform and reducing the cost of implementing WorldQuant’s models.\n\n Analyze large datasets to guide further automation and refinement of execution desk processes.\n\n Interface directly with Portfolio Managers, Brokers, Senior Management, Compliance, Risk and many other teams.\n\n What You’ll Bring:  \n\n Degree in a quantitative or technical discipline from a top tier institution\n\n 1+ years of work experience gained in a buy-side or sell-side institution in a Trading, DevOps or Analytics role supporting investment strategies\n\n Enthusiasm to learn more about financial markets and execution trading\n\n Experience with scripting languages (Python) and databases (SQL) a strong plus\n\n Experience with at least one mainstream asset class (equities, FX, fixed income, credit, derivatives)\n\n Location:   NYC\n\n Our Benefits:\n\n Core Benefits: Fully paid medical and dental insurance for employees and dependents, flexible spending account, 401k, fully paid parental leave, generous PTO (paid time off) that consists of:\n\n twenty vacation days that are pro-rated based on the employee’s start date, at an accrual of 1.67 days per month,\n\n three personal days, and\n\n ten sick days.\n\n Perks: Employee discounts for gym memberships, wellness activities, healthy snacks, casual dress code\n\n Training: learning and development courses, speakers, team-building off-site\n\n Employee resource groups\n\n WorldQuant is a total compensation organization where you will be eligible for a base salary, discretionary performance bonus, and benefits. The estimated salary range for this position is $125,000 to $150,000 which is specific to New York and may change in the future. When finalizing an offer we will take into consideration an individual’s experience level and the qualifications they bring to the role to formulate a competitive total compensation package.\n\n #LI-RS1\n\n By submitting this application, you acknowledge and consent to terms of the WorldQuant Privacy Policy. The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.\n\n Copyright © 2025 WorldQuant, LLC. All Rights Reserved.\nWorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, nation",
+  "min_years": 1
  },
  {
   "id": "c948e2317b24f5df",
@@ -7635,26 +7787,31 @@
   "title": "Capital Markets Associate",
   "first_seen": "2026-12-05",
   "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4488244082"
+   "linkedin": "https://www.linkedin.com/jobs/view/4488244082",
+   "greenhouse": "https://www.betterment.com/careers/current-openings/job?gh_jid=8351132&gh_jid=8351132"
   },
   "sources": [
-   "linkedin"
+   "linkedin",
+   "greenhouse"
   ],
   "flags": [
    "associate-title",
+   "old-posting (46d)",
    "reappeared 2026-12-25"
   ],
-  "location": "New York, NY, USA",
+  "location": "Betterment HQ - New York City",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-27",
   "status": "live",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4488244082",
-  "date_posted": "2026-12-25",
-  "age_days": 2,
-  "description": ""
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.betterment.com/careers/current-openings/job?gh_jid=8351132&gh_jid=8351132",
+  "date_posted": "2026-11-11",
+  "age_days": 46,
+  "ats_req_id": "1026",
+  "ats_first_seen": "2026-12-27",
+  "description": "About Betterment \n\n Betterment is a leading, technology-driven financial services company that offers investing, savings and retirement solutions for retail investors and investment advisors as well as financial wellness solutions, including a 401(k) for small and medium-sized businesses. Our team is passionate about our mission, to empower people to build wealth with confidence and ease.  We’re headquartered in NYC and offer hybrid NY-based positions (four days/ week in-office, with no required office days during the summer and winter holidays).\n\n About the role \n\n The Capital Markets team sits at the crossroads of daily business processes and new feature development for the in-house portfolio management, custody, and trading platforms. As a Capital Markets Associate, you are excited to use both your subject matter expertise and quantitative rigor to propose, coordinate, and drive key projects relating to the ongoing research and development of the Betterment trading systems. To be successful in this role, you will be process-oriented, results-focused, curious, and eager to learn. We'll look to you to be iterative and a successful collaborator, bringing innovation and efficiency to our systems while ensuring continual compliance with relevant regulatory frameworks. You'll also treat modern AI tools (LLM assistants, AI-assisted coding, and workflow automation) as a core part of your workflow, using them to move faster on analysis, documentation, and research while applying your own judgment to everything they produce.\n\n This role is based out of our NYC office. Below we've reflected the base salary range for this position. Actual salaries may vary depending on factors including but not limited to location, experience, and performance. The range listed is just one component of Betterment’s total compensation package for employees. \n\n New York City: $120,000 - $135,000\n\n This job may also be eligible for variable compensation in the form of a company incentive bonus.\n\n A day in the life \n\n Help steward Betterment's order management and execution systems with any required oversight and intervention throughout market hours, inclusive of all required regulatory reporting\n\n Collaborate with senior team members to help scope, plan, and execute trading-related initiatives by contributing to business case development, testing, and implementation.\n\n Assist in building and maintaining business reporting metrics across execution quality, trade volumes, and cost analytics to support decision-making across teams.\n\n Contribute to platform improvements by helping identify operational inefficiencies and supporting research and production enhancements, including opportunities to automate or streamline recurring team workflows with AI.\n\n Maintain cutting-edge awareness of an ever-evolving regulatory environment, including  rule filings, industry commentary, and market structure developments for the team.\n\n Draft and maintain clear team documentation, procedures, and stakeholder updates.\n\n Manage existing external counterparty relationships, including brokers, market data providers, and reporting vendors, as well as develop and onboard new partners.\n\n Work closely with cross-functional partners, including Investing, Product, Marketing, and Engineering teams, to support execution of capital markets initiatives.\n\n What we’re looking for \n\n Experience in financial services (trading strongly preferred), software, or consulting, contributing to the development and analysis of complex systems, particularly financial technology products.\n\n An interest in capital markets and a curiosity to learn more about trading systems, market data, market structure, and regulatory requirements.\n\n Some experience with project management and demonstrated success at collaborative deliverables\n\n Experience working with large datasets for data manipulation is required, with a strong attention to accuracy and efficiency. Proficiency in tools like SQL, Python, or similar la"
  },
  {
   "id": "a8a19a3e556d195d",
@@ -7780,7 +7937,7 @@
    "linkedin"
   ],
   "flags": [],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago, Illinois, United States",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-27",
@@ -7810,7 +7967,7 @@
    "indeed"
   ],
   "flags": [],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-27",
@@ -7992,6 +8149,37 @@
   "description": ""
  },
  {
+  "id": "7a5a2f1cfd299833",
+  "company": "Savvy",
+  "title": "Portfolio and Trading Associate",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4477062334",
+   "ashby": "https://jobs.ashbyhq.com/savvy/694cb8df-f0ea-4ab5-9523-b6960551c727"
+  },
+  "sources": [
+   "linkedin",
+   "ashby"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-25"
+  ],
+  "location": "NYC Office",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-27",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.ashbyhq.com/savvy/694cb8df-f0ea-4ab5-9523-b6960551c727",
+  "date_posted": "2026-12-25",
+  "age_days": 2,
+  "ats_req_id": "694cb8df-f0ea-4ab5-9523-b6960551c727",
+  "ats_first_seen": "2026-12-27",
+  "description": "ABOUT SAVVY WEALTH:\n\nWealth management is a $545 billion industry that still runs on manual work. 75% of advisors offer no digital communication beyond email, and most still build financial plans by hand in Excel. Savvy is reinventing what it looks like to be a financial advisor. Founder Ritik Malhotra saw the fragmentation firsthand after seeking out his own advisor, and started Savvy to give independent advisors a modern, AI-native home.\n\n\n\nSavvy is a registered investment advisor (RIA), and we partner with experienced financial advisors who want to grow without running the back office themselves. Advisors bring their book and join Savvy, running under their own brand (or ours), and Savvy earns a percentage of the assets they manage. In return, they get a true business-in-a-box: a proprietary tech platform and client portal, an in-house marketing team that helps them grow, a world-class investment management team, and a dedicated client services team that runs day-to-day operations and support. Advisors at Savvy service up to 50% more households and save 19 hours a week.\n\n\n\nAI runs through everything we do. On the product side, Savvy Intelligence (released April 2026) is the only AI built for wealth managers that can see a client's complete financial picture. Internally, everyone at Savvy uses Claude and is encouraged to experiment with it, backed by a dedicated AI enablement team and a RevOps org building agents in-house.\n\n\n\nThe trajectory is steep and it's still early. We're a Series C company with 170+ people, $200M raised, and $100M ARR in sight this year. Inc. ranked us the No. 1 fastest-growing financial services company in America in 2026. Come build the next stage with us!\n\n\n\nRecognition:\n\nWe're a Certified Great Place to Work and have been honored for our culture and our growth:\n\n - Newsweek's America's Greatest Startup Workplaces (2026)\n\n - Fortune Best Workplaces in New York™ (2026)\n\n - Great Place to Work Certified™ \n   \n   \n\nThe role\nSavvy is one of the fastest-growing RIAs in the country, managing over $9B in client assets. You'll join our investment team as a hands-on trader, running daily trading and portfolio management for our advisors' clients and helping scale SWIM (Savvy Wealth Investment Management), our centralized model platform.\n\nYou'll execute advisor requests same-day, manage portfolios with discretion and keep the operation accurate at high volume. This is a startup seat, so documentation is light and you'll need to figure things out. You'll use our AI-powered internal tools every day and help make them better.\n\n\n\nWhat you'll do\n\n - Run daily portfolio management: cash reviews, drift analysis and tax-loss harvesting\n\n - Execute cash raises, rebalances and one-off trades in Orion Eclipse and directly at Schwab and Fidelity\n\n - Work through advisor-submitted investment tasks in our internal dashboard and complete them the same day\n\n - Implement new accounts into SWIM and run bulk implementations as advisors adopt the platform\n\n - Support firm-wide model updates and rebalances across SWIM and custom advisor models\n\n - Find manual steps in trading and portfolio workflows and automate them\n   \n   \n\nYou might be\nAn Associate Portfolio Manager & Trader, Trader, Trading Associate or Trading Coordinator at an independent RIA. You're probably one of a small trading team, and you're the person who actually places the trades.\n\n\n\nMust have\n\n - 2+ years executing trades for client portfolios at an RIA or wealth management platform\n\n - Hands-on trading in portfolio management or trading software (Orion Eclipse, Tamarac, Black Diamond or similar) at Schwab and/or Fidelity\n\n - Comfortable at real volume: for example, $20M+ in weekly trades across hundreds of client accounts\n\n - Experience working directly with advisors\n\n - Series 65, or willing to get it within 60 days of starting\n\n - You've built your own tools to speed up your work (spreadsheets, scripts or AI workflows for cash, drift or rebalancing) and want t"
+ },
+ {
   "id": "2f6625daf68562ff",
   "company": "J.P. Morgan",
   "title": "Investment Banking - Financial Institutions Group - FinTech, Wealth, & Asset Management - Analyst",
@@ -8066,33 +8254,6 @@
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4471575513",
-  "date_posted": "2026-12-24",
-  "age_days": 3,
-  "description": ""
- },
- {
-  "id": "7a5a2f1cfd299833",
-  "company": "Savvy",
-  "title": "Portfolio and Trading Associate",
-  "first_seen": "2026-12-03",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4477062334"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title",
-   "reappeared 2026-12-25"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-27",
-  "status": "live",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4477062334",
   "date_posted": "2026-12-24",
   "age_days": 3,
   "description": ""
@@ -8511,7 +8672,7 @@
    "sitemap"
   ],
   "flags": [],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-27",
@@ -10221,7 +10382,7 @@
    "indeed"
   ],
   "flags": [],
-  "location": "New York, NY, USA",
+  "location": "New York, NY",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-27",
@@ -10284,7 +10445,7 @@
   "flags": [
    "associate-title"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, NY",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-27",
@@ -10969,7 +11130,7 @@
    "associate-title",
    "quant-heavy?"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-27",
@@ -11053,7 +11214,7 @@
   "flags": [
    "quant-heavy?"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "internship",
   "last_seen": "2026-12-27",
@@ -11139,7 +11300,7 @@
   "flags": [
    "quant-heavy?"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "internship",
   "last_seen": "2026-12-27",
@@ -13341,7 +13502,7 @@
   "flags": [
    "old-posting (67d)"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-27",
@@ -13749,7 +13910,7 @@
    "old-posting (167d)",
    "quant-heavy?"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-27",
