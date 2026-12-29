@@ -1,5 +1,411 @@
 [
  {
+  "id": "66e6fd5e432aa48f",
+  "company": "J.P. Morgan",
+  "title": "Valuation Controller - Associate – Rates",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792265"
+  },
+  "sources": [
+   "oracle"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, United States",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792265",
+  "ats_req_id": "210792265",
+  "ats_first_seen": "2026-12-29",
+  "date_posted": "2026-12-29",
+  "description": "Execute the price verification process and partner with various functional groups on valuation issues",
+  "age_days": 0
+ },
+ {
+  "id": "d080fd7bbd3c956d",
+  "company": "Citi",
+  "title": "Rates Vol Desk Quantitative Analyst",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4505831853"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4505831853",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "62eacda714b1edb7",
+  "company": "Financial Technology Partners / FT Partners",
+  "title": "2027 Special Executions Group Summer Analyst",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4496863774"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4496863774",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "13399e95e286e73e",
+  "company": "Karbone",
+  "title": "Power Trader",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4505896049"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4505896049",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "883d978283110e9b",
+  "company": "Karbone",
+  "title": "Emissions Trader",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4505893183"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4505893183",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "b2e344bfd45c0142",
+  "company": "Aksia",
+  "title": "Portfolio Analyst, Private Credit",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4428726150"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4428726150",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "67780d3001e3bdaf",
+  "company": "BlackRock",
+  "title": "Associate, Liquid Credit Portfolio Analytics & Reporting, PFS - New York",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4447801054"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4447801054",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "36323a6f82bce4b4",
+  "company": "MUFG",
+  "title": "Credit Analyst, Japanese Corporate Bank (JCB) - Associate",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4507049787"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4507049787",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "e0877b467702f6ad",
+  "company": "Fitch Ratings",
+  "title": "Credit Analyst - Funds & Asset Management - New York",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4237033555"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4237033555",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "42bca92b59c8742a",
+  "company": "H&M",
+  "title": "Workforce Management Specialist",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "indeed": "https://jobs.smartrecruiters.com/HMGroup/744000169250209-workforce-management-specialist"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://jobs.smartrecruiters.com/HMGroup/744000169250209-workforce-management-specialist",
+  "date_posted": "2026-12-29",
+  "salary": "108,640-108,640 yearly",
+  "description": "**Job Description**\n\nAs a **Workforce Management Specialist**, your main focus will be to ensure optimal workforce planning and scheduling at the Sales Market level while supporting Area and Store management to deliver strong sales performance through optimized scheduling.\n\nThis on-site role reports into our Work Force Management Lead and is based out of New York Support Office.\n\n**A Day in the Life**\n\nWorking at H&M means no two days are ever the same, but a typical day will include the following responsibilities\\*\n\n* Set hourly function plan, including Store Management positions, for every store in line with sales market goals; ensure salary cost budget is considered when planning workplan\n* Oversee the hourly function plan in alignment with Store Management to enable strong store operations, efficiency, and a great staff and customer experience\n* Regularly follow up sales and hours planning in Stores, ensuring alignment between store operations and market-level targets\n* Together with other teams in Controlling, secure strong operational execution by aligning function plan and schedules\n* Support and educate Stores in aligning sales planning and scheduling with the aim to improve efficiency and secure great customer experience\n* Work closely with Area Managers to collect and synthesize input regarding scheduling based on store visit observations, to drive improvement in workforce planning practices\n\n  \n**Qualifications**\n\n**Who You Are:**\n\n* Bachelor's Degree, preferably within Finance, Business Administration or Economics or equivalent experience\n* 1 - 3 years of past retail experience, preferably in retail management\n* 1 - 3 years in a business analyst or finance role\n* Ability to coach and counsel staff and performance management\n* Proficiency in Microsoft Office\n* Proficiency in sales and workforce planning tools and ability to adapt to company specific systems\n\n  \n**Additional Information**\n\n**Why You’ll Love Working at H&M**\n\n* We value diverse backgrounds, including but not limited to race, ethnicity, gender, age, religion, sexual orientation, and disability\n* We pride ourselves on being a values-driven organization, guided by our 7 unique values that have been part of our success story for over 75 years\n* You’ll have access to our Colleague Resource Groups (CRGs) to find community and networking opportunities among colleagues\n\n* We are an inclusive company where you’re encouraged to be yourself at work\n* You will have access to a large global talent community, where career growth and aspirations have no limits\n* We believe in supporting your overall wellbeing and offer comprehensive benefits inclusive of health insurance, wellness and family support programs, company match 401k, paid leave programs, and paid time off, including a community day to serve your local community\n* You’ll be able to express your personal style with our employee discount at H&M, & Other Stories, and COS\n\nCompensation: Salary for this position is $108,640 \\*\\*\n\n* This job posting highlights the most critical responsibilities and requirements of the job and is not all-inclusive. There may be additional duties, and responsibilities assigned for this job at the company’s discretion.",
+  "age_days": 0
+ },
+ {
+  "id": "9759c2c659ccbc2b",
+  "company": "J.P. Morgan",
+  "title": "Investment Banking - Private Capital Advisory, GP-Led Secondaries - Analyst",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4447780541"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4447780541",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "66e4d70746b12f91",
+  "company": "J.P. Morgan",
+  "title": "Global Research - Private Company Research, Space & Defense Tech - Associate",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4438572218"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site",
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4438572218",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "853baa5bdcd535ba",
+  "company": "Ares Management",
+  "title": "Analyst, Private Equity Secondaries",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4434894751"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4434894751",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "c5305a1330ab8988",
+  "company": "NYU Langone Health",
+  "title": "Associate Research Coordinator * Must be bilingual in English and Spanish *",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "indeed": "https://jobs.silkroad.com/NYULangone/NYULHCareers/jobs/129309/?source=Indeed.com"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://jobs.silkroad.com/NYULangone/NYULHCareers/jobs/129309/?source=Indeed.com",
+  "date_posted": "2026-12-29",
+  "salary": "66,300-66,300 yearly",
+  "description": "NYU Grossman School of Medicine is one of the nation's top-ranked medical schools. For 175 years, NYU Grossman School of Medicine has trained thousands of physicians and scientists who have helped to shape the course of medical history and enrich the lives of countless people. An integral part of NYU Langone Health, the Grossman School of Medicine at its core is committed to improving the human condition through medical education, scientific research, and direct patient care. At NYU Langone Health, equity and inclusion are fundamental values. We strive to be a place where our exceptionally talented faculty, staff, and students of all identities can thrive. We embrace inclusion and individual skills, ideas, and knowledge.\n  \n  \n*For more information, go to* *med.nyu.edu*, and interact with us on *LinkedIn*, *Glassdoor*, *Indeed*, *Facebook*, *X* *and* *Instagram*.\n\n  \n\n**Position Summary:**\n\nWe have an exciting opportunity to join our team as an Associate Research Coordinator. We are seeking an Bilingual (English/Spanish) Associate Research Coordinator to support a portfolio of clinical research projects in the Department of Pediatrics at NYU Langone Health / NYU Grossman School of Medicine. The Associate Research Coordinator will report directly to the Program Manager and work closely with Medical Center staff and departments, including Directors, Managers, and Research Staff, and may also interface with patients and their families.\n\nThe research team, led by Dr. Carol Duh-Leong, focuses on how differences in environments and experiences shape early nutrition security: ensuring sustainable access, affordability, and intake of healthful nutrition during pregnancy and early childhood. The research aims to understand how policies and programs may contribute to differences in healthy growth and well-being across the life course, with a particular emphasis on pediatric primary care interventions, adverse social determinants of health, and relational health.\n\n  \n\n**Job Responsibilities:**\n\n* Project Coordination: The Associate Research Coordinator will provide moderate to advanced coordination for research project activities. They will supervise the performance of investigation sites. They will support other team coordinators in organizing the components needed to initiate, run, and conclude project activities across multiple studies. Responsibilities include helping manage timelines, schedule meetings, and collaborations. Maintain study databases and project reports, support implementation of study workflows, and operational needs in collaboration with other team coordinators.\n* IRB Duties: The ARC will work alongside other team coordinators for the Institutional Review Board (IRB). They will support in preparing and maintaining IRB materials, including amendments, updates, and renewals. The ARC will help track study team member training and certifications requirements and assist with upkeep of the Study Regulatory binders.\n* Staff Oversight and Recruitment Support: The Associate Research Coordinator will help oversee Research Data Associates, interns, students, and volunteers on the research team. They will assist with the staff scheduling, onboarding, training, and weekly study team coordination. They will lead weekly study team meetings to coordinate staff schedules and ensure proper coverage of assessments and will deliver a weekly presentation on recruitment progress. In addition to supporting and helping coordinate recruitment activities, the Associate Research Coordinator will continue to directly participate in participant-facing research activities, including screening potential participants for eligibility, recruiting participants for selected studies, obtaining informed consent, and completing study assessments with participants.\n* Research Duties: The Associate RC will support the preparation of required documents for pilot grants, manuscripts, abstracts, presentations, and other dissemination activities under the direc",
+  "min_years": 0,
+  "age_days": 0
+ },
+ {
+  "id": "ebf5e43751c18df7",
+  "company": "AMS",
+  "title": "Team Leader - Early Careers and Campus",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "indeed": "https://www.weareams.com/careers/job-search/job/?id=63694"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.weareams.com/careers/job-search/job/?id=63694",
+  "date_posted": "2026-12-29",
+  "salary": "101,300-133,300 yearly",
+  "description": "### **About Us**\n\nGlobal, inclusive and innovative - welcome to AMS, where talent connects across cultures and backgrounds to shape the future of work.\n\nWe work with leading organisations to design and deliver talent strategies that bring together people, process, data and technology, helping millions of people find meaningful work every year. Our diverse, connected community collaborates to create results for clients and opportunities for our people to learn, grow and make an impact.\n\nAt AMS, we look for people who bring more than experience, and we welcome different perspectives and ways of thinking.\n\n  \n\n### **The Role**\n\nAre you passionate about shaping the next generation of talent in the banking and financial services industry?\n\nWe are seeking an experienced and dynamic Team Leader – Early Careers & Campus Recruitment to lead campus recruitment initiatives, manage a high-performing recruitment team, and drive early careers hiring strategies for a leading banking organization.\n\nThis is an exciting opportunity for a recruitment professional with strong leadership capabilities, expertise in university recruitment, and experience delivering high-volume hiring programs within a fast-paced, highly regulated environment.\n\n### **Key Accountabilities**\n\n* Team Leadership: Lead, coach, and develop a team of early careers and campus recruitment professionals, ensuring consistent delivery against recruitment objectives.\n* Early Careers Recruitment: Oversee end-to-end recruitment for graduate programs, summer internships, analyst programs, and other entry-level opportunities across banking functions.\n* Campus Recruitment Strategy: Develop and execute campus hiring strategies aligned with business objectives and future workforce requirements.\n* University Partnerships: Build and maintain relationships with target universities, business schools, career services teams, and student organizations.\n* Stakeholder Management: Partner with HR leaders, hiring managers, and business stakeholders across Investment Banking, Corporate Banking, Risk, Finance, Technology, and Operations.\n* Recruitment Events: Coordinate campus presentations, career fairs, networking events, assessment centers, and virtual recruitment activities.\n* Operational Excellence: Ensure efficient recruitment processes, compliance with internal hiring policies, and an exceptional candidate experience.\n* Recruitment Analytics: Monitor hiring metrics, recruitment timelines, conversion rates, and team performance to identify improvement opportunities.\n* Employer Branding: Support initiatives that position the organization as an employer of choice for students and recent graduates.\n\n### **Skills & Requirements**\n\n* Proven experience in Early Careers, Campus Recruitment, or Graduate Talent Acquisition, preferably within banking or financial services.\n* Previous experience leading, coaching, or managing recruitment teams.\n* Strong understanding of the US campus recruitment landscape, including university hiring cycles and graduate recruitment programs.\n* Experience managing high-volume internship, analyst, and graduate recruitment campaigns.\n* Excellent stakeholder management skills, with the ability to collaborate with senior business leaders.\n* Experience coordinating campus events, assessment centers, and structured candidate selection processes.\n* Strong analytical skills and experience using Applicant Tracking Systems (ATS) and recruitment reporting tools.\n* Ability to manage competing priorities and deliver recruitment outcomes within tight timelines.\n\n### **Why AMS?**\n\nAt AMS, we come from every walk of life - and that’s what makes us unique. Our culture is open, inclusive and built on trust. We empower our people with the flexibility and autonomy to work in ways that bring out their best. We offer career opportunities in every direction you want to explore.\n\n**We offer**\n\n* Growth and development focused on your strengths\n* A team that values being Passionate, Bold, and Aut",
+  "age_days": 0
+ },
+ {
+  "id": "ebc0180bdab74484",
+  "company": "Darktrace",
+  "title": "Account Executive, Chicago",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "indeed": "https://darktrace.wd3.myworkdayjobs.com/en-US/DarktaceExternal/job/Chicago-Office/Account-Executive--Chicago_JR102787"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, USA",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://darktrace.wd3.myworkdayjobs.com/en-US/DarktaceExternal/job/Chicago-Office/Account-Executive--Chicago_JR102787",
+  "date_posted": "2026-12-29",
+  "salary": "200-200 daily",
+  "description": "Darktrace is a global leader in AI-driven cybersecurity, helping organizations stay ahead of evolving threats every day.\n\nDarktrace was built on a genuinely differentiated idea: that Adaptive AI could detect and respond to novel, real-time cyber threats. That approach matters more than ever in the era of AI. Today, our customers depend on us to stay ahead.\n\nAt Darktrace, we are energized by that responsibility. We work across teams and rally around a shared goal. We own outcomes end to end - step in, step up and see things through without waiting to be asked. We make decisions with urgency, say the hard thing, and hold each other to high standards with care and directness. We move first and learn fast anticipating where our customers are going next, continuously challenging ourselves.\n\nWe invest in the skills, learning and opportunities that help people deliver at the level their roles demand, and reward the aptitude and curiosity to grow beyond them.\n\nOur Values: Own It | Win as One | Raise Our Bar | Move First. Learn Fast\n\n  \n\n**Job Description:**\n\nAs an Account Executive, you will be responsible for driving new business within a defined territory. This role focuses on accounts up to $1B in size, with responsibility for managing and closing new customers. It requires a self-starter with strong sales acumen, capable of positioning Darktrace solutions to C-level executives and security professionals. You will own the full sales cycle, from prospecting to closing, while also identifying upsell opportunities for a period to maximize customer lifetime value. Must live in territory.\n\n**Key Duties & Responsibilities**\n\n* Drive new business acquisition by identifying and closing new opportunities within your assigned territory.\n\n* Develop and execute strategic sales plans to expand market presence and exceed revenue targets.\n\n* Self-generate leads through targeted outreach, networking, and leveraging marketing and inside sales support.\n\n* Engage and present Darktrace’s cybersecurity solutions to key stakeholders, including CISOs, IT leaders, and security professionals.\n\n* Own the sales cycle end-to-end, from prospecting and qualifying leads to negotiating and closing deals.\n\n* Upsell and expand within accounts by identifying additional opportunities for Darktrace’s solutions.\n\n* Collaborate cross-functionally with technical teams, including Solutions Engineers, Technical Account Managers, and Cyber Threat Analysts, to deliver tailored demos and Proof of Values (POVs).\n\n* Maintain accurate pipeline management using CRM tools and provide regular sales forecasts.\n\n  \n\n**Experience & Qualifications**\n\n* Proven success in full-cycle B2B new business sales, with a strong track record of closing net-new logos\n\n* Demonstrated ability to build pipeline from scratch, prospect into cold accounts, and sustain activity regardless of short-term results\n\n* Experience selling into organizations ( $1B revenue) with an understanding of their buying dynamics and constraints\n\n* Strong discovery and value-selling skills, with the ability to ask insightful questions, uncover customer priorities, and align solutions to business outcomes\n\n* Ability to establish executive-level credibility early, communicating effectively with both technical and non-technical stakeholders\n\n* Skilled in objection handling, negotiation, and navigating complex or ambiguous sales cycles with resilience and persistence\n\n* Solid judgment and discipline, including pipeline management, forecasting, and deal qualification\n\n* Working knowledge of cybersecurity, SaaS, or technical solutions, with the ability to position offerings within a broader ecosystem\n\n* Strong collaboration skills, with experience working across cross-functional teams and partner channels\n\n  \n\n**Compensation range: $200, 000 - $240,000 OTC 50/50 split**\n\n  \n\nAs a growing business strengthening its governance and controls, this role plays a part in supporting high standards of integrity and accountability.\n\n  \n\n*",
+  "age_days": 0
+ },
+ {
   "id": "34338425388282aa",
   "company": "TerraForm Power",
   "title": "Intern, Origination & Market Analyst",
@@ -344,6 +750,30 @@
   "description": ""
  },
  {
+  "id": "99f5245d346625eb",
+  "company": "Referment",
+  "title": "Orchestrade Specialist (C6B409F)",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4506655931"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4506655931",
+  "date_posted": "2026-12-28",
+  "age_days": 1,
+  "description": ""
+ },
+ {
   "id": "44c3e8d73c70eda6",
   "company": "Meta",
   "title": "Energy Analyst, Data Center Portfolio",
@@ -413,6 +843,30 @@
   "tier": null,
   "on_watchlist": false,
   "primary_url": "https://www.linkedin.com/jobs/view/4504733175",
+  "date_posted": "2026-12-27",
+  "age_days": 2,
+  "description": ""
+ },
+ {
+  "id": "e9a010e1af7d3b7c",
+  "company": "T3 Trading Group",
+  "title": "Equity Trader",
+  "first_seen": "2026-12-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4449871658"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4449871658",
   "date_posted": "2026-12-27",
   "age_days": 2,
   "description": ""
@@ -546,7 +1000,7 @@
   "ats_req_id": "210815231",
   "ats_first_seen": "2026-12-28",
   "date_posted": "2026-12-28",
-  "description": "**JOB DESCRIPTION**  \n  \n  \n\nSpend your summer working alongside industry-leading professionals who contribute to high-profile transactions and drive growth within a leading global investment bank. We provide sound advice, facilitate access to capital, and make vital connections, all while helping our clients achieve their goals.\n\n**About the Program**\n\nAs a Sophomore Analyst (as part of the 2028 Global Investment Banking Sophomore Analyst Program), you'll join our Latin America Advisory coverage team in New York, where you'll learn from experienced professionals and contribute to meaningful client work. In this nine-week program, you'll receive comprehensive training, hands-on learning opportunities, and continuous mentoring and feedback. As you build your skills, you'll contribute to live client situations, develop further technical and analytical knowledge.\n\nJoining us means you'll become part of our inclusive team and culture, unified by the firm's mission and commitment to success. Based on individual performance, those who successfully complete the program may receive offers to return the following year.\n\nYou can learn more about all of our Investment Banking groups here.\n\n**Job Responsibilities**\n\n* Build financial models, perform valuation analyses, and analyze market data to support client engagements and transactions\n* Prepare presentations and other materials for client meetings, strategic reviews, financings, and live transactions\n* Gain hands-on experience supporting advisory and capital markets assignments, from initial analysis through transaction execution\n* Develop knowledge of companies, industries, and market trends while working across industry and product teams to help deliver thoughtful solutions for clients\n* Strengthen your technical, analytical, and communication skills while contributing to key deliverables in a fast-paced, team-oriented environment\n\n**Required Qualifications, Capabilities, and Skills**\n\n* Fluency in English (Fluency means the ability to easily read, write, speak, and comprehend spoken English)\n* Fluency in Spanish and/or Portuguese (Fluency means the ability to easily read, write, speak, and comprehend spoken Spanish and/or Portuguese)\n* Expected graduation date of December 2029 – June 2030 from a bachelor's\n\n  + Transfer candidates should provide your most recent GPA in the application\n* Minimum cumulative GPA of 3.6 on a 4.0 scale\n* Authorization to work in the U.S. (To be eligible for this program, you must be authorized to work in the U.S. We offer limited sponsorship only to eligible individuals enrolled in STEM degree programs that are heavily indexed in finance, and such support is limited to Optional Practical Training (OPT) or Curricular Practical Training (CPT). JPMorganChase will not provide assistance or sign documentation in support of any other form of immigration sponsorship or benefit.)\n\n**Preferred Qualifications, Capabilities, and Skills**\n\n* Demonstrated energy and commitment to building a career in investment banking\n* Strong analytical, accounting, finance, quantitative, and financial modeling skills\n* Intermediate proficiency in Microsoft Office (Excel, PowerPoint, Outlook, etc.)\n* Excellent communication skills and ability to interact effectively with senior professionals, clients, and key stakeholders\n* Self-directed, highly motivated, and able to work independently as well as part of a dynamic team\n* Adaptability, flexibility, and resilience in fast-paced environments\n\nWe fill our classes on a rolling basis and strongly encourage you to apply as early as possible before job postings close.\n\n**About You**\n\nA strong interest in investment banking is essential, as are analytical and quantitative abilities. Flexibility to thrive in a dynamic, collaborative environment is also important. Attention to detail, resilience under pressure, and a well-rounded academic background are highly valued. While a degree in finance, business, or economics is not required, a soli",
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nSpend your summer working alongside industry-leading professionals who contribute to high-profile transactions and drive growth within a leading global investment bank. We provide sound advice, facilitate access to capital, and make vital connections, all while helping our clients achieve their goals.\n\n**About the Program**\n\nAs a Sophomore Analyst (as part of the 2028 Global Investment Banking Sophomore Analyst Program), you'll join our Latin America Advisory coverage team in New York, where you'll learn from experienced professionals and contribute to meaningful client work. In this nine-week program, you'll receive comprehensive training, hands-on learning opportunities, and continuous mentoring and feedback. As you build your skills, you'll contribute to live client situations, develop further technical and analytical knowledge.\n\nJoining us means you'll become part of our inclusive team and culture, unified by the firm's mission and commitment to success. Based on individual performance, those who successfully complete the program may receive offers to return the following year.\n\nYou can learn more about all of our Investment Banking groups here.\n\n**Job Responsibilities**\n\n* Build financial models, perform valuation analyses, and analyze market data to support client engagements and transactions\n* Prepare presentations and other materials for client meetings, strategic reviews, financings, and live transactions\n* Gain hands-on experience supporting advisory and capital markets assignments, from initial analysis through transaction execution\n* Develop knowledge of companies, industries, and market trends while working across industry and product teams to help deliver thoughtful solutions for clients\n* Strengthen your technical, analytical, and communication skills while contributing to key deliverables in a fast-paced, team-oriented environment\n* Develop knowledge of companies, industries, and market trends while leveraging analytical tools and emerging technologies, including AI, to support research, analysis, and problem-solving across industry and product teams\n\n**Required Qualifications, Capabilities, and Skills**\n\n* Fluency in English (Fluency means the ability to easily read, write, speak, and comprehend spoken English)\n* Fluency in Spanish and/or Portuguese (Fluency means the ability to easily read, write, speak, and comprehend spoken Spanish and/or Portuguese)\n* Expected graduation date of December 2029 – June 2030 from a bachelor's\n\n  + Transfer candidates should provide your most recent GPA in the application\n* Minimum cumulative GPA of 3.6 on a 4.0 scale\n* Authorization to work in the U.S. (To be eligible for this program, you must be authorized to work in the U.S. We offer limited sponsorship only to eligible individuals enrolled in STEM degree programs that are heavily indexed in finance, and such support is limited to Optional Practical Training (OPT) or Curricular Practical Training (CPT). JPMorganChase will not provide assistance or sign documentation in support of any other form of immigration sponsorship or benefit.)\n\n**Preferred Qualifications, Capabilities, and Skills**\n\n* Demonstrated energy and commitment to building a career in investment banking\n* Strong analytical, accounting, finance, quantitative, and financial modeling skills\n* Intermediate proficiency in Microsoft Office (Excel, PowerPoint, Outlook, etc.)\n* Excellent communication skills and ability to interact effectively with senior professionals, clients, and key stakeholders\n* Self-directed, highly motivated, and able to work independently as well as part of a dynamic team\n* Adaptability, flexibility, and resilience in fast-paced environments\n* Ability to effectively leverage AI tools to support research, analysis, and problem-solving while critically assessing AI-generated outputs for accuracy and reliability and applying independent judgment.\n\nWe fill our classes on a rolling basis and strongly encourage you to ",
   "salary": "110,000-110,000 yearly",
   "age_days": 1
  },
@@ -1575,7 +2029,7 @@
   "flags": [
    "old-posting (960d)"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-29",
@@ -5463,13 +5917,15 @@
   "title": "Sales and Service Client Services, Officer",
   "first_seen": "2026-12-19",
   "urls": {
-   "sitemap": "https://careers.statestreet.com/global/en/job/STSTGLOBALR802342EXTERNALENGLOBAL/Sales-and-Service-Client-Services-Officer"
+   "sitemap": "https://careers.statestreet.com/global/en/job/STSTGLOBALR802342EXTERNALENGLOBAL/Sales-and-Service-Client-Services-Officer",
+   "linkedin": "https://www.linkedin.com/jobs/view/4506675724"
   },
   "sources": [
-   "sitemap"
+   "sitemap",
+   "linkedin"
   ],
   "flags": [],
-  "location": "New York, New York",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-29",
@@ -7252,6 +7708,110 @@
   "age_days": 201
  },
  {
+  "id": "d09edbdf8e3dbc84",
+  "company": "Wintermute",
+  "title": "Algorithmic Trader",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4498473479"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-29"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4498473479",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "c3c80c1b1d9a51c7",
+  "company": "Nasdaq",
+  "title": "Index Research Specialist",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4498685050"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-29"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4498685050",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "3bd1bdc95a668f15",
+  "company": "Quantinno Capital Management",
+  "title": "Portfolio Strategy, Analyst",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4498607085"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-29"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4498607085",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
+  "id": "7f4a1af01513e7e9",
+  "company": "Resolution Life",
+  "title": "Securitized Portfolio Analyst",
+  "first_seen": "2026-12-08",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4498476991"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-29"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4498476991",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "26ce75d546039c97",
   "company": "J.P. Morgan",
   "title": "US Equity Research - SMid Biotech - Associate",
@@ -8113,7 +8673,7 @@
    "linkedin"
   ],
   "flags": [],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago, Illinois, United States",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-29",
@@ -8143,7 +8703,7 @@
    "indeed"
   ],
   "flags": [],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-29",
@@ -10613,6 +11173,32 @@
   "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n At its core, Stripe is a treasury company, and the Treasury Finance team (TFIN) is key to building the Global Payments and Treasury Network (GPTN).  Within TFIN, the FX team collaborates closely with product, engineering, sales, and finance teams to manage Stripe’s Corporate and User related FX risk. This includes creating pricing models to keep pace with product expansion and developing hedging strategies to mitigate the risks to Stripe’s profitability.\n\n What you’ll do \n\n Stripe supports global commerce across 135+ currencies including digital assets.As a result, Stripe needs to build and maintain platform systems capable of pricing, estimating and hedging the resulting  FX exposures. Grounded in an understanding of FX market conventions and dynamics, you will partner with Engineering, Data Science, Product, and Finance to maintain operational rigor today while shaping long-term pricing and hedging strategies.\n\n Responsibilities \n\n Monitor FX risks, execute trades , reconcile position, and attribute costs\n\n Build automated risk monitors, alerting tools, and analytical models using SQL and quantitative coding to enable observability and minimize operational toil\n\n Collaborate with Product and Engineering to guide the design and scaling of core FX infrastructure, trade execution flows, and liquidity provider integrations\n\n Develop risk-based FX pricing methodologies across products and currency pairs, factoring in volatility, transaction costs, netting efficiency, and embedded optionality like rate guarantees.\n\n Design hedging strategies to mitigate FX risks on financial statements while maintaining robust policies, controls, and operational runbooks\n\n Who you are \n\n We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. \n\n Minimum requirements \n\n 5+ years in FX, market risk, trading, quantitative research, or treasury operations, with working knowledge of FX market structure and instruments\n\n Proficiency in Python and SQL to build analytics and tools, backed by a strong foundation in statistics, time series, and risk measurement\n\n Exceptional attention to detail and a proven ability to turn complex, imperfect datasets into clear insights\n\n Practical experience using AI tools to streamline analysis and automation, paired with a critical eye for model validation and verification\n\n Strong cross-functional collaboration skills, with the ability to turn complex data into clear narratives and escalate issues concisely under time pressure\n\n Bachelor's degree\n\n Preferred qualifications \n\n Degree in Economics, Finance, Statistics, Engineering, Computer Science, Math, or Physics\n\n Experience with automated trading and familiarity with option theory and greeks\n\n Experience building data pipelines and systems working alongside technical teams"
  },
  {
+  "id": "265221ad98be9c49",
+  "company": "Nasdaq",
+  "title": "Capital Markets Analyst",
+  "first_seen": "2026-11-25",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4498676302"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-29"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4498676302",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "b4c7221448ad7f97",
   "company": "Nomura",
   "title": "Market Risk - Credit Products",
@@ -10834,20 +11420,49 @@
   "min_years": 1
  },
  {
+  "id": "20732870fe2c51c3",
+  "company": "Société Générale",
+  "title": "Associate - Investment Grade Bond Syndicate",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4483722047"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-29"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4483722047",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
+ },
+ {
   "id": "54fcf9a121bb889a",
   "company": "Citi",
   "title": "Rates Salesperson",
   "first_seen": "2026-11-24",
   "urls": {
-   "sitemap": "https://jobs.citi.com/job/new-york/rates-salesperson/287/105179572016"
+   "sitemap": "https://jobs.citi.com/job/new-york/rates-salesperson/287/105179572016",
+   "linkedin": "https://www.linkedin.com/jobs/view/4505836640"
   },
   "sources": [
-   "sitemap"
+   "sitemap",
+   "linkedin"
   ],
   "flags": [
    "reappeared 2026-12-29"
   ],
-  "location": "New York, NY",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-29",
@@ -10878,7 +11493,7 @@
    "associate-title",
    "quant-heavy?"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-29",
@@ -11154,7 +11769,7 @@
   "flags": [
    "quant-heavy?"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "internship",
   "last_seen": "2026-12-29",
@@ -11212,7 +11827,7 @@
   "flags": [
    "quant-heavy?"
   ],
-  "location": "New York, NY, USA",
+  "location": "New York, New York",
   "loc_bucket": "NYC",
   "track": "internship",
   "last_seen": "2026-12-29",
@@ -12287,6 +12902,60 @@
   "ats_req_id": "institutional-equities-sales-trading-shadow-week-may-2027-new-york-city",
   "ats_first_seen": "2026-11-24",
   "description": "Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City, New York, NY, United States of America | Baird Careers \n\n Skip to main content \n\n Back to jobs \n\n Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City\n\n We partner with institutional investors globally, providing equity and macroeconomic research, sales, trading, corporate access and institutional conferences expertise and capabilities to support our clients’ investment processes and objectives.\n\n New York , NY \n\n |\n\n Equity Sales & Trading \n\n |\n\n R20261061 \n\n |\n\n On-Site \n\n Apply Now \n\n Are you looking to gain real world experience in a thriving, global financial services firm with an award-winning culture? Consider a shadow week experience and start building your career at Baird.\n The Sales & Trading Shadow Week is designed to occur one week before the candidate’s full time summer internship begins. \n Shadow Week Location, Availability and Hours: \n The Shadow Week will occur onsite in our New York City office. \n Students must be available to work full time for the duration of the one-week unpaid experience.\n Shadow Week Dates: Monday, May 17th - Friday, May 21st, 2027\n As a Sales & Trading Shadow Week Participant, you will: \n Have the opportunity to shadow experienced sales associates and traders in a structured team environment\n Be exposed to a broad array of research products which are marketed to the investment management, mutual fund, pension fund and hedge fund community\n Become educated on the function of U.S. equity markets, along with the intricacies of Baird’s sales teams and trading systems, including exposure to Baird’s sales trading and principal trading desk\n What we look for: \n Candidates must be enrolled in an undergraduate or graduate degree in Business or a related field, with interest in equity capital markets\n Have solid analytical and sales skills as well as strong interpersonal capabilities and work ethic\n What makes this opportunity great: \n Fast paced environment that will enable you to grow as a professional\n Unique culture that values diverse backgrounds and perspectives while emphasizing teamwork and a strong sense of partnership\n Direct access to Equity Capital Market leaders gives students insight into the markets and Sell-Side business\n #LI-DNI \n\n Related Jobs\n\n Institutional Equities Sales & Trading Shadow Week (August 2027) - Milwaukee \n\n Save \n\n Saved \n\n Milwaukee, WI \n\n Investment Banking Vice President, Healthcare \n\n Save \n\n Saved \n\n New York, NY \n\n Senior Compliance Officer - Institutional Fixed Income \n\n Save \n\n Saved \n\n Milwaukee, WI \n\n More About Our Firm\n\n Honored to be a Best Place to Work\n\n More than 20 consecutive years of recognition as a great workplace makes Baird a destination of choice for extraordinary people from across our industry.\n\n The Baird Way\n\n What we call The Baird Way is the foundation of core beliefs we share, the promise we make to each other and the inspiration for our mission.\n\n Our Multicultural Community Conference \n\n This conference unites colleagues from all corners of our firm to honor and celebrate the contributions of our ethnically diverse associates.\n\n Institutional Equities Sales & Trading Shadow Week (May 2027) – New York City\n\n Open sharing options \n\n Save \n\n Saved \n\n Apply Now \n\n Commitment to Inclusion & Diversity\n\n Striving to be a best place to work for all. \n\n Baird is committed to inclusion & diversity for our clients, our associates and the communities where we live and work. This commitment stems from our culture of integrity, genuine concern for others and respect for the individual. We view inclusion & diversity as an ongoing journey – one of shared responsibility, continuous improvement and a focus on progress. We invite you to join us as we work together to foster an environment where diversity unites rather than divides us. \n\n Learn More\n\n Discover the Baird Difference\n\n We put people first, creating a workplace where everyone can thriv"
+ },
+ {
+  "id": "0cf381a7cf7f250d",
+  "company": "NYU Langone Health",
+  "title": "Research Data Associate",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "indeed": "https://jobs.silkroad.com/NYULangone/NYULHCareers/jobs/129305/?source=Indeed.com"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-29"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://jobs.silkroad.com/NYULangone/NYULHCareers/jobs/129305/?source=Indeed.com",
+  "date_posted": "2026-12-29",
+  "salary": "56,487-56,487 yearly",
+  "description": "NYU Grossman School of Medicine is one of the nation's top-ranked medical schools. For 175 years, NYU Grossman School of Medicine has trained thousands of physicians and scientists who have helped to shape the course of medical history and enrich the lives of countless people. An integral part of NYU Langone Health, the Grossman School of Medicine at its core is committed to improving the human condition through medical education, scientific research, and direct patient care. At NYU Langone Health, equity and inclusion are fundamental values. We strive to be a place where our exceptionally talented faculty, staff, and students of all identities can thrive. We embrace inclusion and individual skills, ideas, and knowledge.\n  \n  \n*For more information, go to* *med.nyu.edu*, and interact with us on *LinkedIn*, *Glassdoor*, *Indeed*, *Facebook*, *X* *and* *Instagram*.\n\n  \n\n**Position Summary:**\n\nWe have an exciting opportunity to join our team as a Research Data Associate. In this role, the successful candidate is responsible for the coordination of basic level cancer clinical research studies conducted at the Laura and Isaac Perlmutter Cancer Center. Performs enrollment and data entry. Interfaces directly with Principal Investigators, clinical study team members, regulatory specialists, quality assurance specialists, financial coordinators, study monitors, and service rendering departments as needed in support of the cancer clinical trials. Works under general supervision.\n\n  \n\n**Job Responsibilities:**\n\n* Demonstrates knowledge of the organizations Core Values and incorporates them into the performance of duties.\n* Human Subjects Research:\n\n  + Responsible for study data entry and query resolution on all assigned simple studies, ensuring data is entered within 1 week or less from the last study visit.\n  + Logging study visits into the Clinical Research Management System (CRMS) as they occur to ensure study sponsors are billed for research procedures in a timely and efficient manner.\n  + Requesting pathology reports and tissue acquisition required per the study protocol.\n  + Coordinate the submission of imaging with the Department of Radiology.\n  + Schedules monitoring visits as needed. Coordinates the visit with the study monitor, the CTO Administrative Assistant and Vornado Realty Trust. Requests charts and access to the Electronic Medical Record for study monitors and records all visits in the Data Coordination Unit (DCU) SharePoint. Communicates the change of a monitor, or additional monitors on site to the Business Operations Unit (BOU) for billing purposes.\n  + Perform vial assignments and communicates with the study team and investigational pharmacy in a timely and efficient manner. Assists with eligibility review and subject registration with study sponsors, and within the CRMS system.\n  + Coordinates the submission of Serious Adverse Events (SAEs) and other reportable events to the Data and Safety Monitoring Committee when applicable, the study sponsor, and the Institutional Review Board (IRB).\n* Regulatory: Develops a working understanding of Good Clinical Practice (GCP) guidelines, Federal Regulation that govern the conduct of human subjects research as well as Institutional Review Board and institutional policies and procedures related to human subjects research.\n* Research Activities - Collects patient information for the research project(s). This may include abstraction of data from the patient chart (e.g., laboratory or diagnostic test results, surgical/radiation treatments delivered, adverse drug reactions, etc.); abstraction of data for publications, or data collection from outside physicians offices. Uses tools to facilitate data collection (e.g. calendars, schedules, tracking logs, etc.). Updates the database or the case report forms. Assists in reviewing medical history and screening procedures to confirm patient eligibility on protocol. Reports all adverse events and serious adverse events to applicable agenci",
+  "age_days": 0
+ },
+ {
+  "id": "15c6c6712d2c950b",
+  "company": "Ornn",
+  "title": "Sell Side Research Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4507065435"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-29"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-29",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4507065435",
+  "date_posted": "2026-12-29",
+  "age_days": 0,
+  "description": ""
  },
  {
   "id": "ba78d734f6963e17",
@@ -13638,7 +14307,7 @@
    "old-posting (109d)",
    "quant-heavy?"
   ],
-  "location": "New York",
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-29",
@@ -13844,7 +14513,7 @@
    "old-posting (169d)",
    "quant-heavy?"
   ],
-  "location": "Chicago, IL, USA",
+  "location": "Chicago",
   "loc_bucket": "Chicago",
   "track": "fulltime",
   "last_seen": "2026-12-29",
