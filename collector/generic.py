@@ -14,6 +14,7 @@ import re
 import time
 from concurrent.futures import ThreadPoolExecutor
 
+from .classify import screen_title
 from .util import parse_date, session, strip_html
 
 _LOC_RE = re.compile(r"<loc>\s*([^<\s]+)\s*</loc>(?:\s*<lastmod>\s*([^<\s]+)\s*</lastmod>)?", re.I)
@@ -145,7 +146,8 @@ def page_job(company: str, url: str, ats: str = "sitemap") -> dict | None:
 
 def slug_candidate(url: str) -> bool:
     path = url.split("//", 1)[-1].split("/", 1)[-1].lower()
-    if _SLUG_JUNK.search(path):
+    # same sector-word rule as the title filter ("investment-banking-analyst-technology" is a desk job)
+    if _SLUG_JUNK.search(screen_title(path.replace("-", " ")).replace(" ", "-")):
         return False
     m = _ANY_CITY.search("/" + path)
     if m and not _CITY.search(m.group(1)) and re.search(r"[a-z]", m.group(1)):

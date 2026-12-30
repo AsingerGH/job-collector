@@ -60,6 +60,26 @@ RECRUITER = re.compile(r"(robert half|selby jennings|mission staffing|alexander 
 KEEP_ANYWAY = re.compile(r"(trading assistant|sales trader|trading analyst|electronic trading|"
                          r"execution services|sales & trading|sales and trading)", re.I)
 
+# Front-office roles Andrew wants. In these titles a word like "Technology" or "Healthcare" names the
+# sector covered, not the job, and "Sales Associate" is a desk seat, not a shop floor.
+CORE_ROLE = re.compile(
+    r"(investment bank\w*|\bm&a\b|equity research|credit research|(corporate|commercial) bank\w*|"
+    r"capital markets|leveraged finance|sales (&|and) trading|sales[- ]trad|"
+    r"\b(equit(y|ies)|fixed income|rates|credit|fx|foreign exchange|derivatives?|municipal|muni|etf|"
+    r"institutional|securiti[sz]ed|macro|futures|commodit(y|ies)|convertibles?|prime)\b(?! card).{0,25}\bsales\b|"
+    r"\bsales\b.{0,25}\b(equities|fixed income|rates|credit|fx|derivatives?|municipals?|etfs?|futures|"
+    r"commodities|convertibles?|global markets)\b(?! card))", re.I)
+SECTOR_WORDS = re.compile(
+    r"(technolog(y|ies)|software|health\s?care|\bretail\b|infrastructure|insurance|mortgages?|"
+    r"(?<=media)( &| and|,)? communications|sales (associate|assistant)s?)", re.I)
+
+
+def screen_title(title: str) -> str:
+    """Title as the function filters should see it: sector words removed from front-office titles.
+    Everything else still counts, so "Investment Banking Compliance Analyst" is still dropped."""
+    return SECTOR_WORDS.sub(" ", title) if CORE_ROLE.search(title) else title
+
+
 HEAVY_QUANT = re.compile(r"\b(ph\.?d|master'?s (degree )?in (math|physics|computer science|statistics)|"
                          r"quantitative researcher|quant researcher|c\+\+|strong programming)\b", re.I)
 
@@ -98,11 +118,12 @@ def classify(job: dict) -> dict:
     is_intern = bool(INTERN.search(text) or re.search(r"\bintern", commitment, re.I))
     out["track"] = "internship" if is_intern else "fulltime"
 
-    if HARD_EXCLUDE.search(title) or IB_ASSOCIATE.search(title):
+    screened = screen_title(title)
+    if HARD_EXCLUDE.search(screened) or IB_ASSOCIATE.search(title):
         return {**out, "keep": False, "reason": "function"}
     if RECRUITER.search(job.get("company", "") or ""):
         out["flags"].append("recruiter-or-gig-posting")
-    if IRRELEVANT_TITLE.search(title) and not KEEP_ANYWAY.search(title):
+    if IRRELEVANT_TITLE.search(screened) and not KEEP_ANYWAY.search(title):
         return {**out, "keep": False, "reason": "function"}
     if not RELEVANT.search(title) and not RELEVANT.search(desc[:1500]):
         return {**out, "keep": False, "reason": "function"}

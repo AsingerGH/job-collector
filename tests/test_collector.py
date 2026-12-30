@@ -282,3 +282,43 @@ def test_program_page_status(monkeypatch):
     monkeypatch.setattr(programs, "session", lambda: S())
     out = programs.check([{"name": "P", "url": "https://p"}], {"P": {"hash": "x", "status": "open"}})
     assert out["P"]["status"] == "closed" and out["P"]["status_changed"]
+
+
+@pytest.mark.parametrize("title,keep", [
+    # sector words must not sink front-office roles (2026-12-30)
+    ("Investment Banking Analyst, Technology", True),
+    ("Investment Banking Analyst - Healthcare", True),
+    ("2027 Investment Banking Analyst, Consumer & Retail", True),
+    ("Investment Banking Analyst - Insurance", True),
+    ("Investment Banking Analyst, Infrastructure", True),
+    ("Equity Research Associate - Software", True),
+    ("Equity Research Associate, Healthcare", True),
+    ("Institutional Equity Sales Associate", True),
+    ("Equity Sales Assistant", True),
+    ("Sales Assistant, Equities", True),
+    ("Fixed Income Sales Assistant", True),
+    ("Municipal Sales Associate", True),
+    # ...but real non-desk jobs still go
+    ("Software Engineer, Equity Research", False),
+    ("Investment Banking Compliance Analyst", False),
+    ("Investment Banking Operations Analyst", False),
+    ("Investment Banking Associate, Technology", False),
+    ("Vice President, Investment Banking - Healthcare", False),
+    ("Sales Associate - Retail Store", False),
+    ("Credit Card Sales Associate", False),
+    ("Healthcare Data Analyst", False),
+    ("Technology Sales Associate", False),
+])
+def test_sector_words_do_not_sink_front_office_roles(title, keep):
+    assert classify({"title": title, "location": "New York, NY", "company": "x", "description": ""})["keep"] is keep
+
+
+def test_slug_filter_uses_same_sector_rule():
+    from collector.generic import slug_candidate
+    base = "https://x.com/job/new-york/"
+    assert slug_candidate(base + "investment-banking-analyst-technology/1/11")
+    assert slug_candidate(base + "equity-research-associate-software/1/12")
+    assert not slug_candidate(base + "software-engineer-equity-research/1/13")
+    assert not slug_candidate(base + "technology-analyst/1/14")
+    assert not slug_candidate(base + "vice-president-investment-banking/1/15")
+    assert not slug_candidate("https://x.com/job/tampa/investment-banking-analyst-technology/1/16")
