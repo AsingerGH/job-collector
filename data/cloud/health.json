@@ -1,16 +1,16 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-30T22:44:29.192596+00:00",
- "minutes": 10.3,
- "raw": 5559,
- "kept": 317,
- "live": 555,
- "new_today": 15,
+ "run_at": "2026-12-31T02:49:29.589920+00:00",
+ "minutes": 10.4,
+ "raw": 5568,
+ "kept": 328,
+ "live": 531,
+ "new_today": 6,
  "filter_reasons": {
-  "function": 1097,
-  "seniority": 310,
-  "ok": 317,
-  "internship-wrong-year": 43,
+  "function": 1085,
+  "ok": 328,
+  "seniority": 316,
+  "internship-wrong-year": 47,
   "experience": 101,
   "location": 3691
  },
@@ -18,7 +18,7 @@
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 192,
+   "rows": 202,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
@@ -52,15 +52,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 8
+   "live_in_pool": 5
   },
   "J.P. Morgan": {
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 439,
+   "open_roles_read": 445,
    "error": "",
-   "live_in_pool": 31
+   "live_in_pool": 28
   },
   "Bank of America": {
    "tier": 1,
@@ -68,13 +68,13 @@
    "ok": true,
    "open_roles_read": 2078,
    "error": "",
-   "live_in_pool": 23
+   "live_in_pool": 24
   },
   "Citi": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2730,
+   "open_roles_read": 2731,
    "error": "",
    "live_in_pool": 14
   },
@@ -98,7 +98,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 754,
+   "open_roles_read": 734,
    "error": "",
    "live_in_pool": 1
   },
@@ -106,9 +106,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 364,
+   "open_roles_read": 348,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 5
   },
   "Deutsche Bank": {
    "tier": 1,
@@ -172,7 +172,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "BBVA": {
    "tier": 2,
@@ -186,7 +186,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 541,
+   "open_roles_read": 542,
    "error": "",
    "live_in_pool": 0
   },
@@ -204,7 +204,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 7
+   "live_in_pool": 5
   },
   "MUFG": {
    "tier": 2,
@@ -242,9 +242,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 903,
+   "open_roles_read": 978,
    "error": "",
-   "live_in_pool": 5
+   "live_in_pool": 4
   },
   "TD Securities": {
    "tier": 1,
@@ -252,15 +252,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "BMO Capital Markets": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 398,
+   "open_roles_read": 399,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Scotiabank": {
    "tier": 2,
@@ -316,7 +316,7 @@
    "ok": true,
    "open_roles_read": 88,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "KeyBanc Capital Markets": {
    "tier": 2,
@@ -330,7 +330,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 937,
+   "open_roles_read": 927,
    "error": "",
    "live_in_pool": 0
   },
@@ -338,15 +338,15 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1777,
+   "open_roles_read": 1729,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 2
   },
   "U.S. Bank": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1143,
+   "open_roles_read": 1139,
    "error": "",
    "live_in_pool": 1
   },
@@ -362,7 +362,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1811,
+   "open_roles_read": 1802,
    "error": "",
    "live_in_pool": 2
   },
@@ -420,7 +420,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Stifel": {
    "tier": 2,
@@ -514,9 +514,9 @@
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 128,
+   "open_roles_read": 124,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Moelis & Company": {
    "tier": 1,
@@ -636,7 +636,7 @@
    "ok": true,
    "open_roles_read": 6,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Academy Securities": {
    "tier": 2,
@@ -858,7 +858,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 212,
+   "open_roles_read": 213,
    "error": "",
    "live_in_pool": 4
   },
@@ -1434,7 +1434,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 97,
+   "open_roles_read": 95,
    "error": "",
    "live_in_pool": 6
   },
@@ -1585,10 +1585,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "9184bfb08fab",
+   "hash": "65e2163bae32",
    "changed": true,
    "status_changed": false,
-   "chars": 6771,
+   "chars": 6828,
    "ok": true,
    "snippet": ""
   },

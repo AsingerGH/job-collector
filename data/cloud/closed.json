@@ -65,38 +65,6 @@
   "closed_why": "removed from company job system"
  },
  {
-  "id": "bf0a42588a6c820d",
-  "company": "Flow Traders",
-  "title": "Quantitative Trading Intern Summer 2027",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "greenhouse": "https://job-boards.greenhouse.io/flowtraders/jobs/8047166",
-   "linkedin": "https://www.linkedin.com/jobs/view/4476460197"
-  },
-  "sources": [
-   "greenhouse",
-   "linkedin"
-  ],
-  "flags": [
-   "old-posting (154d)"
-  ],
-  "location": "New York",
-  "loc_bucket": "NYC",
-  "track": "internship",
-  "last_seen": "2026-12-09",
-  "status": "closed",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://job-boards.greenhouse.io/flowtraders/jobs/8047166",
-  "ats_req_id": "1657",
-  "ats_first_seen": "2026-11-23",
-  "date_posted": "2026-07-08",
-  "description": "Flow Traders is looking for entrepreneurial, competitive, and analytical students to join our New York Trading team as a Trading Intern for Summer 2027. Spend your summer experiencing what it’s like to be a Trader in the financial capital of the world!\n\nThe trading internship will take place over nine weeks in our New York office, beginning in early June through early August. During the program, you will have the opportunity to explore your interest in trading, while being fully immersed in the excitement on our Trading floor. As an intern, you will get a 360-degree view of Flow Traders’ role in the financial markets, how our Traders seize arbitrage opportunities, and how they work together as a team to optimize and improve their desk. Together with your intern class, you will solve problems, participate in trading simulations, and work on trading projects with our traders.\n\nNo prior experience is required. We’re looking for individuals who are passionate about trading and eager to learn how to apply their quantitative skills in a fast-paced environment.\n\n What You Will Do \n\n Learn directly from industry leaders on the New York trading floor\n\n Participate in structured educational courses and hands-on trading simulations\n\n Develop and test trading strategies through project-based work using quantitative models and trading tools\n\n Collaborate with Traders and Quantitative Researchers to solve real-world trading challenges\n\n Gain in-depth exposure to Flow Traders’ core business and market-making activities\n\n Engage in intern events and become an integral part of our collaborative “One Team” culture \n\n What You Need to Succeed \n\n Candidate for a Bachelor’s degree studying in the United States with a major in Finance, Science, Technology, Engineering, Mathematics, Statistics, Computer Science, Economics or related\n\n Class of 2028, preferred\n\n Demonstrable interest in trading and global financial markets\n\n Excellent mental math, quantitative and analytical skills\n\n Proficiency in Excel and an affinity for scientific programming or development languages\n\n Ability to think on your feet, reason logically and deliver under pressure\n\n Innovative and creative with an entrepreneurial and competitive mindset\n\n Attracted to a fast-paced, team-oriented work environment that offers great challenges and rewards\n\n Please note that the final round interview for this position will be in a superday format. You will also be required to report in-person for this position at our New York office. Flow Traders will assist with housing and accommodations.  \n\n Our internship program has limited space; once all positions are filled, the recruitment process will close. We highly suggest that you start your application process as soon as possible as the entire recruitment process can take between 5-10 weeks. \n\n At Flow Traders, we acknowledge the importance of open and transparent communication whether it be with our employees, our stakeholders, or our local and global communities. When it comes to salary, Flow Traders uses reliable market research to create base ranges. Where candidates will fall within the range depends on a few different factors including but not limited to level of experience, location, and specific skill set. We also consider ourselves one global team, and to demonstrate that, all employees are eligible to share in the company’s success through an annual discretionary variable remuneration allocated based on company, group and individual performance and contribution. Per the NYC Salary Transparency Law, the total compensation for this role includes a prorated base salary of $150,000.\n\n Students enrolled in a university or college within the United States are welcome to apply to the New York Trading Internship. A similar program is offered in our Amsterdam and Hong Kong offices for students studying or living in Europe and APAC. \n\n Flow Traders does not accept unsolicited resumes from any professional staffing or search firms. All resumes, and any other information identifying potential candidates, submitted to any employee at Flow Traders via-email, the Internet or directly without a valid and signed search agreement will be deemed free to contact by Flow Traders without any restrictions and no placement fee of any kind will be paid in the event the candidate is hired by Flow Traders. \n\n #LI-MM1",
-  "age_days": 154,
-  "closed_on": "2026-12-09",
-  "closed_why": "removed from company job system"
- },
- {
   "id": "0ed46d9554ca0a7a",
   "company": "Belvedere Trading",
   "title": "Quantitative Trader - Entry Level 2027",
@@ -741,34 +709,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "75249326c0bbed78",
-  "company": "J.P. Morgan",
-  "title": "Product Sales Specialist [Multiple Positions Available]",
-  "first_seen": "2026-11-23",
-  "urls": {
-   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808695"
-  },
-  "sources": [
-   "oracle"
-  ],
-  "flags": [],
-  "location": "Jersey City, NJ, United States",
-  "loc_bucket": "NJ-Hudson",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808695",
-  "ats_req_id": "210808695",
-  "ats_first_seen": "2026-11-23",
-  "date_posted": "2026-11-23",
-  "description": "Build relationships across diverse client teams. Drive targeting campaigns.",
-  "age_days": 8,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "5cff7201dd1bd07b",
   "company": "J.P. Morgan",
   "title": "Asset Management - Investment Grade Trader - Associate",
@@ -1081,6 +1021,34 @@
   "ats_first_seen": "2026-11-24",
   "closed_on": "2026-12-18",
   "closed_why": "removed from company careers site"
+ },
+ {
+  "id": "5cc16eafda1acd4b",
+  "company": "Morgan Stanley",
+  "title": "Equity Research – Analyst/Associate, Utilities & Clean Tech Associate (New York)",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4487360547"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-22"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4487360547",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
  },
  {
   "id": "f83aaea7327535b5",
@@ -1965,6 +1933,33 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "dd78fb5ce4df7631",
+  "company": "Energy Aspects",
+  "title": "Power Markets Analyst",
+  "first_seen": "2026-11-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4504565937"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-21"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4504565937",
+  "date_posted": "2026-12-21",
+  "age_days": 2,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "197b7b93a9bc02f7",
   "company": "Blackstone",
   "title": "Credit Secondaries Analyst - Strategic Partners",
@@ -2589,37 +2584,6 @@
   "closed_why": "removed from company careers site"
  },
  {
-  "id": "e475b667c9487b5f",
-  "company": "Citi",
-  "title": "Functions - Finance, Full Time Associate, New York - USA, 2027",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "sitemap": "https://jobs.citi.com/job/new-york/functions-finance-full-time-associate-new-york-usa-2027/287/102161060400"
-  },
-  "sources": [
-   "sitemap"
-  ],
-  "flags": [
-   "associate-title",
-   "old-posting (51d)"
-  ],
-  "location": "New York, NY",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-09",
-  "status": "closed",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://jobs.citi.com/job/new-york/functions-finance-full-time-associate-new-york-usa-2027/287/102161060400",
-  "ats_req_id": "26996818",
-  "ats_first_seen": "2026-11-24",
-  "date_posted": "2026-10-19",
-  "description": "You're the brains behind our work.\n You're ready to bring your knowledge from the classroom to the boardroom — and Citi wants to help you get there! Citi's Global Functions business division is looking for driven Associates to join the Corporate Finance team in the US. Our Financial Management Associate (FMA) rotational program is designed to accelerate your career by giving you exposure to numerous roles across Corporate Finance, helping you discover your best-fit path at Citi. Citi offers significant opportunities for career growth and internal mobility.\n\n We provide you with the knowledge and skills you need to succeed.\n The FMA Program is a global leadership development program for Masters and MBA graduates, built to create a pipeline of future Corporate Finance leaders across disciplines including Controllers, Treasury, Financial Planning & Analysis, Tax, and business-aligned Chief Finance Offices. This 24-month program is structured around three 8-month rotations, giving you deep, meaningful exposure while working closely with senior managers to build real leadership capability. Rotations will be dependent on business needs and program availability. Upon successful completion, FMAs may be considered for opportunities within Citi Finance. As an FMA, you'll help drive Citi Finance's 4 priorities: champion financial performance & strategic execution, generate value & optimize resources, accelerate finance transformation & controls, and develop our people & culture — all while enjoying:\n Senior Access – Exposure to Citi's senior Corporate Finance leaders who guide your growth\n\n Global Reach – Build a network of relationships across the global Citi Finance community\n\n Leadership – Sharpen your management skills through rotational responsibility\n\n Responsibility – High impact work aligned with Citi’s growth strategy\n\n Empowerment – FMAs are challenged to become involved in the fast-paced analytical and dynamic financial environment\n\n Your time here will look something like this...\n You'll kick things off with an energizing “Welcome Week” and comprehensive global training program starting in July. This is an opportunity to network with Citi's finance leadership and fellow FMAs — followed by an intensive curriculum covering accounting, modeling, technical and soft skills (presentation, communication, leadership), plus deep-dives into Citi's major businesses and Corporate Finance disciplines. From there, you'll roll straight into your first of three 8-month rotations, building both breadth and depth across Corporate Finance.\n\n We want to hear from you if...\n You are currently pursuing an MBA or Master's degree in Accounting, Financial Strategy, Finance, Economics, or other related fields\n\n You're excited about building a career in Corporate Finance\n\n You bring at least 3 years of significant, related full-time professional work experience\n\n You're graduating between December 2026 – June 2027\n\n You won't require sponsorship for U.S. work authorization now or at time of hire\n\n Professional certifications such as CPA, CFA, FRM, or multilingual capabilities are considered a plus, but are not required\n\n Who we think will be a great fit...\n We're excited to meet motivated, globally minded MBA and MA graduates with an innovative outlook on business who bring:\n A strategic, analytical mindset with a global perspective and a genuine passion for driving Citi Finance’s 4 Pillars.\n\n Initiative, creativity, and professional maturity, paired with resiliency and a growth mindset\n\n A sense of urgency, excellent judgment, and the confidence to step outside your comfort zone\n\n Strong written, verbal, and presentation skills, with the ability to build lasting business relationships and turn complex financial insights into clear, compelling stories\n\n A knack for process improvement — including technology-driven automation and optimization\n\n Technical proficiency in Excel, Word, and PowerPoint\n\n An AI-literate, forward-thinking mindset — eager to apply generative AI and emerging technologies to solve complex finance problems\n\n A demonstrated interest in Data Analytics, Database Management, Information Systems, or Digital Technology\n\n Sound risk management judgment — the ability to identify, assess, and escalate risk in a complex, regulated environment\n\n Annual Salary = $130,000\n\n ------------------------------------------------------ \n Job Family Group: \nManagement Development Programs ------------------------------------------------------ \n Job Family: \nTraining ------------------------------------------------------ \n Time Type: \nFull time ------------------------------------------------------ \n Primary Location: \nNew York New York United States ------------------------------------------------------ \n Primary Location Full Time Salary Range: \n$60,000.00 - $145,000.00 \nIn addition to salary, Citi’s offerings may also include, for eligible employees, discretionary and formulaic incentive and retention awards. Citi offers competitive employee benefits, including: medical, dental & vision coverage; 401(k); life, accident, and disability insurance; and wellness programs. Citi also offers paid time off packages, including planned time off (vacation), unplanned time off (sick leave), and paid holidays. For additional information regarding Citi employee benefits, please visit citibenefits.com. Available offerings may vary by jurisdiction, job level, and date of hire.\n ------------------------------------------------------ \n Most Relevant Skills \nPlease see the requirements listed above. ------------------------------------------------------\n Other Relevant Skills \nFor complementary skills, please see above and/or contact the recruiter. ------------------------------------------------------\n Anticipated Posting Close Date: \nOct 06, 2026 ------------------------------------------------------\n Automated Processing and AI \n\n We use automated processing, including artificial intelligence, for our legitimate business intere",
-  "age_days": 51,
-  "closed_on": "2026-12-09",
-  "closed_why": "removed from company careers site"
- },
- {
   "id": "c3eefcf576b7221d",
   "company": "Citi",
   "title": "Markets - Quantitative Analysis, Summer Analyst - New York City - US, 2027",
@@ -2993,34 +2957,6 @@
   "closed_why": "removed from company careers site"
  },
  {
-  "id": "c22ca2bd307c5aa9",
-  "company": "Bank of America",
-  "title": "Financial Solutions Advisor Registration Candidate - Western Long Island Market",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "sitemap": "https://careers.bankofamerica.com/en-us/job-detail/26038711/financial-solutions-advisor-registration-candidate-western-long-island-market-roslyn-heights-new-york-united-states"
-  },
-  "sources": [
-   "sitemap"
-  ],
-  "flags": [],
-  "location": "Roslyn Heights, New York",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-04",
-  "status": "closed",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://careers.bankofamerica.com/en-us/job-detail/26038711/financial-solutions-advisor-registration-candidate-western-long-island-market-roslyn-heights-new-york-united-states",
-  "ats_req_id": "26038711",
-  "ats_first_seen": "2026-11-24",
-  "date_posted": "2026-10-20",
-  "description": "Job Description: \n\n At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delivering for our clients, teammates, communities and shareholders every day. Being a Great Place to Work and providing a culture of caring is core to how we drive Responsible Growth. We are intentional about fostering an inclusive workplace where every teammate has the opportunity to succeed, build a career and contribute to our shared success. This includes attracting and developing exceptional talent, recognizing and rewarding performance, and supporting our teammates’ physical, emotional, and financial wellness through affordable, competitive and flexible benefits. We value the unique perspectives individuals bring from all backgrounds and career paths - whether shaped by military service, community college education, or a wide range of work and life experiences. These journeys foster resilience, leadership and innovation, strengthening our workforce and positively impact the communities we serve. Bank of America is committed to an in-office culture that supports collaboration, engagement, and career development. Our approach includes clear in-office expectations, while providing an appropriate level of flexibility based on role-specific responsibilities and business needs. At Bank of America, you can build a successful career with opportunities to learn, grow, and make an impact. Join us!\n Job Description: \nThis job is responsible for providing comprehensive advice and customized solutions to clients to help them achieve their financial goals. Key responsibilities include triaging client leads, making referrals to business partners based on client needs and asset thresholds, and meeting with clients to review financial and investment goals and recommend products. Job expectations include applying and expanding knowledge by completing required licenses and trainings. This position may be responsible for the provision of residential mortgage loans, and as such, is subject to SAFE Act registration requirements. Pursuant to the SAFE Act requirements, all employees engaged in residential mortgage loan originations must register with the federal registry system and remain in good standing. Since this position requires SAFE Act registration, employees are required to register and to submit to the required SAFE Act background check. Failure to obtain and/or maintain SAFE Act registration may result in disciplinary action up to and including termination.\n\n Responsibilities: \n\n Works with clients to plan their short and long-term financial goals by building a financial plan with brokerage products, such as stocks, bonds, mutual funds, annuities, and banking and money managed solutions\n Recommends banking and investments strategies that align with client financial goals and needs\n Triages client requests and makes referrals to appropriate internal service providers based on client needs and asset thresholds\nMitigates and controls risk as part of daily activities\n Identifies and engages potential new clients through referrals or financial center clientele\n\n Required Qualifications: \n\n Aptitude in obtaining required industry licenses\n Must be self-disciplined in managing time and capacity\n Experience in cultivating client relationships, assessing needs and recommending solutions\n Success creating strong peer relationships through effective communication and collaboration\n Demonstrates a results-driven mindset while prioritizing client's interest in a complex, fast-paced environment\n Executes multiple tasks simultaneously\n Learns and adapts to new technology or applications\n\n Desired Qualifications: \n\n Currently holds FINRA Securities Industry Essentials (SIE)\n Bachelor’s degree and/or a minimum of one year of financial services industry or sales experience​\n\n Skills: \n\n Client Experience Branding\n Client Solutions Advisory\n Investment Management\n Pipeline Management\n Referral Management\n Client Management\n Customer and Client Focus\n Portfolio Management\n Prospecting\n Referral Identification\n Business Acumen\n Executive Presence\n Oral Communications\n Risk Management\n Trading\n\n Minimum Education Requirement: High School Diploma / GED / Secondary School or equivalent\n\n This position is open for the entire market and the specific Financial Center location will be based on business needs.  If you are offered a position, you will train at one financial center, and then potentially begin your role in a phone-based capacity until another financial center location has been determined to move to that is within a reasonable commuting distance of your home to the extent permitted by applicable law. \n\n Shift: \n1st shift (United States of America) \n\n Hours Per Week:  \n40 \n\n Pay Transparency details \n\nUS - NY - Roslyn Heights - 1 Old Westbury Rd - EAST HILLS BC (NY5229) \n\nPay and benefits information \n\nPay range \n\n$28.85 - $33.65 hourly pay, offers to be determined based on experience, education and skill set. \n\nPredictable pay \n\nThis role is compensated with a base salary and is not incentive eligible. \n\nBenefits \n\nThis role is currently benefits eligible. We provide industry-leading benefits, access to paid time off, resources and support to our employees so they can make a genuine impact and contribute to the sustainable growth of our business and the communities we serve.",
-  "age_days": 45,
-  "closed_on": "2026-12-09",
-  "closed_why": "removed from company careers site"
- },
- {
   "id": "7f51a6baf71dec08",
   "company": "Bank of America",
   "title": "Financial Solutions Advisor - Upstate New York Market",
@@ -3049,40 +2985,6 @@
   "age_days": 76,
   "closed_on": "2026-12-30",
   "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "0c44f2911b66fccd",
-  "company": "Bank of America",
-  "title": "Equity Research Analyst/Associate - Consumer Finance",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "sitemap": "https://careers.bankofamerica.com/en-us/job-detail/26020311/equity-research-analyst-associate-consumer-finance-new-york-new-york-united-states",
-   "linkedin": "https://www.linkedin.com/jobs/view/4427570144"
-  },
-  "sources": [
-   "sitemap",
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title",
-   "old-posting (71d)"
-  ],
-  "location": "New York, New York",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-08",
-  "status": "closed",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://careers.bankofamerica.com/en-us/job-detail/26020311/equity-research-analyst-associate-consumer-finance-new-york-new-york-united-states",
-  "ats_req_id": "26020311",
-  "ats_first_seen": "2026-11-24",
-  "date_posted": "2026-09-28",
-  "description": "Job Description: \n\n The Consumer Finance research team covers approximately 16 companies spanning credit cards (American Express, Capital One, Synchrony), fintech and personal lending (SoFi, OneMain), and mortgages (Rocket). In partnership with the Payments research team, the group provides broad sector exposure, significant learning opportunities, and direct engagement with topics of high investor interest.\n\n The candidate should have a strong desire to learn and be intellectually curious. Strong verbal and written communication skills are essential.  The candidate will work closely with the Senior Analyst and broader team to develop investment ideas, conduct industry and company research, build and maintain financial models, author research reports, and engage with investors and management teams. Relevant experience in equity research is preferred.\n\n Responsibilities \n Perform complex financial modeling & valuation work\n Write regular industry and company reports and company launch initiations from scratch\n Participate in IPO-related vetting’s and analyst days\n Develop databases integral to our research product\n Demonstrate strong industry knowledge and business judgment\n Work with Senior Analysts to develop key industry themes\n Build relationships and facilitate information flow with contacts at covered companies\n Participate and contribute to client meetings and events\n Attend meetings and interact with key opinion leaders\n Closely follow and understand market, industry and company specific activity, and relay to analyst when traveling\n Seek out new, unusual sources of information\n Leverage our robust network of industry contacts\n Interact regularly with clients\n\n Qualifications \n Bachelor’s Degree or equivalent years of experience\n A minimum of 1-2 years of experience – sell-side or buy-side (research, investment banking) experience preferred but not required\n Credit skills is a plus\n Must be an expert at MS Word and MS Excel/strong modeling skills\n Must be able to thrive in a fast-paced and intense environment.\n Along with Finance and Accounting, should have basic understanding of economics, macroeconomic factors, international affairs, and policy/politics\n Must have excellent communication skills, written and verbal\n Must have strong attention to detail, ability to multi-task\n Must work well in a collaborative team environment\n Must have strong intellectual curiosity\n\n Shift: \n1st shift (United States of America) \n\n Hours Per Week:  \n40 \n\n Pay Transparency details \n\nUS - NY - New York - ONE BRYANT PARK - BANK OF AMERICA TOWER (NY1100) \n\nPay and benefits information \n\nPay range \n\n$110,000.00 - $175,000.00 annualized salary, offers to be determined based on experience, education and skill set. \n\nDiscretionary incentive eligible \n\nThis role is eligible to participate in the annual discretionary plan. Employees are eligible for an annual discretionary award based on their overall individual performance results and behaviors, the performance and contributions of their line of business and/or group; and the overall success of the Company. \n\nBenefits \n\nThis role is currently benefits eligible. We provide industry-leading benefits, access to paid time off, resources and support to our employees so they can make a genuine impact and contribute to the sustainable growth of our business and the communities we serve.",
-  "min_years": 1,
-  "age_days": 71,
-  "closed_on": "2026-12-09",
-  "closed_why": "removed from company careers site"
  },
  {
   "id": "ada5041fc81eafa4",
@@ -5062,31 +4964,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "50804f5e949822ed",
-  "company": "Fiera Capital",
-  "title": "Portfolio Analyst",
-  "first_seen": "2026-11-28",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4461352308"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4461352308",
-  "date_posted": "2026-11-28",
-  "age_days": 3,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "3a5246c05cb3b3b9",
   "company": "Coinbase",
   "title": "Acceleration Programs Intern",
@@ -5300,34 +5177,6 @@
   "closed_why": "removed from company job system"
  },
  {
-  "id": "c6bfcb1327218d30",
-  "company": "Stripe",
-  "title": "Account Executive, Product Crypto/Stablecoins",
-  "first_seen": "2026-11-29",
-  "urls": {
-   "greenhouse": "https://stripe.com/jobs/search?gh_jid=8412977"
-  },
-  "sources": [
-   "greenhouse"
-  ],
-  "flags": [],
-  "location": "NYC, SF",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-08",
-  "status": "closed",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://stripe.com/jobs/search?gh_jid=8412977",
-  "ats_req_id": "See Opening ID",
-  "ats_first_seen": "2026-11-29",
-  "date_posted": "2026-11-24",
-  "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Bridge team helps businesses build and scale stablecoin-powered financial products and global money movement through a single API. Our virtual accounts let international consumers and businesses access, store, and spend US dollars, while our payouts infrastructure helps platforms disburse funds globally.\n\n We collaborate across product, compliance, legal, and operations as we develop Stripe Crypto’s go-to-market approach and build a durable sales culture. Our team has built financial infrastructure at Coinbase, Square, Brex, Upstart, DoorDash, and Airbnb, and we’re focused on making stablecoins a practical foundation for global payments.\n\n What you’ll do \n\n As an Account Executive (New Business), you’ll help grow Bridge by turning qualified demand and outbound prospecting into successful customer relationships. You’ll own the commercial journey from first conversation through launch, translating business and technical needs into practical solutions and working with internal partners to deliver strong outcomes. You’ll also use data and field insights to improve how the team sells and how Stripe Crypto scales.\n\n Responsibilities \n\n Close qualified inbound leads and develop outbound opportunities through networking, cold calling, and lead follow-up\n\n Lead discovery conversations to understand prospects’ business needs and identify relevant Bridge solutions\n\n Manage the full sales cycle, from identifying opportunities through negotiation and close, and partner with customers and internal teams to get them live\n\n Build and maintain client relationships that support satisfaction, repeat business, and account growth\n\n Meet or exceed monthly, quarterly, and annual sales targets while providing detailed and accurate sales forecasts\n\n Collaborate with product, risk, operations, and other internal teams to deliver effective solutions for clients\n\n Lead and contribute to team projects that develop and refine the sales process and help shape the Bridge and Stripe sales culture\n\n Who you are \n\n We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement.\n\n Minimum requirements \n\n 3-8 years of sales experience managing the full sales cycle for new accounts at a high-growth payments, financial technology, crypto, or technology company\n\n A track record of exceeding sales quotas, closing net-new and upsell opportunities, and managing complex pricing or commercial negotiations\n\n Experience using data to prioritize accounts, build business cases, and track outcomes, including familiarity with customer relationship management tools, Excel, and basic SQL, or demonstrated comfort with comparable data tools and analysis\n\n Ability to understand technical product requirements, explain solutions across multiple technology products, and work with product, risk, and operations teams to deliver customer outcomes\n\n Strong written and verbal communication, negotiation, and relationship-building skills, with the ability to prioritize a high-volume territory and work persistently through ambiguity in a fast-paced environment\n\n Enterprise AEs must be in their current role for a minimum of 24 months at the time of application.   \n\n Product Sales AE’s must be in their current role for a minimum of 24 months at the time of application.\n\n Velocity AEs must be in their current role for a minimum of 18 months at the time of application. \n\n Preferred qualifications \n\n Experience managing a large book of accounts or a high-velocity sales motion\n\n In-office Expectations \n\n This is an in-office role. Office-assigned Stripes in most of our locations are currently expected to spend at least 50% of the time in a given month in their local office or with users. This expectation may vary depending on role, team and location. This approach helps strike a balance between bringing people together for in-person collaboration and learning from each other, while supporting flexibility when possible.",
-  "age_days": 14,
-  "closed_on": "2026-12-09",
-  "closed_why": "removed from company job system"
- },
- {
   "id": "67a09d44025405f4",
   "company": "J.P. Morgan",
   "title": "Systematic Credit Trading - FICC ETF Trader - Associate",
@@ -5354,6 +5203,61 @@
   "date_posted": "2026-12-20",
   "age_days": 2,
   "closed_on": "2026-12-30",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "4179a4a3883cc40f",
+  "company": "Morgan Stanley",
+  "title": "Institutional Equity Division – Associate, Fund Services - Portfolio Analytics (New York)",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4448214080"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-20"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4448214080",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "4812ea2bd5158fdf",
+  "company": "T3 Global",
+  "title": "Derivatives Trader",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4452691365"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-20"
+  ],
+  "location": "Jersey City, NJ, USA",
+  "loc_bucket": "NJ-Hudson",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4452691365",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -5411,6 +5315,61 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "8d9b6ae0e628c6d3",
+  "company": "RBC Capital Markets",
+  "title": "Credit Algo Quant",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4462726330"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site",
+   "reappeared 2026-12-20"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4462726330",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "72e3a1b8fc010851",
+  "company": "StepStone Group",
+  "title": "2027 Private Equity Analyst",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4452708938"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-20"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4452708938",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "15becc0584fe53e2",
   "company": "Amazon",
   "title": "Junior Treasury Dealer, Treasury Strategy and Markets",
@@ -5435,6 +5394,34 @@
   "date_posted": "2026-12-09",
   "age_days": 3,
   "closed_on": "2026-12-20",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "5445abad5fb4cf33",
+  "company": "Mizuho",
+  "title": "Investment & Corporate Banking - ABS Origination – Associate",
+  "first_seen": "2026-11-29",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4480546817"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-20"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4480546817",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -5572,31 +5559,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "3c73091092efd463",
-  "company": "Dartmouth Partners",
-  "title": "Fixed Income Strategist",
-  "first_seen": "2026-11-30",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4496201863"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4496201863",
-  "date_posted": "2026-11-30",
-  "age_days": 1,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "b6934db50d09bb3e",
   "company": "Selby Jennings",
   "title": "Quant Trader",
@@ -5621,6 +5583,34 @@
   "date_posted": "2026-11-30",
   "age_days": 3,
   "closed_on": "2026-12-11",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "723dd2ad741cc41d",
+  "company": "Santander US Capital Markets",
+  "title": "Trade Finance Origination Associate",
+  "first_seen": "2026-11-30",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4429848890"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "reappeared 2026-12-22"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4429848890",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -5955,31 +5945,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "5c661ba92898eb33",
-  "company": "Green Key Resources",
-  "title": "Private Equity Deal Support",
-  "first_seen": "2026-12-01",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4496361207"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4496361207",
-  "date_posted": "2026-11-30",
-  "age_days": 1,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "b694c43683432c95",
   "company": "Columbia Threadneedle Investments",
   "title": "Client Administration Analyst",
@@ -6091,6 +6056,33 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "6a29f5e6c97b28b0",
+  "company": "Robinhood",
+  "title": "Capital Markets Intern (Summer 2027)",
+  "first_seen": "2026-12-01",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4494833470"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-22"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4494833470",
+  "date_posted": "2026-12-22",
+  "age_days": 1,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "265b573fea44e49b",
   "company": "BBVA",
   "title": "Securitization Origination Analyst",
@@ -6123,31 +6115,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "90f854b2c2812850",
-  "company": "BNY",
-  "title": "Specialist, Market and Liquidity Risk II",
-  "first_seen": "2026-12-01",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4496375110"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4496375110",
-  "date_posted": "2026-11-30",
-  "age_days": 1,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "73bce850bd257341",
   "company": "Molecule Ventures",
   "title": "Environmental Markets – Summer Research Associate",
@@ -6172,33 +6139,6 @@
   "date_posted": "2026-11-30",
   "age_days": 3,
   "closed_on": "2026-12-11",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "3c9fbde5b503774e",
-  "company": "Mizuho",
-  "title": "Investment & Corporate Banking - Structured Products Structuring and Analytics - Associate",
-  "first_seen": "2026-12-01",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4480544933"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.linkedin.com/jobs/view/4480544933",
-  "date_posted": "2026-11-29",
-  "age_days": 2,
-  "closed_on": "2026-12-09",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -6227,34 +6167,6 @@
   "min_years": 0,
   "age_days": 3,
   "closed_on": "2026-12-12",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "08e8ff510e4a6f24",
-  "company": "TEAM",
-  "title": "Social Media Analyst",
-  "first_seen": "2026-12-01",
-  "urls": {
-   "indeed": "https://teamwass.wd5.myworkdayjobs.com/en-US/WassermanCareers/job/USA-NY---Brooklyn-Dumbo/Social-Media-Analyst_R5864"
-  },
-  "sources": [
-   "indeed"
-  ],
-  "flags": [],
-  "location": "Brooklyn, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://teamwass.wd5.myworkdayjobs.com/en-US/WassermanCareers/job/USA-NY---Brooklyn-Dumbo/Social-Media-Analyst_R5864",
-  "date_posted": "2026-12-01",
-  "salary": "60,000-68,000 yearly",
-  "description": "**THE·TEAM is proud to provide representation and marketing services to talent, brands and properties across 28 countries and more than 70 cities worldwide. Our brands and properties group partners with iconic brands and rights holders to turn relevance into revenue through integrated strategy and consulting, creative, live experiences and commercialization. We help clients understand, connect to and inspire global audiences by bringing together brands, properties and talent/creators to build meaningful relationships that drive measurable business outcomes.**\n\n  \n\n**Shaped by our belief in the unifying power of sports, music and entertainment, THE·TEAM leads with intelligence, ideas and influence. For more information, please visit** **the.team** **.**\n\n  \n\n**JOB OVERVIEW:**\n\n  \n\nThe Strategy & Consulting Insights team is dedicated to identifying opportunities that help our clients push strategic and creative boundaries. We utilize a variety of social listening, research, and analytics tools to provide holistic reporting that helps guide digital strategies and ensures our clients are able to maximize returns from every effort across their portfolio.\n\n  \n\nWe’re looking for a Social Media Analyst that is ready to collaborate with multiple teams to support global tech and entertainment brands. Regular reporting includes talent vetting, owned performances cross-platform, audience development, and creative insights for recommendations.\n\n  \n\n**This is a hybrid role - 3 days on site out of our NYC DUMBO office or Raleigh, NC.**\n\n  \n\n**WHAT YOU'LL DO:**\n\n  \n\n* Support our best-in-class client base by partnering with creative and strategy teams to provide insights that elevate their social media presence\n* Track project KPIs and collaborate on a reporting roadmap that supports brand initiatives across priority social platforms\n* Translate large datasets into actionable insights and present those findings across the organization to a variety of audiences\nOwn measurement systems for your clients including managing data collection and recommending opportunities for additional streamlining  \n\n  \n\n**WHAT WE'RE LOOKING FOR:**\n\n  \n\n* 1-2 years of experience doing social media reporting and insights, preferably on campaigns that have integrated influencer marketing or talent partnerships\n* Advanced experience with Excel\n* Experience working in social media data, with an understanding of social performance metrics with the ability to identify why content is/isn’t successful\n* Familiarity working in social media monitoring tools, social media management tools, and social listening tools (CreatorIQ, Sprinklr, Meltwater, Brandwatch, ListenFirst etc.)\n* Experience working with data visualization and presentation software (PowerPoint, Google Slides, Looker Studio, Tableau, Keynote etc.)\n* Written and verbal communication skills, with the ability to build strong relationships (both internally and with clients)\n* Ability to conduct high level analysis and provide insights in a consumable format that provides creative and strategy teams with actionable next steps\n* Has a finger on the pulse of emerging social trends and platforms, and can think critically about how to implement those best practices for our clients\nAI fluency- Comfort using AI-powered tools to enhance strategic workstreams—such as research synthesis, insight development, brainstorming, and presentation development. Uses AI responsibly while applying human judgment to shape clear, client-ready strategy.  \n\n**WHAT WE OFFER:**\n\n  \n\n* **Professional Development** : Take advantage of our learning and development programs, mentorship opportunities, and career advancement support.\n* **Generous Time Off** : Enjoy generous paid time off and holiday allowances to recharge and spend time with loved ones.\n* **Parental Leave** : We provide paid parental leave to support your family during important life events.\n* **Retirement Plan** : 401k plan including contribution matching.\n* **Healthcare** : Medical, dental, vision, FSA/HSA, life and disability coverage options.\n* **Ancillary** : Critical illness, identity protection, pet insurance, 529 plans and more\n* **Commuter Benefits** : Access support for travel and commuting needs, where available\n\n  \n\n**Salary Transparency:**\n\n*Base salary range: $60,000- $68,000, plus bonus potential if applicable for role. Actual base salary is dependent on several factors including but not limited to; market dynamics, location and region, experience, specialized skills/training (education), level of responsibility, budgetary considerations, tenure at the company (for current employees), etc. The salary range listed is just one component of the total compensation package for employees. Compensation decisions are dependent on circumstances of each role.*\n\n*THE·TEAM does not discriminate on the basis of race, sex, color, religion, age, national origin, marital status, disability, veteran status, genetic information, sexual orientation, gender identity or any other reason prohibited by law in provision of employment opportunities and benefits.*",
-  "min_years": 1,
-  "age_days": 0,
-  "closed_on": "2026-12-09",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -6558,35 +6470,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "1e3ca6ed97b0716a",
-  "company": "Citizens JMP",
-  "title": "Associate II - Advisory",
-  "first_seen": "2026-12-01",
-  "urls": {
-   "indeed": "https://jobs.citizensbank.com/job/new-york/associate-ii-advisory/288/104046282384"
-  },
-  "sources": [
-   "indeed"
-  ],
-  "flags": [
-   "associate-title"
-  ],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "https://jobs.citizensbank.com/job/new-york/associate-ii-advisory/288/104046282384",
-  "date_posted": "2026-12-01",
-  "salary": "175,000-225,000 yearly",
-  "description": "**Description**\n\n**Investment Banking Associate II – Digital Infrastructure**\n\nCommercial Banking\n\nNew York, New York\n\n**Description**\n\nCitizens is seeking Investment Banking Associates to join its Digital Infrastructure Capital Markets & Advisory team in our New York office. The team advises leading companies and financial sponsors globally on M&A, capital raising and other strategic transactions across the Digital Infrastructure sector. Its principal focus is data center operators and the broader ecosystem of services and technology businesses supporting data center development and operation, as well as fiber and broadband. Associates work directly with six Managing Directors and four Directors, alongside a 16-person junior team comprising two Vice Presidents, five Associates and nine Analysts. Citizens has a long-standing track record in Digital Infrastructure, and the team’s Managing Directors average more than 25 years of industry and transaction experience. Learn more about Citizens’ Digital Infrastructure practice: https://www.citizensbank.com/corporate-finance/industries/digital-infrastructure.aspx.\n\nAssociates take day-to-day ownership of assigned transaction workstreams and serve as a key point of contact for clients. The role combines hands-on financial analysis and transaction execution with significant exposure to senior bankers, direct client interaction and responsibility for guiding Analysts. Associates contribute across all stages of a transaction and help develop client relationships.\n\n**Primary responsibilities include:**\n\n* Managing assigned transaction workstreams, coordinating timelines and deliverables with clients, senior bankers and external advisers, and tracking outstanding issues through resolution\n* Preparing for and participating in meetings with current and prospective clients, leading discussions within assigned areas of responsibility and managing related follow-up\n* Building and reviewing dynamic financial models, business valuations and transaction scenarios\n* Drafting and reviewing information memoranda, management presentations and other transaction-related documents, translating financial analysis and diligence findings into clear, accurate client and investor materials\n* Conducting and coordinating industry, company and transaction due diligence; assessing key business drivers and risks; and incorporating findings into financial analyses and transaction materials\n* Directing and reviewing Analysts’ work, providing actionable feedback and maintaining high standards for analytical rigor, accuracy and presentation\n* Preparing and reviewing pitch and business origination materials, supporting senior bankers’ analysis of strategic alternatives and participating in presentations to clients and prospects\n* Developing sector expertise and tracking relevant companies, investors and transaction activity across Digital Infrastructure and its supporting services and technology ecosystem to inform client advice and business development\n\n**Qualifications, Education, Certifications and/or Other Professional Credentials**\n\n* 3+ years of relevant M&A experience in investment banking, transaction advisory or a comparable role required; prior investment banking experience strongly preferred. Analysts with three or more years of relevant experience who have demonstrated the ability to perform Associate-level responsibilities are encouraged to apply.\n* Experience in Digital Infrastructure, Infrastructure / Industrial Services, Industrial Technology or related sectors is highly preferred.\n* Resourcefulness, intellectual curiosity and sound judgment, including knowing when to work independently and when to seek guidance\n* Clear, concise oral and written communication, with the ability to explain complex financial and business information and produce client-ready materials\n* Strong accounting, financial modeling, valuation and Excel skills, including the ability to build analyses, review others’ work and explain the implications\n* Excellent attention to detail and a strong commitment to analytical accuracy and quality control\n* A proactive approach to taking ownership of deliverables and identifying and resolving issues\n* Strong work ethic and a collaborative approach, with a high degree of humility, maturity and integrity\n* Ability to manage multiple transaction workstreams and competing deadlines efficiently in a fast-paced environment\n* Please note that U.S. Immigration sponsorship or work visa is not available for this position and candidates must have permanent authorization to work in the U.S.\n\n**Hours & Work Schedule**\n\n* Hours per Week: 40 +\n* Work Schedule: Monday to Friday\n* In-Office Expectation: Four days per week\n\n**Pay Transparency**\n\nThe salary range for this position is $175,000 - $225,000 per year, plus an opportunity to earn an annual discretionary bonus. Actual pay is based on various factors including but not limited to the work location, and relevant skills and experience.\n\nWe offer competitive pay, comprehensive medical, dental and vision coverage, retirement benefits, maternity/paternity leave, flexible work arrangements, education reimbursement, wellness programs and more. Note, Citizens’ paid time off policy exceeds the mandatory, paid sick or paid time-away policy of every local and state jurisdiction in the United States.\n\nFor an overview of our benefits, visit https://jobs.citizensbank.com/benefits(opens in new window).\n\n*Some job boards have started using jobseeker-reported data to estimate salary ranges for roles. If you apply and qualify for this role, a recruiter will discuss accurate pay guidance.*\n\n**Equal Employment Opportunity**\n\nCitizens, its parent, subsidiaries, and related companies (Citizens) provide equal employment and advancement opportunities to all colleagues and applicants for employment without regard to age, ancestry, color, citizenship, physical or mental disability, perceived disability or history or record of a disability",
-  "age_days": 0,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
   "id": "5b88aa75391fca98",
   "company": "Lord Abbett",
   "title": "Associate Credit Research Analyst - U.S. Bank Loans",
@@ -6611,56 +6494,6 @@
   "date_posted": "2026-11-30",
   "age_days": 3,
   "closed_on": "2026-12-11",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "f3f0beaae88d0e5f",
-  "company": "Neuberger",
-  "title": "Research Analyst",
-  "first_seen": "2026-12-01",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4426139601"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York, NY, USA",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4426139601",
-  "date_posted": "2026-11-29",
-  "age_days": 2,
-  "closed_on": "2026-12-09",
-  "closed_why": "not seen on any board for 7+ days"
- },
- {
-  "id": "89301508a87b8ab6",
-  "company": "Arch Capital Group Ltd.",
-  "title": "Credit Analyst",
-  "first_seen": "2026-12-01",
-  "urls": {
-   "linkedin": "https://www.linkedin.com/jobs/view/4477720341"
-  },
-  "sources": [
-   "linkedin"
-  ],
-  "flags": [],
-  "location": "New York City Metropolitan Area",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-01",
-  "status": "stale",
-  "tier": null,
-  "on_watchlist": false,
-  "primary_url": "https://www.linkedin.com/jobs/view/4477720341",
-  "date_posted": "2026-11-29",
-  "age_days": 2,
-  "closed_on": "2026-12-09",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -7777,6 +7610,33 @@
   "date_posted": "2026-12-02",
   "age_days": 1,
   "closed_on": "2026-12-11",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "d4e76199c0a35b6a",
+  "company": "Kuehne+Nagel",
+  "title": "Global Sea Logistics Trade Specialist (Transpacific Eastbound)",
+  "first_seen": "2026-12-03",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4497003057"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "reappeared 2026-12-23"
+  ],
+  "location": "Jersey City, NJ, USA",
+  "loc_bucket": "NJ-Hudson",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4497003057",
+  "date_posted": "2026-12-22",
+  "age_days": 1,
+  "closed_on": "2026-12-31",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -9706,34 +9566,6 @@
   "age_days": 7,
   "closed_on": "2026-12-14",
   "closed_why": "removed from company careers site"
- },
- {
-  "id": "18a1749ff04ac00c",
-  "company": "Lincoln International",
-  "title": "2027 Summer Analyst Intern, Asset-backed Finance ",
-  "first_seen": "2026-12-07",
-  "urls": {
-   "greenhouse": "http://www.lincolninternational.com/greenhouse/?gh_jid=8458114"
-  },
-  "sources": [
-   "greenhouse"
-  ],
-  "flags": [],
-  "location": "New York, NY ",
-  "loc_bucket": "NYC",
-  "track": "internship",
-  "last_seen": "2026-12-09",
-  "status": "closed",
-  "tier": 2,
-  "on_watchlist": true,
-  "primary_url": "http://www.lincolninternational.com/greenhouse/?gh_jid=8458114",
-  "ats_req_id": "474",
-  "ats_first_seen": "2026-12-07",
-  "date_posted": "2026-12-07",
-  "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, private funds and capital markets advisory, and valuations and fairness opinions. The global enterprise is comprised of a tightly integrated team of more than 1,400 professionals in more than 30 offices in 14 countries, offering an unobstructed perspective on the global private capital markets, backed by superb execution and a deep commitment to client success. With extensive industry knowledge and relationships, timely market intelligence and strategic insights, we forge deep, productive client relationships that endure for decades. Connect with us to learn more at www.lincolninternational.com . \n\n At Lincoln International, we know that the success of our global organization is a direct outcome of the strength of our people. We encourage diversity of thought and create talent density by attracting, retaining and engaging high performers from all demographics, backgrounds and perspectives. We value diversity, equity and inclusion as a catalyst to foster innovation and creative problem solving, access the best candidates and adapt to a highly dynamic, competitive environment. We know that employing a diverse team and valuing the unique perspectives of our people allows us to better understand and serve the needs of our clients.\n\n Lincoln International is committed to creating a diverse environment and is proud to be an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status. We encourage you to read more about our commitment to diversity and Environmental, Social & Governance (ESG) efforts .\n\n Lincoln International follows a hybrid work structure with an emphasis on in office collaboration.\n\nOur employees work in our offices Monday through Thursday each week, with the option to work remotely or from the office on Fridays. \n\n Duties & Responsibilities: \n\n Lincoln International is seeking Analyst Interns to join our rapidly growing Valuations & Opinions Group (VOG). Successful candidates have strong cognitive and interpersonal abilities, want to develop their professional and personal skills, are excited to gain exposure to a broad range of asset classes and industries, and are motivated by the prospect of building a leading valuations practice. Responsibilities at Lincoln International are often more entrepreneurial than at other firms providing self-motivated individuals with many opportunities to contribute to a dynamic and growing platform.\n\n The VOG Analyst Intern position at Lincoln International provides an excellent opportunity to work in a demanding, yet supportive, team-oriented environment and will provide you with many experiences to build your analytical skills and overall finance & accounting acumen, including but not limited to:\n\n Key responsibilities include supporting our Asset-backed Finance team in the below…\n\n Preparing, completing, and ensuring the accuracy of financial models and sophisticated valuation analyses\n\n Writing valuation reports and presentations\n\n Valuation and analysis of amongst other things, mortgage whole loans, student loans, consumer loans as well as RMBS, CMBS, CLO, ABS, and other structured finance securities\n\n Development and maintenance of valuation models for complex financial instruments including private structured finance securities\n\n Coordinating recurring valuation projects with team members across multiple geographies\n\n Maintaining proprietary valuation databases\n\n Tracking the capital markets and analyzing any changes within the markets\n\n Preparing marketing materials and other deliverables for clients\n\n Supporting the senior members of the Valuations & Opinions Group\n\n Qualifications: \n\n The VOG Analyst Intern position at Lincoln International is extremely challenging, offers an excellent learning experience and provides a solid foundation upon which an individual can build a future business career. Interested candidates should meet the following requirements:\n\n Successful Analyst Interns are assertive and self-motivated, can manage multiple tasks and deadlines in a fast-paced environment and are exceptionally detail-oriented\n\n Prior exposure to or experience with structured financial products (e.g., ABS, MBS, CLOs) through internships, coursework or academic projects is required. \n\n Demonstrated interest in credit markets, fixed income and structured finance. \n\n Excellent analytic foundation with strong understanding of financial statements and various valuation methodologies (DCF, LBO, comparable company analysis, etc.)\n\n Excellent understanding of financial statements analysis with the ability to work through key assumptions, implicit caveats, and limitations\n\n Strong writing, verbal communication, and computer skills (Excel, PowerPoint, Word)\n\n Working towards a degree in finance, accounting, or related and have successfully completed significant coursework in these areas\n\n Must be eligible to begin working full-time starting Summer 2028\n\n Minimum GPA of 3.5 is required\n\n Additional Information: \n\n Lincoln International is not currently hiring individuals for this position who now or in the future require sponsorship for employment visa status.\n\n #LI-HYBRID\n\n We are expecting this role to begin on May 17, 2027, and continue through July 23, 2027. This internship will be in-person in our Dallas or New York offices.\n\n The salary range for this role is $95,000 on an annual basis.  This is the lowest to highest salary we in good faith believe we would pay for this role at the time of this posting.  We may ultimately pay more or less than the posted range, and the",
-  "age_days": 2,
-  "closed_on": "2026-12-09",
-  "closed_why": "removed from company job system"
  },
  {
   "id": "bbebd273a2f661fa",
@@ -12229,37 +12061,6 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
-  "id": "ef93022f997add75",
-  "company": "Barclays",
-  "title": "Associate, Project Finance",
-  "first_seen": "2026-12-10",
-  "urls": {
-   "sitemap": "https://search.jobs.barclays/job/new-york/associate-project-finance/13015/104319021520"
-  },
-  "sources": [
-   "sitemap"
-  ],
-  "flags": [
-   "associate-title",
-   "reappeared 2026-12-23"
-  ],
-  "location": "New York, New York",
-  "loc_bucket": "NYC",
-  "track": "fulltime",
-  "last_seen": "2026-12-23",
-  "status": "closed",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://search.jobs.barclays/job/new-york/associate-project-finance/13015/104319021520",
-  "ats_req_id": "JR-0000141934",
-  "ats_first_seen": "2026-12-23",
-  "date_posted": "2026-12-22",
-  "description": "Join us as an Associate, Project Finance in Investment Banking, an established franchise in growth mode, focused on delivering innovative financing solutions across the infrastructure and energy ecosystem. The team structures multi-layered non- and limited-recourse financing transactions, supporting clients throughout the transaction lifecycle from origination and credit assessment through to execution and closing, whilst collaborating with colleagues on refinancing opportunities and strategic financing solutions. \n You will support a diverse portfolio of infrastructure and energy transactions, working closely with senior team members, clients, advisors, financial institutions, credit colleagues, and internal stakeholders. You will contribute to the evaluation of project risks, financial analysis, transaction structuring, and execution activities within a dynamic front-office environment. \n This role will provide exposure to a broad range of live transactions, offering opportunities to develop ability across financial modelling, credit, transaction structuring, due diligence, approval processes, and deal execution. You will work alongside an experienced and highly collaborative team while building a foundation in infrastructure, energy, and sustainable finance markets. \n\n To be successful as an Associate, Project Finance, you should have: \n Relevant experience within Project Finance, Energy Finance, Infrastructure Finance, Infrastructure Advisory, Leveraged Finance, or a related financing environment with exposure to cash flow-based lending transactions \n Ample financial modelling, analytical, and quantitative skills \n Experience supporting the assessment, structuring, and execution of financing transactions \n Good understanding of project finance approaches and non-recourse financing structures \n Knowledge of project risks, construction risks, risk allocation frameworks, financing mitigants, and due diligence processes \n\n Some other highly value skills may include: \n Renewable energy and power financing experience, particularly across solar, wind, battery storage and related projects \n LNG and infrastructure financing experience, including pipelines and other large-scale infrastructure assets \n Ample presentation and communication skills, with the ability to work effectively with senior bankers, clients, legal teams and other internal stakeholders \n Relevant FINRA licenses, such as Series 7, 63 and 79, or willingness and eligibility to obtain them, subject to applicable requirements \n Ability to handle multiple workstreams and competing priorities whilst delivering high-quality outputs \n\n You may be assessed on the key critical skills relevant for success in role, such as risk and controls, change and transformation, business acumen, strategic thinking, digital and technology, as well as job-specific technical skills.  \n\n This role is located in New York, NY. \n\n This role is regulated by FINRA. \n\n Minimum Salary: 175.000 USD \n Maximum Salary: 225.000 USD \n\n The minimum and maximum salary/rate information above include only base salary or base hourly rate. It does not include any other type of compensation or benefits that may be available. \n Purpose of the role \n To raise capital and manage the financial risk of clients, including financial advisory services, identification and origination of market opportunities, research, economic analysis.  \n\n Accountabilities \n Development and maintenance of strong relationships with corporate, financial and institutional clients to understand their financing needs and objectives.  .\n Development and maintenance of complex financial models to assess the value of assets, companies, or securities and identify the most appropriate structuring of capital raising initiatives, including equity financing via an initial public offerings, investment grade debt underwriting, leveraged financing solutions for non-investment grade clients, or derivative hedging solutions.  .\n Collaboration with Coverage, M&A, Syndicate, Global Markets, and cross functional teams to ensure successful origination, company due diligence, and execution of various capital market transactions.  .\n Identification, assessment, and management of risks associated with capital markets transactions and development of risk mitigation strategies in alignment with regulatory requirements.  .\n Research, financial data analysis and continued development of market insights and investment recommendations.  .\n\n Assistant Vice President Expectations \n To advise and influence decision making, contribute to policy development and take responsibility for operational effectiveness. Collaborate closely with other functions/ business divisions.\n Lead a team performing complex tasks, using well developed professional knowledge and skills to deliver on work that impacts the whole business function. Set objectives and coach employees in pursuit of those objectives, appraisal of performance relative to objectives and determination of reward outcomes\n If the position has leadership responsibilities, People Leaders are expected to demonstrate a clear set of leadership behaviours to create an environment for colleagues to thrive and deliver to a consistently excellent standard. The four LEAD behaviours are: L – Listen and be authentic, E – Energise and inspire, A – Align across the enterprise, D – Develop others.\n OR for an individual contributor, they will lead collaborative assignments and guide team members through structured assignments, identify the need for the inclusion of other areas of specialisation to complete assignments. They will identify new directions for assignments and/ or projects, identifying a combination of cross functional methodologies or practices to meet required outcomes.\n Consult on complex issues; providing advice to People Leaders to support the resolution of escalated issues.\n Identify ways to mitigate risk and developing new policies/procedures in support of the control and gover",
-  "age_days": 1,
-  "closed_on": "2026-12-24",
-  "closed_why": "removed from company careers site"
- },
- {
   "id": "ce65b48ce23ded54",
   "company": "Stripe",
   "title": "Account Executive , Startups - Hunter ",
@@ -14102,6 +13903,37 @@
   "description": "* Permanent - Full Time\n* New York\n\nWe are looking for an experienced, enthusiastic, motivated individual with strong sales ability, business discipline, and experience in sell-side Order and Execution Management Systems, to join our AMER sales team based in New York. Our ideal candidate will be experienced in enterprise solution sales within the capital markets and will be disciplined about the pace of progression through the sales cycle. The successful Sales Executive will develop strong relationships, drive new business sales and grow our customer base.\n\n##### **Key Responsibilities**\n\n* Ability to work in a fast-paced, innovative environment, selling multi-asset order and execution management systems.\n* Own the full life cycle of a sale – Actively building and managing a sales pipeline through proactive outreach, lead generation and qualification, forecasting, resource allocation, GTM strategy and planning. Always focusing on moving the opportunity forward.\n* Managing complex solution sales, working with product specialists to ensure that TT’s product suite is able to cover the prospect’s use case and requirements. Suggesting solutions/workarounds to meet these requirements.\n* Participating in the creation, presentation, and sale of a complete value proposition and closing business.\n* Working closely with other regional sales teams, contributing to global opportunities.\n* Building and maintaining GTM plans for top-tier prospects.\n* Hitting/exceeding annual and quarterly sales quotas.\n* Working with product teams to understand the roadmap and any new product initiatives, and Marketing teams to develop and execute sales campaigns.\n* Gather meaningful product feedback from the client base and identify industry trends to help push our products forward.\n  \n\n##### **Skills, Knowledge and Expertise**\n\n**Essential Skills & Experience**\n\n* Prior experience in new business sales required, in particular experience in negotiating Enterprise and Multiyear deals.\n* Exposure to the Futures, Fixed Income, FX, and Equities markets.\n* Good understanding of trading applications and the broader ecosystem (e.g. TCA, compliance, post-trade).\n* Bachelor’s Degree and 10+ years of sales experience required.\n\n**Desirable Skills & Experience**\n\n* Existing relationships within sell-side firms across the Americas.\n* Prior experience selling Order and Execution Management Systems or other capital markets trading technology.\n* Knowledge of market structure and connectivity (e.g. FIX protocol) and the competitive vendor landscape.\n* Proficiency with CRM tools (e.g. Salesforce) and a disciplined sales methodology.\n  \n\n##### **Benefits**\n\n**Compensation:** $123,000 – $150,000 / year\n\n***Competitive Benefits & Perks*** *We offer a comprehensive benefits package designed to support your well-being, growth, and work-life balance.*\n\n* **Health & Financial Security:**\n  + Medical, Dental, and Vision insurance\n  + Flexible Spending Accounts (FSA) & Health Savings Accounts (HSA)\n  + 401(k) retirement plan\n  + Pre-tax transit and parking benefits\n* **Time Off & Flexibility:**\n  + Enjoy the best of both worlds: the energy and collaboration of in-person work, combined with the convenience and focus of remote days. This is a hybrid position requiring three days of in-office collaboration per week, with the flexibility to work remotely for the remaining two days. Our hybrid model is designed to balance individual flexibility with the benefits of in-person collaboration, enhanced team cohesion, spontaneous innovation, hands-on mentorship opportunities and strengthens our company culture.\n  + 22 days of Paid Time Off (PTO) per year, with the option to roll over unused days.\n  + One dedicated day per year for volunteering.\n  + Two professional development days per year to allow uninterrupted professional development.\n  + An additional PTO day added during milestone anniversary years.\n  + Robust paid holiday schedule with early dismissal.\n  + Generous parental leave for all parents (including adoptive parents).\n* **Work-Life Support & Resources:**\n  + Budget for tech accessories, including monitors, headphones, keyboards, and other office equipment.\n  + Backup child and pet care, as well as tutoring services.\n  + Milestone anniversary bonuses.\n* **Wellness & Lifestyle Perks:**\n  + Stipend and subsidy contributions toward personally-owned cell phones\n  + Contributions for gym memberships and health/wellness initiatives.\n  + Discounted healthcare premiums.\n  + Healthy meal delivery program subsidies.\n\nTrading Technologies (www.tradingtechnologies.com) is a global capital markets platform services company providing market-leading technology for the end-to-end trading operations of Tier 1 banks, brokerages, money managers, hedge funds, proprietary traders, Commodity Trading Advisors (CTAs), commercial hedgers, and risk managers. With its roots in listed derivatives, the Software-as-a-Service (SaaS) company delivers “multi-X” solutions, with “X” representing asset classes, functions, workflows, and geographies. This multi-X approach features trade execution services across futures and options, fixed income, foreign exchange (FX), and cryptocurrencies, augmented by solutions for data and analytics, including transaction cost analysis (TCA); quantitative trading; compliance and trade surveillance; clearing and post-trade allocation; and infrastructure services. The award-winning TT platform ecosystem also helps exchanges deliver innovative solutions to their market participants and technology companies to distribute their complementary offerings to Trading Technologies’ clients.\n\nTrading Technologies is backed by leading global investment firms Thoma Bravo, one of the world’s largest and most experienced software investors, and 7Ridge, a global growth equity firm focused on technology-enabled businesses.\n\nThis investment supports Trading Technologies’ continued focus on product innovation, platform scalability, and long-term growth for cus",
   "age_days": 4,
   "closed_on": "2026-12-26",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "f6c8ff53fa2d4872",
+  "company": "J.P. Morgan",
+  "title": "Implementation Solutions Analyst",
+  "first_seen": "2026-12-14",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816621",
+   "indeed": "https://d.hodes.com/r/tp2?e=se&tv=pixel_tracker&aid=jpmorgan&p=web&se_ca=indeed&se_ac=click&se_la=24318410&u=https%3A%2F%2Fjpmc.fa.oraclecloud.com%2FhcmUI%2FCandidateExperience%2Fen%2Fsites%2FCX_1001%2Fjob%2F210812812%3Futm_medium%3Djobboard%26utm_campaign%3DDefault%2520Campaign%26utm_content%3DImplementation%2520Solutions%2520Analyst%26utm_term%3D210812812%26utm_source%3DIndeed&se_pr=d378060057c4b216&se_va=10789&tr_af=organic&ti_id=2245_210812812&signature=UOWXOYcgxapGwFN91dYYjkbc-Vj4F_UljzYHgM0Oydk"
+  },
+  "sources": [
+   "oracle",
+   "indeed"
+  ],
+  "flags": [],
+  "location": "Chicago, IL, United States; Charlotte, NC, United States",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816621",
+  "ats_req_id": "210816621",
+  "ats_first_seen": "2026-12-14",
+  "date_posted": "2026-12-15",
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nStep into the role of a Implementation Analyst within JP Morgan Chase and be at the forefront of delivering top-tier treasury and banking solutions to our valued clients. Utilize your project coordination skills to support complex implementations through effective execution and partnership, contributing to a seamless client experience. This position offers a unique entry point into the Client Onboarding organization, providing ample opportunities for personal and professional growth within a diverse and innovative global team.\n\nAs an Implementation Analystwithin JPMorgan Chase, you will play a pivotal role in the client onboarding process, ensuring seamless product transitions for existing clients to the Chase banking platform. Your role will involve the execution of strategic initiatives and projects, all while adhering to established routines and procedures. You will be expected to apply your knowledge and experience to perform a mix of routine and semi-routine tasks, with a focus on maintaining accuracy and overall adequacy. Your ability to influence and persuade others, coupled with your developing critical thinking and active listening skills, will be crucial in resolving routine queries and escalating any unusual situations. You will also begin to leverage data and technology to drive continuous insights and inform decisions. This role is an opportunity to grow your emotional intelligence and enhance your ability to understand and manage emotions in a professional setting.\n\n**Job Responsibilities**\n\n* Assist in the execution of strategic initiatives and projects related to client onboarding, adhering to established routines and procedures.\n* Apply developing critical thinking skills to resolve routine queries and escalate any unusual situations in the onboarding process.\n* Utilize beginning proficiency in data and tech literacy to analyze and interpret data, providing continuous insights to inform decisions.\n* Contribute to the team's efforts by using influence and persuasion skills to establish credibility and trust during the client onboarding process.\n* Enhance emotional intelligence by recognizing, understanding, and managing emotions in professional interactions with clients and team members.\n\n**Required qualifications, capabilities, and skills**\n\n* Demonstrated ability to apply critical thinking skills to resolve routine queries and escalate unusual situations.\n* Proven experience in using influence and persuasion to establish credibility and trust in a professional setting.\n* Beginning proficiency in data and tech literacy, with a willingness to understand new/emerging technologies that impact business.\n* Developing emotional intelligence skills, with a focus on recognizing, understanding, and managing emotions in professional interactions.\n\n**Preferred qualifications, capabilities, and skills**\n\n* Utilize presentation skills to clearly communicate onboarding procedures and updates to clients and stakeholders.\n* Coordinate assigned project management activities to support timely and successful client onboarding.\n* Developing experience using AI-powered analytics, workflow automation, or intelligent process tools to drive efficiency gains, reduce manual effort, or improve accuracy in operational processes\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",
+  "age_days": 8,
+  "salary": "58,187-79,500 yearly",
+  "closed_on": "2026-12-31",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -18166,6 +17998,33 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "b4136049c5b503d9",
+  "company": "TD Securities",
+  "title": "Associate, Global Markets Credit - Commodities",
+  "first_seen": "2026-12-20",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4461283412"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4461283412",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "7ced9cca1a048297",
   "company": "Analytic Recruiting Inc.",
   "title": "Fixed Income Investment Risk & Analytics Associate",
@@ -18190,6 +18049,58 @@
   "date_posted": "2026-12-19",
   "age_days": 3,
   "closed_on": "2026-12-30",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "10048f99123b866e",
+  "company": "Mizuho",
+  "title": "Investment & Corporate Banking - Equity Capital Markets, Associate",
+  "first_seen": "2026-12-20",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4480547782"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4480547782",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "427b39150d003579",
+  "company": "AFS Group",
+  "title": "Sales Trader - Renewable Gas",
+  "first_seen": "2026-12-21",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4504588220"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4504588220",
+  "date_posted": "2026-12-21",
+  "age_days": 2,
+  "closed_on": "2026-12-31",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
@@ -18283,6 +18194,31 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "6ceb77d8a30b768f",
+  "company": "Brick Executive Search",
+  "title": "Sales/Production Assistant",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4500610816"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York City Metropolitan Area",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4500610816",
+  "date_posted": "2026-12-22",
+  "age_days": 1,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "81a1b96686a2762d",
   "company": "BlackRock",
   "title": "Analytics Specialist, Associate, Portfolio Analytics Group (PAG)",
@@ -18364,6 +18300,301 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "c35ecfd44300ae7a",
+  "company": "J.P. Morgan",
+  "title": "Community Home Lending Advisor-Brooklyn, NY",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818050"
+  },
+  "sources": [
+   "oracle"
+  ],
+  "flags": [],
+  "location": "Brooklyn, NY, United States",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818050",
+  "ats_req_id": "210818050",
+  "ats_first_seen": "2026-12-22",
+  "date_posted": "2026-12-22",
+  "description": "As a Community Home Lending Advisor, you take your clients on first-class journey to home ownership and deliver strong sales results.",
+  "age_days": 1,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "ddd3233ff48a5b8e",
+  "company": "alethea",
+  "title": "Analyst",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "indeed": "https://grnh.se/nb9tjchw4us"
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://grnh.se/nb9tjchw4us",
+  "date_posted": "2026-12-22",
+  "salary": "80,000-140,000 yearly",
+  "description": "**About Alethea**  \nFounded in 2019, Alethea is a narrative intelligence technology company. We help organizations detect, assess, and respond to online threats before they become business problems. Our AI-powered platform, Artemis, uses advanced analytics and machine learning to detect early signals of emerging narrative risk, assess credibility and potential impact, and support strategic mitigation before a threat reaches critical mass.\n\nAlethea combines investigative expertise, analyst-driven insights, and cutting-edge technology to help clients identify, assess, and respond to online risks including coordinated influence operations, disinformation/misinformation, and AI-generated threats that impact brand integrity, executive and employee safety, market confidence, and operational resilience.\n\n**Role Overview**  \nWe are seeking an **Analyst or Senior Analyst** to advance our analytic capabilities and thought leadership in addressing online risk. In this role, you will conduct daily monitoring and undertake OSINT investigations into social media manipulation and online threats, lead the development of risk assessments, provide expert guidance to clients, and contribute to producing high-quality, actionable insights. You will need to be able to meet a dynamic set of customer needs and think creatively, distilling large sets of social media data and other relevant information into actionable analysis to be used by a variety of stakeholders. As part of being a teammate at a startup, you will help improve our investigative and operational processes and contribute to how our technology develops: giving analyst feedback on tools, supporting product development and testing, and working across functions through technology working groups. This is a threat analyst position, not a policy position.\n\n### **Key Responsibilities**\n\n**Advanced Analysis & Methodology Development**\n\n* Conduct in-depth research and analysis of online threats, disinformation campaigns, and reputational, security, and cyber risks across mainstream and fringe platforms.\n* Develop and refine risk assessment methodologies, ensuring analytic judgments are precise, evidence-based, and client-relevant.\n* Stay at the forefront of emerging technologies and analytic tradecraft, leading updates to collection and analytic approaches.\n\n**Client Engagement & Advisory**\n\n* Deliver clear, concise, and compelling reports, slide decks, and briefings tailored to client needs.\n* Provide expert risk assessments and mitigation strategies in client engagements, building trusted advisor relationships.\n* Support client-facing initiatives such as case studies, blogs, and advisory deliverables to showcase Alethea's analytic offerings.\n\n**Collaboration & Innovation**\n\n* Contribute to the evolution of the Artemis platform by informing analytic requirements and workflows, testing new features, and taking part in cross-functional technology working groups.\n* Use AI tools to support collection, data processing, and routine tasks, and help build and refine AI-enabled workflows that free up time for deeper analysis. Analysts remain responsible for all analytic judgments and written products.\n* Foster collaboration with product, engineering, sales, and client management teams to ensure integrated solutions.\n\n**Project Execution**\n\n* Deliver high-quality analytic outputs consistently and on deadline with minimal oversight.\n* Manage multiple priorities while balancing time, scope, and quality considerations.\n* Proactively identify opportunities to improve workflows, methodologies, and client deliverables.\n\n### **Qualifications & Skills**\n\n* Demonstrated expertise in online risk analysis, risk mitigation, disinformation, or information operations.\n* Proven track record of producing clear, evidence-based analysis, tailored to commercial or civil society audiences to inform strategy development and operations.\n* Strong report writing, editing, and presentation skills, with the ability to coach others.\n* Experience mentoring analysts and contributing to team and organizational culture.\n* Deep knowledge of OSINT, social media research, and analytic methodologies.\n* Strategic problem-solving skills with a focus on actionable client insights.\n* Experience working with or contributing to analytic platforms is a plus.\n* Comfort using AI tools to support research and data processing, with sound judgment about where human analysis is essential.\n\n### **Why Join Alethea?**\n\n* Be part of a mission-driven team tackling one of today's most pressing challenges: disinformation and online risk.\n* Work at the intersection of technology, analysis, and strategic risk management.\n* Grow professionally through leadership opportunities, mentorship, and collaboration with cross-functional teams.\n\n**Compensation and Benefits**\n\n* Salary and stock options are negotiated based on experience. The total compensation range for this position is $80,000 to $140,000 per year, depending on the candidate's skills, experience, and qualifications. In addition to cash compensation, this role is eligible for a stock option grant.\n* Healthcare at the gold-tier level, dental, and vision is fully funded by the employer. 50% of dependent coverage is provided by the employer. Additional benefits include employer-provided life and AD&D insurance and an Employee Assistance Program with a variety of services, including generous Mental Wellbeing support.\n* Flexible vacation, sick leave, including office closure between Christmas and New Year's.\n* Employees may also participate in an Employer sponsored 401k, after their 6-month anniversary, with a 3% match. Health Savings (HSAs) and flexible spending accounts (FSAs) are also offered.\n* Hybrid work environment, with 3 days per week preferred in office in Washington, D.C or New York, with DC being preferred.\n* Alethea is an equal opportunity employer that encourages people of all backgrounds, genders, ethnicities, abilities, and sexual orientations to apply. ",
+  "age_days": 1,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "816edc1263f7385a",
+  "company": "Alexander Chapman",
+  "title": "Private Credit Associate",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4505192424"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title",
+   "recruiter-or-gig-posting"
+  ],
+  "location": "New York City Metropolitan Area",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4505192424",
+  "date_posted": "2026-12-22",
+  "age_days": 1,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "a12644dd9f844643",
+  "company": "Raymond James",
+  "title": "2027 Investment Banking Analyst I, Consumer, New York, NY",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4503543663"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 2,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4503543663",
+  "date_posted": "2026-12-22",
+  "age_days": 1,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "b841ce4673a61008",
+  "company": "AmeriCorps",
+  "title": "MPA Healthy Futures and Economic Opportunity",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4503524857"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "Brooklyn, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4503524857",
+  "date_posted": "2026-12-21",
+  "age_days": 2,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "4b38e038644393e5",
+  "company": "EY-Parthenon",
+  "title": "EY-Parthenon - Strategy and Execution - Deal Management - Financial Services - Associate",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4504069248"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "Hoboken, NJ, USA",
+  "loc_bucket": "NJ-Hudson",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4504069248",
+  "date_posted": "2026-12-21",
+  "age_days": 2,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "485499b1c8feba7b",
+  "company": "J.P. Morgan",
+  "title": "Investment Banking - Liability Management - Analyst",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4472277045"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "absent-from-company-site"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4472277045",
+  "date_posted": "2026-12-21",
+  "age_days": 2,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "83b28d731aa6c4f4",
+  "company": "Alexander Chapman",
+  "title": "Private Credit Secondaries",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4505463053"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "recruiter-or-gig-posting"
+  ],
+  "location": "New York City Metropolitan Area",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4505463053",
+  "date_posted": "2026-12-22",
+  "age_days": 1,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "7041d5b70354fa65",
+  "company": "Morgan Stanley",
+  "title": "Equity Research – Associate, SMID Cap Biotech (New York)",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4479638472"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.linkedin.com/jobs/view/4479638472",
+  "date_posted": "2026-12-21",
+  "age_days": 2,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "d0d93a6e5505404c",
+  "company": "Arcadia Investment Partners",
+  "title": "Private Equity Associate",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4504015573"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4504015573",
+  "date_posted": "2026-12-21",
+  "age_days": 2,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "e7aec2c03cd734bf",
+  "company": "Taproot Executive Search",
+  "title": "Valuations Analyst/Associate - Private Equity",
+  "first_seen": "2026-12-22",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4494028376"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "associate-title"
+  ],
+  "location": "New York City Metropolitan Area",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4494028376",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
   "id": "ed68415ff20cc730",
   "company": "Lotus Sales",
   "title": "Summer Sales Internship - Make $7,000 - $20,000+ (Training Provided)",
@@ -18413,6 +18644,139 @@
   "date_posted": "2026-12-22",
   "age_days": 0,
   "closed_on": "2026-12-30",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "bc4b09cb862efb14",
+  "company": "BMO Capital Markets",
+  "title": "Global Markets Summer Analyst 2028 Internship - New York",
+  "first_seen": "2026-12-23",
+  "urls": {
+   "sitemap": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260032927EXTERNALENUS/Global-Markets-Summer-Analyst-2028-Internship-New-York"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [],
+  "location": "New York, New York",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jobs.bmo.com/us/en/job/BOMOGLOBALR260032927EXTERNALENUS/Global-Markets-Summer-Analyst-2028-Internship-New-York",
+  "ats_req_id": "R260032927",
+  "ats_first_seen": "2026-12-23",
+  "date_posted": "2026-12-18",
+  "description": "Application Deadline: \n\n01/03/2027 \n\n Address:\n151 W 42nd Street \n\n Job Family Group:\nCapital Mrkts Sales & Service \n\n BMO Capital Markets \n\n BMO Capital Markets is a leading, full-service North American-based financial services provider offering equity and debt underwriting, corporate lending and project financing, merger and acquisitions advisory services, securitization, treasury management, market risk management, debt and equity research and institutional sales and trading. BMO Capital Markets has over 2,800 professionals in 35 locations around the world, including 23 offices in North America.\n BMO Capital Markets is a member of BMO Financial Group (NYSE, TSX: BMO), one of the largest diversified financial services providers in North America with US$924 billion total assets and approximately 57,000 employees as of April 30, 2023.\n\n Summer Analyst Program Overview: \n Summer Analysts work in the Global Markets Group of BMO Capital Markets. A variety of desks host Summer Analysts  including Equity Sales and Trading, Clearpool E-trading, Prime Finance, Structured Notes Sales and Trading, Leveraged Finance, Securitized Products Sales and Trading, Origination, US Interest Rates Sales and Trading and Global Markets Engineering.\n Summer interns will work on one desk in Global Markets over a 10-week period. Interns will be provided with desk job descriptions prior to starting. Each intern will complete one week of onboarding and training with other interns across BMO Capital Markets. During this first week interns will hear from teams across Global Markets at the Showcase day and partake in a matching process based on preference and skill set. There are continuous professional development activities throughout the summer. These activities include teach-ins, trading games, meetings with senior leaders, and networking events with both peers and Senior Leadership.\n\n Responsibilities: \n Summer interns are fully integrated into an assigned desk. Responsibilities will vary widely from day to day based on the needs of the business and the current market environment. Depending on the assigned desk, intern skill set, and business needs, responsibilities may include:\n\n Development and deployment of business solutions such as pricing and risk models\n Market data capture and display, spreadsheet development\n Providing insight into trading strategies leveraging quantitative modelling\n Improving on existing technology involving system infrastructure, internal reporting, client/management presentations, etc.\n Bespoke projects requiring market, portfolio, or client research and data analytics\n Creating client presentation materials using PowerPoint and Excel\n Developing client trade ideas\n Planning client events\n Recapping and organizing market data and events\n Shadowing and learning from Trading, Sales, and Strategy professionals\n\n Qualifications: \n\n We are looking for highly motivated individuals who can work well in a competitive, market-driven, team-based environment and seek a challenge. Global Markets encompasses a diverse group of individuals with a variety of skill sets and job functions. We look to create a diverse intern class that can fit into different roles across Global Markets.\n\n Currently enrolled in an undergraduate program with a graduation date of December 2028 or Spring 2029\n A preferred minimum GPA of 3.4/4.0 \n Extracurricular achievement;\n Demonstrated interest in and knowledge of financial markets;\n Excellent research and analytical skills, able to collect, analyze and interpret data;\n Strong interpersonal skills used within a demanding team environment;\n Demonstrated proactivity, resiliency, positive attitude and high motivation;\n\n Strong written and oral communication skills;\n Ability to attentively review, assess and provide detailed information daily on multiple projects in an organized manner;\n Excellent capacity to independently function as part of a team through self -motivation;\n Strong work ethic and a high level of professional integrity;\n Detail and results orientated.\n Must be authorized to work in the US and not require sponsorshi p\n\n Additional Preferred Technical Qualifications: \n Currently working towards a degree in: Finance, Engineering, Actuarial Science, Computer Science, Mathematics, Physics, or Statistics;\n Knowledge and/or experience of front-end developer languages (HTML, CSS, JavaScript, React, Angular); \n Knowledge and/or experience in back end developer languages (C++, C#, Java, Python, VBA);\n Knowledge and/or experience of at least one type of statistical programming language (i.e. R, MatLab);\n Database experience (SQL, Oracle);\n Familiarity with data manipulation and strong quantitative/statistical background; \n Understanding of mathematical models;\n Fluency in Excel, including scripting and efficient spreadsheet design;\n Strong technical writing ability.\n\n The annual base salary for this position is USD$110,000\n\n Salary : \n\n Pay Type: \nSalaried \n The above represents BMO Financial Group’s pay range and type.\n\n Salaries will vary based on factors such as location, skills, experience, education, and qualifications for the role, and may include a commission structure. Salaries for part-time roles will be pro-rated based on number of hours regularly worked. For commission roles, the salary listed above represents BMO Financial Group’s expected target for the first year in this position.\n\n BMO Financial Group’s total compensation package will vary based on the pay type of the position and may include performance-based incentives, discretionary bonuses, as well as other perks and rewards. BMO also offers health insurance, tuition reimbursement, accident and life insurance, and retirement savings plans. To view more details of our benefits, please visit:  https://jobs.bmo.com/global/en/Total-Rewards \n\n About Us \n\n At BMO we are driven by a shared Purpose: Boldly Grow the Good in business and life. It calls on us to create lasting, positive change for our custome",
+  "age_days": 5,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "026feb1d3367dedd",
+  "company": "PNC",
+  "title": "Relationship Strategist III - PNC Private Bank",
+  "first_seen": "2026-12-23",
+  "urls": {
+   "sitemap": "https://careers.pnc.com/global/en/job/R244500/Relationship-Strategist-III-PNC-Private-Bank"
+  },
+  "sources": [
+   "sitemap"
+  ],
+  "flags": [],
+  "location": "Pittsburgh, Pennsylvania; Chicago, Illinois; Cleveland, Ohio",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://careers.pnc.com/global/en/job/R244500/Relationship-Strategist-III-PNC-Private-Bank",
+  "ats_req_id": "R244500",
+  "ats_first_seen": "2026-12-23",
+  "date_posted": "2026-12-23",
+  "description": "Overview \n\nAt PNC, our people are our greatest differentiator and competitive advantage in the markets we serve. We are all united in delivering the best experience for our customers. We work together each day to foster an inclusive workplace culture where all of our employees feel respected, valued and have an opportunity to contribute to the company’s success. \n\nPNC is an in-office company that fosters a supportive culture where employees can thrive and achieve balance. We encourage candidates to connect with their recruiter and hiring manager to understand workplace expectations and ensure the role aligns with their goals.  \n\nPNC will not provide sponsorship for employment visas or participate in STEM OPT for this position. \n\n Job Description \n As a Relationship Strategist III within PNC's Private Bank organization, you will be based in Downtown Pittsburgh or in a PNC office within the national footprint.\n\n Leads client management activities with clients and prospective clients. Responsible for the development and execution of a relationship management plan to acquire and retain clients. Is accountable for ongoing exceptional client experience. Responsible for managing a book of business.\n Held accountable for the growth of their book of business through client expansion and new client acquisition. Develops and executes strategies for proactively sourcing new relationships for the bank.\n Owns communication and contact with existing clients to ensure expansion opportunities are captured. Consistently seeks ways to expand his/her external network for business development.\n Coordinates with team to determine action plan through thorough discovery of client needs to deliver an exceptional client experience. Consistently reviews needs assessment with clients to determine changes. Has working knowledge of all business segment capabilities and offerings. Ensures a strong client commitment and advocacy by delivering proactive and responsive service to meet client goals. Holds team accountable for deliverables.\n Manages risk through appropriate client selection and ensures that our service delivery is consistent with the fees being charged. Works with risk partners to escalate client concerns to bring about quick resolution. Has working knowledge of partner offerings to make business-appropriate introductions. Is accountable to partners for follow up and client communication after initial introduction.\n Maintains timely, accurate and complete sales/client relationship management administration tasks as determined by the business. Ensures the execution of team processes, such as pre-call planning, post-call debriefs and relationship reviews.\n\nPNC Employees take pride in our reputation and to continue building upon that we expect our employees to be:\n\n• Customer Focused: Knowledgeable of the values and practices that align customer needs and satisfaction as primary considerations in all business decisions and able to leverage that information in creating customized customer solutions.\n\n• Managing Risk: Assessing and effectively managing all of the risks associated with their business objectives and activities to ensure they adhere to and support PNC's Enterprise Risk Management Framework.  \n\n Qualifications \n\n Successful candidates must demonstrate appropriate knowledge, skills, and abilities for a role. Listed below are skills, competencies, work experience, education, and required certifications/licensures needed to be successful in this position.\n\n Job Specific Skills \nBook Of Business, Client Relationship Building, Customer Engagement, Decision Making, Financial Analysis, Identifying Sales Opportunities \n\n Competencies \nClient Relationship Management, Communicating for Impact, Decision Making and Critical Thinking, Influencing, Managing Multiple Priorities, Products and Services, Understanding Customer Needs, Value Selling \n\n Work Experience \nRoles at this level typically require a university / college degree, with 5+ years of industry-relevant experience. Specific certifications are often required. In lieu of a degree, a comparable combination of education, job specific certification(s), and experience (including military service) may be considered. \n\n Education \nBachelors \n\n Certifications \nNo Required Certification(s) \n\n Licenses \nNo Required License(s) \n\n Language Assessments \n\nNo Required or Preferred Language Assessments  \n\n Pay Transparency \n\nBase Salary: $112,000.00 – $249,699.00 \n\nSalaries may vary based on geographic location, market data and on individual skills, experience, and education. This role is incentive eligible with the payment based upon company, business and/or individual performance. \n\n Application Window \n\nGenerally, this opening is expected to be posted for two business days from 12/21/2026, although it may be longer with business discretion. \n\n Benefits \n\nPNC offers a comprehensive range of benefits to help meet your needs now and in the future. Depending on your eligibility, options for full-time employees include: medical/prescription drug coverage (with a Health Savings Account feature), dental and vision options; employee and spouse/child life insurance; short and long-term disability protection; 401(k) with PNC match, pension and stock purchase plans; dependent care reimbursement account; back-up child/elder care; adoption, surrogacy, and doula reimbursement; educational assistance, including select programs fully paid; a robust wellness program with financial incentives. \n\nIn addition, PNC generally provides the following paid time off, depending on your eligibility: maternity and/or parental leave; up to 11 paid holidays each year; 9 occasional absence days each year, unless otherwise required by law; between 15 to 25 vacation days each year, depending on career level; and years of service. \n To learn more about these and other programs, including benefits for full time and part-time employees, visit  pncthrive.com .\n\n Disability Accommodations Statement \n\n ",
+  "age_days": 0,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "481ef58b766b8edd",
+  "company": "Waterfall Bank",
+  "title": "Commercial Banker",
+  "first_seen": "2026-12-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4504613100"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4504613100",
+  "date_posted": "2026-12-21",
+  "age_days": 2,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "835ebccee9459be3",
+  "company": "Nscale",
+  "title": "Analyst - Treasury (Risk, Strategy, & Bank Reporting)",
+  "first_seen": "2026-12-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/4480511249"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/4480511249",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
+  "closed_why": "not seen on any board for 7+ days"
+ },
+ {
+  "id": "06de3e129c54cf1f",
+  "company": "Chamberlain Advisors",
+  "title": "Military SkillBridge Internship - Commercial Banking Credit Analyst",
+  "first_seen": "2026-12-23",
+  "urls": {
+   "linkedin": "https://www.linkedin.com/jobs/view/3710553503"
+  },
+  "sources": [
+   "linkedin"
+  ],
+  "flags": [
+   "internship-not-summer"
+  ],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-23",
+  "status": "stale",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://www.linkedin.com/jobs/view/3710553503",
+  "date_posted": "2026-12-20",
+  "age_days": 3,
+  "closed_on": "2026-12-31",
   "closed_why": "not seen on any board for 7+ days"
  },
  {
