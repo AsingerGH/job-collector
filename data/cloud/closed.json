@@ -3296,6 +3296,40 @@
   "closed_why": "not seen on any board for 7+ days"
  },
  {
+  "id": "67805c668b983584",
+  "company": "Optiver",
+  "title": "Institutional Trader",
+  "first_seen": "2026-11-24",
+  "urls": {
+   "greenhouse": "https://www.optiver.com/join-us/jobs/8120686002/?gh_jid=8120686002",
+   "linkedin": "https://www.linkedin.com/jobs/view/4467383898"
+  },
+  "sources": [
+   "greenhouse",
+   "linkedin"
+  ],
+  "flags": [
+   "asks-2yrs",
+   "old-posting (483d)"
+  ],
+  "location": "Chicago, Illinois, United States",
+  "loc_bucket": "Chicago",
+  "track": "fulltime",
+  "last_seen": "2026-12-31",
+  "status": "closed",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://www.optiver.com/join-us/jobs/8120686002/?gh_jid=8120686002",
+  "ats_req_id": "2277",
+  "ats_first_seen": "2026-11-24",
+  "date_posted": "2025-09-04",
+  "description": "Optiver is looking for an Institutional Trader to join our Trading Team. As one of the key faces of our organization, you will translate market intricacies into strategic trades, driving profitability and expanding our trading counterparties utilizing your strong interpersonal skills. This is an exciting opportunity to help shape the future of our institutional business. \n\n What you’ll do \n\n Institutional traders often take on the largest and most impactful trades across the landscape. Every day presents them with new interactions, experiences and situations to navigate. \n\n As an Institutional Trader, your key responsibilities include: \n\n Represent Optiver by managing current and building new relationships with external counterparties \n\n Interpret large flows to inform trading strategies \n\n Identify new market opportunities in order to diversify our strategies and maximize team success \n\n Collaborate with our internal sales and trading desks to make real-time contributions to trading and pricing decisions \n\n What you’ll get \n\n The opportunity to work alongside best-in-class professionals from over 40 different countries \n\n A highly competitive compensation package \n\n Global profit-sharing pool and performance-based bonus structure \n\n 401(k) match up to 50% \n\n Comprehensive health, mental, dental, vision, disability, and life coverage \n\n 25 paid vacation days alongside market holidays \n\n Extensive office perks, including breakfast, lunch and snacks, regular social events, clubs, sporting leagues and more \n\n Who you are \n\n Hold a bachelor’s degree (required) \n\n Have 2-5 years of experience trading Index and/or Equity Derivatives at a Bank or Propriety Trading Firm \n\n Expertise in trading and position management around market flows \n\n Have a deep understanding of the market landscape and industry dynamics, allowing for the identification of innovative growth prospects \n\n Excellent communicator with experience building and maintaining external relationships in your prior roles \n\n Competitive attitude and dedication to constantly improve in a team environment   \n\n Strong mathematical and quantitative background \n\n Legal authorization to work in the US  \n\n Who we are \n\n At Optiver, our mission is to improve the market by injecting liquidity, providing accurate pricing, increasing transparency and stabilizing the market no matter the conditions. With a focus on continuous improvement, we prioritize safeguarding the health and efficiency of the markets for all participants. As one of the largest market making institutions, we are a respected partner on 100+ exchanges across the globe. \n\n Our differences are our edge. Optiver does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, physical or mental disability, or other legally protected characteristics. \n\n Below is the expected base salary for this position. This position will also be eligible for a discretionary bonus and Optiver’s benefits package with the benefits listed above. \n\n Base Salary Range\n $200,000 — $200,000 USD",
+  "min_years": 2,
+  "age_days": 483,
+  "closed_on": "2026-12-31",
+  "closed_why": "removed from company job system"
+ },
+ {
   "id": "e511314d6b8610c7",
   "company": "Intercontinental Exchange",
   "title": "Summer Internship Program 2027 - Clearing Analyst Intern",

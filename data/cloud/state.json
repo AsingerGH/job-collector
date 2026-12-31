@@ -15064,7 +15064,7 @@
    "loc_bucket": "Chicago",
    "track": "fulltime",
    "last_seen": "2026-12-31",
-   "status": "live",
+   "status": "closed",
    "tier": 1,
    "on_watchlist": true,
    "primary_url": "https://www.optiver.com/join-us/jobs/8120686002/?gh_jid=8120686002",
@@ -15073,7 +15073,9 @@
    "date_posted": "2025-09-04",
    "description": "Optiver is looking for an Institutional Trader to join our Trading Team. As one of the key faces of our organization, you will translate market intricacies into strategic trades, driving profitability and expanding our trading counterparties utilizing your strong interpersonal skills. This is an exciting opportunity to help shape the future of our institutional business. \n\n What you’ll do \n\n Institutional traders often take on the largest and most impactful trades across the landscape. Every day presents them with new interactions, experiences and situations to navigate. \n\n As an Institutional Trader, your key responsibilities include: \n\n Represent Optiver by managing current and building new relationships with external counterparties \n\n Interpret large flows to inform trading strategies \n\n Identify new market opportunities in order to diversify our strategies and maximize team success \n\n Collaborate with our internal sales and trading desks to make real-time contributions to trading and pricing decisions \n\n What you’ll get \n\n The opportunity to work alongside best-in-class professionals from over 40 different countries \n\n A highly competitive compensation package \n\n Global profit-sharing pool and performance-based bonus structure \n\n 401(k) match up to 50% \n\n Comprehensive health, mental, dental, vision, disability, and life coverage \n\n 25 paid vacation days alongside market holidays \n\n Extensive office perks, including breakfast, lunch and snacks, regular social events, clubs, sporting leagues and more \n\n Who you are \n\n Hold a bachelor’s degree (required) \n\n Have 2-5 years of experience trading Index and/or Equity Derivatives at a Bank or Propriety Trading Firm \n\n Expertise in trading and position management around market flows \n\n Have a deep understanding of the market landscape and industry dynamics, allowing for the identification of innovative growth prospects \n\n Excellent communicator with experience building and maintaining external relationships in your prior roles \n\n Competitive attitude and dedication to constantly improve in a team environment   \n\n Strong mathematical and quantitative background \n\n Legal authorization to work in the US  \n\n Who we are \n\n At Optiver, our mission is to improve the market by injecting liquidity, providing accurate pricing, increasing transparency and stabilizing the market no matter the conditions. With a focus on continuous improvement, we prioritize safeguarding the health and efficiency of the markets for all participants. As one of the largest market making institutions, we are a respected partner on 100+ exchanges across the globe. \n\n Our differences are our edge. Optiver does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, physical or mental disability, or other legally protected characteristics. \n\n Below is the expected base salary for this position. This position will also be eligible for a discretionary bonus and Optiver’s benefits package with the benefits listed above. \n\n Base Salary Range\n $200,000 — $200,000 USD",
    "min_years": 2,
-   "age_days": 483
+   "age_days": 483,
+   "closed_on": "2026-12-31",
+   "closed_why": "removed from company job system"
   },
   "dfd70e0a685fb486": {
    "id": "dfd70e0a685fb486",
@@ -24721,7 +24723,7 @@
     "associate-title",
     "reappeared 2026-12-25"
    ],
-   "location": "NYC Office",
+   "location": "NYC",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-31",
@@ -43547,7 +43549,7 @@
     "linkedin"
    ],
    "flags": [],
-   "location": "New York, NY, USA",
+   "location": "New York, NY, United States",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-31",
@@ -45052,13 +45054,17 @@
    "title": "Investment Banking - Capital Markets - Junior Analyst",
    "first_seen": "2026-12-30",
    "urls": {
-    "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820542"
+    "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820542",
+    "indeed": "https://JPMorganChase.contacthr.com/154644233"
    },
    "sources": [
-    "oracle"
+    "oracle",
+    "indeed"
    ],
-   "flags": [],
-   "location": "New York, NY, United States",
+   "flags": [
+    "quant-heavy?"
+   ],
+   "location": "New York, NY, USA",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2026-12-31",
@@ -45069,8 +45075,9 @@
    "ats_req_id": "210820542",
    "ats_first_seen": "2026-12-30",
    "date_posted": "2026-12-30",
-   "description": "We are looking for a dynamic Junior Analyst to join our Capital Markets Advisory team.",
-   "age_days": 1
+   "description": "**JOB DESCRIPTION**  \n  \n  \n\nAs a Capital Markets Junior Analyst, you will support one of our Equity Capital Markets (ECM) or Debt Capital Markets (DCM) desks. Candidates will interview with both ECM and DCM and will subsequently be placed into one of four capital markets teams: Equity Capital Markets, Leveraged Finance, Debt Advisory or Investment Grade Finance. The role offers exposure to capital raising, corporate finance and the work of a range of Investment Bank teams. This is a one-year role, with high-performing individuals having the opportunity to join the Investment Banking Analyst Program full-time thereafter.\n\n**Job Responsibilities:**\n\n* Aggregate and analyze relevant market data, investor perspectives and financing activity to prepare materials and insights on market conditions and live transactions.\n* Support transaction execution and day-to-day desk activity, working closely with capital markets, industry coverage, syndicate, sales and trading colleagues.\n\n**Required Qualifications, Skills and Capabilities:**\n\n* Demonstrate strong analytical and communication skills, attention to detail, and the ability to manage competing priorities in a fast-paced, team-oriented environment.\n* Current students (Bachelor's or Master's) in their final year of study at a U.S. based college/university, or experienced individuals, with up to three years of professional work experience\n  + Graduation date between May 2024 and May 2027\n  + Students pursuing a Ph.D., MBA, and/or JD are ineligible for the program\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and extends liquidity in markets around the world.",
+   "age_days": 1,
+   "salary": "76,000-100,000 yearly"
   },
   "a92b0cbc3afb9525": {
    "id": "a92b0cbc3afb9525",
@@ -45339,9 +45346,60 @@
    "salary": "76,500-90,000 yearly",
    "description": "**Job Title**\n\nFinancial Analyst, Capital Markets Equity Debt & Structured Finance\n\n**Job Description Summary**\n\nCushman & Wakefield’s Equity, Debt, and Structured Finance group (“C&W EDSF”) is a premier Capital Markets team providing solutions for complex transactions on behalf of institutional, corporate, and private investment clients offering a range of debt advisory services including construction, bridge and permanent financing throughout the capital stack including first mortgages, B-notes, mezzanine financings, preferred equity, and common equity.\n  \n  \nPosition Summary  \n  \nThe Capital Markets Financial Analyst (“CMFA”) will support transactions generated by Cushman & Wakefield’s Equity Debt & Structured Finance brokerage services across multiple product types (i.e. multifamily, office, retail, industrial, hospitality, etc...) and multiple markets across the country, with a primary focus on supporting top-fee earning teams in the New York City market.\n  \nFinancial Analysts will support all phases of the financing process, including preparing detailed financial analyses and valuations, assisting in preparing proposals for new business opportunities, creating marketing materials for new assignments, and summarizing and distributing feedback of the team’s marketing efforts to clients and lenders. Analysts will also identify opportunities to automate existing workflows and lead the implementation of AI-driven and data-enabled solutions to improve efficiency, scalability, and sourcing effectiveness.\n  \nThis role will be based in New York City, NY., and the candidate must be available to work on-site in the Cushman & Wakefield office located at 1290 Avenue of the Americas. Team members may be expected to travel and work outside normal operating hours to meet project deadlines.\n  \nThe ideal candidate will have the desire to grow in the commercial real estate industry, have a strong background in financial analysis, excellent writing skills, be self-motivated with excellent time management skills to prioritize deadlines, and have a strong work ethic.\n\n**Job Description**\n\n**Essential Duties**\n\n* Prepare debt and/or equity offering memoranda that conveys all particulars of a transaction (financial projections, market and location nuances and tenant analysis etc.) in a professional written format presented to clients and lenders.\n* Manage the graphic design process of debt and equity memoranda in conjunction with a graphic designer, including creating tables, graphs and charts, and writing technical summaries of all particulars of a transaction.\n* Prepare debt sizings to determine possible financing options available to clients\n* Prepare financial models in Excel and Argus for clients which outline valuation and pricing structures\n* Assist in collecting and evaluating required due diligence for transactions, including making necessary inquiries to clients to ensure that required information is provided in a timely manner\n* Prepare pro forma statements and projections which accurately reflect historical cash flow performance of properties, as well as current and projected future market conditions\n* Research, analyze, and evaluate market feasibility for various real estate transactions\n* Understand and review real estate documents (leases, operating statements, rent rolls, loan documents, appraisals, etc.) to determine if any issues or inconsistencies exist\n* Generate weekly written reports and updates to senior brokers on each transaction’s marketing program status.\n* Collect lender and investor bids and summarize them in detailed quote matrices.\n* Prepare and manage lists of potential lenders, investors, and contacts for use in marketing efforts.\n* Contact and respond to lender requests and questions.\n* Build and execute data-driven sourcing strategies to identify new business opportunities utilizing AI tools, data platforms and automation workflows including Copilot, ChatGPT and Claude\n* Other duties as assigned\n* undefined\n\n**Other Requirements & Administrative Duties**\n\n* Bachelor’s Degree (Business, Finance, Accounting, Real Estate, etc.) preferred\n* Combination of education without a degree and corporate work experience may be considered\n* 0 to 3 years of commercial real estate financial analysis and/or finance experience preferably with a commercial real estate firm engaged in consulting, appraisal, investing, lending, or brokerage, Capital Markets experience a plus.\n* Experience utilizing AI tools and resources\n* Strong analytical skills with high attention to detail and accuracy\n* Ability to build, analyze, and summarize complex financial models in Excel and Argus\n* Strong written communication skills developing high-level analysis summaries\n* Passion for client delivery, with strong emphasis on producing high-quality work, meeting deadlines, and strong personal initiative to succeed in an entrepreneurial environment\n* Ability to function in a team-oriented setting while being resourceful and working independently with limited day-to-day supervision\n* Strong time management, organization, and interpersonal skills\n* Ability to handle multiple projects at one time and work in a high-volume, fast past transaction-oriented environment\n* Takes charge and is proactive in all aspects of role\n* Growth oriented mindset, desire to learn and shares knowledge to help others succeed\n* Ability to maintain attention to detail while working under tight deadlines\n* Highly proficient in Microsoft Office Suite; advance Excel skills preferred\n* Ability and willingness to travel and work extended hours, including some weekends as needed\n\n  \nCushman & Wakefield also provides eligible employees with an opportunity to enroll in a variety of benefit programs, generally including health, vision, and dental insurance, flexible spending accounts, health savings accounts, retirement savings plans, life, and disability insurance programs, and paid and unpaid time away from work. In addition to a comprehensive ",
    "age_days": 1
+  },
+  "d042f33535a99529": {
+   "id": "d042f33535a99529",
+   "company": "J.P. Morgan",
+   "title": "Margin & Collateral Analyst",
+   "first_seen": "2026-12-31",
+   "urls": {
+    "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813381"
+   },
+   "sources": [
+    "oracle"
+   ],
+   "flags": [],
+   "location": "Brooklyn, NY, United States",
+   "loc_bucket": "NYC",
+   "track": "fulltime",
+   "last_seen": "2026-12-31",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813381",
+   "ats_req_id": "210813381",
+   "ats_first_seen": "2026-12-31",
+   "date_posted": "2026-12-31",
+   "description": "Provide daily operational and control support for secured lending and OTC derivative collateral requirements, including collateral monitoring, margin calls, regulatory reviews, exception management, and system implementation activities.",
+   "age_days": 0
+  },
+  "ad3950ed6e2ff053": {
+   "id": "ad3950ed6e2ff053",
+   "company": "JLL",
+   "title": "IFM Summer 2027 Internship - Manhattan, NY",
+   "first_seen": "2026-12-31",
+   "urls": {
+    "indeed": "https://click.appcast.io/t/OmQpx_0Mkdyf0qYNWXVRH0hqLriFJhARKnZKI6w57dk="
+   },
+   "sources": [
+    "indeed"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "internship",
+   "last_seen": "2026-12-31",
+   "status": "live",
+   "tier": null,
+   "on_watchlist": false,
+   "primary_url": "https://click.appcast.io/t/OmQpx_0Mkdyf0qYNWXVRH0hqLriFJhARKnZKI6w57dk=",
+   "date_posted": "2026-12-31",
+   "salary": "10,000-10,000 yearly",
+   "description": "**JLL empowers you to shape a brighter way**.\n\nOur people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new industry, join our team as we help shape a brighter way forward.\n\n**About JLL Work Dynamics**\n---------------------------\n\nWork Dynamics at JLL offers comprehensive workplace solutions designed to optimize the productivity, efficiency, and employee experience within organizations. Combining data-driven insights with innovative technologies, Work Dynamics assists businesses in creating tailored workplace strategies that align with their unique goals and objectives. By leveraging JLL's expertise in workplace strategy, space planning, change management, and workplace technology, the Work Dynamics team brings together the physical, digital, and cultural aspects of the workplace to drive employee satisfaction, collaboration, and overall business success.\n\n**What the Job Involves**\n-------------------------\n\nWe are currently seeking a Summer Intern in **Facilities Management** to join our team. In this role, you will learn how to deliver excellent customer service within a client-facing facilities environment, develop practical skills in vendor and work order management, and gain hands-on exposure to strategic account growth and onboarding in commercial real estate.\n\nAs a Summer Intern in Facilities Management at JLL, you will:\n\n* **Account Data Management:** Conduct data collection activities for existing accounts to ensure information is accurate and up-to-date.\n* **Growth Strategy Support:** Survey and analyze existing accounts to identify growth opportunities and help develop strategies for business expansion.\n* **RFP Review:** Review Requests for Proposals (RFPs) and assess scopes of work, proactively identifying areas that require further clarification.\n* **Onboarding Collaboration:** Collaborate with multiple lines of business to ensure a smooth transition and onboarding process for new accounts.\n* **Facilities Administration:** Assist with facility condition assessments, maintenance job plans, and general facilities administration, while implementing strategic plans to meet new account deliverables on time.\n\n**Program Details**\n-------------------\n\n* **Dates:** June 7, 2027 – August 13, 2027\n* **Location:** Manhattan, NY | Onsite\n\n**Required Qualifications:**\n----------------------------\n\n* Actively pursuing a bachelor’s degree with 2-3 years completed.\n* Strong written and verbal communication skills.\n* Proficiency with Microsoft Office Applications.\n* The ability to think and work independently.\n* The ability to work with multiple people on various projects and meet assigned deadlines.\n\n**Preferred Qualifications:**\n\n* An interest in property management.\n* A demonstrated ability to take initiative.\n* A strong desire to learn more about our industry.\n\n**We do not offer relocation assistance or housing for our internship program. Permanent US work authorization required.**\n\n**About Our Internship Program**\n--------------------------------\n\nTake the opportunity to start your career early in the commercial real estate field! Spend time learning what it's like to work in the fast-paced, entrepreneurial, team-oriented environment at JLL.\n\nInterns are an important part of what makes JLL a great place to work. Within our program, interns are an integral part of our team, working alongside real estate analysts, transaction professionals, and other associates. You will gain valuable insight into the commercial real estate industry while being exposed to multiple lines of business over the course of your internship.\n\nThis position does not provide visa sponsorship. Candidates must be authorized to work in the United States without sponsorship.\n\n**Expected compensation for this position:**\n\n  \n10,000.00 – 10,000.00 USD per year\n\n*Final compensation packages are determined by various considerations including but not limited to candidate qualifications, location, market conditions, and internal considerations.*\n\n**Location:**\n\nOn-site –New York, NY\n\n**Job Tags:**\n\nGlobalEC\n\nIf this job description resonates with you, we encourage you to apply, even if you don’t meet all the requirements. We’re interested in getting to know you and what you bring to the table!\n\n**Personalized benefits that support personal well-being and growth:**\n\nJLL recognizes the impact that the workplace can have on your wellness, so we offer a supportive culture and comprehensive benefits package that prioritizes mental, physical and emotional health. Some of these benefits include:\n\n* 401(k) plan with matching company contributions\n* Comprehensive Medical, Dental & Vision Care\n* Paid parental leave at 100% of salary\n* Paid Time Off and Company Holidays\n* Early access to earned wages through Daily Pay\n\nAt JLL, we harness the power of artificial intelligence (AI) to efficiently accelerate meaningful connections between candidates and opportunities. Using AI capabilities, we analyze your application for relevant skills, experiences, and qualifications to generate valuable insights about how your unique profile aligns with the specific requirements of the role you're pursuing.\n\n***JLL Privacy Notice***\n\nJones Lang LaSalle (JLL), together with its subsidiaries and affiliates, is a leading global provider of real estate and investment management services. We take our responsibility to protect the personal information provided to us seriously. Generally the personal information we collect from you are for the purposes of processing in connection with JLL’s recruitment process. We endeavour to keep your personal information secure with app",
+   "age_days": 0
   }
  },
- "last_run": "2026-12-31T02:49:29.589920+00:00",
+ "last_run": "2026-12-31T17:52:41.900166+00:00",
  "programs": {
   "Goldman Sachs - New Analyst Program (Americas)": {
    "company": "Goldman Sachs",
@@ -45392,10 +45450,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "65e2163bae32",
+   "hash": "f94b1b618764",
    "changed": true,
    "status_changed": false,
-   "chars": 6828,
+   "chars": 6749,
    "ok": true,
    "snippet": ""
   },

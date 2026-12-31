@@ -1,5 +1,56 @@
 [
  {
+  "id": "d042f33535a99529",
+  "company": "J.P. Morgan",
+  "title": "Margin & Collateral Analyst",
+  "first_seen": "2026-12-31",
+  "urls": {
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813381"
+  },
+  "sources": [
+   "oracle"
+  ],
+  "flags": [],
+  "location": "Brooklyn, NY, United States",
+  "loc_bucket": "NYC",
+  "track": "fulltime",
+  "last_seen": "2026-12-31",
+  "status": "live",
+  "tier": 1,
+  "on_watchlist": true,
+  "primary_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813381",
+  "ats_req_id": "210813381",
+  "ats_first_seen": "2026-12-31",
+  "date_posted": "2026-12-31",
+  "description": "Provide daily operational and control support for secured lending and OTC derivative collateral requirements, including collateral monitoring, margin calls, regulatory reviews, exception management, and system implementation activities.",
+  "age_days": 0
+ },
+ {
+  "id": "ad3950ed6e2ff053",
+  "company": "JLL",
+  "title": "IFM Summer 2027 Internship - Manhattan, NY",
+  "first_seen": "2026-12-31",
+  "urls": {
+   "indeed": "https://click.appcast.io/t/OmQpx_0Mkdyf0qYNWXVRH0hqLriFJhARKnZKI6w57dk="
+  },
+  "sources": [
+   "indeed"
+  ],
+  "flags": [],
+  "location": "New York, NY, USA",
+  "loc_bucket": "NYC",
+  "track": "internship",
+  "last_seen": "2026-12-31",
+  "status": "live",
+  "tier": null,
+  "on_watchlist": false,
+  "primary_url": "https://click.appcast.io/t/OmQpx_0Mkdyf0qYNWXVRH0hqLriFJhARKnZKI6w57dk=",
+  "date_posted": "2026-12-31",
+  "salary": "10,000-10,000 yearly",
+  "description": "**JLL empowers you to shape a brighter way**.\n\nOur people at JLL are shaping the future of real estate for a better world by combining world class services, advisory and technology for our clients. We are committed to hiring the best, most talented people and empowering them to thrive, grow meaningful careers and to find a place where they belong. Whether you’ve got deep experience in commercial real estate, skilled trades or technology, or you’re looking to apply your relevant experience to a new industry, join our team as we help shape a brighter way forward.\n\n**About JLL Work Dynamics**\n---------------------------\n\nWork Dynamics at JLL offers comprehensive workplace solutions designed to optimize the productivity, efficiency, and employee experience within organizations. Combining data-driven insights with innovative technologies, Work Dynamics assists businesses in creating tailored workplace strategies that align with their unique goals and objectives. By leveraging JLL's expertise in workplace strategy, space planning, change management, and workplace technology, the Work Dynamics team brings together the physical, digital, and cultural aspects of the workplace to drive employee satisfaction, collaboration, and overall business success.\n\n**What the Job Involves**\n-------------------------\n\nWe are currently seeking a Summer Intern in **Facilities Management** to join our team. In this role, you will learn how to deliver excellent customer service within a client-facing facilities environment, develop practical skills in vendor and work order management, and gain hands-on exposure to strategic account growth and onboarding in commercial real estate.\n\nAs a Summer Intern in Facilities Management at JLL, you will:\n\n* **Account Data Management:** Conduct data collection activities for existing accounts to ensure information is accurate and up-to-date.\n* **Growth Strategy Support:** Survey and analyze existing accounts to identify growth opportunities and help develop strategies for business expansion.\n* **RFP Review:** Review Requests for Proposals (RFPs) and assess scopes of work, proactively identifying areas that require further clarification.\n* **Onboarding Collaboration:** Collaborate with multiple lines of business to ensure a smooth transition and onboarding process for new accounts.\n* **Facilities Administration:** Assist with facility condition assessments, maintenance job plans, and general facilities administration, while implementing strategic plans to meet new account deliverables on time.\n\n**Program Details**\n-------------------\n\n* **Dates:** June 7, 2027 – August 13, 2027\n* **Location:** Manhattan, NY | Onsite\n\n**Required Qualifications:**\n----------------------------\n\n* Actively pursuing a bachelor’s degree with 2-3 years completed.\n* Strong written and verbal communication skills.\n* Proficiency with Microsoft Office Applications.\n* The ability to think and work independently.\n* The ability to work with multiple people on various projects and meet assigned deadlines.\n\n**Preferred Qualifications:**\n\n* An interest in property management.\n* A demonstrated ability to take initiative.\n* A strong desire to learn more about our industry.\n\n**We do not offer relocation assistance or housing for our internship program. Permanent US work authorization required.**\n\n**About Our Internship Program**\n--------------------------------\n\nTake the opportunity to start your career early in the commercial real estate field! Spend time learning what it's like to work in the fast-paced, entrepreneurial, team-oriented environment at JLL.\n\nInterns are an important part of what makes JLL a great place to work. Within our program, interns are an integral part of our team, working alongside real estate analysts, transaction professionals, and other associates. You will gain valuable insight into the commercial real estate industry while being exposed to multiple lines of business over the course of your internship.\n\nThis position does not ",
+  "age_days": 0
+ },
+ {
   "id": "6e153ab434a690df",
   "company": "Cushman & Wakefield",
   "title": "Financial Analyst, Capital Markets Equity Debt & Structured Finance",
@@ -218,13 +269,17 @@
   "title": "Investment Banking - Capital Markets - Junior Analyst",
   "first_seen": "2026-12-30",
   "urls": {
-   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820542"
+   "oracle": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820542",
+   "indeed": "https://JPMorganChase.contacthr.com/154644233"
   },
   "sources": [
-   "oracle"
+   "oracle",
+   "indeed"
   ],
-  "flags": [],
-  "location": "New York, NY, United States",
+  "flags": [
+   "quant-heavy?"
+  ],
+  "location": "New York, NY, USA",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-31",
@@ -235,8 +290,9 @@
   "ats_req_id": "210820542",
   "ats_first_seen": "2026-12-30",
   "date_posted": "2026-12-30",
-  "description": "We are looking for a dynamic Junior Analyst to join our Capital Markets Advisory team.",
-  "age_days": 1
+  "description": "**JOB DESCRIPTION**  \n  \n  \n\nAs a Capital Markets Junior Analyst, you will support one of our Equity Capital Markets (ECM) or Debt Capital Markets (DCM) desks. Candidates will interview with both ECM and DCM and will subsequently be placed into one of four capital markets teams: Equity Capital Markets, Leveraged Finance, Debt Advisory or Investment Grade Finance. The role offers exposure to capital raising, corporate finance and the work of a range of Investment Bank teams. This is a one-year role, with high-performing individuals having the opportunity to join the Investment Banking Analyst Program full-time thereafter.\n\n**Job Responsibilities:**\n\n* Aggregate and analyze relevant market data, investor perspectives and financing activity to prepare materials and insights on market conditions and live transactions.\n* Support transaction execution and day-to-day desk activity, working closely with capital markets, industry coverage, syndicate, sales and trading colleagues.\n\n**Required Qualifications, Skills and Capabilities:**\n\n* Demonstrate strong analytical and communication skills, attention to detail, and the ability to manage competing priorities in a fast-paced, team-oriented environment.\n* Current students (Bachelor's or Master's) in their final year of study at a U.S. based college/university, or experienced individuals, with up to three years of professional work experience\n  + Graduation date between May 2024 and May 2027\n  + Students pursuing a Ph.D., MBA, and/or JD are ineligible for the program\n\n**ABOUT US**  \n  \n  \n\nJPMorganChase, one of the oldest financial institutions, offers innovative financial solutions to millions of consumers, small businesses and many of the world's most prominent corporate, institutional and government clients under the J.P. Morgan and Chase brands. Our history spans over 200 years and today we are a leader in investment banking, consumer and small business banking, commercial banking, financial transaction processing and asset management.\n\nWe offer a competitive total rewards package including base salary determined based on the role, experience, skill set and location. Those in eligible roles may receive commission-based pay and/or discretionary incentive compensation, paid in the form of cash and/or forfeitable equity, awarded in recognition of individual achievements and contributions. We also offer a range of benefits and programs to meet employee needs, based on eligibility. These benefits include comprehensive health care coverage, on-site health and wellness centers, a retirement savings plan, backup childcare, tuition reimbursement, mental health support, financial coaching and more. Additional details about total compensation and benefits will be provided during the hiring process.\n\nWe recognize that our people are our strength and the diverse talents they bring to our global workforce are directly linked to our success. We are an equal opportunity employer and place a high value on diversity and inclusion at our company. We do not discriminate on the basis of any protected attribute, including race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, marital or veteran status, pregnancy or disability, or any other basis protected under applicable law. We also make reasonable accommodations for applicants' and employees' religious practices and beliefs, as well as mental health or physical disability needs. Visit our FAQs for more information about requesting an accommodation.\n\nJPMorgan Chase & Co. is an Equal Opportunity Employer, including Disability/Veterans\n\n  \n  \n**ABOUT THE TEAM**\n  \n  \nJ.P. Morgan's Commercial & Investment Bank is a global leader across banking, markets, securities services and payments. Corporations, governments and institutions throughout the world entrust us with their business in more than 100 countries. The Commercial & Investment Bank provides strategic advice, raises capital, manages risk and exten",
+  "age_days": 1,
+  "salary": "76,000-100,000 yearly"
  },
  {
   "id": "a92b0cbc3afb9525",
@@ -1539,7 +1595,7 @@
    "linkedin"
   ],
   "flags": [],
-  "location": "New York, NY, USA",
+  "location": "New York, NY, United States",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-31",
@@ -8624,7 +8680,7 @@
    "associate-title",
    "reappeared 2026-12-25"
   ],
-  "location": "NYC Office",
+  "location": "NYC",
   "loc_bucket": "NYC",
   "track": "fulltime",
   "last_seen": "2026-12-31",
@@ -12087,38 +12143,6 @@
   "description": "Job Description: \n\n The Large/ Mid Cap Biopharma Equity Research team is seeking an Equity Research Analyst or Associate with a well-rounded pedigree in life science and finance. The role offers direct exposure to a top-three ranked Institutional Investor analyst and expanding coverage across large-cap pharma, with responsibilities spanning fundamental research, financial modeling, policy analysis, and industry-related litigation. The candidate for this position should be intellectually curious and have a deep desire to learn.\n\n The ideal candidate possesses a life science background and experience with financial modeling in either sell-side research, life science consulting or healthcare investment banking.\n\n He or she will work alongside the Senior Analyst and Associates in all aspects of the research process, from idea generation to modeling, including but not limited to the following:\n Write industry and company research reports, including earnings results, forward-looking thematic pieces, and event-driven updates\n Build and maintain financial models and drug category market models\n Analysis of industry macro trends and company financial results\n Build relationships and facilitate information flow with contacts at covered companies\n Seek out new, value-added and/or unusual sources of information\n Monitor news flow and proactively flag stock-impacting developments, particularly when the Senior Analyst is traveling\n Communicate the team’s investment recommendations to sales, trading and institutional investor clients\n This position has a requirement of being in the office 4 days per week.\n\n Qualifications: \n Bachelor’s Degree or equivalent years of experience; advanced degree in life science discipline or relevant industry-experience is a plus\n Ideal candidate would have 1-4 years of experience in biopharma equity research, buy side experience or investment banking experience\n Strong writing and financial modeling skills are required\n Demonstrated interest in public equity markets and fundamental research\n Academic background in a life science field and should understand economics, macroeconomic factors and policy\n Excellent written and verbal communication skills, strong attention to detail, and the ability to manage multiple priorities while contributing in a highly collaborative, team-oriented environment\n Must have strong desire to be a team player and view team’s success as a reflection of individual success\n\n Shift: \n1st shift (United States of America) \n\n Hours Per Week:  \n40 \n\n Pay Transparency details \n\nUS - NY - New York - ONE BRYANT PARK - BANK OF AMERICA TOWER (NY1100) \n\nPay and benefits information \n\nPay range \n\n$70,000.00 - $175,000.00 annualized salary, offers to be determined based on experience, education and skill set. \n\nDiscretionary incentive eligible \n\nThis role is eligible to participate in the annual discretionary plan. Employees are eligible for an annual discretionary award based on their overall individual performance results and behaviors, the performance and contributions of their line of business and/or group; and the overall success of the Company. \n\nBenefits \n\nThis role is currently benefits eligible. We provide industry-leading benefits, access to paid time off, resources and support to our employees so they can make a genuine impact and contribute to the sustainable growth of our business and the communities we serve.",
   "min_years": 1,
   "age_days": 248
- },
- {
-  "id": "67805c668b983584",
-  "company": "Optiver",
-  "title": "Institutional Trader",
-  "first_seen": "2026-11-24",
-  "urls": {
-   "greenhouse": "https://www.optiver.com/join-us/jobs/8120686002/?gh_jid=8120686002",
-   "linkedin": "https://www.linkedin.com/jobs/view/4467383898"
-  },
-  "sources": [
-   "greenhouse",
-   "linkedin"
-  ],
-  "flags": [
-   "asks-2yrs",
-   "old-posting (483d)"
-  ],
-  "location": "Chicago, Illinois, United States",
-  "loc_bucket": "Chicago",
-  "track": "fulltime",
-  "last_seen": "2026-12-31",
-  "status": "live",
-  "tier": 1,
-  "on_watchlist": true,
-  "primary_url": "https://www.optiver.com/join-us/jobs/8120686002/?gh_jid=8120686002",
-  "ats_req_id": "2277",
-  "ats_first_seen": "2026-11-24",
-  "date_posted": "2025-09-04",
-  "description": "Optiver is looking for an Institutional Trader to join our Trading Team. As one of the key faces of our organization, you will translate market intricacies into strategic trades, driving profitability and expanding our trading counterparties utilizing your strong interpersonal skills. This is an exciting opportunity to help shape the future of our institutional business. \n\n What you’ll do \n\n Institutional traders often take on the largest and most impactful trades across the landscape. Every day presents them with new interactions, experiences and situations to navigate. \n\n As an Institutional Trader, your key responsibilities include: \n\n Represent Optiver by managing current and building new relationships with external counterparties \n\n Interpret large flows to inform trading strategies \n\n Identify new market opportunities in order to diversify our strategies and maximize team success \n\n Collaborate with our internal sales and trading desks to make real-time contributions to trading and pricing decisions \n\n What you’ll get \n\n The opportunity to work alongside best-in-class professionals from over 40 different countries \n\n A highly competitive compensation package \n\n Global profit-sharing pool and performance-based bonus structure \n\n 401(k) match up to 50% \n\n Comprehensive health, mental, dental, vision, disability, and life coverage \n\n 25 paid vacation days alongside market holidays \n\n Extensive office perks, including breakfast, lunch and snacks, regular social events, clubs, sporting leagues and more \n\n Who you are \n\n Hold a bachelor’s degree (required) \n\n Have 2-5 years of experience trading Index and/or Equity Derivatives at a Bank or Propriety Trading Firm \n\n Expertise in trading and position management around market flows \n\n Have a deep understanding of the market landscape and industry dynamics, allowing for the identification of innovative growth prospects \n\n Excellent communicator with experience building and maintaining external relationships in your prior roles \n\n Competitive attitude and dedication to constantly improve in a team environment   \n\n Strong mathematical and quantitative background \n\n Legal authorization to work in the US  \n\n Who we are \n\n At Optiver, our mission is to improve the market by injecting liquidity, providing accurate pricing, increasing transparency and stabilizing the market no matter the conditions. With a focus on continuous improvement, we prioritize safeguarding the health and efficiency of the markets for all participants. As one of the largest market making institutions, we are a respected partner on 100+ exchanges across the globe. \n\n Our differences are our edge. Optiver does not discriminate on the basis of race, religion, color, sex, gender identity, sexual orientation, age, physical or mental disability, or other legally protected characteristics. \n\n Below is the expected base salary for this position. This position will also be eligible for a discretionary bonus and Optiver’s benefits package with the benefits listed above. \n\n Base Salary Range\n $200,000 — $200,000 USD",
-  "min_years": 2,
-  "age_days": 483
  },
  {
   "id": "46f2023943a4db80",
