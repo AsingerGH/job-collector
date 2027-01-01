@@ -1,24 +1,24 @@
 {
  "runner": "cloud",
- "run_at": "2026-12-31T17:52:41.900166+00:00",
- "minutes": 10.4,
- "raw": 5534,
- "kept": 331,
- "live": 532,
- "new_today": 8,
+ "run_at": "2027-01-01T02:48:55.547312+00:00",
+ "minutes": 10.2,
+ "raw": 5542,
+ "kept": 329,
+ "live": 511,
+ "new_today": 3,
  "filter_reasons": {
-  "function": 1083,
-  "ok": 331,
-  "seniority": 311,
-  "internship-wrong-year": 47,
-  "experience": 98,
-  "location": 3664
+  "function": 1089,
+  "seniority": 320,
+  "ok": 329,
+  "internship-wrong-year": 51,
+  "experience": 85,
+  "location": 3668
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 211,
+   "rows": 214,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
@@ -58,7 +58,7 @@
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 439,
+   "open_roles_read": 445,
    "error": "",
    "live_in_pool": 29
   },
@@ -74,7 +74,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2687,
+   "open_roles_read": 2682,
    "error": "",
    "live_in_pool": 14
   },
@@ -98,7 +98,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 620,
+   "open_roles_read": 617,
    "error": "",
    "live_in_pool": 1
   },
@@ -106,7 +106,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 339,
+   "open_roles_read": 345,
    "error": "",
    "live_in_pool": 5
   },
@@ -116,7 +116,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 2
   },
   "UBS": {
    "tier": 1,
@@ -132,7 +132,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "Société Générale": {
    "tier": 1,
@@ -140,7 +140,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 11
+   "live_in_pool": 10
   },
   "Natixis": {
    "tier": 2,
@@ -180,13 +180,13 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 1
   },
   "ING": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 543,
+   "open_roles_read": 547,
    "error": "",
    "live_in_pool": 0
   },
@@ -212,7 +212,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "SMBC Nikko": {
    "tier": 2,
@@ -242,7 +242,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 820,
+   "open_roles_read": 871,
    "error": "",
    "live_in_pool": 4
   },
@@ -258,7 +258,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 342,
+   "open_roles_read": 354,
    "error": "",
    "live_in_pool": 1
   },
@@ -290,9 +290,9 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 884,
+   "open_roles_read": 792,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Itau BBA": {
    "tier": 2,
@@ -308,7 +308,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 4
   },
   "Citizens JMP": {
    "tier": 2,
@@ -330,7 +330,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1018,
+   "open_roles_read": 1015,
    "error": "",
    "live_in_pool": 0
   },
@@ -338,7 +338,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1806,
+   "open_roles_read": 1786,
    "error": "",
    "live_in_pool": 2
   },
@@ -346,7 +346,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 989,
+   "open_roles_read": 1024,
    "error": "",
    "live_in_pool": 1
   },
@@ -362,7 +362,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1802,
+   "open_roles_read": 1790,
    "error": "",
    "live_in_pool": 2
   },
@@ -442,7 +442,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 53,
+   "open_roles_read": 52,
    "error": "",
    "live_in_pool": 3
   },
@@ -524,7 +524,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "PJT Partners": {
    "tier": 2,
@@ -874,7 +874,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 127,
+   "open_roles_read": 129,
    "error": "",
    "live_in_pool": 8
   },
@@ -994,7 +994,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 8,
+   "open_roles_read": 9,
    "error": "",
    "live_in_pool": 0
   },
@@ -1260,7 +1260,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 0
   },
   "Jennison Associates": {
    "tier": 2,
@@ -1380,7 +1380,7 @@
    "ok": true,
    "open_roles_read": 1,
    "error": "",
-   "live_in_pool": 4
+   "live_in_pool": 2
   },
   "Betterment": {
    "tier": 2,
@@ -1585,10 +1585,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "f94b1b618764",
+   "hash": "d94ab18f8a17",
    "changed": true,
    "status_changed": false,
-   "chars": 6749,
+   "chars": 6822,
    "ok": true,
    "snippet": ""
   },
@@ -1596,8 +1596,8 @@
    "company": "Jefferies",
    "url": "https://www.jefferies.com/careers/students-and-graduates/",
    "status": "open",
-   "hash": "dc0e2fcbf1a6",
-   "changed": false,
+   "hash": "268179c6a119",
+   "changed": true,
    "status_changed": false,
    "chars": 20626,
    "ok": true,
