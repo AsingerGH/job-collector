@@ -1,24 +1,24 @@
 {
  "runner": "cloud",
- "run_at": "2027-01-01T02:48:55.547312+00:00",
+ "run_at": "2027-01-01T18:11:19.555857+00:00",
  "minutes": 10.2,
- "raw": 5542,
- "kept": 329,
- "live": 511,
- "new_today": 3,
+ "raw": 5638,
+ "kept": 361,
+ "live": 513,
+ "new_today": 5,
  "filter_reasons": {
-  "function": 1089,
-  "seniority": 320,
-  "ok": 329,
-  "internship-wrong-year": 51,
-  "experience": 85,
-  "location": 3668
+  "function": 1109,
+  "seniority": 305,
+  "ok": 361,
+  "internship-wrong-year": 119,
+  "experience": 83,
+  "location": 3661
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 214,
+   "rows": 320,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
@@ -58,7 +58,7 @@
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 445,
+   "open_roles_read": 446,
    "error": "",
    "live_in_pool": 29
   },
@@ -74,7 +74,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2682,
+   "open_roles_read": 2669,
    "error": "",
    "live_in_pool": 14
   },
@@ -98,7 +98,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 617,
+   "open_roles_read": 638,
    "error": "",
    "live_in_pool": 1
   },
@@ -106,7 +106,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 345,
+   "open_roles_read": 336,
    "error": "",
    "live_in_pool": 5
   },
@@ -228,7 +228,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 4
   },
   "Daiwa Capital Markets": {
    "tier": 2,
@@ -242,7 +242,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 871,
+   "open_roles_read": 830,
    "error": "",
    "live_in_pool": 4
   },
@@ -290,7 +290,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 792,
+   "open_roles_read": 780,
    "error": "",
    "live_in_pool": 0
   },
@@ -314,7 +314,7 @@
    "tier": 2,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 60,
+   "open_roles_read": 56,
    "error": "",
    "live_in_pool": 3
   },
@@ -330,7 +330,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1015,
+   "open_roles_read": 904,
    "error": "",
    "live_in_pool": 0
   },
@@ -338,7 +338,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1786,
+   "open_roles_read": 1889,
    "error": "",
    "live_in_pool": 2
   },
@@ -346,7 +346,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1024,
+   "open_roles_read": 1009,
    "error": "",
    "live_in_pool": 1
   },
@@ -362,7 +362,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1790,
+   "open_roles_read": 1792,
    "error": "",
    "live_in_pool": 2
   },
@@ -434,7 +434,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 117,
+   "open_roles_read": 115,
    "error": "",
    "live_in_pool": 1
   },
@@ -874,7 +874,7 @@
    "tier": 1,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 129,
+   "open_roles_read": 125,
    "error": "",
    "live_in_pool": 8
   },
@@ -914,7 +914,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 87,
+   "open_roles_read": 86,
    "error": "",
    "live_in_pool": 1
   },
@@ -970,7 +970,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 42,
+   "open_roles_read": 41,
    "error": "",
    "live_in_pool": 2
   },
@@ -1540,10 +1540,10 @@
    "company": "Goldman Sachs",
    "url": "https://www.goldmansachs.com/careers/students/programs/americas/new-analyst-program.html",
    "status": "open",
-   "hash": "6821f84d1e1e",
-   "changed": false,
+   "hash": "4fa44849d64b",
+   "changed": true,
    "status_changed": false,
-   "chars": 3790,
+   "chars": 3985,
    "ok": true,
    "snippet": "Apply Now"
   },
@@ -1562,8 +1562,8 @@
    "company": "Citi",
    "url": "https://jobs.citi.com/students-graduates",
    "status": "unclear",
-   "hash": "4a8c04b29387",
-   "changed": false,
+   "hash": "e2817edbc070",
+   "changed": true,
    "status_changed": false,
    "chars": 7714,
    "ok": true,
@@ -1585,10 +1585,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "d94ab18f8a17",
+   "hash": "bccc18a9af35",
    "changed": true,
    "status_changed": false,
-   "chars": 6822,
+   "chars": 6780,
    "ok": true,
    "snippet": ""
   },
@@ -1597,7 +1597,7 @@
    "url": "https://www.jefferies.com/careers/students-and-graduates/",
    "status": "open",
    "hash": "268179c6a119",
-   "changed": true,
+   "changed": false,
    "status_changed": false,
    "chars": 20626,
    "ok": true,

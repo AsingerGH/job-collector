@@ -21489,27 +21489,27 @@
    "title": "Account Executive, Velocity Platforms (Hunter)",
    "first_seen": "2026-11-29",
    "urls": {
-    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8267839"
+    "greenhouse": "https://stripe.com/jobs/search?gh_jid=8304836"
    },
    "sources": [
     "greenhouse"
    ],
    "flags": [
-    "old-posting (74d)"
+    "old-posting (73d)"
    ],
-   "location": "Chicago, IL; New York, NY; San Francisco, CA",
+   "location": "New York, NY",
    "loc_bucket": "NYC",
    "track": "fulltime",
    "last_seen": "2027-01-01",
    "status": "live",
    "tier": 2,
    "on_watchlist": true,
-   "primary_url": "https://stripe.com/jobs/search?gh_jid=8267839",
+   "primary_url": "https://stripe.com/jobs/search?gh_jid=8304836",
    "ats_req_id": "See Opening ID",
    "ats_first_seen": "2026-11-29",
-   "date_posted": "2026-10-19",
+   "date_posted": "2026-10-20",
    "description": "Who we are \n\n About Stripe \n\n Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. \n\n About the team \n\n The Platform Sales team works with B2B Software Platforms to help them facilitate payments for their customers using our Stripe Connect product. Software Platforms, also known as B2B Indirect, are software platform businesses who serve other businesses. Platforms already using Stripe include Shopify, Lightspeed and Mindbody.\n\n As a key member to the Stripe Platforms team, you will manage and elevate relationships with a named account list while identifying new growth opportunities and ways Stripe can exceed expectations.\n\n What you’ll do \n\n As an Account Executive (New Business), you will create partnerships between Stripe and the most innovative and fastest-growing software platforms in the world by helping them to understand how Stripe’s online commerce infrastructure can make payments a competitive advantage for their businesses.\n\n Responsibilities \n\n Directly manage and nurture a named account list and develop account plans for winning and expanding business with upper middle market and enterprise companies\n\n Build and maintain key relationships with C-level executives, while orchestrating touchpoints with Stripe executives\n\n Contribute to shaping our platform partnership strategy and building repeatable processes and scaled engagement models\n\n Develop and execute outbound strategies to create and nurture opportunities\n\n Own the full sales cycle from lead to close for Startup, SMB and mid-market platforms\n\n Coordinate and support the implementation for sold platforms and ramp for their usage of Stripe products\n\n Lead and contribute to team projects to develop and refine our sales process\n\n Engage with Product and Engineering teams to help provide product feedback\n\n Who you are \n\n You are an adept salesperson and relationship manager capable of engaging in business-level and technical conversations at multiple levels of the organization, including the CTO, COO, and CFO. You have experience working with Startup, SMB and Mid-Market companies. You have an in-depth understanding of the buyer journey and can lead a complex, multi-party sale in a highly consultative manner. You are used to building value in competitive situations and enjoy working on products that require deep product understanding, combined with technical knowledge. You are naturally analytical and enjoy digging into business models and helping customers quantify their investment decisions. You get excited about prospecting, and are capable of independently leading a sales cycle from start to finish. Finally, you enjoy building – you like to actively participate in the development of our sales process, the articulation of our value proposition, and the creation of key tools and assets.\n\n If you’re motivated, smart, persistent, and a great teammate, we want to hear from you!\n\n Minimum requirements \n\n 2+ years of sales or prospecting experience, preferably at a technology company, with a track record of top performance\n\n Ability to understand complex technical ecosystems and build great relationships with technical customers\n\n Analytical ability to manage complex sales cycles, directly selling a technology product or service, preferably at an API-first company, with a record of top performance\n\n Experience managing projects with input from cross-functional teams, including managing user deployments and ramp timelines\n\n A knack for working well with a wide range of stakeholders, both internally and externally\n\n Ability and motivation to operate in a highly ambiguous and fast-paced environment\n\n Superior verbal and written communication skills\n\n Proven ability to close deals, manage a full sales cycle and meet or exceed sales targets\n\n Payments experience is preferred",
-   "age_days": 74
+   "age_days": 73
   },
   "14eadd947b89a1f4": {
    "id": "14eadd947b89a1f4",
@@ -45528,18 +45528,68 @@
    "salary": "70,000-90,000 yearly",
    "description": "**Company Name:** tastytrade  \n**Role:** Junior Execution Quality Analyst  \n**Location:** Chicago, IL  \n**Salary Range:** $70,000-$90,000\n  \n**Discretionary performance bonus:** 8% of base salary based on individual and company performance\n\nWe are seeking a motivated Junior Execution Quality Specialist to support the analysis and monitoring of equity and options order execution quality. You will review Rule 605 data from our third-party provider (S3), track best-execution results across market centers, and help keep our routing, clearing and disclosure reporting accurate and on schedule.\n\nThis is an entry-level role with direct exposure to market structure, regulatory reporting and broker-dealer operations.\n\n#### **What You'll Do:**\n\n* Analyze monthly and periodic Rule 605 reports and underlying data from S3, covering effective spreads, price improvement, fill rates, speed of execution and market-center comparisons for equities and options\n* Maintain the weekly best-execution scorecard by market center, and flag venues whose price improvement or fill quality is slipping so the best execution committee can review routing\n* Identify trends and anomalies across order types, including complex options orders (such as rising reject rates)\n* Monitor futures routing on fill quality, latency and rejects, since there is no NBBO benchmark\n* Track payment for order flow (PFOF) accruals, trade disputes, settlement fails, unreconciled breaks and margin or collateral calls, and follow up on aged items\n* Validate data for quarterly Rule 606 reports and flag routing or PFOF disclosure differences to Compliance\n* Prepare the weekly status update, dashboards and exception reports for trading, compliance and management\n* Investigate outliers with trading, operations and compliance, and document your findings\n* Support ad-hoc execution quality and best-execution requests, and help improve data validation and reconciliation of S3 feeds\n\n#### **Who You Are:**\n\n* Bachelor's degree in Finance, Economics, Business, Mathematics, Statistics or a related field, or equivalent experience\n* Working knowledge of equities and listed options markets, including complex orders such as spreads and multi-leg strategies\n* Strong analytical skills and the ability to turn large datasets into clear written summaries\n* Proficiency in Excel, including pivot tables and XLOOKUP. SQL, Python or data visualization experience is a plus\n* Attention to detail and the organization to meet recurring weekly, monthly and quarterly deadlines\n* Clear written and verbal communication\n* Series 7 preferred. If you do not hold it, you must be willing to obtain it promptly after hire\n\n#### **Nice to have:**\n\n* Internship or entry-level experience in trading, market structure, execution services, compliance or a related area\n* Exposure to Rule 605 or 606 reports or other execution quality analytics\n* Understanding of order routing, best-execution obligations and clearing and settlement\n* Experience with third-party market data or execution quality vendors\n\n**Company Perks/Benefits:**\n\n* Bonus\n* Stock Purchase Options\n* 401k Plan\n* Medical/Dental/Vision Benefits\n* Continued Education Support\n* 20 Paid Vacation Days (plus an additional paid vacation day the month of your birthday!)\n* 10 Paid Sick Days\n* Gym Membership Reimbursement\n* Commuter Benefits\n* Pet Insurance\n* Wellness & Mental Health Programs\n* Charitable Donation Matching\n* Two Paid Volunteer Days Off\n* Daily catered lunch when in the office\n* Full kitchen with snacks and beverages\n* In-building gym\n* Shuttle to/from Metra\n* Office located in the West Loop - Chicago's growing center of tech, great cuisine, and high-end bars\n\n**About IGNA + tasty**\n\nIG North America is home to tastytrade, tasty*live*, and tastyfx—a family of brands built to democratize trading and empower individual investors. Founded in Chicago by the creators of thinkorswim, acquired by London-based IG Group in 2021, we combine startup innovation with the backing of a FTSE 100 fintech operating across five continents serving over 1.3m customers and handling billions of dollars in transactions – built on scale, trust, and proof.\n\nFrom our headquarters in Chicago's Fulton Market, our team builds award-winning trading platforms, produces live financial education content daily, and creates technology that makes complex markets accessible. tastytrade is our retail brokerage for self-directed investing and trading, with tasty*live* providing content to educate our customers. tastyfx is the fastest-growing forex broker in the US.\n\nWe're a lean, collaborative team that values autonomy, pragmatism, and impact. Whether you're building technology, creating content, serving customers, or supporting operations, you'll work alongside people who are passionate about disrupting traditional finance and genuinely care about helping traders succeed. Our culture rewards initiative, embraces experimentation, and measures success by the value we create for our users. The bar is high – bring a curious and forward-thinking mindset and we'll give you the platform to define what comes next. Join us at IG|tasty – the future gets built here.\n\n**Location:** Our office is in the West Loop - Chicago's growing center of tech, great cuisine, and high-end bars.  \n**tastytrade** **|** **tasty*****live*** **|** **tastyfx**  \n1330 W Fulton Market, Chicago, IL 60607\n\n* Don't meet every single requirement? Studies have shown that women and people of color are less likely to apply to jobs unless they have every single qualification. Our team is dedicated to building a diverse, inclusive, and authentic workplace, so if you're excited about this role, but your experience doesn't align perfectly, we encourage you to apply anyway. You may be just the right candidate for this or other roles!",
    "age_days": 1
+  },
+  "c5d1d035450cf53d": {
+   "id": "c5d1d035450cf53d",
+   "company": "Nomura",
+   "title": "2027 Quantitative Development – Equities Systematic Trading Group – Global Markets Summer Analyst Program",
+   "first_seen": "2027-01-01",
+   "urls": {
+    "indeed": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1590-2027-Quantitative-Development-Equities-Systematic-Trading-Group-Global-Markets-Summer-Analyst-Program/en-GB"
+   },
+   "sources": [
+    "indeed"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "internship",
+   "last_seen": "2027-01-01",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1590-2027-Quantitative-Development-Equities-Systematic-Trading-Group-Global-Markets-Summer-Analyst-Program/en-GB",
+   "date_posted": "2027-01-01",
+   "salary": "110,000-125,000 yearly",
+   "description": "Region\n  \n  \nAmericas\n  \n  \nDivision\n  \n  \nGlobal Markets\n  \n  \nLocation\n  \n  \nNew York\n  \n  \nProgram type\n  \n  \nInternship\n  \n  \nLevel\n  \n  \nAnalyst\n  \n  \nJob description\n  \n  \n2027 Quantitative Development – Equities Systematic Trading Group – Global Markets Summer Analyst Program\n  \n  \nCompany Overview\n  \nNomura is a global financial services group with an integrated network spanning over 30 countries. By connecting markets East & West, Nomura services the needs of individuals, institutions, corporates and governments through its three business divisions: Wealth Management, Wholesale (Global Markets and Investment Banking), and Investment Management. Founded in 1925, the firm is built on a tradition of disciplined entrepreneurship, serving clients with creative solutions and considered thought leadership. For further information about Nomura, visit www.nomura.com .\n  \n  \nGlobal Markets Americas\n  \nNomura’s Global Markets business handles client transactions and provides a broad range of services to investor and issuer clients across the globe including asset managers, investment funds, governments, and corporations. We act as market makers for clients, buying and selling securities and providing liquidity across fixed income and equity products. We also provide highly specialized and tailored financing and structured solutions to clients, and partner with Nomura’s Investment Banking to facilitate capital market services including debt and equity financing, and innovative derivative and hedging solutions.\n  \n  \n**Our core products include:**  \n**Fixed Income :** Flow Rates, Agency Mortgages, Securitized Products, and Credit\n  \n**Equity Products :** Flow and Structured Derivatives, Prime Finance, Convertibles, and Equity Solutions\n  \n**Client Financing and Solutions :** Risk & Corporate Solutions, Insurance Solutions, and Debt Capital Markets\n  \n  \nEquities Systematic Trading Group\n  \nThe Equities Systematic Trading Group (STG) builds and runs systematic trading infrastructure and strategies for multiple asset classes. Quantitative developers work closely with researchers and traders to build the systematic trading systems the desk runs on. The scope covers risk management, trading and execution, pricing, and the implementation of custom signals and strategies.\n  \n  \n**About Our Summer Analyst Program :**  \nThe Summer Analyst Program runs for ten weeks, which includes a week of training, followed a direct placement our Equities Systematic Trading Group.\n  \n  \nWe aim to provide Summer Analysts with the same amount of exposure as a first-year Analyst, with hands-on opportunities to participate as full members of the team and extensive contact with Nomura professionals at all levels. Throughout the program, Summer Analysts will participate in business-led discussion groups, networking events, and speaker sessions. All Analysts will also be paired with both a junior and senior mentor to provide guidance and support throughout the internship.\n  \n  \nThis program is an integral component of our full-time recruiting, and at the end of the summer we will extend offers to top performers to return to Nomura after graduation.\n  \nResponsibilities\n  \nDesign, develop, and test software for the group's trading systems and infrastructure\n  \nWork directly with researchers and traders to turn signals and strategy ideas into production code\n  \n  \nPreferred Skillset\n  \n**Experience with some of the following:** object-oriented programming, design patterns, data structures, threading, system architecture, messaging, databases\n  \nExperience with Python\n  \nKnowledge of C++ and/or kdb/q\n  \nExposure to financial markets\n  \nFamiliarity with financial markets concepts\n  \nPrevious internship or project experience in software development\n  \nStrong communication and interpersonal skills\n  \nStrong organizational and time management skills\n  \nWe encourage all candidates to apply, regardless of whether they feel like they meet every qualification listed above.\n  \n  \nRequired Qualifications\n  \nEnrolled in a Bachelor’s or Master’s program in Computer Science or Engineering\n  \nGraduating between December 2027 and June 2028\n  \n  \nDisclosures\n  \nThe pay range for this position is $110,000 to $125,000 per year, based on the candidate’s enrollment in a degree program. This position is non-exempt and is eligible for overtime, in accordance with applicable state and federal laws.\n  \n  \nIf hired, employee will be in an “at-will position” and the Company reserves the right to modify base salary (as well as any other discretionary payment or compensation program) at any time, including for reasons related to individual performance, Company or individual department/team performance, and market factors.\n  \n  \nNomura is an equal opportunity employer.\n  \n  \nwww.nomura.com",
+   "age_days": 0
+  },
+  "f83f246bc5eb7608": {
+   "id": "f83f246bc5eb7608",
+   "company": "Nomura",
+   "title": "2027 Quantitative Trading – Equities Systematic Trading Group – Global Markets Summer Analyst Program",
+   "first_seen": "2027-01-01",
+   "urls": {
+    "indeed": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1592-2027-Quantitative-Trading-Equities-Systematic-Trading-Group-Global-Markets-Summer-Analyst-Program/en-GB"
+   },
+   "sources": [
+    "indeed"
+   ],
+   "flags": [],
+   "location": "New York, NY, USA",
+   "loc_bucket": "NYC",
+   "track": "internship",
+   "last_seen": "2027-01-01",
+   "status": "live",
+   "tier": 1,
+   "on_watchlist": true,
+   "primary_url": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1592-2027-Quantitative-Trading-Equities-Systematic-Trading-Group-Global-Markets-Summer-Analyst-Program/en-GB",
+   "date_posted": "2027-01-01",
+   "salary": "110,000-125,000 yearly",
+   "description": "**2027 Quantitative Trading – Equities Systematic Trading Group – Global Markets Summer Analyst Program**\n=========================================================================================================\n\nRegion\n\nAmericas\n\nDivision\n\nGlobal Markets\n\nLocation\n\nNew York\n\nProgram type\n\nInternship\n\nLevel\n\nAnalyst\n\nJob description\n\n**2027 Quantitative Trading – Equities Systematic Trading Group – Global Markets Summer Analyst Program**\n\n**Company Overview**\n\nNomura is a global financial services group with an integrated network spanning over 30 countries. By connecting markets East & West, Nomura services the needs of individuals, institutions, corporates and governments through its three business divisions: Wealth Management, Wholesale (Global Markets and Investment Banking), and Investment Management. Founded in 1925, the firm is built on a tradition of disciplined entrepreneurship, serving clients with creative solutions and considered thought leadership. For further information about Nomura, visit www.nomura.com.\n\n**Global Markets Americas**\n\nNomura’s Global Markets business handles client transactions and provides a broad range of services to investor and issuer clients across the globe including asset managers, investment funds, governments, and corporations. We act as market makers for clients, buying and selling securities and providing liquidity across fixed income and equity products. We also provide highly specialized and tailored financing and structured solutions to clients, and partner with Nomura’s Investment Banking to facilitate capital market services including debt and equity financing, and innovative derivative and hedging solutions.\n\nOur core products include:\n\n**Fixed Income**: Flow Rates, Agency Mortgages, Securitized Products, and Credit\n\n**Equity Products**: Flow and Structured Derivatives, Prime Finance, Convertibles, and Equity Solutions\n\n**Client Financing and Solutions**: Risk & Corporate Solutions, Insurance Solutions, and Debt Capital Markets\n\n**Equities Systematic Trading Group**\n\nThe Equities Systematic Trading Group (STG) builds and runs systematic trading infrastructure and strategies for multiple asset classes. Quantitative traders work closely with researchers and developers to build the systematic trading systems the desk runs on. The scope covers risk management, trading and execution, pricing, and the implementation of custom signals and strategies.\n\n**About Our Summer Analyst Program**:\n\nThe Summer Analyst Program runs for ten weeks, which includes a week of training, followed a direct placement our Equities Systematic Trading Group.\n\nWe aim to provide Summer Analysts with the same amount of exposure as a first-year Analyst, with hands-on opportunities to participate as full members of the team and extensive contact with Nomura professionals at all levels. Throughout the program, Summer Analysts will participate in business-led discussion groups, networking events, and speaker sessions. All Analysts will also be paired with both a junior and senior mentor to provide guidance and support throughout the internship.\n\nThis program is an integral component of our full-time recruiting, and at the end of the summer we will extend offers to top performers to return to Nomura after graduation.\n\n**Responsibilities**\n\n* Ensure the smooth running of automated trading operations, including monitoring system health, resolving issues promptly, and minimizing downtime or trading disruptions\n* Manage various risk exposures, including monitoring positions and limits, and escalating or adjusting exposures when needed\n* Ensure client trading needs are met by understanding client requirements and delivering timely, reliable execution and support\n* Liaise with other business stakeholders, such as sales, technology, risk, and operations, to coordinate priorities and resolve issues\n* Develop analytics and trading strategies to help generate additional revenue, from idea generation and testing through implementation\n\n**Preferred Skillset**\n\n* Strong Python skills; experience with pandas, NumPy, and data visualization\n* Ability to perform under pressure in a fast-moving trading environment\n* Familiarity with SQL or KDB+/q is advantageous\n\n**Required Qualifications**\n\n* Enrolled in a Bachelor’s or Master’s program in a quantitative discipline (Mathematics, Statistics, Physics, Computer Science, or Financial Engineering)\n* Graduating between December 2027 and June 2028\n\n**Disclosures**\n\nThe pay range for this position is $110,000 to $125,000 per year, based on the candidate’s enrollment in a degree program. This position is non-exempt and is eligible for overtime, in accordance with applicable state and federal laws.\n\nIf hired, employee will be in an “at-will position” and the Company reserves the right to modify base salary (as well as any other discretionary payment or compensation program) at any time, including for reasons related to individual performance, Company or individual department/team performance, and market factors.\n\nNomura is an equal opportunity employer.\n\nwww.nomura.com",
+   "age_days": 0
   }
  },
- "last_run": "2027-01-01T02:48:55.547312+00:00",
+ "last_run": "2027-01-01T18:11:19.555857+00:00",
  "programs": {
   "Goldman Sachs - New Analyst Program (Americas)": {
    "company": "Goldman Sachs",
    "url": "https://www.goldmansachs.com/careers/students/programs/americas/new-analyst-program.html",
    "status": "open",
-   "hash": "6821f84d1e1e",
-   "changed": false,
+   "hash": "4fa44849d64b",
+   "changed": true,
    "status_changed": false,
-   "chars": 3790,
+   "chars": 3985,
    "ok": true,
    "snippet": "Apply Now"
   },
@@ -45558,8 +45608,8 @@
    "company": "Citi",
    "url": "https://jobs.citi.com/students-graduates",
    "status": "unclear",
-   "hash": "4a8c04b29387",
-   "changed": false,
+   "hash": "e2817edbc070",
+   "changed": true,
    "status_changed": false,
    "chars": 7714,
    "ok": true,
@@ -45581,10 +45631,10 @@
    "company": "Barclays",
    "url": "https://search.jobs.barclays/early-careers",
    "status": "unclear",
-   "hash": "d94ab18f8a17",
+   "hash": "bccc18a9af35",
    "changed": true,
    "status_changed": false,
-   "chars": 6822,
+   "chars": 6780,
    "ok": true,
    "snippet": ""
   },
@@ -45593,7 +45643,7 @@
    "url": "https://www.jefferies.com/careers/students-and-graduates/",
    "status": "open",
    "hash": "268179c6a119",
-   "changed": true,
+   "changed": false,
    "status_changed": false,
    "chars": 20626,
    "ok": true,
