@@ -1,34 +1,34 @@
 {
  "runner": "cloud",
- "run_at": "2027-01-02T02:43:42.906588+00:00",
- "minutes": 10.4,
- "raw": 5607,
- "kept": 351,
- "live": 449,
- "new_today": 0,
+ "run_at": "2027-01-02T16:54:46.501046+00:00",
+ "minutes": 15.6,
+ "raw": 7084,
+ "kept": 852,
+ "live": 539,
+ "new_today": 44,
  "filter_reasons": {
-  "function": 1099,
-  "seniority": 298,
-  "ok": 351,
-  "internship-wrong-year": 119,
-  "experience": 78,
-  "location": 3662
+  "function": 1875,
+  "seniority": 383,
+  "ok": 852,
+  "internship-wrong-year": 209,
+  "experience": 77,
+  "location": 3688
  },
  "boards": {
   "indeed": {
    "ok": 51,
    "errors": 0,
-   "rows": 290,
+   "rows": 249,
    "last_error": "",
    "skipped": 0,
    "company_searches": 158
   },
   "linkedin": {
-   "ok": 0,
-   "errors": 3,
-   "rows": 0,
-   "last_error": "response status code 429 (blocked: use a proxy)",
-   "skipped": 48
+   "ok": 51,
+   "errors": 0,
+   "rows": 1524,
+   "last_error": "",
+   "skipped": 0
   }
  },
  "ats_ok": 72,
@@ -44,7 +44,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 8
   },
   "Morgan Stanley": {
    "tier": 1,
@@ -52,15 +52,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 7
   },
   "J.P. Morgan": {
    "tier": 1,
    "method": "oracle",
    "ok": true,
-   "open_roles_read": 446,
+   "open_roles_read": 442,
    "error": "",
-   "live_in_pool": 26
+   "live_in_pool": 34
   },
   "Bank of America": {
    "tier": 1,
@@ -68,13 +68,13 @@
    "ok": true,
    "open_roles_read": 2078,
    "error": "",
-   "live_in_pool": 24
+   "live_in_pool": 25
   },
   "Citi": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 2669,
+   "open_roles_read": 2662,
    "error": "",
    "live_in_pool": 13
   },
@@ -92,15 +92,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "State Street": {
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 566,
+   "open_roles_read": 614,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Barclays": {
    "tier": 1,
@@ -116,7 +116,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 4
   },
   "UBS": {
    "tier": 1,
@@ -140,7 +140,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 10
+   "live_in_pool": 14
   },
   "Natixis": {
    "tier": 2,
@@ -172,7 +172,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "BBVA": {
    "tier": 2,
@@ -180,7 +180,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "ING": {
    "tier": 2,
@@ -196,7 +196,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Mizuho": {
    "tier": 1,
@@ -204,7 +204,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 3
+   "live_in_pool": 5
   },
   "MUFG": {
    "tier": 2,
@@ -242,9 +242,9 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 806,
+   "open_roles_read": 820,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 3
   },
   "TD Securities": {
    "tier": 1,
@@ -252,15 +252,15 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 3
   },
   "BMO Capital Markets": {
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 354,
+   "open_roles_read": 347,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 2
   },
   "Scotiabank": {
    "tier": 2,
@@ -268,7 +268,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 2
   },
   "CIBC Capital Markets": {
    "tier": 2,
@@ -290,7 +290,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 753,
+   "open_roles_read": 751,
    "error": "",
    "live_in_pool": 0
   },
@@ -330,7 +330,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1038,
+   "open_roles_read": 942,
    "error": "",
    "live_in_pool": 0
   },
@@ -338,7 +338,7 @@
    "tier": 1,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1841,
+   "open_roles_read": 1771,
    "error": "",
    "live_in_pool": 2
   },
@@ -346,7 +346,7 @@
    "tier": 2,
    "method": "sitemap",
    "ok": true,
-   "open_roles_read": 1009,
+   "open_roles_read": 984,
    "error": "",
    "live_in_pool": 1
   },
@@ -412,7 +412,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 2
   },
   "Raymond James": {
    "tier": 2,
@@ -420,7 +420,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 3
   },
   "Stifel": {
    "tier": 2,
@@ -492,7 +492,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 0
+   "live_in_pool": 1
   },
   "Wolfe Research": {
    "tier": 1,
@@ -836,7 +836,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 5
   },
   "Federal Reserve Bank of New York": {
    "tier": 2,
@@ -1066,7 +1066,7 @@
    "tier": 2,
    "method": "eightfold",
    "ok": true,
-   "open_roles_read": 167,
+   "open_roles_read": 168,
    "error": "",
    "live_in_pool": 2
   },
@@ -1188,7 +1188,7 @@
    "ok": null,
    "open_roles_read": null,
    "error": "",
-   "live_in_pool": 1
+   "live_in_pool": 4
   },
   "AllianceBernstein": {
    "tier": 2,
@@ -1380,7 +1380,7 @@
    "ok": true,
    "open_roles_read": 1,
    "error": "",
-   "live_in_pool": 2
+   "live_in_pool": 4
   },
   "Betterment": {
    "tier": 2,
@@ -1418,7 +1418,7 @@
    "tier": 2,
    "method": "greenhouse",
    "ok": true,
-   "open_roles_read": 211,
+   "open_roles_read": 210,
    "error": "",
    "live_in_pool": 3
   },
